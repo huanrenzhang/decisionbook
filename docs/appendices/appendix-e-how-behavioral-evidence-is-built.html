@@ -626,6 +626,7 @@ window.Quarto = {
   <li><a href="#choose-the-design-that-identifies-the-contrast" id="toc-choose-the-design-that-identifies-the-contrast" class="nav-link" data-scroll-target="#choose-the-design-that-identifies-the-contrast">5. Choose the design that identifies the contrast</a></li>
   <li><a href="#random-sampling-and-random-assignment-solve-different-problems" id="toc-random-sampling-and-random-assignment-solve-different-problems" class="nav-link" data-scroll-target="#random-sampling-and-random-assignment-solve-different-problems">6. Random sampling and random assignment solve different problems</a></li>
   <li><a href="#plan-precision-before-collecting-outcomes" id="toc-plan-precision-before-collecting-outcomes" class="nav-link" data-scroll-target="#plan-precision-before-collecting-outcomes">7. Plan precision before collecting outcomes</a></li>
+  <li><a href="#ethics-is-part-of-identification" id="toc-ethics-is-part-of-identification" class="nav-link" data-scroll-target="#ethics-is-part-of-identification">Ethics is part of identification</a></li>
   </ul></li>
   <li><a href="#run-the-study" id="toc-run-the-study" class="nav-link" data-scroll-target="#run-the-study">Run the study</a>
   <ul class="collapse">
@@ -646,7 +647,6 @@ window.Quarto = {
   <ul class="collapse">
   <li><a href="#worked-study-from-question-to-report" id="toc-worked-study-from-question-to-report" class="nav-link" data-scroll-target="#worked-study-from-question-to-report">Worked study: from question to report</a></li>
   </ul></li>
-  <li><a href="#ethics-is-part-of-identification" id="toc-ethics-is-part-of-identification" class="nav-link" data-scroll-target="#ethics-is-part-of-identification">Ethics is part of identification</a></li>
   <li><a href="#key-ideas" id="toc-key-ideas" class="nav-link" data-scroll-target="#key-ideas">Key ideas</a></li>
   <li><a href="#study-and-practice" id="toc-study-and-practice" class="nav-link" data-scroll-target="#study-and-practice">Study and practice</a></li>
   <li><a href="#references-cited-in-this-appendix" id="toc-references-cited-in-this-appendix" class="nav-link" data-scroll-target="#references-cited-in-this-appendix">References cited in this appendix</a></li>
@@ -679,7 +679,7 @@ window.Quarto = {
 <p><em>A practical workflow for designing, implementing, analyzing, and reporting behavioral experiments</em></p>
 <p>A clinic introduces a shorter appointment reminder, and attendance rises. The staff would like to keep it and expand its use. Yet attendance might also have risen because the season changed or a different group of patients received appointments. Acting on the wrong explanation could direct time and money toward a reminder that made no difference. What comparison would let the clinic decide whether the change deserves credit?</p>
 <p>Before planning that comparison, the clinic needs to establish what earlier reminder research has already answered. <a href="../appendices/appendix-literature-review.html#review-to-study">Appendix C</a> explains how a literature review can identify the remaining uncertainty and show why a new study would matter.</p>
-<p>This appendix follows an imagined study from that question to a report another researcher could examine. The final worked example uses generated data so you can reproduce its calculations. Read the appendix as a methods chapter or return to the relevant phase while planning your own study.</p>
+<p>If the clinic can assign different reminders before appointments take place, it can compare attendance over the same period. What must it decide before sending the messages, and which records will it need afterward? The <a href="#worked-study-from-question-to-report">worked study</a> lets you follow that comparison from the protocol through the calculation, using generated patient outcomes.</p>
 <section id="the-experimental-workflow" class="level2">
 <h2 data-anchor-id="the-experimental-workflow">The experimental workflow</h2>
 <p>The five phases in <a href="#tbl-experimental-workflow" class="quarto-xref">Table&nbsp;<span>D.1</span></a> turn the clinic’s question into a study whose decisions and results can be examined. Each leaves a record needed to interpret the next: the question determines the comparison, the design determines what must be recorded, and those records determine which conclusion the analysis can support.</p>
@@ -690,11 +690,6 @@ Table&nbsp;D.1: Running an experimental study from definition to preservation
 </figcaption>
 <div aria-describedby="tbl-experimental-workflow-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Phase</th>
@@ -704,27 +699,27 @@ Table&nbsp;D.1: Running an experimental study from definition to preservation
 </thead>
 <tbody>
 <tr class="odd">
-<td><strong>1. Define</strong></td>
+<td><a href="#define-the-question"><strong>1. Define</strong></a></td>
 <td>Turn the topic into a testable question; define the construct, outcome, comparison, population, and estimand</td>
 <td>Research question, theory, hypotheses, construct definitions</td>
 </tr>
 <tr class="even">
-<td><strong>2. Design</strong></td>
+<td><a href="#design-the-comparison"><strong>2. Design</strong></a></td>
 <td>Choose the experimental design; create treatments and measures; plan assignment, power, exclusions, and analysis</td>
 <td>Protocol, materials, code, design calculation, preregistration, ethics approval</td>
 </tr>
 <tr class="odd">
-<td><strong>3. Implement</strong></td>
+<td><a href="#run-the-study"><strong>3. Implement</strong></a></td>
 <td>Recruit, assign, deliver, measure, and monitor without steering the study toward a preferred result</td>
 <td>Recruitment and assignment logs, timestamps, deviations, attrition, treatment fidelity</td>
 </tr>
 <tr class="even">
-<td><strong>4. Analyze</strong></td>
+<td><a href="#analyze-the-planned-comparison"><strong>4. Analyze</strong></a></td>
 <td>Freeze the data, execute the planned analysis, check robustness, and label exploration</td>
 <td>Immutable raw data, cleaning scripts, analysis code, output log, deviation record</td>
 </tr>
 <tr class="odd">
-<td><strong>5. Report and preserve</strong></td>
+<td><a href="#report-reproduce-and-extend"><strong>5. Report and preserve</strong></a></td>
 <td>Report estimates and uncertainty, match the claim to the design, share what can be shared, and archive what must be protected</td>
 <td>Manuscript, tables and figures, reproducibility package, access conditions, correction path</td>
 </tr>
@@ -1026,6 +1021,12 @@ Figure&nbsp;D.1: Random sampling supports generalization to the target populatio
 <p>In a cluster trial, adding patients to the same clinics and adding more randomized clinics are different design changes. When outcomes within a clinic are positively correlated, additional patients provide less new information than the same number of independent observations. A power calculation that ignores this structure can promise precision the study will not deliver (Duflo et al., 2007).</p>
 <p>Low power causes more than missed significance. Conditional on passing a significance filter, estimates can have the wrong sign (<strong>Type S error</strong>) or a seriously exaggerated magnitude (<strong>Type M error</strong>). Design analysis should therefore examine plausible estimates and uncertainty, not only a binary rejection probability (Gelman &amp; Carlin, 2014).</p>
 <p>After data collection, observed power computed from the observed effect adds little. Report the estimate, compatible interval, design assumptions, and what effect sizes the study could or could not distinguish.</p>
+</section>
+<section id="ethics-is-part-of-identification" class="level3">
+<h3 data-anchor-id="ethics-is-part-of-identification">Ethics is part of identification</h3>
+<p>Before the first patient is recruited, ask who may participate, who bears the burden of follow-up, and who can see the attendance records. The Belmont principles give these design decisions an ethical basis: <strong>respect for persons</strong>, <strong>beneficence</strong>, and <strong>justice</strong>. Respect requires meaningful information and voluntary participation where consent applies. Beneficence requires risks to be minimized and justified by potential value. Justice asks who bears research burdens and who can benefit.</p>
+<p>Ethics also affects evidence. Coercive recruitment selects participants. Privacy fears change answers. An intervention that cannot be implemented ethically may have little policy relevance. Excluding affected groups for convenience can make the sample uninformative about those who bear the decision.</p>
+<p>Institutional review, data-protection law, registration, and local procedures change over time. Check current requirements with the relevant institution before collecting data.</p>
 </section>
 </section>
 <section id="run-the-study" class="level2">
@@ -1408,7 +1409,7 @@ Table&nbsp;D.7: Examples of matching claims to the evidence and assumptions that
 </figure>
 </div>
 <p>For the clinic, the first sentence should identify which reminder groups were compared, how attendance differed, and how uncertain the estimate is. The explanation of why the reminder helped must stay within what that comparison can establish.</p>
-<p>Return to the clinic after following the workflow. The design card ties the reminder question to the eligible patients, the assignment contrast and the outcome window. The generated-data example then shows how that fixed record constrains the claim reported after observation.</p>
+<p>The clinic can record those decisions on one page. Once the results arrive, the original record gives readers a way to check whether the reported comparison is the one the clinic set out to make.</p>
 </section>
 </section>
 <section id="the-one-page-evidence-design-card" class="level2">
@@ -1580,15 +1581,9 @@ ci = (effect - 1.96 * se, effect + 1.96 * se)</code></pre>
 </div>
 </div>
 <p>The generated data contain 380 attendances among 600 control assignments and 417 among 600 treatment assignments. Attendance was therefore 63.3% under the standard reminder and 69.5% under the plain-language reminder. The estimated ITT difference is <strong>6.2 percentage points</strong>, with an approximate 95% confidence interval from <strong>0.8 to 11.5 percentage points</strong>.</p>
-<p><strong>Design-matched interpretation.</strong> The estimate concerns assignment to the reminder package in the simulated study population.</p>
-<p><strong>Implementing the study in a clinic.</strong> Preserve records of eligibility, assignment, message delivery, outcome collection, and every protocol deviation, alongside the analysis code and access conditions. Use them to check recruitment, delivery, missing outcomes, and spillovers.</p>
+<p><strong>What the result would let the clinic say.</strong> In this simulation, patients assigned to the plain-language reminder attended more often. To determine whether clearer wording helped patients understand when to come, the clinic would need a measure of comprehension and a comparison that separates wording from the other changes in the message.</p>
+<p><strong>What a reader could check.</strong> The assignment and attendance records let another researcher check the calculation. Delivery logs, missing records, and deviations help explain what the clinic actually compared. If a second clinic obtains a smaller estimate, the question becomes whether the results conflict and how far either travels. <a href="../appendices/appendix-f-when-evidence-breaks.html#how-to-interpret-a-replication">Appendix E</a> shows how to compare the two.</p>
 </section>
-</section>
-<section id="ethics-is-part-of-identification" class="level2">
-<h2 data-anchor-id="ethics-is-part-of-identification">Ethics is part of identification</h2>
-<p>The Belmont principles remain a useful starting point: <strong>respect for persons</strong>, <strong>beneficence</strong>, and <strong>justice</strong>. Respect requires meaningful information and voluntary participation where consent applies. Beneficence requires risks to be minimized and justified by potential value. Justice asks who bears research burdens and who can benefit.</p>
-<p>Ethics also affects evidence. Coercive recruitment selects participants. Privacy fears change answers. An intervention that cannot be implemented ethically may have little policy relevance. Excluding affected groups for convenience can make the sample uninformative about those who bear the decision.</p>
-<p>Institutional review, data-protection law, registration, and local procedures change over time. Check current requirements with the relevant institution before collecting data.</p>
 </section>
 <section id="key-ideas" class="level2">
 <h2 data-anchor-id="key-ideas">Key ideas</h2>

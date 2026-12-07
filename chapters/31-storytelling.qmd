@@ -51,16 +51,13 @@ A report might say, “The team introduced anonymous feedback and monthly check-
 
 In our fictional continuation, Sara initially dismisses the comment as unfair. Then she rereads the last month’s meeting notes and finds that nearly every proposed solution was her own. At the next meeting, she waits for colleagues to describe the problem before offering an answer. One raises a delivery risk that has not appeared on the dashboard.
 
-The story makes the tension between helping and taking over visible. It also embeds a hypothesis: Sara’s meeting style discouraged useful information. The scene makes that hypothesis easy to examine.
-
-
 []{#story-as-model-updating}
 
 []{#fig-story-update}
 
 The [previous chapter](30-persuasion.qmd#chapter-30-start) treated a model as an explanation of what is happening and what to expect. A story can make a change in that explanation visible: Sara begins by equating quick solutions with helpful leadership, encounters information that troubles this view, and tries another way of running a meeting.
 
-Sara’s discovery gives her a hypothesis to investigate. Comparing what colleagues report before and after a change would be more informative than treating one newly disclosed risk as proof that her leadership caused the problem.
+The change in her meetings suggests a possible consequence of her earlier habit. We still have only one colleague’s comment and one newly disclosed risk. Would the same colleague have spoken that day even if Sara had offered her own solution first?
 
 
 []{#why-facts-alone-can-fail}
@@ -69,22 +66,6 @@ Sara’s discovery gives her a hypothesis to investigate. Comparing what colleag
 
 Following Sara’s hesitation lets readers examine why a choice is difficult, whom it affects, and how its consequences could unfold. A story earns its place when it supplies this missing understanding; a direct factual statement serves the reader when the decision is already clear.
 
-
-## Keep individual stories in proportion {#the-powerand-dangerof-one}
-
-Imagine receiving five one-dollar bills for completing a survey, then opening a request to donate some of them to charity. One letter introduces an individual child; another describes the scale of the food crisis; a third combines the child with those statistics. Would the combination preserve the child's emotional force while adding a sense of proportion?
-
-Small, Loewenstein, and Slovic (2007, Study 3) tested these three appeals with 159 people recruited on a university campus, who could donate from a small payment. Average donations were \$2.38 for the identifiable child alone, \$1.14 for statistics alone, and \$1.43 for the combined appeal. Adding the statistics reduced giving relative to the child alone. The result makes the design problem harder: information about scale can weaken the response that a personal account first creates.
-
-The three bars in @fig-donation-information show why an emotionally stronger appeal is not automatically a more informative one. The study measured how much people gave, rather than whether the money reached its most effective use.
-
-![Mean donations from a $5 payment in Small et al. (2007), Study 3 (159 participants). The identifiable-child condition exceeded both alternatives; the two lower means were not statistically distinguished. This comparison measures giving, not the quality of resource allocation.](../figures/study-donation-information.svg){#fig-donation-information fig-alt="Mean donations were $2.38 for the identifiable child alone, $1.14 for statistics alone, and $1.43 for the combined appeal." .phone-fit}
-
-A compelling case still needs a denominator. One vivid victim can dominate attention while many unseen victims receive little; a striking customer complaint can similarly outweigh a much larger service record. The [availability problem](09-availability-affect-and-representativeness.qmd#chapter-09-start) returns here through a narrative we can readily imagine and recall.
-
-The ethical task is to help people care and judge proportionately, even when those goals pull in different directions. State what the individual case illustrates, how representative it is, and what different uses of help could achieve. Evaluate comprehension and the quality of the resulting decision alongside immediate donations.
-
-The donation experiment establishes an effect on giving in a particular task. In Sara’s case the reader’s first job is different. Identify what she was trying to protect, which observation challenged her account and what a subsequent meeting could show. How much readers remember or how willing they are to act would require further measures.
 
 ## Four mechanisms of narrative persuasion
 
@@ -115,7 +96,7 @@ Labeling the story as fiction rather than a historical account did not reliably 
 
 While absorbed, readers can imagine choices within the situation as well as assess claims about it. In teaching, this provides a reason to introduce a problem before its definition: the term answers a question the learner now understands. It also creates an obligation to return from the imagined situation to an examination of the evidence.
 
-Transportation also creates risk. A compelling story can smuggle assumptions into experience. A political film can make a misleading causal story feel true. A corporate change story can make a strategy feel inevitable while hiding alternatives. Ethical storytellers must ask: What world am I inviting the audience to enter? What assumptions does that world make? Whose perspective is centered? Whose perspective is missing? What will feel true after the story ends?
+For instance, a change story told entirely from the project leader’s viewpoint can make a strategy seem inevitable. Let a colleague explain which other option the team considered, and the same events can take on a different meaning.
 
 ### Identity and self-reference {#identity-and-self-reference}
 
@@ -156,8 +137,6 @@ Students may readily endorse “report unfavorable results” or “look for sha
 
 Such rehearsal can help people trace a proposed causal sequence: a favor creates an obligation, the obligation makes disclosure uncomfortable, and withholding information changes the eventual decision. The value lies in exposing those steps for examination, including where the imagined sequence could unfold differently.
 
-A story about a researcher accepting increasingly costly favors can expose the decisions hidden inside “conflicts of interest.” A dispute over a deadline can make readers ask which interest the date protects.
-
 []{#causal-stories-and-causal-evidence}
 
 Stories often organize events into an apparent causal sequence. They show how one thing led to another: because the protagonist believed X, they did Y; because they did Y, consequence Z followed; because Z happened, the old belief had to be revised. A coherent sequence can help a reader organize scattered evidence, while also making a missing link easy to overlook.
@@ -179,6 +158,22 @@ Hasson and colleagues (2004, 2008) compared the time courses of viewers' brain a
 
 Nor does synchronized activity mean that viewers agree with a character or draw the same moral conclusion. It concerns shared processing, not a readout of belief.[^ch31-shared-processing] Related speaker–listener research links neural coupling with comprehension (Stephens et al., 2010), developed in [Chapter 33](33-communication.qmd#chapter-33-start). For Sara, the practical question remains behavioral: can listeners reconstruct what happened, explain why it matters, and distinguish her interpretation from the evidence?
 :::
+
+## Keep individual stories in proportion {#the-powerand-dangerof-one}
+
+Imagine receiving five one-dollar bills for completing a survey, then opening a request to donate some of them to charity. One letter introduces an individual child; another describes the scale of the food crisis; a third combines the child with those statistics. Would the combination preserve the child's emotional force while adding a sense of proportion?
+
+Small, Loewenstein, and Slovic (2007, Study 3) tested these three appeals with 159 people recruited on a university campus, who could donate from a small payment. Average donations were \$2.38 for the identifiable child alone, \$1.14 for statistics alone, and \$1.43 for the combined appeal. Adding the statistics reduced giving relative to the child alone. The result makes the design problem harder: information about scale can weaken the response that a personal account first creates.
+
+The three bars in @fig-donation-information show why an emotionally stronger appeal is not automatically a more informative one. The study measured how much people gave, rather than whether the money reached its most effective use.
+
+![Mean donations from a $5 payment in Small et al. (2007), Study 3 (159 participants). The identifiable-child condition exceeded both alternatives; the two lower means were not statistically distinguished. This comparison measures giving, not the quality of resource allocation.](../figures/study-donation-information.svg){#fig-donation-information fig-alt="Mean donations were $2.38 for the identifiable child alone, $1.14 for statistics alone, and $1.43 for the combined appeal." .phone-fit}
+
+A compelling case still needs a denominator. One vivid victim can dominate attention while many unseen victims receive little; a striking customer complaint can similarly outweigh a much larger service record. The [availability problem](09-availability-affect-and-representativeness.qmd#chapter-09-start) returns here through a narrative we can readily imagine and recall.
+
+The ethical task is to help people care and judge proportionately, even when those goals pull in different directions. State what the individual case illustrates, how representative it is, and what different uses of help could achieve. Evaluate comprehension and the quality of the resulting decision alongside immediate donations.
+
+Sara’s story raises the same issue for a different decision. One member of her team reported a risk after she held back. To find out whether changing her meetings helps colleagues raise concerns earlier, she would need to follow other meetings and listen to colleagues whose experience differed. The story tells us where to look for evidence.
 
 ## Practice Lab
 

@@ -17,7 +17,7 @@ aliases:
 
 The announcement sounds encouraging, but suppose you can place an order only five minutes after reading it. By then the price may already reflect the news. Buying makes sense only if that available price still leaves an attractive return for the risk and costs; recognizing a successful company is not enough.
 
-A €20 note on the pavement invites someone to pick it up. A visible trading opportunity also invites competition, which can change the available price before a slower investor acts. Before reading on, record when you learned the news, what further reaction you expect and what your order would cost.
+Suppose the first price you can get is already 8% above yesterday’s close. The earnings announcement has stayed the same. What would you need to know about that new price before buying? Keep your answer in mind as we follow two occasions when news reached a market.
 
 []{#fig-finance-euro-efficiency}
 
@@ -33,7 +33,7 @@ Prices often incorporate news before an investor can trade on it. That makes obv
 - Distinguish rapid information incorporation, no free lunch, and fundamental-value accuracy; evaluate historical return patterns against risk, costs, and competing explanations.
 - Explain how cash flows, growth, discounting, and financing affect asset values and how limits to arbitrage can allow mispricing to persist.
 - Explain negative and positive market feedback; compare historical bubbles and experiments on experience, liquidity, expectations, and trading rules without treating their evidence as interchangeable.
-- Produce a falsifiable market memo and a two-direction bubble dashboard with a robust action.
+- Write an investment memo naming both the evidence that would justify the price and the evidence that would change your decision.
 
 Start with a price change around a dated announcement. Then ask which benchmark would justify calling the resulting price a mispricing. A third question follows when a price can influence later demand. Which evidence would distinguish feedback from new information about value?
 
@@ -53,8 +53,6 @@ In @fig-finance-fed-announcement, the S&P 500 moves sharply at the announcement.
 
 This is the first lesson of the earnings puzzle: a favorable outcome matters through its unexpected component. Excellent earnings can disappoint a market that expected even more; unchanged policy can surprise a market that expected a change. The chart illustrates a rapid response to a particular announcement, not a complete test of whether all relevant information was incorporated correctly.
 
-The [case of news arriving in stages](#an-unfolding-shock-september-11) adds a comparison with a scheduled release.
-
 ### Challenger: prices can combine dispersed clues
 
 The space shuttle *Challenger* exploded at 11:39 a.m. on January 28, 1986; a Dow Jones newswire report followed at 11:47. All four major publicly traded contractors initially lost value. In @fig-finance-challenger, however, Morton Thiokol separates from the others. Measured from the previous day’s close, its stock fell 11.86%, compared with declines of roughly 2–3% for Lockheed, Martin Marietta, and Rockwell. Months later, the presidential commission identified failure of the booster O-ring seals supplied by Thiokol (Maloney & Mulherin, 2003).
@@ -69,7 +67,7 @@ These cases make rapid information incorporation a serious benchmark. Financial 
 
 []{#the-20-note-and-three-meanings-of-efficiency}
 
-The familiar joke says that a financial economist would not pick up the €20 note because someone would already have taken genuine money. Its useful intuition is competition for an obvious reward. Its mistake is treating the absence of opportunities as a premise that needs no observation. Search takes time and resources; a reward can remain precisely because it has not yet been noticed or is costly to collect.
+In a familiar joke, a financial economist passes a €20 note on the pavement because someone would already have taken genuine money. Its useful intuition is competition for an obvious reward. Its mistake is treating the absence of opportunities as a premise that needs no observation. Search takes time and resources; a reward can remain precisely because it has not yet been noticed or is costly to collect.
 
 The **efficient market hypothesis** concerns the incorporation of a specified information set into prices, conditional on a model of expected returns (Fama, 1970, 1991):
 
@@ -136,7 +134,7 @@ Fama (1991) emphasizes the **joint-hypothesis problem**: a test evaluates market
 
 []{#fig-behavioral-finance-audit}
 
-An **event study** measures returns around a defined event against a stated expected-return model. The [optional research track](#advanced-research-track-auditing-an-event-study) shows how to audit its timing, comparison, and uncertainty, using earnings announcements as an example.
+The [guide to auditing an event study](#advanced-research-track-auditing-an-event-study) shows how to check the timing and expected-return benchmark in the earnings example.
 
 ::: {.callout-caution .evidence-and-boundary-conditions icon=false}
 ## Evidence Boundary: evaluating return anomalies
@@ -190,7 +188,9 @@ An **asset** is a resource or claim expected to provide economic benefits. A sha
 
 For a shareholder, profits can support dividends or share repurchases, or remain in the firm to finance investment, acquisitions, and debt repayment. Retained earnings create value when their use improves future benefits to shareholders sufficiently to justify the resources committed. Accounting earnings are therefore informative about value, but they are not identical to cash immediately available to an investor. Buying back shares is a distribution to selling shareholders, not the creation of additional operating profit.
 
-Most claims that a market is overvalued face a harder problem: fundamental value is not printed beside the price. It depends on uncertain cash flows, risk, discounting, and a terminal value. A simplified discounted-cash-flow model adds the present value of the expected payments and the expected sale price at the end of the chosen horizon.
+Consider the folding bike that sold out in a day. Suppose the company could sell twice as many next month by making fewer of its commuter bikes. To estimate what the change would add to profits, you would need to know what the company earns on the additional folding bikes and what it gives up on commuter bikes it could otherwise have sold. As a prospective shareholder, you face a further question. How strong would future profits have to be to justify what you would pay for the shares today?
+
+Fundamental value depends on uncertain cash flows, their timing, and their risk. A simplified discounted-cash-flow model adds the present value of the expected payments and the expected sale price at the end of the chosen horizon.
 
 The adjustment must reflect both timing and risk. Discounting risky expected cash flows at a risk-free rate without a risk adjustment can misstate value; it overstates value when the claim requires a positive risk premium. The assumed terminal price also needs a valuation argument; extrapolating recent price gains simply moves the disputed belief to the end of the calculation. Before calling a price irrational, state the growth, margin, risk-adjustment, discount-rate, and terminal assumptions that would make it reasonable.
 
@@ -335,11 +335,11 @@ The damage spread beyond housing. The S&P 500 lost about 57% between its October
 On October 19, 1987, the Dow Jones Industrial Average fell 22.6% in one day. Proposed explanations include changing economic expectations, portfolio-insurance selling, and strains in market liquidity and trading systems (Bernhardt & Eckblad, 2013). A later rebound cannot establish that the preceding valuation was correct, just as a crash alone cannot prove that it was a bubble.
 ::::::::
 
-### Experimental markets: making the valuation benchmark observable {#one-laboratory-market-a-known-risk-neutral-benchmark-can-still-be-exceeded}
+## Can prices rise too far when the dividends are known? {#one-laboratory-market-a-known-risk-neutral-benchmark-can-still-be-exceeded}
 
 Field data rarely reveal fundamental value with certainty. Laboratory markets can define the dividend distribution, asset life, information, cash, short-selling rules, and trading institution. In the classic Smith, Suchanek, and Williams design, a finite-lived asset paid a dividend after each period. With no final redemption and negligible discounting over the short experimental session, the **risk-neutral expected-dividend benchmark** is the expected dividend per period multiplied by the number of periods remaining. Prices in many baseline markets nevertheless rose above the benchmark and later fell (Smith et al., 1988; Porter & Smith, 2003).
 
-#### A finite-lived asset and a declining benchmark
+### A finite-lived asset and a declining benchmark
 
 In a common baseline parameterization, the asset lasts 15 periods and each period's dividend is equally likely to be 0, 8, 28, or 60 cents. Averaging the four equally likely dividends gives 24 cents per period. Immediately before trading in the first period, 15 dividends remain, so the risk-neutral benchmark is 360 cents. It falls by 24 cents after each dividend opportunity, reaches 24 cents before the final dividend, and is zero after the asset expires. For comparison, an asset that pays 12 or 20 cents with equal probability has an expected dividend of 16 cents and an initial 15-period benchmark of $2.40.
 
@@ -409,7 +409,7 @@ The interventions in @tbl-bubble-experimental-conditions change different parts 
 The no-resale result is particularly demanding for a pure greater-fool explanation. If traders cannot profit by passing the asset on, some other source of demand must account for the deviation. Confusion, valuation errors, preferences, and features of the trading task remain candidates. Tucker and Xu (2024) reproduced bubbles in a related no-speculation design but highlighted consequences of the restrictions themselves, including asymmetric endowments and changing cash-to-asset ratios and scarcity as trading proceeds.
 ::::::::
 
-#### Expectations and the strategies behind the price path
+### Expectations and the strategies behind the price path
 
 Holt et al. (2017) elicited short-term price forecasts and found that predictions typically trailed prices during the rise and remained above them during the decline. Forecast paths were too flat and did not generally anticipate the turning point. Haruvy et al. (2007) likewise show why measuring expectations adds information beyond observing transactions: the same purchase can reflect different views about value and future resale prices.
 
@@ -453,11 +453,11 @@ These experiments establish that known dividend distributions, an announced hori
 :::
 ::::::::
 
-One path from the opening cases to a decision is through the [bubble comparison](#a-two-direction-bubble-dashboard) and the [investment memo](#a-falsifiable-investment-memo). The first requires a price benchmark and a competing explanation. The second records what a new observation would need to change before taking a position.
+Knowing the remaining dividends gave the experimenters a way to see when prices departed from the benchmark. In an actual boom, even that starting point is disputed. How would we recognize a price rise built on improving prospects, and what would make us suspect that buyers mainly expect to sell to one another?
 
-### Evaluating competing explanations for a boom {#a-two-direction-bubble-dashboard}
+## Evaluating competing explanations for a boom {#a-two-direction-bubble-dashboard}
 
-A rising price can reflect improving prospects, a reinforcing trading process, or both. Treating every rise as confirmation of a bubble would make the diagnosis impossible to correct; dismissing every concern as innovation could leave growing exposure unchecked. Use both evidence columns in @tbl-bubble-dashboard to record what makes the price look fragile, what could justify it, and which observation would change your assessment. A probability can help when the event and horizon are well defined.
+The two explanations can coexist. An innovation might increase expected profits while its early price gains attract new buyers. Use both evidence columns in @tbl-bubble-dashboard to record what makes the price look fragile, what could justify it, and which observation would change your assessment. A probability can help when the event and horizon are well defined.
 
 | Domain | Evidence that raises concern | Evidence that lowers concern |
 | --- | --- | --- |

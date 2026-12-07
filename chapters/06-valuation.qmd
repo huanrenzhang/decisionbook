@@ -76,7 +76,7 @@ explanation and prescription (Sapolsky, 2017).
 
 :::
 
-Hume's epigraph points to a basic problem: facts alone cannot select an end. A forecast that the talk would attract a large audience matters only in relation to the speaker's aims. Reasons can help reconsider those aims, but choosing still requires an account of what is worth pursuing or giving up.
+Hume's epigraph points to a basic problem: facts alone cannot select an end. The size of the audience tells you little until you know why you might want to reach it. Consider how the invitation first caught your attention, before you had thought through that question.
 
 ## How automatic evaluation influences choice {#automatic-evaluation-is-a-first-pass-not-the-decision}
 
@@ -196,88 +196,6 @@ Seth and Friston (2016) develop an *active interoceptive inference* account in w
 For a consequential decision, ask both what the option offers and what state you are evaluating it from. A pounding heart may be relevant information about your current strain without being evidence that the proposed agreement is dangerous. Record the concern, examine its possible sources, and reassess when the state changes if the decision permits.
 :::
 
-## The self changes value
-
-The invitation could be a valuable opportunity and a way to feel like the person you want to be. These aims may align, but they can also conflict: declining an exhausting trip may feel like abandoning an identity. Understanding the appeal therefore requires asking what the option promises about the self as well as what it will produce.
-
-Self-relevance changes attention, memory, emotion, and value. Information connected to the self is more likely to capture attention and be remembered; the self-reference effect shows that information processed in relation to oneself is often remembered better than information processed in other ways (Rogers et al., 1977).
-
-[]{#name-letters-and-self-association}
-
-A small laboratory example makes self-association visible. Nuttin (1985) asked people to evaluate individual letters and found a preference for letters belonging to their own names. The complete name did not have to appear for its components to gain appeal. This **name-letter effect** concerns evaluations of letters. It does not by itself establish that similar-sounding names cause people to choose careers, cities, or spouses. The narrow result illustrates how an otherwise arbitrary feature can acquire value through its connection to the self.
-
-The invitation may also support an identity: being a respected scholar, a reliable colleague, or an involved parent. Different identities can make different consequences important, and their conflict cannot be settled by calculating travel time alone.
-
-The endowment effect, examined in [Chapter 17](17-prospect-theory.qmd#endowment-effects-giving-up-is-not-the-same-as-owning), concerns a gap between giving up and acquiring an object. Kahneman, Knetsch, and Thaler (1990) found that owners often demanded more money to relinquish an object than buyers would pay to acquire it. Reference dependence and self-related meaning are among the proposed explanations.
-
-Self-relevance can motivate effort and persistence. When a goal is tied to identity—“I am a scientist,” “I am a teacher,” “I am a good parent,” “I am an honest person,” “I am someone who finishes what I start”—actions supporting that identity become more valuable. Identity-based motivation theory argues that identities shape what people attend to, how they interpret difficulty, and which actions feel congruent with who they are (Oyserman, 2009).
-
-But self-relevance can also distort judgment. When an idea becomes part of the self, evidence against it may feel threatening. A founder may overvalue their product because it represents years of effort and identity. A manager may defend a strategy because it was “my initiative.” A student may avoid feedback because it threatens the identity of being smart. A political belief may become resistant to evidence because it signals group membership.
-
-A useful check is to imagine that another person proposed the same project. Which benefits would still matter, and which objections would become easier to hear? The answer can help separate the project's consequences from the wish to defend one's earlier commitment.
-
-Return to the invitation when the first excitement has passed. Ask whether a difference in current feeling changes the costs you expect to incur or simply how strongly they come to mind.
-
-## Experience and social meaning shape value {#other-people-enter-the-value-calculation}
-
-A choice can improve our private circumstances while disappointing people whose respect or company matters to us. Conversely, a costly commitment can become worthwhile because of the relationship it sustains. A comparison limited to money and time would miss these consequences. Human beings also care about approval, belonging, status, respect, fairness, reputation, and social meaning.
-
-Social approval can feel rewarding, while rejection, exclusion, and humiliation can be aversive. Behavioral and neural evidence show the motivational force of social experience (Eisenberger et al., 2003; Eisenberger, 2012; Izuma et al., 2008).
-
-Consider whether the invitation would still appeal if nobody in your professional circle heard about it. A different answer would reveal a social benefit. Recognition and relationships can matter in their own right. The question is whether they deserve the weight they receive relative to the other consequences.
-
-Affiliation also shapes value. People value belonging, friendship, team identity, and being part of something larger than themselves. Deci and Ryan’s self-determination theory identifies relatedness, along with autonomy and competence, as a basic psychological need (Deci & Ryan, 2000). Belongingness theory similarly argues that humans have a strong need for stable, positive social bonds (Baumeister & Leary, 1995).
-
-Social value can make a costly action worthwhile: working late for a trusted team may express care and commitment. It can also make necessary disagreement difficult when belonging feels at risk. Later chapters examine these consequences for cooperation and negotiation. Here, name the relationship or audience whose response enters the choice.
-
-[]{#personal-story-proper-lunch}
-
-::: {.callout-note .personal-example icon=false}
-## From my experience: what counts as a proper lunch?
-
-I was surprised by how quiet some Danish restaurants could be at lunchtime, even on weekends. In the Danish routines I encountered, dinner was often the occasion for a fuller meal or a restaurant visit, while an ordinary weekday lunch could be as simple as two pieces of rye bread and some carrots. In the Chinese settings familiar to me, lunch was more likely to mean a substantial hot meal.
-
-The contrast also drew my attention to the longer midday breaks and opportunities to nap that I associated with Chinese schools and workplaces. Food, bodily rhythms, and schedules can interact: a substantial lunch may add to sleepiness, while an afternoon dip in alertness can occur without a conventional lunch. Whether people respond to that sleepiness by napping also depends on the time a school or workplace makes available.[^ch06-lunch-alertness]
-
-For me, the comparison makes valuation concrete. What feels like a “proper lunch” depends partly on the meals we have learned to expect. The same cold meal can feel complete and convenient to one person and insufficient to another.
-:::
-
-[]{#how-a-delicacy-acquires-value}
-
-What counts as a delicacy can vary just as much as what counts as lunch. In nineteenth-century America, some of the eggs taken from sturgeon went into bait or animal feed. In an account published in 1908, Walter Tower credited demand for caviar in Europe, especially Germany, with making U.S. sturgeon fishing more profitable. The buyers wanted caviar, the roe prepared with salt. Fishers had a higher-paying use for their catch once processors could reach those buyers. Heavy fishing later depleted stocks in several areas, making the wild supply harder to sustain (Tower, 1908).
-
-Farming changed where much of the roe came from. China's farmed caviar production rose from less than one tonne in 2006 to 135 tonnes in 2018 as more farmed females reached maturity (Food and Agriculture Organization of the United Nations, 2019). If diners regard farmed and wild caviar of a given grade as close substitutes, additional supply can make that grade easier to obtain and bring it within reach of more buyers. Some guests may still prize a spoonful of caviar for what it brings to a celebration. Foie gras can play a similar part in a meal. France's rural code recognizes it as part of the country's protected cultural and gastronomic heritage (République française, 2006).
-
-Familiarity can change the appeal of the food itself. In Patricia Pliner's (1982) experiment, students sampled unfamiliar fruit juices different numbers of times. They subsequently gave higher liking ratings to juices they had tasted more often. A friend might persuade you to try a truffle dish for the first time. After several meals, you might look forward to the aroma even when eating alone. Liking a flavor more can raise its value to you. How much more you would pay depends on what else you could order and what it would cost.
-
-Other people's choices can matter before your first taste. Would you order truffle pasta if the menu called it the most ordered dish last week? In a restaurant field experiment, Cai and colleagues (2009) randomly assigned some tables to see a ranking of the five dishes that had sold most the previous week. Diners at those tables ordered the popular dishes more often than diners at tables without the information. In a separate comparison within the experiment, displaying the dishes as examples without saying they were popular produced no clear increase in orders. Knowing what other people ordered can help you decide what you might enjoy. Joining in can also be part of the appeal, especially when you are eating with people whose company you value. [Chapter 26](26-social-norms-and-conformity.qmd#conformity-is-an-outcome-not-a-mechanism) examines how these two influences can differ.
-
-The ingredients can matter too. Culleré and colleagues (2013) separated the aroma compounds in samples of Chinese and Périgord black truffles and found differences in which compounds contributed most to their aromas. If you are deciding whether to pay a premium, you might first compare the two preparations blind, then ask what knowing the origin or sharing the dish on a special occasion would add. Comparing the same dish under two accurate descriptions would address a different question about the value of the information.
-
-[]{#personal-story-a-crystal-or-a-diamond}
-
-::: {.callout-note .personal-example icon=false}
-## From my experience: a crystal, a diamond, or a toy?
-
-My daughter likes collecting stones and sometimes calls them gems. If I offered her a crystal she liked or a small diamond, I am unsure which she would choose. My guess is that she would take a fancy toy over either one. Imagine asking her to choose something she would keep. For her, the pleasure might lie in looking at the stone or playing with the toy. For someone choosing an engagement ring, what the gift expresses can be part of the pleasure.
-:::
-
-Through **socialization**, we learn what people around us expect and what they attach meaning to. De Beers used the durability of diamonds in its “A Diamond Is Forever” advertising to suggest a marriage that would last (De Beers Group, 2015). When two people recognize the association, a ring can convey a commitment. The shared meaning can give the giver and the recipient a reason to value the stone.
-
-Resale adds another reason. You might keep a gold coin because you expect someone else to pay for it later. A manufacturer buying platinum for a catalytic converter values its ability to help treat exhaust (U.S. Geological Survey, n.d.). If a cheaper catalyst can do the same job, the manufacturer may be willing to pay less for platinum. Your bid for the coin could fall if you expect fewer buyers when you want to sell. [Chapter 27](27-markets-mispricing-and-bubbles.qmd#strategic-resale-and-synchronization-risk) develops the role of resale expectations in asset markets.
-
-[]{#music-and-cultural-reward}
-
-Experience also shapes the sensory patterns and cultural meanings we find rewarding in sound and design. A song can become worth paying for within seconds of hearing it. Its appeal depends partly on what the listener has learned to hear in it.
-
-Salimpoor and colleagues (2013) used fMRI while participants heard unfamiliar music and bid their own money to obtain it. Activity in the **nucleus accumbens**, part of the ventral striatum, tracked how much they were willing to pay. The activity of auditory cortices alone did not track bid value; their **functional connectivity** with the nucleus accumbens increased as music became more valuable. Here, connectivity means statistical coordination between activity signals. The authors proposed that previous listening experience supplies expectations through which new sound patterns acquire reward value. This offers a concrete account to investigate: perceptual processing and reward evaluation work together as a new song becomes desirable.
-
-Cultural objects provide a related example. Erk and colleagues (2002) scanned 12 men viewing photographs of sports cars, limousines, and small cars. Sports cars received higher attractiveness ratings and elicited greater activity in reward-related regions, including the ventral striatum and orbitofrontal cortex. The authors interpreted the pattern in terms of associations with wealth and social dominance. The comparison shows that manufactured objects can engage reward-related systems; it does not isolate status from design, familiarity, or other differences between the cars.
-
-These studies connect an object's appeal to the experience and meanings brought to it. The invitation in the opening carries a similar question: how much of its value lies in the work itself, and how much in what participation represents to you and to other people?
-
-The invitation also carries a learned meaning. Giving a talk may matter because it would make the speaker part of a community. That value can be placed alongside the time and effort required to accept it.
-
 ## Motives change the decision landscape
 
 Planning around what appeals now assumes that its benefits will still matter when the consequences arrive. But the same person can value the same option differently depending on which motive is active. A commitment that outlasts the current state therefore needs a wider view than its present appeal.
@@ -354,21 +272,89 @@ The evidence requirements in @tbl-contextual-cues-and-waiting show why arousal o
 
 For an important decision, run a **cue audit**. First identify what in the setting is inviting, threatening, or connected to other people’s approval. Then ask whether your response arises from this choice and its consequences or carries over from something unrelated. Examine what it reveals about your priorities separately from what it establishes about the outcome. Reconsidering the choice under another ordinary state may reveal a shift worth investigating. [Chapter 20](20-intertemporal-decision-making.qmd#chapter-19-start) develops the full problem of choosing across time; here, the key is to distinguish a change in the reward’s appeal from a change in how the wait is experienced.
 
-The central question is: **Which motive gives this option its appeal now, and will that motive matter over the period affected by the choice?**
+Hunger may ease after a meal, and the exhaustion of a long week may pass. Some reasons for accepting or declining the talk are likely to last longer. One is what the decision means for the kind of person you want to be.
 
-## Using valuation wisely
+## The self changes value
 
-Return to the invitation with its alternative in view. For accepting the talk and for keeping the weekend, write down what you expect to happen and why each consequence matters. Check whether you can fit in the travel and preparation. Then inspect the most influential entries. Does prestige stand for a real professional opportunity, enjoyment of recognition, or an assumption that an admired organization must be offering something worthwhile? Each is a different reason and deserves its own evidence.
+The invitation could be a valuable opportunity and a way to feel like the person you want to be. These aims may align, but they can also conflict: declining an exhausting trip may feel like abandoning an identity. Understanding the appeal therefore requires asking what the option promises about the self as well as what it will produce.
 
-For an important choice, compare the current appeal with the experience you expect afterward, revisit it under another ordinary state, and ask a trusted person to examine your assumptions. Their interpretation is additional evidence, not privileged access to your motives.
+Self-relevance changes attention, memory, emotion, and value. Information connected to the self is more likely to capture attention and be remembered; the self-reference effect shows that information processed in relation to oneself is often remembered better than information processed in other ways (Rogers et al., 1977).
 
-Organizations influence valuation through what they reward, display, and discuss. A team that celebrates speed while ignoring defects can make rushing attractive; changing the measures can make other consequences easier to consider. Such design should help people assess consequences and pursue aims they can endorse, with room to question the priorities being promoted.
+[]{#name-letters-and-self-association}
 
-This distinction becomes central when an organization uses AI. An accurate prediction cannot by itself establish which outcome is worth predicting, whose welfare should count, or how costly different mistakes would be. [Chapter 42](42-deciding-with-data-and-ai.qmd#ai-target-variable-problem) turns this chapter's valuation audit into questions about a model's target and the action it supports. Making prediction cheaper increases the practical importance of stating and examining those priorities.
+A small laboratory example makes self-association visible. Nuttin (1985) asked people to evaluate individual letters and found a preference for letters belonging to their own names. The complete name did not have to appear for its components to gain appeal. This **name-letter effect** concerns evaluations of letters. It does not by itself establish that similar-sounding names cause people to choose careers, cities, or spouses. The narrow result illustrates how an otherwise arbitrary feature can acquire value through its connection to the self.
+
+The invitation may also support an identity: being a respected scholar, a reliable colleague, or an involved parent. Different identities can make different consequences important, and their conflict cannot be settled by calculating travel time alone.
+
+The endowment effect, examined in [Chapter 17](17-prospect-theory.qmd#endowment-effects-giving-up-is-not-the-same-as-owning), concerns a gap between giving up and acquiring an object. Kahneman, Knetsch, and Thaler (1990) found that owners often demanded more money to relinquish an object than buyers would pay to acquire it. Reference dependence and self-related meaning are among the proposed explanations.
+
+Self-relevance can motivate effort and persistence. When a goal is tied to identity—“I am a scientist,” “I am a teacher,” “I am a good parent,” “I am an honest person,” “I am someone who finishes what I start”—actions supporting that identity become more valuable. Identity-based motivation theory argues that identities shape what people attend to, how they interpret difficulty, and which actions feel congruent with who they are (Oyserman, 2009).
+
+But self-relevance can also distort judgment. When an idea becomes part of the self, evidence against it may feel threatening. A founder may overvalue their product because it represents years of effort and identity. A manager may defend a strategy because it was “my initiative.” A student may avoid feedback because it threatens the identity of being smart. A political belief may become resistant to evidence because it signals group membership.
+
+A useful check is to imagine that another person proposed the same project. Which benefits would still matter, and which objections would become easier to hear? The answer can help separate the project's consequences from the wish to defend one's earlier commitment.
+
+Sometimes your own wish to be a good colleague and the expectations of the people who invited you point in the same direction. Asking whether the talk would still appeal without that audience helps identify a further source of value.
+
+## Experience and social meaning shape value {#other-people-enter-the-value-calculation}
+
+A choice can improve our private circumstances while disappointing people whose respect or company matters to us. Conversely, a costly commitment can become worthwhile because of the relationship it sustains. A comparison limited to money and time would miss these consequences. Human beings also care about approval, belonging, status, respect, fairness, reputation, and social meaning.
+
+Social approval can feel rewarding, while rejection, exclusion, and humiliation can be aversive. Behavioral and neural evidence show the motivational force of social experience (Eisenberger et al., 2003; Eisenberger, 2012; Izuma et al., 2008).
+
+Consider whether the invitation would still appeal if nobody in your professional circle heard about it. A different answer would reveal a social benefit. Recognition and relationships can matter in their own right. The question is whether they deserve the weight they receive relative to the other consequences.
+
+Affiliation also shapes value. People value belonging, friendship, team identity, and being part of something larger than themselves. Deci and Ryan’s self-determination theory identifies relatedness, along with autonomy and competence, as a basic psychological need (Deci & Ryan, 2000). Belongingness theory similarly argues that humans have a strong need for stable, positive social bonds (Baumeister & Leary, 1995).
+
+Social value can make a costly action worthwhile: working late for a trusted team may express care and commitment. It can also make necessary disagreement difficult when belonging feels at risk. Later chapters examine these consequences for cooperation and negotiation. Here, name the relationship or audience whose response enters the choice.
+
+[]{#personal-story-proper-lunch}
+
+::: {.callout-note .personal-example icon=false}
+## From my experience: what counts as a proper lunch?
+
+I was surprised by how quiet some Danish restaurants could be at lunchtime, even on weekends. In the Danish routines I encountered, dinner was often the occasion for a fuller meal or a restaurant visit, while an ordinary weekday lunch could be as simple as two pieces of rye bread and some carrots. In the Chinese settings familiar to me, lunch was more likely to mean a substantial hot meal.
+
+The contrast also drew my attention to the longer midday breaks and opportunities to nap that I associated with Chinese schools and workplaces. Food, bodily rhythms, and schedules can interact: a substantial lunch may add to sleepiness, while an afternoon dip in alertness can occur without a conventional lunch. Whether people respond to that sleepiness by napping also depends on the time a school or workplace makes available.[^ch06-lunch-alertness]
+
+For me, the comparison makes valuation concrete. What feels like a “proper lunch” depends partly on the meals we have learned to expect. The same cold meal can feel complete and convenient to one person and insufficient to another.
+:::
+
+### How a delicacy acquires value {#how-a-delicacy-acquires-value}
+
+What counts as a delicacy can vary just as much as what counts as lunch. In nineteenth-century America, some of the eggs taken from sturgeon went into bait or animal feed. In an account published in 1908, Walter Tower credited demand for caviar in Europe, especially Germany, with making U.S. sturgeon fishing more profitable. The buyers wanted caviar, the roe prepared with salt. Fishers had a higher-paying use for their catch once processors could reach those buyers. Heavy fishing later depleted stocks in several areas, making the wild supply harder to sustain (Tower, 1908).
+
+Farming changed where much of the roe came from. China's farmed caviar production rose from less than one tonne in 2006 to 135 tonnes in 2018 as more farmed females reached maturity (Food and Agriculture Organization of the United Nations, 2019). If diners regard farmed and wild caviar of a given grade as close substitutes, additional supply can make that grade easier to obtain and bring it within reach of more buyers. Some guests may still prize a spoonful of caviar for what it brings to a celebration. Foie gras can play a similar part in a meal. France's rural code recognizes it as part of the country's protected cultural and gastronomic heritage (République française, 2006).
+
+Familiarity can change the appeal of the food itself. In Patricia Pliner's (1982) experiment, students sampled unfamiliar fruit juices different numbers of times. They subsequently gave higher liking ratings to juices they had tasted more often. A friend might persuade you to try a truffle dish for the first time. After several meals, you might look forward to the aroma even when eating alone. Liking a flavor more can raise its value to you. How much more you would pay depends on what else you could order and what it would cost.
+
+Other people's choices can matter before your first taste. Would you order truffle pasta if the menu called it the most ordered dish last week? In a restaurant field experiment, Cai and colleagues (2009) randomly assigned some tables to see a ranking of the five dishes that had sold most the previous week. Diners at those tables ordered the popular dishes more often than diners at tables without the information. In a separate comparison within the experiment, displaying the dishes as examples without saying they were popular produced no clear increase in orders. Knowing what other people ordered can help you decide what you might enjoy. Joining in can also be part of the appeal, especially when you are eating with people whose company you value. [Chapter 26](26-social-norms-and-conformity.qmd#conformity-is-an-outcome-not-a-mechanism) examines how these two influences can differ.
+
+The ingredients can matter too. Culleré and colleagues (2013) separated the aroma compounds in samples of Chinese and Périgord black truffles and found differences in which compounds contributed most to their aromas. If you are deciding whether to pay a premium, you might first compare the two preparations blind, then ask what knowing the origin or sharing the dish on a special occasion would add. Comparing the same dish under two accurate descriptions would address a different question about the value of the information.
+
+[]{#personal-story-a-crystal-or-a-diamond}
+
+::: {.callout-note .personal-example icon=false}
+## From my experience: a crystal, a diamond, or a toy?
+
+My daughter likes collecting stones and sometimes calls them gems. If I offered her a crystal she liked or a small diamond, I am unsure which she would choose. My guess is that she would take a fancy toy over either one. Imagine asking her to choose something she would keep. For her, the pleasure might lie in looking at the stone or playing with the toy. For someone choosing an engagement ring, what the gift expresses can be part of the pleasure.
+:::
+
+Through **socialization**, we learn what people around us expect and what they attach meaning to. De Beers used the durability of diamonds in its “A Diamond Is Forever” advertising to suggest a marriage that would last (De Beers Group, 2015). When two people recognize the association, a ring can convey a commitment. The shared meaning can give the giver and the recipient a reason to value the stone.
+
+Resale adds another reason. You might keep a gold coin because you expect someone else to pay for it later. A manufacturer buying platinum for a catalytic converter values its ability to help treat exhaust (U.S. Geological Survey, n.d.). If a cheaper catalyst can do the same job, the manufacturer may be willing to pay less for platinum. Your bid for the coin could fall if you expect fewer buyers when you want to sell. [Chapter 27](27-markets-mispricing-and-bubbles.qmd#strategic-resale-and-synchronization-risk) develops the role of resale expectations in asset markets.
+
+### What gives unfamiliar music its appeal? {#music-and-cultural-reward}
+
+Experience also shapes the sensory patterns and cultural meanings we find rewarding in sound and design. A song can become worth paying for within seconds of hearing it. Its appeal depends partly on what the listener has learned to hear in it.
+
+Salimpoor and colleagues (2013) used fMRI while participants heard unfamiliar music and bid their own money to obtain it. Activity in the **nucleus accumbens**, part of the ventral striatum, tracked how much they were willing to pay. The activity of auditory cortices alone did not track bid value; their **functional connectivity** with the nucleus accumbens increased as music became more valuable. Here, connectivity means statistical coordination between activity signals. The authors proposed that previous listening experience supplies expectations through which new sound patterns acquire reward value. This offers a concrete account to investigate: perceptual processing and reward evaluation work together as a new song becomes desirable.
+
+Cultural objects provide a related example. Erk and colleagues (2002) scanned 12 men viewing photographs of sports cars, limousines, and small cars. Sports cars received higher attractiveness ratings and elicited greater activity in reward-related regions, including the ventral striatum and orbitofrontal cortex. The authors interpreted the pattern in terms of associations with wealth and social dominance. The comparison shows that manufactured objects can engage reward-related systems; it does not isolate status from design, familiarity, or other differences between the cars.
 
 []{#research-lens-value-is-distributed-not-a-single-center}
 
-::: {.callout-caution .research-lens icon=false}
+::: {.callout-caution .research-lens icon=false collapse=true}
 ## Research Lens: how interacting brain systems represent value
 
 The **common-currency hypothesis** proposes that some neural signals represent subjective value on a scale that permits comparison across different kinds of reward (Levy & Glimcher, 2012).
@@ -390,6 +376,18 @@ causal mechanism, or determine what anyone ought to value. [Appendix
 D](../appendices/appendix-e-how-behavioral-evidence-is-built.qmd#match-the-final-sentence-to-the-design)
 develops the corresponding claim-to-method discipline.
 :::
+
+The speaking invitation can have several kinds of value at once. Giving the talk might be satisfying in itself and a way to join a community whose work you value. Which of those benefits would make the trip worthwhile?
+
+## Using valuation wisely
+
+Return to the invitation with its alternative in view. For accepting the talk and for keeping the weekend, write down what you expect to happen and why each consequence matters. Check whether you can fit in the travel and preparation. Then inspect the most influential entries. Does prestige stand for a real professional opportunity, enjoyment of recognition, or an assumption that an admired organization must be offering something worthwhile? Each is a different reason and deserves its own evidence.
+
+For an important choice, compare the current appeal with the experience you expect afterward, revisit it under another ordinary state, and ask a trusted person to examine your assumptions. Their interpretation is additional evidence, not privileged access to your motives.
+
+Organizations influence valuation through what they reward, display, and discuss. A team that celebrates speed while ignoring defects can make rushing attractive; changing the measures can make other consequences easier to consider. Such design should help people assess consequences and pursue aims they can endorse, with room to question the priorities being promoted.
+
+This distinction becomes central when an organization uses AI. An accurate prediction cannot by itself establish which outcome is worth predicting, whose welfare should count, or how costly different mistakes would be. [Chapter 42](42-deciding-with-data-and-ai.qmd#ai-target-variable-problem) turns this chapter's valuation audit into questions about a model's target and the action it supports. Making prediction cheaper increases the practical importance of stating and examining those priorities.
 
 Apply @tbl-07-1 to the strongest reason for accepting the invitation. A feeling may identify a benefit worth valuing, but a claim about what will happen still needs independent evidence.
 

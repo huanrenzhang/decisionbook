@@ -18,7 +18,7 @@ aliases:
 
 []{#opening-question-which-job-produces-the-better-life}Imagine two jobs. Job A pays substantially more, carries status, and requires a long commute with unpredictable evening work. Job B pays less, leaves time for sleep and relationships, and offers work you find more meaningful.
 
-The higher pay could buy security and the role could fulfill an ambition. Yet the commute and evening work could consume the time in which you would enjoy that security. Choosing the other job protects time and meaning while giving up income you also value. Even your own assessments may conflict: you might choose Job A, expect less pleasant ordinary Tuesdays, and later remember the move with pride. Which of these changes should determine whether the decision made life better?
+Suppose you would choose Job A, expect ordinary Tuesdays to be more pleasant in Job B, and look back on taking Job A with pride. Are those answers inconsistent? Before reading on, name one thing you would be willing to give up for the higher salary and one thing you would want to protect.
 
 Benjamin, Heffetz, Kimball, and Rees-Jones (2012) asked people to rank hypothetical alternatives both by what they would choose and by the subjective well-being they predicted. The rankings often agreed, but not always. Predicted purpose, control, family well-being, status, and other attributes helped explain choices even after predicted happiness was held constant. A single well-being question may omit something people value.
 
@@ -115,9 +115,9 @@ Two routes from memory to choice are worth separating. A remembered holiday can 
 
 Memory can also create pleasure or distress after the event is over. **Remembered utility** is the retrospective evaluation—“That was a wonderful holiday”—whereas **utility from remembering** is how it feels to recall it now. Looking back fondly can provide a fresh enjoyable moment; returning to an upsetting memory can bring fresh distress. These later feelings belong to experienced utility at the time of recollection. The remembering and experiencing perspectives therefore interact: remembering a past event is itself a present experience.
 
-The value of a holiday can begin even earlier. Looking forward to it may make an ordinary working day more pleasant; dreading a difficult event may make the waiting period painful. Loewenstein's (1987) account of **anticipatory utility** explains how savoring and dread can affect preferences over when an event happens. A forecast such as “I will enjoy the holiday” concerns a future feeling; the excitement of anticipating it is a feeling now. An experience can thus contribute to well-being through anticipation, the event itself, and later recollection.
+The value of a holiday can begin even earlier. Looking forward to it may make an ordinary working day more pleasant; dreading a difficult event may make the waiting period painful. Loewenstein's (1987) account of **anticipatory utility** explains how savoring and dread can affect preferences over when an event happens. A forecast such as “I will enjoy the holiday” concerns a future feeling; the excitement of anticipating it is a feeling now. A holiday can therefore give pleasure on an ordinary working day both before the trip and after the return.
 
-Giving memories weight need not be a mistake. A holiday can become part of a family story and provide repeated enjoyment afterward. But a striking memory need not require filling the days with exhaustion, just as a child's happy afternoon can be worth having without a lasting recollection of it. For the two job offers, the corresponding question is whether pride in the career story compensates for the ordinary Tuesdays the job creates. A good decision brings both the time lived and the future remembering into view.
+Giving memories weight need not be a mistake. A trip can become part of a family story, and a child’s happy afternoon can also be worth having even if she forgets it. For the two job offers, the corresponding question is whether pride in the career story compensates for the ordinary Tuesdays the job creates. A good decision brings both the time lived and the future remembering into view.
 
 To see where these perspectives diverge in your own decisions, keep three records:
 
@@ -157,9 +157,33 @@ Having followed the job through prediction, choice, experience, and reflection, 
 : Six targets that should not be collapsed into one happiness score {#tbl-well-being-targets}
 :::
 
+## The focusing illusion: judging a whole life through one feature {#focusing-illusion}
+
+Look again at the two job offers, but compare only their salaries. Now put the offers aside and picture the weekly calendars they would create. The same jobs can look different when the comparison moves from the payslip to the evenings, journeys, conversations, and interrupted sleep that would follow.
+
+The shift from living a life to judging it creates another opening for selective attention. Kahneman (2010) connects the two selves to the **focusing illusion**: a feature that becomes prominent while we evaluate a life can receive more weight than its place in daily experience warrants. A question such as “How much happier would I be with that salary?” makes income unusually prominent at the very moment we assess its importance. Features that sharply distinguish two options are especially easy to think about; much of the life surrounding them may disappear from the comparison. **What makes an option distinctive does not, by itself, establish how much it will change life as a whole.**
+
+The [evaluability findings in Chapter 11](11-anchors-halos-and-decoys.qmd#evaluation-modes) help explain why some features gain influence when options are compared: the comparison supplies a standard for judging an otherwise unfamiliar attribute (Hsee, 1996). Evaluability concerns how readily we can assess a feature; the focusing illusion concerns its disproportionate weight in an overall judgment. For the job decision, a salary table makes one difference easy to assess, while the quality of everyday supervision may remain obscure. Learning how each manager handles mistakes, interruptions, and requests for flexibility makes that less visible part of the job more concrete. A useful comparison makes the important consequences understandable and keeps them in view together.
+
+[]{#why-california-seemed-happier}
+
+Schkade and Kahneman (1998) surveyed university students in Southern California and the Midwest. Students in the two regions reported similar overall life satisfaction, yet respondents judging a comparable student expected greater satisfaction in California. Climate and cultural opportunities helped explain that predicted advantage.
+
+The appeal of a sunny climate can be real. So can the salary difference between Job A and Job B. The error arises when an attractive feature supplies the answer to a much larger question. Someone considering a move may picture sunshine repeatedly while giving little attention to the work, friendships, household tasks, and worries that would also fill the new life.
+
+This connects to **focalism** in affective forecasting: the event being imagined occupies more of the forecast than the other events that will compete for attention. **Adaptation** concerns how a response changes after an outcome occurs. A forecast can omit most of a future day even before we ask how quickly the person will get used to its new features.
+
+[]{#bring-the-rest-of-the-day-into-the-forecast}
+
+Wilson and colleagues (2000) tested a way to broaden this view. University football fans predicted how happy they would feel after a win or loss. Some first estimated the time they would spend on other everyday activities. This exercise moderated their forecasts; in a prospective study of 27 fans, the forecasts were also closer to reported happiness after the game. Thinking about ordinary activities helped prevent the game from filling the whole imagined day.
+
+For the job decision, extend the Tuesday test into a concrete weekly schedule. Include what each option changes and what remains familiar. Trace the salary into what it would buy or make possible, and trace the working hours into what they would replace. Ask someone doing comparable work to describe yesterday, including the uneventful parts. These details give the forecast something more substantial than the feature highlighted in an offer letter.
+
+Broadening the picture can strengthen the case for the higher-paying job. If the extra income secures stable housing or makes care affordable, its effects may run through much of daily life. Meaningful achievement can also matter to a person's evaluation of life even when it is not continuously in conscious attention. The aim is to judge the feature through its consequences and the person's values. Neither a vivid salary nor a vivid story about work–life balance should settle that judgment on its own.
+
 ## Time, relationships, and social support {#connection-is-part-of-the-outcome}
 
-The job offer puts salary and duties on paper, making them easy to compare. Time for friends and family is less visible in the contract, yet the commute and evening work in Job A may reduce it. A choice that improves the employment terms could therefore weaken an important part of life outside work. The comparison needs to bring those relationships into view.
+Fill in one of those evenings. A late request from work might mean missing dinner with a friend who helps you through a difficult week. An extra hour with colleagues could leave your total hours of social contact unchanged. Would it replace the part of the evening that mattered?
 
 The contrasts in @tbl-relational-well-being prevent the amount of contact from standing in for its quality or the support it provides:
 
@@ -204,7 +228,7 @@ Killingsworth, Kahneman, and Mellers (2023) worked together to explain the discr
 | Killingsworth et al. (2023) | Reanalysis of the continuous ratings by happiness level. | Flattening appears mainly among the least happy. Other parts of the distribution continue to rise. |
 : Income and well-being depend on the outcome and the group studied {#tbl-income-wellbeing-measures}
 
-The shape of the relationship also depends on where an analysis allows the curve to bend. Rather than fixing an income threshold in advance, Bennedsen (2024) estimated its location from the data and found evidence of a plateau around US$200,000. The 2023 reconciliation explains how the earlier findings can coexist, while the location and extent of any plateau remain debated.
+The shape of the relationship also depends on where an analysis allows the curve to bend. Rather than fixing an income threshold in advance, Bennedsen (2024) estimated its location from the data and found evidence of a plateau around US$200,000. The 2023 reconciliation explains how the earlier findings can coexist, while the location and extent of any plateau remain debated. For the two job offers, a population average leaves a more personal question open. Which recurring expense, worry, or opportunity would actually change with the extra pay?
 
 ## Adaptation and social comparison {#adaptation-selective-incomplete-and-morally-easy-to-misuse}
 
@@ -222,31 +246,7 @@ Adaptation to harmful conditions does not make those conditions acceptable. Subj
 
 Income and achievement carry social information. People compare upward and downward, locally and across time. A raise can improve purchasing power and still disappoint if peers gain more. A smaller home can feel adequate until the comparison group changes. Adaptation and aspiration therefore move the reference point.
 
-Comparison can also change which part of life occupies attention. Seeing a colleague's salary may alter both the income you consider adequate and how much income dominates your judgment of your own life. The first change concerns the benchmark; the second concerns the weight given to one part of the picture.
-
-## The focusing illusion: judging a whole life through one feature {#focusing-illusion}
-
-Look again at the two job offers, but compare only their salaries. Now put the offers aside and picture the weekly calendars they would create. The same jobs can look different when the comparison moves from the payslip to the evenings, journeys, conversations, and interrupted sleep that would follow.
-
-The shift from living a life to judging it creates another opening for selective attention. Kahneman (2010) connects the two selves to the **focusing illusion**: a feature that becomes prominent while we evaluate a life can receive more weight than its place in daily experience warrants. A question such as “How much happier would I be with that salary?” makes income unusually prominent at the very moment we assess its importance. Features that sharply distinguish two options are especially easy to think about; much of the life surrounding them may disappear from the comparison. **What makes an option distinctive does not, by itself, establish how much it will change life as a whole.**
-
-The [evaluability findings in Chapter 11](11-anchors-halos-and-decoys.qmd#evaluation-modes) help explain why some features gain influence when options are compared: the comparison supplies a standard for judging an otherwise unfamiliar attribute (Hsee, 1996). Evaluability concerns how readily we can assess a feature; the focusing illusion concerns its disproportionate weight in an overall judgment. For the job decision, a salary table makes one difference easy to assess, while the quality of everyday supervision may remain obscure. Learning how each manager handles mistakes, interruptions, and requests for flexibility makes that less visible part of the job more concrete. A useful comparison makes the important consequences understandable and keeps them in view together.
-
-[]{#why-california-seemed-happier}
-
-Schkade and Kahneman (1998) surveyed university students in Southern California and the Midwest. Students in the two regions reported similar overall life satisfaction, yet respondents judging a comparable student expected greater satisfaction in California. Climate and cultural opportunities helped explain that predicted advantage.
-
-The appeal of a sunny climate can be real. So can the salary difference between Job A and Job B. The error arises when an attractive feature supplies the answer to a much larger question. Someone considering a move may picture sunshine repeatedly while giving little attention to the work, friendships, household tasks, and worries that would also fill the new life.
-
-This connects to **focalism** in affective forecasting: the event being imagined occupies more of the forecast than the other events that will compete for attention. **Adaptation** concerns how a response changes after an outcome occurs. A forecast can omit most of a future day even before we ask how quickly the person will get used to its new features.
-
-[]{#bring-the-rest-of-the-day-into-the-forecast}
-
-Wilson and colleagues (2000) tested a way to broaden this view. University football fans predicted how happy they would feel after a win or loss. Some first estimated the time they would spend on other everyday activities. This exercise moderated their forecasts; in a prospective study of 27 fans, the forecasts were also closer to reported happiness after the game. Thinking about ordinary activities helped prevent the game from filling the whole imagined day.
-
-For the job decision, extend the Tuesday test into a concrete weekly schedule. Include what each option changes and what remains familiar. Trace the salary into what it would buy or make possible, and trace the working hours into what they would replace. Ask someone doing comparable work to describe yesterday, including the uneventful parts. These details give the forecast something more substantial than the feature highlighted in an offer letter.
-
-Broadening the picture can strengthen the case for the higher-paying job. If the extra income secures stable housing or makes care affordable, its effects may run through much of daily life. Meaningful achievement can also matter to a person's evaluation of life even when it is not continuously in conscious attention. The aim is to judge the feature through its consequences and the person's values. Neither a vivid salary nor a vivid story about work–life balance should settle that judgment on its own.
+After a move to a better-paid job, new peers may change the income you consider adequate. Seeing their salaries may also bring pay to mind when someone asks how you feel about the move. If your answer changes, did the job change your daily life, your standard for judging it, or what you happened to be thinking about? That distinction matters when you decide what to measure.
 
 ## Measuring well-being without manufacturing a verdict
 

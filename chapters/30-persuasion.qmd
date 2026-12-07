@@ -18,7 +18,7 @@ Imagine that a company plans to replace its familiar project system with a share
 
 The leaders are answering *Will this improve coordination?* Their audience is also asking *Will this cost me autonomy, and will the promised support arrive?* A correct answer to the first question cannot settle the others. To make progress, the proposal itself may need to change.
 
-The employees might comply with a rollout without believing in it, or support the proposal without finding time to use it. **Persuasion** concerns changes in beliefs and attitudes through communication; compliance, intention, and action are related but distinct outcomes. We will follow this platform proposal from an argument people resist to a decision they can examine.
+The two sides have different working explanations, or **models**, of what the platform would change. Employees might come to believe it would save time and still object to who can see their records. They might also use it simply because a manager requires it. **Persuasion** concerns what communication can change in their beliefs or attitudes. Which of the employees’ judgments does the proposal give them reason to reconsider?
 
 ::: {.callout-note .core-idea icon=false}
 ## Core Idea
@@ -60,7 +60,7 @@ For the platform, that means showing where duplication occurs, how the proposed 
 
 []{#fig-persuasion-update}
 
-For the platform proposal, distinguish three outcomes. Employees can believe it will reduce duplicated work, say they plan to try it, and actually use it on the pilot project. Each step calls for different evidence. A workflow comparison rewards careful scrutiny. A hurried reader may initially rely on a trusted colleague’s recommendation. Two influential theories explain how motivation and available attention affect that scrutiny.
+One employee has an afternoon to examine the workflow comparison. Another has ten minutes before a shift and asks a trusted colleague what they thought. Both receive the same report. How much does its quality matter if people have different reasons or opportunities to examine it?
 
 Petty, Cacioppo, and Goldman (1981) made the stakes concrete for 145 undergraduates: should students have to pass a comprehensive examination before graduating? Some were told the requirement would begin the following year; others were told it would begin in ten years, after they had left. The researchers independently varied argument strength and whether the recommendation came from an expert commission or a high-school class. When the examination could affect the students themselves, argument quality had more influence on their attitudes. When it was distant, source expertise had more influence. The same credentials received different weight when the listener's reason to scrutinize the proposal changed.
 
@@ -145,7 +145,7 @@ Calling the pilot “voluntary” is insufficient if refusing the manager’s re
 
 ## From information transfer to model updating
 
-The [culture chapter](29-culture-personality-and-identity.qmd#chapter-29-start) showed why the same action can carry different meanings. The platform proposal reveals the consequence for persuasion: leaders see coordination, while employees also see possible surveillance. Each side is using a different **model**, or working explanation of how the system will affect their work. More facts help when they answer a question within that explanation or give a reason to revise it. They help less when the speaker keeps answering a question the audience has already set aside.
+The [culture chapter](29-culture-personality-and-identity.qmd#chapter-29-start) showed how the same action can carry different meanings. Now imagine the employees and managers agree on a pilot. Even with the same results in hand, they may draw different conclusions. A rise in use could mean the platform saves time, or it could mean employees believe that using it is expected of them. What would let the two sides tell the difference?
 
 As the [map comparison in Chapter 33](33-communication.qmd#communication-as-projection) shows, a description can bring one feature into view while giving another less space. Opening with fewer duplicated tasks helps employees see the proposed benefit. If they are listening for who can see their activity records, they may take the same message as a reason to worry about monitoring. Give them enough of both views to judge the proposal: show where the coordination gains would come from, who would have access to which records, and what safeguards would apply. Ask what they understood the platform to change before treating silence as agreement.
 
@@ -190,13 +190,15 @@ Choose a product, policy, behavior-change request, difficult conversation, or re
 
 ## Build a proposal the audience can evaluate {#the-platform-proposal-redesigned}
 
-The original message said, in effect, “The evidence shows that this platform is efficient; therefore use it.” The redesigned proposal follows the audience's model instead of ignoring it.
+What would employees actually hear at the end of this process? A project leader and technical specialist might bring the following proposal to a meeting:
 
-First, it begins in shared reality: teams are losing time to duplicate files, conflicting versions, and invisible handoffs. Second, it names the concern fairly: a shared system can improve coordination **and** create surveillance if access rules are vague. Third, it offers evidence matched to the claims: workflow data for duplication, a live demonstration for usability, written governance for data use, and a limited pilot for predicted time savings. Fourth, it makes identity and value explicit: the aim is to protect professional time and judgment, not replace them. Finally, it proposes an actionable and revisable step: two volunteer teams test the system for six weeks against predeclared measures, with training time, an independent feedback channel, and a decision rule for stopping, revising, or scaling.
+> “Teams have shown us how much time they spend reconciling duplicate files. A shared record might help. You’ve also asked who would be able to see that record and whether preparing it would take time away from your work.
+>
+> “Here is the proposed workflow, alongside the written rules for access to activity data. Where would either create a problem for your team? If we can address those concerns, we’d like two volunteer teams to test the system for six weeks, with time set aside for training. Before we start, let’s agree on what to measure, how to report concerns independently, and which results would lead us to stop, revise, or expand the trial.”
+
+Employees can inspect the access rules now. Whether the system actually reduces duplicate work is a prediction that still needs testing. Keeping the two claims separate gives employees a reason to engage with the pilot even if they reserve judgment about adoption.
 
 The account of wasted time should illuminate an observed problem; invented threats of dismissal would distort the choice. Check the messenger, example, evidence, and requested action against the proposal’s stated purpose. If their effectiveness depends on hiding a cost or manufacturing an obligation, revise them.
-
-Ethos, logos, and pathos now support the same update. A trusted project leader and a technical specialist share the message. The causal argument is inspectable. The emotional stakes—avoidable frustration, competent work, and fear of misuse—fit the situation. Motivation and ability are supported by relevance, demonstration, training, and time. Resistance is not treated as a defect; it helps specify the test.
 
 A defensible proposal gives people reasons they can examine, along with room to question or refuse it. The pilot gives both sides evidence for accepting, revising, or rejecting the proposal. [Message Design](32-message-design.qmd#chapter-32-start) turns this diagnosis into a usable draft.
 

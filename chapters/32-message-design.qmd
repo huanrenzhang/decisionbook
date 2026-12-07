@@ -51,6 +51,19 @@ Ask the owner how preparation decisions are currently made and where mistakes be
 
 Find out what makes trying the tool unattractive. The owner may doubt its accuracy, lack clean records, or worry that staff will treat recommendations as orders. Identity can also make a popular choice unattractive: Berger and Heath (2007) found more divergence from others in product domains that participants regarded as identity-signaling. For this owner, adoption might imply surrendering a valued skill. Ask whether that concern is present before treating it as the explanation. Once the concern is clear, choose a response that addresses it. A demonstration can address usability; a pilot may test forecasts; explicit override rules address control. If the product cannot meet an important constraint, the proposal needs work before the message does.
 
+## Choose a form for the decision
+
+The simplest pitch might be a table comparing two forecasts. When would the owner gain anything from a story? @tbl-27-1 distinguishes five jobs a message can do. A case may contain a story, and an anecdote may also illustrate a concept.
+
+| Communication task | Form and function | Example | Limitation |
+| --- | --- | --- | --- |
+| Report facts | A factual summary states events, features, dates, or numbers. | "The team introduced monthly check-ins." | May not show why the change was difficult or meaningful. |
+| Clarify a concept | An example illustrates the concept. | "Asking each colleague for a risk illustrates upward feedback." | May not create tension, cause, stakes, or transformation. |
+| Make an individual experience concrete | An anecdote provides a vivid individual case. | "One customer waited three hours and gave up." | Can be unrepresentative and can overpower base rates. |
+| Support analysis | A case describes a real or hypothetical situation to examine. | A company adopts a feedback system and engagement rises. | A useful case can remain descriptive; it need not contain an inner transformation. |
+| Show action and its consequences | A story follows motivated action under constraint and change through cause and consequence. | Sara reads a colleague’s criticism, reconsiders her habit of offering solutions, and waits long enough to hear about a delivery risk. | Can mislead if causality, evidence, or representativeness is distorted. |
+: Choose the form that supplies what the audience needs to understand {#tbl-27-1}
+
 []{#protagonist-goal-and-stakes}
 
 If a story would help, follow a person facing the decision. Picture the owner checking yesterday’s waste against today’s bookings, knowing that a cautious preparation plan could leave popular dishes unavailable. This scene gives the audience a goal and a trade-off. It does not need an invented crisis or a heroic founder.
@@ -109,9 +122,9 @@ Here is an imagined pitch built from those moves.
 
 > **Shared reality:** You already plan tomorrow's preparation using bookings and experience, and you need enough food without tying money up in leftovers.
 >
-> **Trouble:** Suppose you prepare 100 portions and sell 82. The 18 left over reveal a forecasting error, but preparing only 82 tomorrow could create a shortage if demand changes.
+> **Trouble:** Suppose you prepare 100 portions and sell 82. You can count the 18 left over. On a day when you sell out, though, the sales record cannot tell you how many more portions people would have bought.
 >
-> **Opportunity:** We propose comparing your estimate with a forecast built from sales history, bookings, and local events. The useful question is whether it adds information your current approach misses.
+> **Opportunity:** We propose comparing your estimate with a forecast built from sales history, bookings, and local events. We can mark days when a dish sold out, so neither of us mistakes sales on those days for all the demand there was.
 >
 > **Reasons:** A working prototype would establish that a forecast can be produced. It would not establish that following it reduces waste. We need forecasts recorded before demand is known and a comparison with your existing estimates.
 >
@@ -144,7 +157,7 @@ For the restaurant owner, show waste in units they can reconstruct—portions or
 
 []{#the-story-evidence-braid}
 
-Return to the owner preparing food for tomorrow. The scene makes a cost understandable, but only data can show how common that cost is or whether the proposed tool reduces it. The aim is informed judgment: retain the human stakes while making the denominator and comparison inspectable (Slovic, 2007; Dahlstrom, 2014). As the [donation experiment in Chapter 31](31-storytelling.qmd#the-powerand-dangerof-one) showed, adding statistics can reduce a story’s immediate motivational effect (Small et al., 2007). The braid prioritizes informed judgment even when that reduces immediate persuasion.
+Return to the owner preparing food for tomorrow. The scene makes a cost understandable, but only data can show how common that cost is or whether the proposed tool reduces it. The aim is informed judgment: retain the human stakes while making the denominator and comparison inspectable (Slovic, 2007; Dahlstrom, 2014). As the [donation experiment in Chapter 31](31-storytelling.qmd#the-powerand-dangerof-one) showed, adding statistics can reduce a story’s immediate motivational effect (Small et al., 2007). An owner who understands how uncertain the benefit is might reasonably ask for a smaller trial. Helping them reach that judgment is part of the message’s purpose.
 
 A useful draft can move from the scene to evidence, explain the proposed mechanism, and then return to the decision. If there are no pilot results yet, say so and request a trial. If there are results, show who participated, what was compared, and what remains uncertain. The ending should reflect the evidence available, even when that makes the story less tidy.
 
@@ -198,24 +211,13 @@ A message worth sharing is not necessarily worth believing. People may pass cont
 
 []{#common-mistakes}
 
-Check the draft for five recurring failures before choosing its final form:
+Check the draft for five recurring failures:
 
 - **Speaker-first opening:** beginning with the organization, product, or research team before establishing the audience's decision. Start with shared reality and a consequential stake.
 - **Decorative trouble:** adding a dramatic *but* that changes the subject without exposing why the current model fails. The trouble must make the proposed explanation necessary to consider.
 - **Anecdote as denominator:** allowing one vivid case to imply frequency, representativeness, or causal force. Pair the case with the comparison or distribution needed to judge scale.
 - **Evidence dump:** presenting impressive numbers that do not test the pivotal claim. State what each item of evidence should change and what it cannot establish.
 - **Inevitable yes:** ending as though understanding obliges agreement. Name the decision, costs, alternatives, uncertainty, and a meaningful way to decline, revise, or stop.
-
-An anecdote may illustrate a concept, and a case may contain a story. Use @tbl-27-1 to choose the form by the communication task; the labels describe overlapping uses rather than exclusive categories.
-
-| Communication task | Form and function | Example | Limitation |
-| --- | --- | --- | --- |
-| Report facts | A factual summary states events, features, dates, or numbers. | "The team introduced monthly check-ins." | May not show why the change was difficult or meaningful. |
-| Clarify a concept | An example illustrates the concept. | "Asking each colleague for a risk illustrates upward feedback." | May not create tension, cause, stakes, or transformation. |
-| Make an individual experience concrete | An anecdote provides a vivid individual case. | "One customer waited three hours and gave up." | Can be unrepresentative and can overpower base rates. |
-| Support analysis | A case describes a real or hypothetical situation to examine. | A company adopts a feedback system and engagement rises. | A useful case can remain descriptive; it need not contain an inner transformation. |
-| Show action and its consequences | A story follows motivated action under constraint and change through cause and consequence. | Sara resists anonymous feedback, sees that her competence has become a bottleneck, changes her meeting ritual, and creates a habit of honesty. | Can mislead if causality, evidence, or representativeness is distorted. |
-: Choose the form that supplies what the audience needs to understand {#tbl-27-1}
 
 | Principle | Guiding question | Warning sign |
 | --- | --- | --- |

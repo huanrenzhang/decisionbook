@@ -6,7 +6,7 @@ A student decides to review the advice to “think positively.” Its appeal is 
 
 Reading more papers will help only if the student learns how to compare them. A literature review develops an answer from the available research, showing what the evidence supports and where the answer remains uncertain. It can be a contribution in its own right. It can also establish why another study is needed and which comparison would make that study informative.
 
-This appendix follows the work from choosing a question to writing a defensible synthesis, then connects the remaining uncertainty to the experimental study developed in [Appendix D](appendix-e-how-behavioral-evidence-is-built.qmd#running-an-experimental-study-from-question-to-credible-evidence).
+Imagine finding two papers that seem to give opposite advice. Before deciding which to believe, check what each counted as positive thinking and what each counted as success. That comparison will guide the search, determine which studies belong together, and show whether a new study could settle anything the review leaves open.
 
 ## A topic becomes a review question
 
@@ -101,9 +101,9 @@ A synthesis could begin:
 
 [Chapter 39](../chapters/39-behavior-design.qmd) develops the practical use of mental contrasting.
 
-[]{#lucky-ball-replication-comparison}
+### When later evidence changes the answer {#lucky-ball-replication-comparison}
 
-The **lucky golf ball** studies illustrate why a review must distinguish changing a feeling from improving performance. In Damisch and colleagues’ (2010) original experiment, participants attempted ten putts. Those told that their ball was lucky made more successful putts than those told only that it was the ball previous participants had used. Calin-Jageman and Caldwell (2014) tested this finding in two larger replication studies. The first repeated the verbal luck cue; the second reinforced it with a ball bearing a green clover and a more enthusiastic announcement that the participant had received the lucky ball.
+The positive-thinking studies used different ways of encouraging or measuring a state of mind. What if two research teams use the same cue to change that state, but only one finds better performance? Consider the **lucky golf ball**. In Damisch and colleagues’ (2010) original experiment, participants attempted ten putts. Those told that their ball was lucky made more successful putts than those told only that it was the ball previous participants had used. Calin-Jageman and Caldwell (2014) tested this finding in two larger replication studies. The first repeated the verbal luck cue; the second reinforced it with a ball bearing a green clover and a more enthusiastic announcement that the participant had received the lucky ball.
 
 In both replications, participants were asked after putting how lucky they had felt before the task. Those given the lucky-ball cue reported feeling luckier than controls, yet the two groups’ average putting scores were almost identical. The feeling ratings served as a *manipulation check*: they assessed whether the cue had produced the intended psychological response. The putting scores addressed the separate question of whether the cue improved performance. A favorable result on the first measure did not establish a benefit on the second.
 
@@ -111,7 +111,7 @@ For the review, these replications qualify the original putting claim and show w
 
 When findings appear to conflict, compare what was actually estimated. Differences may concern treatment content, comparison group, population, measurement, follow-up, or research design. They may also reflect imprecision or selection in what reached publication. A significant finding in one paper and a nonsignificant finding in another do not establish that their effects differ; inspect the estimates and uncertainty rather than counting significant papers as votes. [Appendix E](appendix-f-when-evidence-breaks.qmd#when-evidence-breaks-the-replication-crisis-and-research-integrity) examines how selective reporting can distort the body of evidence itself.
 
-A review that asks whether an intervention improves preparation needs a comparison that varies the intervention and measures preparation. If its studies measure only pre-existing optimism and later performance, say directly that the evidence answers a prediction question. The missing evidence is the assigned comparison on the outcome the review asks about.
+Return to the student’s question. If the advice is meant to improve exam preparation, a study that measures optimism and later grades leaves two steps open. Would giving the advice change what students do, and would that change improve performance? The evidence matrix should show which step each study can address.
 
 ## Identify a gap worth investigating {#identify-a-gap}
 
@@ -155,7 +155,7 @@ Finally, audit citations against the text. A citation should support the sentenc
 
 ## From review to study {#review-to-study}
 
-The review's final research proposal should follow from its comparison of evidence. Record what is known, the unresolved question, why it matters, and the observation that could distinguish the remaining explanations. Carry forward the closest studies' treatments, measures, populations, and weaknesses so that the next design builds on them deliberately.
+When a review points to a new study, its design should follow from the evidence you have compared. Record what is known, the unresolved question, why it matters, and the observation that could distinguish the remaining explanations. Carry forward the closest studies' treatments, measures, populations, and weaknesses so that the next design builds on them deliberately.
 
 For the clinic introduced in [Appendix D](appendix-e-how-behavioral-evidence-is-built.qmd#running-an-experimental-study-from-question-to-credible-evidence), this means reviewing existing reminder evidence before proposing another trial. If a focused review leaves uncertainty about whether understandable wording adds value beyond a reminder's timing, a useful comparison would vary wording while holding timing fixed. If the uncertainty concerns what causes the effect, attendance alone will not settle it; the design needs evidence that distinguishes the proposed pathways. These are illustrations of how a documented gap can guide design, not claims that the reminder literature currently lacks those studies.
 

@@ -32,15 +32,9 @@ Negotiation asks whether parties with different interests can construct an agree
 - Explain how interests, group obligations, status, and decision authority shape a negotiation.
 - Produce a prepare–interact–implement plan for one joint decision.
 
-The buyer cannot solve this decision alone. An offer proposes a course of action for both organizations, and the supplier’s response can reveal a constraint the buyer had missed. Questions therefore do more than improve the presentation: they can uncover another option.
-
-This is where communication and persuasion enter a joint decision. Clear communication makes interests and constraints discussable; persuasion helps the other side examine the reasons for a proposal. Each exchange also changes what the parties believe about their alternatives and about one another. Learning, proposing, and protecting one’s interests must work together (Thompson et al., 2010).
-
-Negotiation involves three linked tasks: **prepare the joint decision, interact to learn and propose, then implement and review**.
-
 ## When a decision requires someone else's cooperation {#negotiation-and-interdependence}
 
-Negotiation is an interpersonal decision process through which parties seek agreement when they cannot obtain everything they want independently. It includes a salary discussion, a household division of work, a manager's request for resources, and a supplier contract. The parties have some reason to cooperate and some difference to resolve. A purchase can benefit both even though each additional euro of price benefits the seller at the buyer's expense.
+Negotiation begins when getting something you want requires a decision someone else is free to decline. The buyer can explain the production deadline, but only the supplier knows which other orders it would have to move. A question about capacity might change what the buyer can offer (Thompson et al., 2010). People negotiate salaries, household responsibilities, project resources, and supplier contracts. The parties have some reason to cooperate and some difference to resolve. A purchase can benefit both even though each additional euro of price benefits the seller at the buyer's expense.
 
 Judge the result against what the parties could otherwise do. **Economic value** includes money, time, quality, risk, and opportunities. **Relational and reputational value** includes trust, willingness to work together again, and confidence that commitments will be honored. A favorable price can come with an unreliable promise; a pleasant conversation can end in an inferior deal. Evaluate these dimensions separately before deciding whether the negotiation succeeded.
 
@@ -60,22 +54,13 @@ Try the same distinction in a one-minute thumb-wrestling exercise. Each particip
 
 ## 1. Prepare the joint decision {#prepare-the-joint-decision}
 
-### What observation reveals about skilled practice {#what-skilled-practice-looks-like}
+Suppose the supplier ends the call here. Could the buyer obtain enough stock elsewhere to keep production running? Could the supplier fill its capacity with other work? Both answers matter even if the two companies hope to stay together.
 
-If the buyer answers refusal with a longer argument, the supplier’s capacity problem remains. Useful skill must uncover terms that can change the decision, as well as explain why the buyer cares. Rackham and Carlisle’s (1978) field study selected negotiators using reputations for effectiveness, a record of success, and successful implementation. Rackham's later report (1980) describes 48 such negotiators observed across 102 sessions. The comparison group included negotiators who did not meet the selection criteria or whose record was unknown. During planning, 38% of their comments concerned anticipated agreement or common ground, compared with 11% in the comparison group. During negotiation, questions accounted for 21.3% of their coded behavior, compared with 9.6% (Rackham, 1980).
-
-
-The comparison also highlights argument quality and escalation. Rackham and Carlisle (1978) reported an average of **1.8 reasons per argument** among skilled negotiators, compared with **3.0** in the comparison group; defending or attacking accounted for **1.9%** versus **6.3%** of coded comments. Adding a weak reason can give the counterpart an easy objection while drawing attention away from the strongest one. A defensive reply can likewise become the next provocation. In practice, give the clearest reason, ask how the counterpart sees the constraint, and summarize the answer before adding another argument.
-
-These were observations of selected negotiators, not random assignment to ask more questions or give fewer reasons. The differences identify practices worth examining.
-
-Preparation and feedback give a negotiator opportunities to practice these behaviors. Gather information before the meeting, rehearse a difficult question, and decide what would justify changing course. Afterward, compare your predictions with what you learned and identify one behavior to change next time. Preparation deserves substantial time, but its value comes from resolving consequential unknowns, not from meeting a fixed percentage of the negotiation timetable.
-
-### Replace performance myths with design questions
+### What to find out before the next offer {#replace-performance-myths-with-design-questions}
 
 []{#fig-negotiation-architecture}
 
-The buyer’s first demand treated price and date as fixed. Ask what each side could do if talks ended, what it needs to learn and who can authorize a change (Raiffa, 1982; Lax & Sebenius, 1986; Thompson, 2015). @tbl-bilateral-preparation applies those questions to the opening refusal. @tbl-30-1 then contrasts common bargaining habits with ways to protect the interests and implementation of both sides.
+Once each side has considered its alternatives, the buyer can prepare a different conversation. @tbl-bilateral-preparation separates what each side needs from what it could vary and what it still has to verify (Raiffa, 1982; Lax & Sebenius, 1986; Thompson, 2015).
 
 | Question | Buyer | Supplier |
 | --- | --- | --- |
@@ -84,6 +69,8 @@ The buyer’s first demand treated price and date as fixed. Ask what each side c
 | What must be checked before committing? | Check the actual production requirement and who can authorize a revised offer. | Check capacity, other commitments and who can approve the schedule. |
 : A preparation record for the buyer and supplier {#tbl-bilateral-preparation}
 
+
+The buyer can use @tbl-30-1 to check its preparation. For instance, if walking away now looks preferable to the proposed deal, treating agreement as the only successful outcome would give the buyer a reason to accept too little.
 
 | Myth | Hidden cost | Replacement question |
 | --- | --- | --- |
@@ -143,7 +130,18 @@ Suppose the buyer can accept half the order later, freeing the supplier from the
 
 Do not solve that dilemma by revealing everything or nothing. Prepare alternatives and limits, then share interests and priorities reciprocally, in stages, and at the level needed to test a trade. [Distributive Negotiation](36-distributive-negotiation.qmd#chapter-36-start) develops alternatives and limits; [Integrative Negotiation](37-integrative-negotiation.qmd#chapter-37-start) develops discovery and package construction; [Designing Better Agreements](38-designing-better-agreements.qmd#chapter-38-start) turns the package into operating terms.
 
-[]{#information-is-currency-and-risk}
+### What observation reveals about skilled practice {#what-skilled-practice-looks-like}
+
+Once the meeting begins, if the buyer answers refusal with a longer argument, the supplier’s capacity problem remains. Useful skill must uncover terms that can change the decision, as well as explain why the buyer cares. Rackham and Carlisle’s (1978) field study selected negotiators using reputations for effectiveness, a record of success, and successful implementation. Rackham's later report (1980) describes 48 such negotiators observed across 102 sessions. The comparison group included negotiators who did not meet the selection criteria or whose record was unknown. During planning, 38% of their comments concerned anticipated agreement or common ground, compared with 11% in the comparison group. During negotiation, questions accounted for 21.3% of their coded behavior, compared with 9.6% (Rackham, 1980).
+
+
+The comparison also highlights argument quality and escalation. Rackham and Carlisle (1978) reported an average of **1.8 reasons per argument** among skilled negotiators, compared with **3.0** in the comparison group; defending or attacking accounted for **1.9%** versus **6.3%** of coded comments. Adding a weak reason can give the counterpart an easy objection while drawing attention away from the strongest one. A defensive reply can likewise become the next provocation. In practice, give the clearest reason, ask how the counterpart sees the constraint, and summarize the answer before adding another argument.
+
+These were observations of selected negotiators, not random assignment to ask more questions or give fewer reasons. The differences identify practices worth examining.
+
+Preparation and feedback give a negotiator opportunities to practice these behaviors. Gather information before the meeting, rehearse a difficult question, and decide what would justify changing course. Afterward, compare your predictions with what you learned and identify one behavior to change next time. Preparation deserves substantial time, but its value comes from resolving consequential unknowns, not from meeting a fixed percentage of the negotiation timetable.
+
+### Which information should the buyer share? {#information-is-currency-and-risk}
 
 Without information, parties cannot identify interests, estimate the agreement range, or construct trades. Yet exact limits, desperation, and internal division can be exploited. Begin with diagnostic questions about priorities, constraints, stakeholders, standards, and implementation. Reveal interests before walk-away points: “Delivery timing matters because the production schedule depends on it” creates more search value than disclosing the exact maximum price.
 
@@ -209,9 +207,7 @@ Neither set of norms guarantees how authority is delegated. Confirm names, roles
 
 ## 3. Implement and learn
 
-Suppose the supplier can meet the production date by delivering half the order first, while the buyer can postpone the remainder. A higher price for the urgent batch may now be affordable because it avoids a production shutdown. This gives the parties a possible trade to investigate.
-
-Even if both sides like the package, several decisions remain: who confirms capacity, what quality check permits payment, and what happens if the first batch is late? These operating rules are **governance**—the arrangements for monitoring, adjusting, and resolving disagreement after signature.
+Take the split delivery as a provisional agreement. The buyer needs to know when it can schedule production against the first batch. Who at the supplier confirms capacity, and what happens if that batch is late? The answers determine whether the higher price for urgent delivery is worth paying. These operating rules are **governance**. They let the parties monitor commitments, adjust them, and resolve disagreements after signature.
 
 Preparation establishes what you can accept; searching across differences improves the available packages; agreement design makes the chosen package workable.
 

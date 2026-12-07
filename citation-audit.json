@@ -1,8 +1,8 @@
 {
   "summary": {
     "chapters": 42,
-    "published_unique_cited_references": 1303,
-    "chapter_reference_blocks": 1313,
+    "published_unique_cited_references": 1307,
+    "chapter_reference_blocks": 1317,
     "unresolved_citations": 0
   },
   "chapters": [
@@ -55,10 +55,11 @@
     {
       "file": "chapters/03-limited-attention.qmd",
       "title": "Limited Attention {#attention-what-becomes-evidence}",
-      "reference_count": 54,
+      "reference_count": 55,
       "references": [
         "Attwell, D., & Laughlin, S. B. (2001). An energy budget for signaling in the grey matter of the brain. Journal of Cerebral Blood Flow & Metabolism, 21(10), 1133–1145.",
         "Baddeley, A. (1992). Working memory. Science, 255(5044), 556–559.",
+        "Barber, B. M., & Odean, T. (2008). All that glitters: The effect of attention and news on the buying behavior of individual and institutional investors. *The Review of Financial Studies, 21*(2), 785–818. https://doi.org/10.1093/rfs/hhm079",
         "Broadbent, D. E. (1958). Perception and communication. Pergamon Press.",
         "Carvalho, L. S., Meier, S., & Wang, S. W. (2016). Poverty and economic decision-making: Evidence from changes in financial resources at payday. *American Economic Review, 106*(2), 260–284. https://doi.org/10.1257/aer.20140481",
         "Chittka, L., & Menzel, R. (1992). The evolutionary adaptation of flower colours and the insect pollinators’ colour vision. Journal of Comparative Physiology A, 171(2), 171–181.",
@@ -409,12 +410,14 @@
     {
       "file": "chapters/09-availability-affect-and-representativeness.qmd",
       "title": "Availability, Affect, and Representativeness {#what-feels-likely}",
-      "reference_count": 17,
+      "reference_count": 19,
       "references": [
         "Alhakami, A. S., & Slovic, P. (1994). A psychological study of the inverse relationship between perceived risk and perceived benefit. Risk Analysis, 14(6), 1085–1096.",
         "Bower, G. H. (1981). Mood and memory. *American Psychologist, 36*(2), 129–148. https://doi.org/10.1037/0003-066X.36.2.129",
         "Combs, B., & Slovic, P. (1979). Newspaper coverage of causes of death. Journalism Quarterly, 56(4), 837–849.",
         "Finucane, M. L., Alhakami, A., Slovic, P., & Johnson, S. M. (2000). The affect heuristic in judgments of risks and benefits. *Journal of Behavioral Decision Making, 13*(1), 1–17.",
+        "Goetzmann, W. N., & Zhu, N. (2005). Rain or shine: Where is the weather effect? *European Financial Management, 11*(5), 559–578. https://doi.org/10.1111/j.1354-7798.2005.00298.x",
+        "Hirshleifer, D., & Shumway, T. (2003). Good day sunshine: Stock returns and the weather. *The Journal of Finance, 58*(3), 1009–1032. https://doi.org/10.1111/1540-6261.00556",
         "Kahneman, D. (1973). Attention and effort. Prentice-Hall.",
         "Kahneman, D., & Tversky, A. (1972). Subjective probability: A judgment of representativeness. Cognitive Psychology, 3(3), 430–454.",
         "Lerner, J. S., & Keltner, D. (2001). Fear, anger, and risk. Journal of Personality and Social Psychology, 81(1), 146–159.",
@@ -980,7 +983,7 @@
     {
       "file": "chapters/26-social-norms-and-conformity.qmd",
       "title": "Social Norms and Conformity",
-      "reference_count": 33,
+      "reference_count": 34,
       "references": [
         "Asch, S. E. (1955). Opinions and social pressure. *Scientific American, 193*(5), 31–35. https://doi.org/10.1038/scientificamerican1155-31",
         "Asch, S. E. (1956). Studies of independence and conformity: I. A minority of one against a unanimous majority. Psychological Monographs: General and Applied, 70(9), 1–70.",
@@ -989,6 +992,7 @@
         "Bond, R., & Smith, P. B. (1996). Culture and conformity: A meta-analysis of studies using Asch’s line judgment task. Psychological Bulletin, 119(1), 111–137.",
         "Boyd, R., & Richerson, P. J. (1985). Culture and the evolutionary process. University of Chicago Press.",
         "Boyd, R., Richerson, P. J., & Henrich, J. (2011). The cultural niche: Why social learning is essential for human adaptation. Proceedings of the National Academy of Sciences, 108(Supplement 2), 10918–10925.",
+        "Bursztyn, L., Ederer, F., Ferman, B., & Yuchtman, N. (2014). Understanding mechanisms underlying peer effects: Evidence from a field experiment on financial decisions. *Econometrica, 82*(4), 1273–1301. https://doi.org/10.3982/ECTA11991",
         "Chartrand, T. L., & Bargh, J. A. (1999). The chameleon effect: The perception-behavior link and social interaction. Journal of Personality and Social Psychology, 76(6), 893–910.",
         "Chartrand, T. L., & Lakin, J. L. (2013). The antecedents and consequences of human behavioral mimicry. Annual Review of Psychology, 64, 285–308.",
         "Cialdini, R. B., Demaine, L. J., Sagarin, B. J., Barrett, D. W., Rhoads, K., & Winter, P. L. (2006). Managing social norms for persuasive impact. Social Influence, 1(1), 3–15.",

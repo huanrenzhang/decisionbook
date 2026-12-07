@@ -49,7 +49,17 @@ This is an efficient property of memory. If a person hears *airport*, it is usef
 
 []{#fig-priming-pathway}
 
-An earlier cue can change the context a person brings to the current question. A [frame](12-framing.qmd#what-a-frame-changes) changes how that question is presented, as when equivalent statistics are described in terms of survival or mortality. A default changes what happens when the person takes no action.
+In [the survival and mortality example](12-framing.qmd#what-a-frame-changes), the description directs attention to one side of the outcome. An association can go a step further and supply a detail that never appeared.
+
+[]{#remembering-a-word-that-was-never-presented}
+
+Try it. Read this short list once, cover it, and write down what you remember:
+
+*candy, sour, sugar, bitter, taste, honey, chocolate, cake.*
+
+Now check whether you wrote *sweet*. It fits the list's meaning, but it was absent. This shortened illustration follows the **Deese–Roediger–McDermott false-memory paradigm**: people study lists of associated words and sometimes recall or recognize a related word that was never shown (Roediger & McDermott, 1995). Standardized lists differ considerably in how often they elicit the error (Stadler et al., 1999); one reader's response to this brief demonstration is not a diagnostic test.
+
+The connection to priming is that related concepts become accessible. The additional problem is **source monitoring**: distinguishing a word encountered on the page from one activated by the mind. In a meeting, “we discussed a possible delay” can later feel like “the supplier said it would be late.” A dated note or recording helps separate what was stated from a plausible inference. Confidence and semantic fit alone cannot make that distinction.
 
 []{#environmental-cues-and-product-accessibility}
 
@@ -75,16 +85,6 @@ Imagine an argument with your spouse over an unkept promise. While you feel hurt
 
 In the argument, address the specific hurt, then revisit any judgment about the whole relationship when the immediate emotion has settled. Ask what happened across a defined period, including occasions that fit and challenge the impression. A review meeting benefits from the same discipline: recover the original problem, constraints, and decision record before deciding why a choice seemed reasonable. This widens the evidence beyond whatever the present context brings most readily to mind. [Chapter 7](07-rationalization.qmd#making-the-narrator-accountable) explains how a written record helps preserve that earlier perspective.
 
-[]{#remembering-a-word-that-was-never-presented}
-
-Associations can supply something that feels remembered even though it was not presented. Read this short list once, cover it, and write down what you remember:
-
-*candy, sour, sugar, bitter, taste, honey, chocolate, cake.*
-
-Now check whether you wrote *sweet*. It fits the list's meaning, but it was absent. This shortened illustration follows the **Deese–Roediger–McDermott false-memory paradigm**: people study lists of associated words and sometimes recall or recognize a related word that was never shown (Roediger & McDermott, 1995). Standardized lists differ considerably in how often they elicit the error (Stadler et al., 1999); one reader's response to this brief demonstration is not a diagnostic test.
-
-The connection to priming is that related concepts become accessible. The additional problem is **source monitoring**: distinguishing a word encountered on the page from one activated by the mind. In a meeting, “we discussed a possible delay” can later feel like “the supplier said it would be late.” A dated note or recording helps separate what was stated from a plausible inference. Confidence and semantic fit alone cannot make that distinction.
-
 ## Accessible concepts interpret ambiguity
 
 Clear evidence can narrow an interpretation. Ambiguous evidence leaves more work for the concepts already available, so an earlier cue can influence what the next event seems to mean. *Bank* can mean a financial institution or a riverbank. A short email can be efficient or rude. A supplier's hesitation can signal rejection, capacity limits, or a request for reassurance. Accessibility gives one interpretation a head start.
@@ -109,9 +109,11 @@ A readable warning takes less effort to use. A repeated claim can also come to m
 
 That ambiguity allows “This is easy to process” to become “This is true,” “safe,” or “well supported.” Ask what made the information easy to process and what independent evidence supports the inference. For the launch team, the explanation may now feel obvious because everybody knows the phrase, even though nobody has added evidence about customers.
 
-## Repetition can become liking and truth
+## How familiarity shapes liking and belief {#repetition-can-become-liking-and-truth}
 
 Repeated encounters can teach us that something works or that a person keeps a promise. But exposure can accumulate without any such feedback. If repetition alone changes liking or belief, a frequently displayed claim can gain influence without gaining support.
+
+### When a familiar design grows more appealing
 
 Repeated exposure can increase liking for initially neutral stimuli, a pattern known as the **mere-exposure effect** (Zajonc, 1968; Bornstein, 1989). Familiarity often signals that an object has been encountered without harm, so a modest preference for the familiar can be adaptive. It can also be manufactured through advertising, repeated visibility, and algorithmic exposure. Repetition can also create boredom or reactance, especially when the stimulus is unpleasant or exposure feels coercive.
 
@@ -135,9 +137,9 @@ Infants exposed to carrot flavor before birth or through breastfeeding made fewe
 
 A first spoonful can therefore carry an already familiar flavor. Learning through the mother's diet offers an early route through which a family's food culture can begin to shape the child's preferences.
 
-[]{#repetition-and-perceived-truth}
+### When a familiar claim feels true {#repetition-and-perceived-truth}
 
-Repetition also increases perceived truth. In the **illusory-truth effect**, repeated statements are later judged more truthful than new statements even when repetition adds no evidence (Hasher et al., 1977; Dechêne et al., 2010). Familiarity can outlast source memory. A person remembers having heard the claim but forgets that it came from a rumor, satire, a low-quality website, or a hypothetical example (Begg et al., 1992; Johnson et al., 1993).
+Liking the sound of a language or the taste of a food poses no question of factual accuracy. Believing the launch failed because customers were unprepared does. Can hearing the claim again change that judgment even if the team has learned nothing about its customers? In the **illusory-truth effect**, repeated statements are later judged more truthful than new statements even when repetition adds no evidence (Hasher et al., 1977; Dechêne et al., 2010). Familiarity can outlast source memory. A person remembers having heard the claim but forgets that it came from a rumor, satire, a low-quality website, or a hypothetical example (Begg et al., 1992; Johnson et al., 1993).
 
 Does knowing the correct answer protect us? Fazio and colleagues (2015) first asked participants to rate how interesting a set of statements was, then to judge the truth of repeated and new statements. Some contradicted familiar facts, for example by naming the Atlantic rather than the Pacific as the largest ocean. Repetition increased truth ratings even for false statements whose correct answers participants supplied on a later knowledge check. Knowledge still helped people distinguish truth from falsehood, but it did not eliminate the effect of repetition. Having relevant knowledge available and using it at the moment of judgment are different achievements.
 
@@ -183,8 +185,6 @@ This separates **familiarity with an explanation** from **being able to produce 
 The launch team does not need to make its explanation awkward in order to question it. A useful message makes the claim clear, shows the comparison and uncertainty, and supplies a source that readers can examine. [Chapter 32](32-message-design.qmd#chapter-32-start) develops that structure into a complete message.
 
 For a fictional pilot, “completion rose from 62 to 74 percent over three months; the comparison was not randomized” is more informative than “the pilot worked.”
-
-Teaching benefits from stable terms for recurring distinctions, provided each return does new work. A reminder should help readers solve the next problem, rather than restate an entire previous explanation.
 
 []{#ch13-research-findings}
 

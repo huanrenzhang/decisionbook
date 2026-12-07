@@ -36,8 +36,6 @@ Experience teaches us through the outcomes we encounter, which may be a small an
 - Diagnose sampling, stopping, recency, avoidance, and feedback mechanisms in one supplier-risk case.
 - Design a learning system that combines calibrated description with representative experience.
 
-Try the opening choices again from the supplier’s perspective. Write down what you could have learned from five ordinary deliveries and what still would not have appeared. The supplier’s record later in the chapter asks the same question about eight years of successful deliveries.
-
 ## Description and experience are different information conditions
 
 A **decision from description** states the possible outcomes and their probabilities. A weather forecast gives a probability of rain. A medicine fact box reports estimated benefits and harms. An insurer may provide estimated claim frequencies and loss amounts. The decision-maker may misunderstand, neglect, or transform these numbers, but the distribution is externally represented.
@@ -68,10 +66,7 @@ Early experiments found that choices based on sampled outcomes often differ from
 
 In many experience tasks, rare outcomes have less impact. If the rare outcome is not sampled—or appears less often than its population probability—it cannot strongly affect choice. A person may therefore select the option with an unlikely severe loss more often after sampling than after reading the same loss probability.
 
-Hertwig and Erev (2009) summarize the resulting **description–experience gap** as a contrast between information conditions:
-
-- **description:** rare events tend to receive relatively high decision weight;
-- **experience:** rare events often receive relatively low decision weight.
+Hertwig and Erev (2009) call this contrast the **description–experience gap**.
 
 Wulff, Mergenthaler-Canseco, and Hertwig's (2018) meta-analysis found a robust aggregate description–experience gap whose size and behavioral expression depended on the structure of the problem and the learning procedure. Sometimes the sample is unrepresentative; sometimes memory or learning changes the use of observed outcomes; sometimes a single severe event produces lasting avoidance.
 
@@ -113,7 +108,7 @@ With fifteen observations, $(1-0.01)^{15}\approx0.86$ for a 1% event and $(1-0.0
 
 Sampling is rarely neutral. People may stop when one option looks sufficiently good, when uncertainty feels tolerable, or immediately after a striking outcome. Optional stopping changes the sample that reaches the final choice. In autonomous-sampling tasks, apparent recency can partly reflect the fact that the last observations help determine when sampling ends.
 
-The practical question is not only “How many cases did we see?” It is also:
+A record can contain many cases and still have been selected in a way that matters. Ask:
 
 - Why were those cases observed?
 - What made observation stop?
@@ -134,12 +129,6 @@ Managers tend to recall projects from a similar market rather than draw randomly
 
 Similarity needs an explicit test. Which features made the prior case comparable? Which disconfirming cases were excluded? A compelling analogy is not yet a representative sample.
 
-[]{#format-changes-what-can-be-understood}
-
-Descriptions often use percentages or one-event probabilities. Experience naturally produces counts: three failures in one hundred trials. Natural frequencies can support better Bayesian reasoning than normalized probabilities in some tasks (Gigerenzer & Hoffrage, 1995). A description can also be written as frequencies, and a simulation can obscure denominators.
-
-The useful comparison holds the information constant. Show absolute risks with the same denominator, state the reference class and time horizon, and make both benefits and harms visible. Then ask whether sequential experience adds learning beyond a clear description.
-
 ## Experience can hide a rare event—or make one event dominate
 
 ### The hot-stove effect
@@ -152,11 +141,11 @@ Exploration therefore has value. But exploration is not automatically wise. A ho
 
 ### Personal histories and perceived safety {#personal-history-becomes-a-reference-class}
 
-An investor can consult the long market record and still find their own lifetime more convincing. If that personal history supplies the reference class, advice built on the same published probabilities may lead different investors to different choices. Malmendier and Nagel (2011) studied U.S. household data from 1960–2007 and found that people whose lifetimes included lower stock-market returns reported less willingness to take financial risk, participated less in the stock market, invested a smaller share in stocks when participating, and expected lower returns. More recent lifetime experiences received more weight, especially among younger people.
+When your friend mentioned buying shares in the bike company, you remembered an earlier tip of hers. That stock went on to double. Imagine scrolling back through your messages together. Which companies did you discuss and then never look up again? Reconstruct the list first, then compare how the stocks performed over the same length of time after each message. That gives the forgotten cases as much chance to teach you something as the one that came to mind at lunch.
 
-This link between lifetime macroeconomic experience and later financial beliefs and behavior is sometimes called the **Depression Baby hypothesis**.
+Even without such selective follow-up, two people can have good memories and still draw on different histories. Malmendier and Nagel (2011) linked U.S. household survey responses to the market returns people had lived through. In the 1960–2007 Survey of Consumer Finances, people who had experienced lower returns reported less willingness to take financial risk, were less likely to own stocks, and held a smaller share of their liquid assets in stocks when they did participate. The authors also found more pessimistic return expectations in a separate survey. More recent experiences received more weight, especially among younger people. This link between lifetime macroeconomic experience and later financial beliefs and behavior is sometimes called the **Depression Baby hypothesis**.
 
-Lejarraga, Woike, and Hertwig (2016) created experimental investment environments with booms and busts. Whether people learned through descriptions or sequential experience changed their stock allocations and responses to market regimes. The teaching point is broader than one graph: investors do not encounter a timeless return distribution. They observe a path, and the path teaches them which world they think they inhabit.
+Lejarraga, Woike, and Hertwig (2016) created experimental investment environments with booms and busts. Whether people learned through descriptions or sequential experience changed their stock allocations and responses to market regimes. Two investors looking at the same market today may have sampled different booms and busts and learned different expectations about what comes next.
 
 []{#locals-and-visitors-can-encounter-different-risk-signals}
 
@@ -189,7 +178,7 @@ Before choosing, preserve the alternatives, evidence, predictions, trade-offs, u
 
 ## Exploration, exploitation, and feedback design
 
-Trying an unfamiliar restaurant can disappoint tonight and still help you choose better next week. That benefit is smaller on the final evening of a visit. The same logic applies when testing a supplier or learning a new working method: the value of an informative mistake depends partly on how many later decisions can benefit from it.
+A record can tell the supplier team which conditions it has seen. Learning about an untested alternative may require choosing it. When is that worth doing? Trying an unfamiliar restaurant can disappoint tonight and still help you choose better next week. That benefit is smaller on the final evening of a visit. The same logic applies when testing a supplier or learning a new working method: the value of an informative mistake depends partly on how many later decisions can benefit from it.
 
 Wilson and colleagues (2014) isolated this difference in a task with two options paying variable rewards. After a controlled set of initial observations, participants could make either one further choice or six. With six choices ahead, they were more willing to choose the less familiar option, and their choices also became more variable. Information gained early could now improve later choices. The experiment distinguishes deliberately seeking information from allowing more variation in choice; both can produce exploration.
 
@@ -209,7 +198,13 @@ Platforms often optimize feedback for engagement rather than calibration. A trad
 
 ## Communicating risk: combine numbers and experience
 
-A clear risk table can state every outcome while leaving a reader unable to imagine the variability. A simulation makes a sequence tangible, but the particular draws may leave a rare loss unseen. Risk communication needs to make the distribution both understandable and available for judgment. The studies below examine what each presentation contributes.
+A clear risk table can state every outcome while leaving a reader unable to imagine the variability. A simulation makes a sequence tangible, but the particular draws may leave a rare loss unseen. Risk communication needs to make the distribution both understandable and available for judgment. Which parts of each presentation help readers use the risk information?
+
+[]{#format-changes-what-can-be-understood}
+
+Descriptions often use percentages or one-event probabilities. Experience naturally produces counts: three failures in one hundred trials. Natural frequencies can support better Bayesian reasoning than normalized probabilities in some tasks (Gigerenzer & Hoffrage, 1995). A description can also be written as frequencies, and a simulation can obscure denominators.
+
+The useful comparison holds the information constant. Show absolute risks with the same denominator, state the reference class and time horizon, and make both benefits and harms visible. Then ask whether sequential experience adds learning beyond a clear description.
 
 Kaufmann, Weber, and Haisley (2013) compared investment-risk presentations, including experience-sampling displays of return distributions. Experience-like tools increased risky allocation in their setting and helped participants recall features such as expected return and loss probability. The tool changed what participants could encounter and retrieve.
 

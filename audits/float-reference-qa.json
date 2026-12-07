@@ -4,7 +4,7 @@
   "sources": 69,
   "counts": {
     "fig": 66,
-    "tbl": 184
+    "tbl": 183
   },
   "floats": [
     {
@@ -25,26 +25,12 @@
       "file": "how-to-use-this-book.qmd",
       "id": "tbl-long-form-journey",
       "type": "tbl",
-      "line": 32,
+      "line": 22,
       "body_references": [
         {
           "id": "tbl-long-form-journey",
-          "line": 23,
-          "text": "The route in @tbl-long-form-journey expands from individual choices to interaction and the design of decision processes. Each step adds a question that the earlier parts help us answer."
-        }
-      ],
-      "status": "PASS"
-    },
-    {
-      "file": "how-to-use-this-book.qmd",
-      "id": "tbl-navigation-vocabulary",
-      "type": "tbl",
-      "line": 59,
-      "body_references": [
-        {
-          "id": "tbl-navigation-vocabulary",
-          "line": 50,
-          "text": "When you use the map, keep the four terms in @tbl-navigation-vocabulary distinct: interpreting what something means, predicting an outcome, forming an expectation, and deciding how much the outcome matters answer different questions."
+          "line": 13,
+          "text": "If you are reading straight through, start with the friend\u2019s lunchtime message in the [Preface](index.qmd). The four stages in @tbl-long-form-journey build on one another."
         }
       ],
       "status": "PASS"
@@ -53,12 +39,26 @@
       "file": "how-to-use-this-book.qmd",
       "id": "tbl-reading-routes",
       "type": "tbl",
-      "line": 85,
+      "line": 36,
       "body_references": [
         {
           "id": "tbl-reading-routes",
-          "line": 71,
-          "text": "Use @tbl-reading-routes to choose a route that fits your question. The focused routes connect related chapters without requiring you to read the whole book first."
+          "line": 24,
+          "text": "If you have a particular decision in mind, use @tbl-reading-routes to enter at the point where you are stuck. Each link takes you to the case or method you can try first."
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "how-to-use-this-book.qmd",
+      "id": "tbl-navigation-vocabulary",
+      "type": "tbl",
+      "line": 75,
+      "body_references": [
+        {
+          "id": "tbl-navigation-vocabulary",
+          "line": 66,
+          "text": "When you use the map, keep the four terms in @tbl-navigation-vocabulary distinct: interpreting what something means, predicting an outcome, forming an expectation, and deciding how much the outcome matters answer different questions."
         }
       ],
       "status": "PASS"
@@ -67,26 +67,12 @@
       "file": "chapters/01-understanding-decision-making.qmd",
       "id": "tbl-three-questions",
       "type": "tbl",
-      "line": 58,
+      "line": 56,
       "body_references": [
         {
           "id": "tbl-three-questions",
-          "line": 51,
-          "text": "The committee needs to improve its hiring process, but it cannot diagnose a failure merely by restating what a good decision would look like. It must identify how the actual judgment departed from that standard and what could change it. The normative, descriptive, and prescriptive perspectives in @tbl-three-questions separate these tasks and set different standards of success."
-        }
-      ],
-      "status": "PASS"
-    },
-    {
-      "file": "chapters/01-understanding-decision-making.qmd",
-      "id": "tbl-hiring-loop",
-      "type": "tbl",
-      "line": 181,
-      "body_references": [
-        {
-          "id": "tbl-hiring-loop",
-          "line": 173,
-          "text": "The distinction between a standard and an explanation now gives the committee a practical task. Use @tbl-hiring-loop to identify where its process is vulnerable, then select a response aimed at that difficulty. Adding another interview will not settle a disagreement about priorities, just as agreeing on priorities will not repair unreliable evidence."
+          "line": 49,
+          "text": "Suppose you decide to wait a day before acting on a tip. What would make that a sensible change? It depends on what the delay gives you time to do and whether that addresses a difficulty in your decision. The normative, descriptive, and prescriptive perspectives in @tbl-three-questions separate those questions and give each a standard of success."
         }
       ],
       "status": "PASS"
@@ -95,12 +81,26 @@
       "file": "chapters/01-understanding-decision-making.qmd",
       "id": "tbl-seven-context-examples",
       "type": "tbl",
-      "line": 198,
+      "line": 140,
       "body_references": [
         {
           "id": "tbl-seven-context-examples",
-          "line": 188,
+          "line": 130,
           "text": "Compare changes in representation, options, and the path to action in @tbl-seven-context-examples. The subscription comparison comes from Ariely (2008) and related attraction-effect experiments (Huber et al., 1982). Stated agreement in Johnson and Goldstein (2003) and deceased donation in Dallacker et al. (2024) are different outcomes. The reported increase in clicks followed a bundled redesign (Land & Yuan, 2012).[^ch01-ad-redesign]"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "chapters/01-understanding-decision-making.qmd",
+      "id": "tbl-hiring-loop",
+      "type": "tbl",
+      "line": 202,
+      "body_references": [
+        {
+          "id": "tbl-hiring-loop",
+          "line": 194,
+          "text": "Before you close the chart, try the two accounts side by side in @tbl-hiring-loop. Find the row where you know least about your own decision. If it is the forecast, there may be a fact worth looking up. If it is the use you had in mind for the money, the person with the most relevant information might be you."
         }
       ],
       "status": "PASS"
@@ -114,7 +114,7 @@
         {
           "id": "tbl-prediction-value",
           "line": 168,
-          "text": "The separate columns in @tbl-prediction-value keep forecasts open to an evidence check and values open to discussion. A weight such as \u201chealth: 30 percent\u201d is hard to interpret until the relevant range and trade-off are specified, and uncertainty should remain visible in the entries."
+          "text": "The student can now fill in the comparison she started on her laptop. In @tbl-prediction-value, read across each row. Which claims could an employer help her check, and which questions must she answer for herself?"
         }
       ],
       "status": "PASS"
@@ -123,11 +123,11 @@
       "file": "chapters/02-structuring-a-decision.qmd",
       "id": "tbl-information-decision-branches",
       "type": "tbl",
-      "line": 201,
+      "line": 207,
       "body_references": [
         {
           "id": "tbl-information-decision-branches",
-          "line": 190,
+          "line": 196,
           "text": "To assess a proposed question or test, list its plausible answers and the action that would follow each. Then compare the expected benefit of acting on the answer with the cost of obtaining and using it. In @tbl-information-decision-branches, the pilot and timing question can redirect action; the diagnostic test, as specified, cannot."
         }
       ],
@@ -165,11 +165,11 @@
       "file": "chapters/03-limited-attention.qmd",
       "id": "tbl-05-1",
       "type": "tbl",
-      "line": 180,
+      "line": 184,
       "body_references": [
         {
           "id": "tbl-05-1",
-          "line": 169,
+          "line": 173,
           "text": "In @tbl-05-1, start with the evidence you needed. The question in the middle column helps identify which change is worth trying."
         }
       ],
@@ -179,12 +179,12 @@
       "file": "chapters/03-limited-attention.qmd",
       "id": "tbl-attention-architecture",
       "type": "tbl",
-      "line": 199,
+      "line": 197,
       "body_references": [
         {
           "id": "tbl-attention-architecture",
-          "line": 190,
-          "text": "Agendas, roles, and displays create an **attention architecture** by giving some observations a route into the decision. A meeting that starts with \u201cHow do we cut costs?\u201d gives people reasons to bring prices, headcount, and time estimates. To examine what a cut could put at risk, give the agenda a question about service, safety, or learning and ask someone to bring evidence. In @tbl-attention-architecture, consider what each design choice makes easy to notice before any vote."
+          "line": 188,
+          "text": "Agendas, roles, and displays create an **attention architecture** by giving some observations a route into the decision. A meeting that starts with \u201cHow do we cut costs?\u201d gives people reasons to bring prices, headcount, and time estimates. To examine what a cut could put at risk, give the agenda a question about service, safety, or learning and ask someone to bring evidence. A checklist can preserve a recurring question, while imagining how a proposed cut might go wrong can reveal a concern the checklist missed (Gawande, 2009; Klein, 2007). In @tbl-attention-architecture, consider what each design choice makes easy to notice before any vote."
         }
       ],
       "status": "PASS"
@@ -198,11 +198,11 @@
         {
           "id": "fig-recognition-two-tone",
           "line": 19,
-          "text": "Look at @fig-recognition-two-tone for a few seconds. What, if anything, do the patches represent? Write down your first interpretation, or note that you cannot yet find one. The grayscale version appears after the core examples, where you can compare what you saw before and after the reveal."
+          "text": "Look at @fig-recognition-two-tone for a few seconds. What, if anything, do the patches represent? Write down your first interpretation, or note that you cannot yet find one. Keep your answer for the [grayscale reveal](#recognition-reveal) after the examples of visual context."
         },
         {
           "id": "fig-recognition-two-tone",
-          "line": 102,
+          "line": 72,
           "text": "Before looking below, recall your first interpretation of @fig-recognition-two-tone. Now examine the grayscale image in @fig-recognition-grayscale, then cover it or turn back to the opening image. Does the same arrangement of black and white look different?"
         }
       ],
@@ -221,7 +221,7 @@
         },
         {
           "id": "fig-context-b13-demonstration",
-          "line": 307,
+          "line": 305,
           "text": "Consider the unfinished sentence **\u201cAt the bank, she\u2026\u201d** After a paragraph about fishing, *cast her line* would be a plausible continuation. After a paragraph about opening a savings account, *asked about interest rates* would fit better. The words to be continued are unchanged, but the setting changes what a good answer would be. Like the neighbors around the ambiguous symbol in @fig-context-b13-demonstration, surrounding information guides interpretation. This is useful when context clarifies a task; it becomes consequential when an assumption embedded in the question quietly guides the answer."
         }
       ],
@@ -243,41 +243,13 @@
     },
     {
       "file": "chapters/04-predictive-mind.qmd",
-      "id": "tbl-two-meanings-prediction",
-      "type": "tbl",
-      "line": 80,
-      "body_references": [
-        {
-          "id": "tbl-two-meanings-prediction",
-          "line": 82,
-          "text": "The first row of @tbl-two-meanings-prediction asks, in effect, **\u201cWhat is producing the signals I am receiving?\u201d** The second asks **\u201cWhat is likely to happen if this option is chosen?\u201d** Both use prior information and uncertainty, but they predict different objects and are evaluated against different evidence. In a hiring interview, interpreting a quiet answer as thoughtfulness is an inference about what just happened; predicting reliable future work is a further claim."
-        }
-      ],
-      "status": "PASS"
-    },
-    {
-      "file": "chapters/04-predictive-mind.qmd",
-      "id": "fig-predictive-processing-decision",
-      "type": "fig",
-      "line": 96,
-      "body_references": [
-        {
-          "id": "fig-predictive-processing-decision",
-          "line": 98,
-          "text": "Predictive-processing models differ in their scope and implementation. Some model aspects of attention through precision assignment (Feldman & Friston, 2010), but precision and attention are not interchangeable. The return path through action and sampling in @fig-predictive-processing-decision also explains why a smaller prediction error need not mean a better account of the world: the system may have sampled only evidence its model already explains."
-        }
-      ],
-      "status": "PASS"
-    },
-    {
-      "file": "chapters/04-predictive-mind.qmd",
       "id": "fig-recognition-grayscale",
       "type": "fig",
-      "line": 104,
+      "line": 74,
       "body_references": [
         {
           "id": "fig-recognition-grayscale",
-          "line": 102,
+          "line": 72,
           "text": "Before looking below, recall your first interpretation of @fig-recognition-two-tone. Now examine the grayscale image in @fig-recognition-grayscale, then cover it or turn back to the opening image. Does the same arrangement of black and white look different?"
         }
       ],
@@ -287,11 +259,11 @@
       "file": "chapters/04-predictive-mind.qmd",
       "id": "fig-duck-rabbit-context",
       "type": "fig",
-      "line": 121,
+      "line": 91,
       "body_references": [
         {
           "id": "fig-duck-rabbit-context",
-          "line": 119,
+          "line": 89,
           "text": "Before reading the caption, name the animal in @fig-duck-rabbit-context. Then try to find another animal without rotating the image. The challenge is to reorganize the same marks, not discover a second hidden drawing."
         }
       ],
@@ -301,11 +273,11 @@
       "file": "chapters/04-predictive-mind.qmd",
       "id": "fig-perception-context-lab",
       "type": "fig",
-      "line": 133,
+      "line": 103,
       "body_references": [
         {
           "id": "fig-perception-context-lab",
-          "line": 131,
+          "line": 101,
           "text": "In @fig-perception-context-lab, the paired shafts, centre circles, and grey patches are physically identical within each comparison. The surrounding geometry or luminance changes their appearance. Measuring the target can correct the judgment without necessarily turning off the impression."
         }
       ],
@@ -315,12 +287,40 @@
       "file": "chapters/04-predictive-mind.qmd",
       "id": "fig-hollow-face-illusion",
       "type": "fig",
-      "line": 142,
+      "line": 112,
       "body_references": [
         {
           "id": "fig-hollow-face-illusion",
-          "line": 140,
+          "line": 110,
           "text": "Watch the upper mask in @fig-hollow-face-illusion, then compare it with the featureless hollow surface below. Does the face seem to bulge toward you? Does its apparent shape change as it turns? Try separating what you **know about the shape** from what you **see**."
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "chapters/04-predictive-mind.qmd",
+      "id": "tbl-two-meanings-prediction",
+      "type": "tbl",
+      "line": 175,
+      "body_references": [
+        {
+          "id": "tbl-two-meanings-prediction",
+          "line": 177,
+          "text": "The first row of @tbl-two-meanings-prediction asks, in effect, **\u201cWhat is producing the signals I am receiving?\u201d** The second asks **\u201cWhat is likely to happen if this option is chosen?\u201d** Both use prior information and uncertainty, but they predict different objects and are evaluated against different evidence. In a hiring interview, interpreting a quiet answer as thoughtfulness is an inference about what just happened; predicting reliable future work is a further claim."
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "chapters/04-predictive-mind.qmd",
+      "id": "fig-predictive-processing-decision",
+      "type": "fig",
+      "line": 191,
+      "body_references": [
+        {
+          "id": "fig-predictive-processing-decision",
+          "line": 193,
+          "text": "Predictive-processing models differ in their scope and implementation. Some model aspects of attention through precision assignment (Feldman & Friston, 2010), but precision and attention are not interchangeable. The return path through action and sampling in @fig-predictive-processing-decision also explains why a smaller prediction error need not mean a better account of the world: the system may have sampled only evidence its model already explains."
         }
       ],
       "status": "PASS"
@@ -357,11 +357,11 @@
       "file": "chapters/05-expectations.qmd",
       "id": "tbl-08-1",
       "type": "tbl",
-      "line": 236,
+      "line": 234,
       "body_references": [
         {
           "id": "tbl-08-1",
-          "line": 228,
+          "line": 226,
           "text": "Support also has to be credible. Telling employees they are trusted while retaining every decision gives them conflicting instructions. @tbl-08-1 pairs each setting\u2019s pathway with the support or safeguard it requires, from balanced risk information in medicine to credible authority and resources in management. A disappointing result may reflect the task, material constraints, discrimination, or luck; it cannot be used to conclude that the person failed to believe strongly enough."
         }
       ],
@@ -371,11 +371,11 @@
       "file": "chapters/05-expectations.qmd",
       "id": "tbl-consequence-forecast",
       "type": "tbl",
-      "line": 251,
+      "line": 249,
       "body_references": [
         {
           "id": "tbl-consequence-forecast",
-          "line": 241,
+          "line": 239,
           "text": "The studies in this chapter distinguish what people expect from what that expectation helps bring about. The practical recording tool in @tbl-consequence-forecast keeps both questions visible. Its product-launch figures are illustrative assumptions, not measured success rates."
         }
       ],
@@ -413,11 +413,11 @@
       "file": "chapters/06-valuation.qmd",
       "id": "tbl-contextual-cues-and-waiting",
       "type": "tbl",
-      "line": 349,
+      "line": 267,
       "body_references": [
         {
           "id": "tbl-contextual-cues-and-waiting",
-          "line": 351,
+          "line": 269,
           "text": "The evidence requirements in @tbl-contextual-cues-and-waiting show why arousal or neural reward responses alone cannot establish a change in intertemporal choice. A behavioral shift may instead reflect perceived time or a starting-point bias toward immediate rewards. The designs help distinguish these pathways."
         }
       ],
@@ -427,11 +427,11 @@
       "file": "chapters/06-valuation.qmd",
       "id": "tbl-07-1",
       "type": "tbl",
-      "line": 403,
+      "line": 401,
       "body_references": [
         {
           "id": "tbl-07-1",
-          "line": 394,
+          "line": 392,
           "text": "Apply @tbl-07-1 to the strongest reason for accepting the invitation. A feeling may identify a benefit worth valuing, but a claim about what will happen still needs independent evidence."
         }
       ],
@@ -441,12 +441,12 @@
       "file": "chapters/07-rationalization.qmd",
       "id": "fig-choice-blindness-swap",
       "type": "fig",
-      "line": 52,
+      "line": 50,
       "body_references": [
         {
           "id": "fig-choice-blindness-swap",
-          "line": 50,
-          "text": "The sequence in @fig-choice-blindness-swap uses illustrated faces to show how the face experiment separates the original selection from the option presented for explanation. Its interest lies in the reasons offered for an undetected substitution: a participant can discuss details of the rejected face as though they motivated the choice (Johansson et al., 2005)."
+          "line": 48,
+          "text": "Look at the card being explained in @fig-choice-blindness-swap. If a participant points to a detail on this face, what would that detail tell us about the earlier choice? In the trials where the substitution went undetected, people sometimes gave reasons for preferring the very face they had rejected (Johansson et al., 2005)."
         }
       ],
       "status": "PASS"
@@ -495,13 +495,27 @@
     },
     {
       "file": "chapters/08-intuition-and-deliberation.qmd",
+      "id": "tbl-04-1",
+      "type": "tbl",
+      "line": 94,
+      "body_references": [
+        {
+          "id": "tbl-04-1",
+          "line": 86,
+          "text": "Use @tbl-04-1 to follow what happens when two responses compete. One may arrive with little effort, while keeping the instruction in mind and checking the response can draw on working memory."
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "chapters/08-intuition-and-deliberation.qmd",
       "id": "fig-stroop-interference-lab",
       "type": "fig",
-      "line": 88,
+      "line": 98,
       "body_references": [
         {
           "id": "fig-stroop-interference-lab",
-          "line": 86,
+          "line": 96,
           "text": "The Stroop task lets you experience competing responses. In @fig-stroop-interference-lab, name the **ink colour**, rather than read the printed word. Move left to right at an even pace, starting with the neutral row and then the conflict row. Reading is so practiced that a colour name printed in a different colour supplies a competing response before the instructed answer is ready. People are typically slower and more error-prone when controlled attention must resolve this conflict between a fluent but task-irrelevant response and the current goal (Stroop, 1935)."
         }
       ],
@@ -511,26 +525,12 @@
       "file": "chapters/08-intuition-and-deliberation.qmd",
       "id": "fig-daughter-finger-counting",
       "type": "fig",
-      "line": 127,
+      "line": 137,
       "body_references": [
         {
           "id": "fig-daughter-finger-counting",
-          "line": 129,
+          "line": 139,
           "text": "In @fig-daughter-finger-counting, my three-year-old daughter uses her fingers as an external counting tool to compute 4 + 1. She had to hold the problem in mind, map numbers onto fingers, and inspect the result. The same answer later can arrive without visible counting. With suitable practice and feedback, some components of an initially effortful, rule-guided activity can become faster and more automatic."
-        }
-      ],
-      "status": "PASS"
-    },
-    {
-      "file": "chapters/08-intuition-and-deliberation.qmd",
-      "id": "tbl-04-1",
-      "type": "tbl",
-      "line": 244,
-      "body_references": [
-        {
-          "id": "tbl-04-1",
-          "line": 236,
-          "text": "The contrasts in @tbl-04-1 summarize common processing features, not two kinds of person or two fixed locations in the brain."
         }
       ],
       "status": "PASS"
@@ -539,11 +539,11 @@
       "file": "chapters/09-availability-affect-and-representativeness.qmd",
       "id": "fig-affect-panda-sea-star",
       "type": "fig",
-      "line": 45,
+      "line": 67,
       "body_references": [
         {
           "id": "fig-affect-panda-sea-star",
-          "line": 43,
+          "line": 65,
           "text": "The same distinction matters when deciding what deserves protection. In @fig-affect-panda-sea-star, notice which species first draws your concern and what features prompt that response. This is a judgment about appeal; deciding how to allocate conservation funds requires evidence about what each intervention would accomplish."
         }
       ],
@@ -553,11 +553,11 @@
       "file": "chapters/09-availability-affect-and-representativeness.qmd",
       "id": "tbl-10-1",
       "type": "tbl",
-      "line": 130,
+      "line": 128,
       "body_references": [
         {
           "id": "tbl-10-1",
-          "line": 123,
+          "line": 121,
           "text": "Use @tbl-10-1 to match the check to the shortcut, while keeping open whether a vivid case reveals something the broader record misses. One near miss cannot estimate an accident rate, but it can reveal a new failure pathway. Intuition can suggest a hypothesis; evidence must then establish how much weight it deserves."
         }
       ],
@@ -581,11 +581,11 @@
       "file": "chapters/10-confirmation-bias-and-motivated-reasoning.qmd",
       "id": "tbl-13-1",
       "type": "tbl",
-      "line": 156,
+      "line": 162,
       "body_references": [
         {
           "id": "tbl-13-1",
-          "line": 148,
+          "line": 154,
           "text": "Confirmation, motivated reasoning, and self-serving attribution differ in what they protect, but they share a process risk: search, interpretation, and explanation become easier in the direction of a preferred conclusion. The corrections in @tbl-13-1 make \u201cbe objective\u201d testable by specifying what must be compared: rival predictions, evidence thresholds, causal standards, or situational explanations."
         }
       ],
@@ -595,11 +595,11 @@
       "file": "chapters/11-anchors-halos-and-decoys.qmd",
       "id": "fig-subscription-decoy",
       "type": "fig",
-      "line": 88,
+      "line": 46,
       "body_references": [
         {
           "id": "fig-subscription-decoy",
-          "line": 90,
+          "line": 48,
           "text": "@fig-subscription-decoy is memorable because the decoy received no choices, yet its removal changed what people selected. Huber et al. (1982) provide the experimental foundation for this attraction effect."
         }
       ],
@@ -609,11 +609,11 @@
       "file": "chapters/11-anchors-halos-and-decoys.qmd",
       "id": "tbl-14-1",
       "type": "tbl",
-      "line": 148,
+      "line": 146,
       "body_references": [
         {
           "id": "tbl-14-1",
-          "line": 140,
+          "line": 138,
           "text": "The hiring case shows why the correction must match the comparison. More careful adjustment cannot create an estimate independent of the anchor; more discussion of the candidate cannot supply a missing work sample. @tbl-14-1 matches the diagnosed problem to a practical change informed by research on debiasing (Larrick, 2004)."
         }
       ],
@@ -632,7 +632,7 @@
         },
         {
           "id": "fig-framing-three-windows",
-          "line": 167,
+          "line": 163,
           "text": "The window metaphor in @fig-framing-three-windows suggests a second move: widen the view. The wider scene can test what we have imagined beyond the available evidence."
         }
       ],
@@ -642,11 +642,11 @@
       "file": "chapters/12-framing.qmd",
       "id": "tbl-disease-framing",
       "type": "tbl",
-      "line": 100,
+      "line": 96,
       "body_references": [
         {
           "id": "tbl-disease-framing",
-          "line": 105,
+          "line": 101,
           "text": "The rows of @tbl-disease-framing preserve the same final possibilities and probabilities. The first makes a guaranteed rescue focal; the second foregrounds a guaranteed loss. [Chapter 17](17-prospect-theory.qmd#the-prospect-theory-model) uses the example to examine how reference points and probability weighting can produce that pattern."
         }
       ],
@@ -656,11 +656,11 @@
       "file": "chapters/12-framing.qmd",
       "id": "fig-assumed-choice-eggs",
       "type": "fig",
-      "line": 115,
+      "line": 113,
       "body_references": [
         {
           "id": "fig-assumed-choice-eggs",
-          "line": 117,
+          "line": 115,
           "text": "In @fig-assumed-choice-eggs, adding \u201cno egg\u201d restores an option hidden by the second question. \u201cWould you prefer delivery this week or next week?\u201d similarly treats purchase as settled. These are cases of **substantive reframing**: the inquiry changes which options, objectives, or causal accounts receive consideration. They deserve scrutiny even though they are not tests of equivalent numerical descriptions."
         }
       ],
@@ -670,11 +670,11 @@
       "file": "chapters/12-framing.qmd",
       "id": "fig-wording-memory-study-redraw",
       "type": "fig",
-      "line": 147,
+      "line": 143,
       "body_references": [
         {
           "id": "fig-wording-memory-study-redraw",
-          "line": 145,
+          "line": 141,
           "text": "That first result could reflect a changed report without a changed memory. A second experiment therefore asked about broken glass one week later. There was none in the film, yet **16 of 50** students previously asked about \u201csmashed\u201d reported seeing it, compared with **7 of 50** asked about \u201chit\u201d and **6 of 50** controls who received no speed question. @fig-wording-memory-study-redraw keeps the immediate estimate and later report separate."
         }
       ],
@@ -684,11 +684,11 @@
       "file": "chapters/12-framing.qmd",
       "id": "tbl-15-1",
       "type": "tbl",
-      "line": 188,
+      "line": 184,
       "body_references": [
         {
           "id": "tbl-15-1",
-          "line": 179,
+          "line": 175,
           "text": "The same care applies in management. A label such as \u201crightsizing\u201d should not obscure job losses, and calling a workload a \u201cstretch goal\u201d does not establish that it is sustainable. The safeguards in @tbl-15-1 follow what the frame changed: restate equivalent quantities, reopen missing alternatives, or test an implied cause."
         }
       ],
@@ -726,11 +726,11 @@
       "file": "chapters/14-base-rates-and-bayesian-updating.qmd",
       "id": "fig-monty-hall-two-hosts",
       "type": "fig",
-      "line": 126,
+      "line": 175,
       "body_references": [
         {
           "id": "fig-monty-hall-two-hosts",
-          "line": 124,
+          "line": 173,
           "text": "In @fig-monty-hall-two-hosts, trace the rule for the host who knows where the car is. If there are two available goat doors, assume the host chooses between them at random."
         }
       ],
@@ -740,11 +740,11 @@
       "file": "chapters/15-randomness-and-overconfidence.qmd",
       "id": "fig-regression-conditional-shrinkage",
       "type": "fig",
-      "line": 124,
+      "line": 97,
       "body_references": [
         {
           "id": "fig-regression-conditional-shrinkage",
-          "line": 126,
+          "line": 99,
           "text": "Return to the branch manager. If the bad quarter was two standard deviations below average and the same illustrative correlation of 0.40 applied, the model would predict the next quarter at 0.8 standard deviations below average without any managerial change. That is a visible recovery of 1.2 standard deviations. @fig-regression-conditional-shrinkage shows the corresponding geometry. The recovery can be real while its attribution to the rescue plan remains unproven. Compare the branch with similarly troubled branches, examine several earlier periods, and identify which changes the manager actually introduced. That makes room for a managerial effect while accounting for the recovery that might have happened anyway."
         }
       ],
@@ -801,11 +801,11 @@
       "file": "chapters/16-risk-and-uncertainty.qmd",
       "id": "fig-risky-decision-map",
       "type": "fig",
-      "line": 148,
+      "line": 146,
       "body_references": [
         {
           "id": "fig-risky-decision-map",
-          "line": 146,
+          "line": 144,
           "text": "Start on the chord at average wealth 50 in @fig-risky-decision-map. The expected utility there is 5. Moving horizontally to the utility curve reaches the sure wealth that gives the same utility. That comparison distinguishes expected utility from utility evaluated at average wealth."
         }
       ],
@@ -834,21 +834,7 @@
         {
           "id": "fig-prospect-theory-map",
           "line": 136,
-          "text": "In @fig-prospect-theory-map, first locate the reference point and see which part of the value curve the outcome occupies. Then compare the decision weight with the objective probability. The two functions jointly shape the risky-choice predictions summarized in @tbl-fourfold-risk-attitudes."
-        }
-      ],
-      "status": "PASS"
-    },
-    {
-      "file": "chapters/17-prospect-theory.qmd",
-      "id": "tbl-fourfold-risk-attitudes",
-      "type": "tbl",
-      "line": 150,
-      "body_references": [
-        {
-          "id": "tbl-fourfold-risk-attitudes",
-          "line": 136,
-          "text": "In @fig-prospect-theory-map, first locate the reference point and see which part of the value curve the outcome occupies. Then compare the decision weight with the objective probability. The two functions jointly shape the risky-choice predictions summarized in @tbl-fourfold-risk-attitudes."
+          "text": "In @fig-prospect-theory-map, first locate the reference point and see which part of the value curve the outcome occupies. Then compare the decision weight with the objective probability. For a tiny chance of a prize, diminishing sensitivity reduces the appeal of a very large gain, while extra weight on the chance of winning can make the gamble attractive. Which influence prevails?"
         }
       ],
       "status": "PASS"
@@ -857,12 +843,12 @@
       "file": "chapters/17-prospect-theory.qmd",
       "id": "tbl-prospect-fourfold",
       "type": "tbl",
-      "line": 160,
+      "line": 149,
       "body_references": [
         {
           "id": "tbl-prospect-fourfold",
-          "line": 154,
-          "text": "We can now combine the two influences. Curvature describes the value of the possible gain or loss; weighting describes the influence of its probability. Crossing the gain\u2013loss domain with the probability range in @tbl-prospect-fourfold gives four recurring patterns under commonly used parameterizations."
+          "line": 143,
+          "text": "Consider someone who buys a lottery ticket and insures their home. Both choices give a small chance considerable importance. What differs is the consequence: the ticket creates a chance of a gain, while the policy covers a potential financial loss. Compare those two cells in @tbl-prospect-fourfold, then follow each row to see how the prediction can change when the outcome becomes likely. The table compares a gamble with its expected monetary value for certain. These common predictions come from the value curve and probability weights together."
         }
       ],
       "status": "PASS"
@@ -871,16 +857,16 @@
       "file": "chapters/18-decisions-from-experience.qmd",
       "id": "tbl-experience-states",
       "type": "tbl",
-      "line": 61,
+      "line": 59,
       "body_references": [
         {
           "id": "tbl-experience-states",
-          "line": 47,
+          "line": 45,
           "text": "Many decisions combine a statistical description and personal experience. A physician can read trial evidence and remember patients, while a resident can see a flood map and remember years without flooding. In @tbl-experience-states, check which source is available and how it was formed. If they conflict, investigate whether they cover the same outcomes and conditions."
         },
         {
           "id": "tbl-experience-states",
-          "line": 53,
+          "line": 51,
           "text": "Hertwig and Wulff (2022) organize risk situations by asking whether description and experience are present or absent. The responses in @tbl-experience-states follow from what is missing: a selective history calls for broader evidence, while a described distribution may need a clearer, more usable presentation."
         }
       ],
@@ -890,11 +876,11 @@
       "file": "chapters/18-decisions-from-experience.qmd",
       "id": "fig-experience-rare-event-sampling",
       "type": "fig",
-      "line": 92,
+      "line": 87,
       "body_references": [
         {
           "id": "fig-experience-rare-event-sampling",
-          "line": 94,
+          "line": 89,
           "text": "The slowly falling one-percent curve in @fig-experience-rare-event-sampling shows why an uneventful sample can coexist with a real rare-event risk."
         }
       ],
@@ -904,11 +890,11 @@
       "file": "chapters/18-decisions-from-experience.qmd",
       "id": "tbl-process-outcome",
       "type": "tbl",
-      "line": 182,
+      "line": 171,
       "body_references": [
         {
           "id": "tbl-process-outcome",
-          "line": 184,
+          "line": 173,
           "text": "Reviewing the four cells in @tbl-process-outcome prevents a successful result from excusing a poor process or a bad result from condemning a sound one. Hindsight, self-serving attribution, and rationalization make this separation difficult. People can sincerely explain choices whose causes they did not notice (Nisbett & Wilson, 1977; Johansson et al., 2005), so a retrospective account needs something firmer than memory to compare with."
         }
       ],
@@ -932,11 +918,11 @@
       "file": "chapters/19-mental-accounting.qmd",
       "id": "fig-mental-accounting-evidence-redraw",
       "type": "fig",
-      "line": 164,
+      "line": 162,
       "body_references": [
         {
           "id": "fig-mental-accounting-evidence-redraw",
-          "line": 166,
+          "line": 164,
           "text": "In @fig-mental-accounting-evidence-redraw, the return horizon changes how the investment looks. The difference concerns hypothetical allocations between display conditions. The earlier brokerage comparison concerns subsequent returns on positions investors chose to sell or hold. Together they give separate reasons to check when an account feels closed and how often outcomes are evaluated."
         }
       ],
@@ -946,11 +932,11 @@
       "file": "chapters/19-mental-accounting.qmd",
       "id": "tbl-mental-accounting-audit",
       "type": "tbl",
-      "line": 205,
+      "line": 203,
       "body_references": [
         {
           "id": "tbl-mental-accounting-audit",
-          "line": 195,
+          "line": 193,
           "text": "A budget helps protect money for a purpose, yet the same boundary can make a worthwhile purchase seem unaffordable while funds sit elsewhere. The audit needs to preserve the useful protection and expose the costly restriction. Check whose goal the boundary serves, whether total cost and alternatives remain visible, and whether the chooser can revise it. A saving rule should protect a goal the household endorses; a seller benefits from a misleading boundary when it hides a cost or a feasible substitute. Use @tbl-mental-accounting-audit to reconstruct the decision twice, comparing the existing account with the alternatives and future costs that its boundary may hide:"
         }
       ],
@@ -1086,12 +1072,12 @@
       "file": "chapters/21-habits-wanting-and-self-control.qmd",
       "id": "tbl-wanting-liking",
       "type": "tbl",
-      "line": 141,
+      "line": 139,
       "body_references": [
         {
           "id": "tbl-wanting-liking",
-          "line": 129,
-          "text": "The location of the signal matters. Peci\u00f1a and Berridge (2005) found that mu-opioid stimulation increased eating across the accumbens shell, but enhanced positive reactions to sweetness only within a small hotspot. Wanting and liking therefore involve overlapping chemical systems with different functional effects. @tbl-wanting-liking summarizes the comparison."
+          "line": 127,
+          "text": "For the bedtime case, the distinction suggests two observations: how readily the student reaches for the next post and how enjoyable that post turns out to be. In @tbl-wanting-liking, compare the measures on those two sides. Effort spent obtaining a reward and pleasure when it arrives can give different answers."
         }
       ],
       "status": "PASS"
@@ -1100,16 +1086,16 @@
       "file": "chapters/21-habits-wanting-and-self-control.qmd",
       "id": "fig-reward-prediction-error-shift",
       "type": "fig",
-      "line": 151,
+      "line": 149,
       "body_references": [
         {
           "id": "fig-reward-prediction-error-shift",
-          "line": 149,
+          "line": 147,
           "text": "Panels A\u2013C of @fig-reward-prediction-error-shift show these three patterns. Panel D adds an unexpected delay: firing falls when the reward fails to arrive on time, then rises when it finally appears (Hollerman & Schultz, 1998). The dip reflects a violated expectation about timing. A delay known in advance creates a different expectation. Zero on these curves represents baseline firing, so a flat line at reward delivery can accompany enjoyment of a fully expected reward."
         },
         {
           "id": "fig-reward-prediction-error-shift",
-          "line": 356,
+          "line": 358,
           "text": "**A longer wait can reduce a reward's present value.** Kobayashi and Schultz (2008) trained two monkeys with cues predicting juice after different delays. Responses to the predictive cues declined as the delay increased, consistent with the animals' preference for sooner rewards. This was a known delay, unlike the unexpected lateness in panel D of @fig-reward-prediction-error-shift."
         }
       ],
@@ -1119,11 +1105,11 @@
       "file": "chapters/21-habits-wanting-and-self-control.qmd",
       "id": "tbl-20-brain",
       "type": "tbl",
-      "line": 284,
+      "line": 276,
       "body_references": [
         {
           "id": "tbl-20-brain",
-          "line": 275,
+          "line": 267,
           "text": "The classroom practice **BRAIN** gives the pause a simple structure: **Breathe, Recognize, Allow, Investigate, and Non-identify**.[^ch21-brain] Try it with a mild everyday urge, such as the student's wish for one more post. The prompts in @tbl-20-brain move from noticing the impulse to choosing a response."
         }
       ],
@@ -1133,11 +1119,11 @@
       "file": "chapters/21-habits-wanting-and-self-control.qmd",
       "id": "fig-reward-uncertainty-comparison",
       "type": "fig",
-      "line": 374,
+      "line": 376,
       "body_references": [
         {
           "id": "fig-reward-uncertainty-comparison",
-          "line": 372,
+          "line": 374,
           "text": "@fig-reward-uncertainty-comparison contrasts a certain reward with a 50% chance of the same reward at the same time. The uncertain condition produces a smaller brief response to the cue, followed by increasing activity during the wait. Its two branches share that anticipatory history: firing rises if reward arrives and falls below baseline if it is omitted. The outcome determines which branch occurs."
         }
       ],
@@ -1194,11 +1180,11 @@
       "file": "chapters/22-deciding-for-a-better-life.qmd",
       "id": "tbl-relational-well-being",
       "type": "tbl",
-      "line": 172,
+      "line": 196,
       "body_references": [
         {
           "id": "tbl-relational-well-being",
-          "line": 164,
+          "line": 188,
           "text": "The contrasts in @tbl-relational-well-being prevent the amount of contact from standing in for its quality or the support it provides:"
         }
       ],
@@ -1208,11 +1194,11 @@
       "file": "chapters/22-deciding-for-a-better-life.qmd",
       "id": "tbl-income-wellbeing-measures",
       "type": "tbl",
-      "line": 205,
+      "line": 229,
       "body_references": [
         {
           "id": "tbl-income-wellbeing-measures",
-          "line": 194,
+          "line": 218,
           "text": "Killingsworth (2021) asked employed US adults to rate how they felt at sampled moments on a continuous scale. Average experienced well-being continued to rise beyond the earlier threshold. @tbl-income-wellbeing-measures makes the measurement difference explicit."
         }
       ],
@@ -1236,11 +1222,11 @@
       "file": "chapters/23-strategic-interdependence.qmd",
       "id": "tbl-beauty-contest-groups",
       "type": "tbl",
-      "line": 205,
+      "line": 201,
       "body_references": [
         {
           "id": "tbl-beauty-contest-groups",
-          "line": 193,
+          "line": 189,
           "text": "@tbl-beauty-contest-groups reproduces selected guessing-game results from their Table II. The fitted $\\tau$ values in this table were chosen to match the observed mean."
         }
       ],
@@ -1250,11 +1236,11 @@
       "file": "chapters/23-strategic-interdependence.qmd",
       "id": "tbl-market-institutions",
       "type": "tbl",
-      "line": 240,
+      "line": 236,
       "body_references": [
         {
           "id": "tbl-market-institutions",
-          "line": 233,
+          "line": 229,
           "text": "Buyers and sellers can stand to gain from trade yet fail to find acceptable terms. Compare @tbl-market-institutions: each rule changes who can act, what they observe, and how a price forms."
         }
       ],
@@ -1276,13 +1262,27 @@
     },
     {
       "file": "chapters/24-coordination-and-focal-points.qmd",
+      "id": "tbl-equilibrium-boundary",
+      "type": "tbl",
+      "line": 93,
+      "body_references": [
+        {
+          "id": "tbl-equilibrium-boundary",
+          "line": 85,
+          "text": "Both standards can pass the equilibrium test while the departments are still arguing about which one to use. @tbl-equilibrium-boundary separates what the payoff matrix settles from what we still need to learn about the people choosing."
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "chapters/24-coordination-and-focal-points.qmd",
       "id": "tbl-private-mutual-common-knowledge",
       "type": "tbl",
-      "line": 102,
+      "line": 112,
       "body_references": [
         {
           "id": "tbl-private-mutual-common-knowledge",
-          "line": 95,
+          "line": 105,
           "text": "The distinction builds through the levels in @tbl-private-mutual-common-knowledge. Here *X* stands for a fact."
         }
       ],
@@ -1292,11 +1292,11 @@
       "file": "chapters/24-coordination-and-focal-points.qmd",
       "id": "tbl-stag-hunt",
       "type": "tbl",
-      "line": 168,
+      "line": 178,
       "body_references": [
         {
           "id": "tbl-stag-hunt",
-          "line": 162,
+          "line": 172,
           "text": "The **stag hunt** isolates this problem (Skyrms, 2004). Two hunters can secure the larger return only by hunting stag together. Each can instead hunt hare independently. In the illustrative payoff matrix in @tbl-stag-hunt, the first number belongs to Player 1."
         }
       ],
@@ -1306,11 +1306,11 @@
       "file": "chapters/24-coordination-and-focal-points.qmd",
       "id": "fig-stag-hunt-belief-payoffs",
       "type": "fig",
-      "line": 176,
+      "line": 186,
       "body_references": [
         {
           "id": "fig-stag-hunt-belief-payoffs",
-          "line": 174,
+          "line": 184,
           "text": "In @fig-stag-hunt-belief-payoffs, Hare's payoff stays at 10 while Stag's expected payoff rises with confidence in the partner. Their crossing shows why wanting the better joint outcome is not enough to make Stag the best individual choice."
         }
       ],
@@ -1320,26 +1320,12 @@
       "file": "chapters/24-coordination-and-focal-points.qmd",
       "id": "tbl-strategic-structures",
       "type": "tbl",
-      "line": 275,
+      "line": 283,
       "body_references": [
         {
           "id": "tbl-strategic-structures",
-          "line": 266,
+          "line": 274,
           "text": "The reporting dispute can now be separated into actionable problems. The rows of @tbl-strategic-structures identify obstacles that can coexist; each suggests a different first intervention."
-        }
-      ],
-      "status": "PASS"
-    },
-    {
-      "file": "chapters/24-coordination-and-focal-points.qmd",
-      "id": "tbl-equilibrium-boundary",
-      "type": "tbl",
-      "line": 289,
-      "body_references": [
-        {
-          "id": "tbl-equilibrium-boundary",
-          "line": 281,
-          "text": "After specifying the game, keep the answers supplied by equilibrium analysis separate from questions that require evidence about the people involved. @tbl-equilibrium-boundary collects that distinction: identifying a stable combination is one step in evaluating a joint decision."
         }
       ],
       "status": "PASS"
@@ -1348,11 +1334,11 @@
       "file": "chapters/24-coordination-and-focal-points.qmd",
       "id": "tbl-price-war",
       "type": "tbl",
-      "line": 318,
+      "line": 314,
       "body_references": [
         {
           "id": "tbl-price-war",
-          "line": 312,
+          "line": 308,
           "text": "The illustrative price-war matrix in @tbl-price-war shows the distinction. Its numbers represent profit units and omit many features of an actual market. Rao and colleagues (2000) examine how responses to price competition depend on such details of the competitive setting."
         }
       ],
@@ -1376,11 +1362,11 @@
       "file": "chapters/25-cooperation-and-social-preferences.qmd",
       "id": "tbl-preference-norm",
       "type": "tbl",
-      "line": 224,
+      "line": 222,
       "body_references": [
         {
           "id": "tbl-preference-norm",
-          "line": 215,
+          "line": 213,
           "text": "@tbl-preference-norm separates these expectations from private preferences and enforcement. Its purpose is to keep an observed act of helping from being treated as a complete explanation of itself."
         }
       ],
@@ -1390,11 +1376,11 @@
       "file": "chapters/25-cooperation-and-social-preferences.qmd",
       "id": "tbl-cooperation-mechanisms",
       "type": "tbl",
-      "line": 305,
+      "line": 303,
       "body_references": [
         {
           "id": "tbl-cooperation-mechanisms",
-          "line": 291,
+          "line": 289,
           "text": "@tbl-cooperation-mechanisms collects the conditions examined in this chapter. They can coexist: a continuing relationship can also have a reputation system and formal enforcement. Each changes the reason cooperation might be chosen."
         }
       ],
@@ -1404,11 +1390,11 @@
       "file": "chapters/25-cooperation-and-social-preferences.qmd",
       "id": "tbl-three-strategic-lenses",
       "type": "tbl",
-      "line": 346,
+      "line": 344,
       "body_references": [
         {
           "id": "tbl-three-strategic-lenses",
-          "line": 339,
+          "line": 337,
           "text": "The comparison in @tbl-three-strategic-lenses makes the object of explanation explicit. A population can change because existing members revise what they do, because some members are replaced, or because the rules of the interaction change. None of these possibilities can be inferred from a final pattern alone."
         }
       ],
@@ -1418,11 +1404,11 @@
       "file": "chapters/25-cooperation-and-social-preferences.qmd",
       "id": "tbl-five-rules",
       "type": "tbl",
-      "line": 361,
+      "line": 359,
       "body_references": [
         {
           "id": "tbl-five-rules",
-          "line": 352,
+          "line": 350,
           "text": "One recurring condition supporting cooperation is **positive assortment**: cooperators encounter cooperators more often than random mixing would predict. The model must explain how this pattern arises. @tbl-five-rules separates how relatedness, repeated encounters, reputation, and population structure can support cooperation (Nowak, 2006)."
         }
       ],
@@ -1432,11 +1418,11 @@
       "file": "chapters/25-cooperation-and-social-preferences.qmd",
       "id": "tbl-strategy-diffusion-diagnostic",
       "type": "tbl",
-      "line": 392,
+      "line": 390,
       "body_references": [
         {
           "id": "tbl-strategy-diffusion-diagnostic",
-          "line": 384,
+          "line": 382,
           "text": "Suppose sharing notes becomes common across teams. Employees may repeat it after a useful return, copy respected colleagues, or comply with a new rule. Alternatively, teams that share may attract resources and expand while other teams disappear. @tbl-strategy-diffusion-diagnostic separates changes within continuing units from changes in which units remain."
         }
       ],
@@ -1446,11 +1432,11 @@
       "file": "chapters/25-cooperation-and-social-preferences.qmd",
       "id": "fig-fairness-entitlements-redraw",
       "type": "fig",
-      "line": 487,
+      "line": 485,
       "body_references": [
         {
           "id": "fig-fairness-entitlements-redraw",
-          "line": 485,
+          "line": 483,
           "text": "Kahneman, Knetsch, and Thaler (1986) asked separate samples of respondents to judge market practices. @fig-fairness-entitlements-redraw shows four selected historical vignettes. The car questions hold the size of the price increase at $200 but vary its relation to list price: one adds a surcharge above list, while the other removes a discount below list.[^ch25-fairness-vignettes]"
         }
       ],
@@ -1460,12 +1446,12 @@
       "file": "chapters/26-social-norms-and-conformity.qmd",
       "id": "fig-asch-line-comparison",
       "type": "fig",
-      "line": 58,
+      "line": 54,
       "body_references": [
         {
           "id": "fig-asch-line-comparison",
-          "line": 56,
-          "text": "Asch-type conformity varies across periods, cultures, tasks, and response conditions (Bond & Smith, 1996). In @fig-asch-line-comparison, which comparison line matches the target? Make your own judgment, then imagine that everyone before you publicly answered B. Consider whether this would change your private belief, your public response, or both."
+          "line": 52,
+          "text": "Asch\u2019s line-judgment studies made the answer much easier to see. Try the task in @fig-asch-line-comparison. Which line matches the target? Now imagine hearing everyone before you answer B. Would you change your judgment, your public answer, or both?"
         }
       ],
       "status": "PASS"
@@ -1479,7 +1465,7 @@
         {
           "id": "tbl-social-alignment-mechanisms",
           "line": 60,
-          "text": "The committee\u2019s nods illustrate the distinction in @tbl-social-alignment-mechanisms: learning something and withholding a doubt can produce the same public agreement."
+          "text": "The nods at the bike company illustrate the distinction in @tbl-social-alignment-mechanisms. A colleague can revise a forecast in light of someone else\u2019s information. A colleague who still expects weak demand can nod to avoid being the one who delays production."
         }
       ],
       "status": "PASS"
@@ -1492,8 +1478,8 @@
       "body_references": [
         {
           "id": "tbl-private-public-judgments",
-          "line": 129,
-          "text": "Before reading @tbl-private-public-judgments, ask what another public vote could reveal. Committee A\u2019s private judgments changed. Ask which independent evidence, if any, members learned and how it changed their forecasts. Committee B\u2019s members kept their judgments but changed what they said publicly. Ask what speaking up would have cost and which protected way of recording disagreement would reveal it. These comparisons can help distinguish learning from pressure. Both can operate in one group."
+          "line": 120,
+          "text": "Imagine two versions of the bike company\u2019s meeting. In both, five people publicly support moving the line after the head of sales recommends it. Compare the private judgments in @tbl-private-public-judgments. What would be lost if the team kept only the minutes of the meeting?"
         }
       ],
       "status": "PASS"
@@ -1530,11 +1516,11 @@
       "file": "chapters/26-social-norms-and-conformity.qmd",
       "id": "fig-mimicry-study-redraw",
       "type": "fig",
-      "line": 225,
+      "line": 223,
       "body_references": [
         {
           "id": "fig-mimicry-study-redraw",
-          "line": 221,
+          "line": 219,
           "text": "@fig-mimicry-study-redraw compares behavior under different partner conditions. The face-rubbing contrast was stronger than the foot-shaking contrast."
         }
       ],
@@ -1544,11 +1530,11 @@
       "file": "chapters/26-social-norms-and-conformity.qmd",
       "id": "fig-personal-mimicry-crossed-arms",
       "type": "fig",
-      "line": 232,
+      "line": 230,
       "body_references": [
         {
           "id": "fig-personal-mimicry-crossed-arms",
-          "line": 230,
+          "line": 228,
           "text": "The two figures in @fig-personal-mimicry-crossed-arms stand several metres apart with their arms crossed. The photograph shows what the two postures look like together."
         }
       ],
@@ -1572,11 +1558,11 @@
       "file": "chapters/27-markets-mispricing-and-bubbles.qmd",
       "id": "fig-finance-challenger",
       "type": "fig",
-      "line": 62,
+      "line": 60,
       "body_references": [
         {
           "id": "fig-finance-challenger",
-          "line": 60,
+          "line": 58,
           "text": "The space shuttle *Challenger* exploded at 11:39 a.m. on January 28, 1986; a Dow Jones newswire report followed at 11:47. All four major publicly traded contractors initially lost value. In @fig-finance-challenger, however, Morton Thiokol separates from the others. Measured from the previous day\u2019s close, its stock fell 11.86%, compared with declines of roughly 2\u20133% for Lockheed, Martin Marietta, and Rockwell. Months later, the presidential commission identified failure of the booster O-ring seals supplied by Thiokol (Maloney & Mulherin, 2003)."
         }
       ],
@@ -1586,11 +1572,11 @@
       "file": "chapters/27-markets-mispricing-and-bubbles.qmd",
       "id": "fig-finance-earnings-evidence",
       "type": "fig",
-      "line": 100,
+      "line": 98,
       "body_references": [
         {
           "id": "fig-finance-earnings-evidence",
-          "line": 98,
+          "line": 96,
           "text": "Rendleman, Jones, and Latan\u00e9 (1982) grouped companies by standardized unexpected quarterly earnings. In @fig-finance-earnings-evidence, the more favorable surprises are associated with higher cumulative abnormal returns. Crucially, the groups continue separating after the announcement rather than becoming flat once the initial response has occurred. The authors estimated that roughly half of the adjustment to unexpected earnings in their 1970s sample occurred during the following 90 days."
         },
         {
@@ -1605,11 +1591,11 @@
       "file": "chapters/27-markets-mispricing-and-bubbles.qmd",
       "id": "tbl-finance-anomalies",
       "type": "tbl",
-      "line": 126,
+      "line": 124,
       "body_references": [
         {
           "id": "tbl-finance-anomalies",
-          "line": 117,
+          "line": 115,
           "text": "@tbl-finance-anomalies brings these findings together. Notice that momentum and reversal use different horizons: continuation over several months can coexist with reversal over several years. A useful explanation states the horizon and mechanism before seeing the price path."
         }
       ],
@@ -1690,7 +1676,7 @@
         {
           "id": "tbl-bubble-dashboard",
           "line": 460,
-          "text": "A rising price can reflect improving prospects, a reinforcing trading process, or both. Treating every rise as confirmation of a bubble would make the diagnosis impossible to correct; dismissing every concern as innovation could leave growing exposure unchecked. Use both evidence columns in @tbl-bubble-dashboard to record what makes the price look fragile, what could justify it, and which observation would change your assessment. A probability can help when the event and horizon are well defined."
+          "text": "The two explanations can coexist. An innovation might increase expected profits while its early price gains attract new buyers. Use both evidence columns in @tbl-bubble-dashboard to record what makes the price look fragile, what could justify it, and which observation would change your assessment. A probability can help when the event and horizon are well defined."
         }
       ],
       "status": "PASS"
@@ -1713,11 +1699,11 @@
       "file": "chapters/28-social-influence.qmd",
       "id": "tbl-25-influence-signals",
       "type": "tbl",
-      "line": 84,
+      "line": 78,
       "body_references": [
         {
           "id": "tbl-25-influence-signals",
-          "line": 72,
+          "line": 66,
           "text": "The cues in @tbl-25-influence-signals summarize the distinctions developed here and in the neighboring chapters. The table is a practical checklist, not a single validated theory or a set of effects guaranteed to occur together. Some cues provide relevant information; others alter the social cost of refusing. The task is to discover what the cue is doing in this decision."
         }
       ],
@@ -1727,12 +1713,12 @@
       "file": "chapters/28-social-influence.qmd",
       "id": "tbl-group-failure-pathways",
       "type": "tbl",
-      "line": 168,
+      "line": 166,
       "body_references": [
         {
           "id": "tbl-group-failure-pathways",
-          "line": 155,
-          "text": "Use @tbl-group-failure-pathways to select the next observation and action. Its safeguards are practical responses to the studied failures, rather than a validated package. Several pathways may coexist, so record what each safeguard is expected to change."
+          "line": 153,
+          "text": "Use @tbl-group-failure-pathways to select the next observation and action. The safeguards apply findings from different studies to the safety email. [Chapter 41](41-decision-hygiene.qmd#decision-hygiene-build-a-process-that-can-learn) develops them into a repeatable decision process. Several pathways may coexist, so record what each safeguard is expected to change."
         }
       ],
       "status": "PASS"
@@ -1741,11 +1727,11 @@
       "file": "chapters/29-culture-personality-and-identity.qmd",
       "id": "tbl-big-five-decisions",
       "type": "tbl",
-      "line": 60,
+      "line": 57,
       "body_references": [
         {
           "id": "tbl-big-five-decisions",
-          "line": 51,
+          "line": 48,
           "text": "The **Big Five** summarize broad dimensions of personality, often remembered as *OCEAN*. They describe degrees of a tendency rather than mutually exclusive types. The Big Five Inventory\u20132 (BFI-2), developed and tested by Soto and John (2017), also distinguishes three narrower facets within each domain. Its labels *open-mindedness* and *negative emotionality* correspond to openness and neuroticism. @tbl-big-five-decisions connects these dimensions to questions a decision maker might investigate; the questions are applications, not a scoring instrument."
         }
       ],
@@ -1755,11 +1741,11 @@
       "file": "chapters/29-culture-personality-and-identity.qmd",
       "id": "fig-hotel-elevator-numbering",
       "type": "fig",
-      "line": 121,
+      "line": 120,
       "body_references": [
         {
           "id": "fig-hotel-elevator-numbering",
-          "line": 119,
+          "line": 118,
           "text": "During my travels, I have noticed that some hotels skip 4 or 13 in their room and floor numbering because these numbers are considered unlucky in some cultures. The elevator panel in @fig-hotel-elevator-numbering shows that this hotel has no floors labeled 4 or 13."
         }
       ],
@@ -1769,11 +1755,11 @@
       "file": "chapters/29-culture-personality-and-identity.qmd",
       "id": "tbl-culture-national-dimensions",
       "type": "tbl",
-      "line": 163,
+      "line": 162,
       "body_references": [
         {
           "id": "tbl-culture-national-dimensions",
-          "line": 153,
+          "line": 152,
           "text": "How can we compare cultures without reducing them to national stereotypes? Hofstede's framework began with IBM employee surveys in 1967\u20131973; later research expanded it to six dimensions. @tbl-culture-national-dimensions summarizes the distinctions (Hofstede, 2011)."
         }
       ],
@@ -1783,11 +1769,11 @@
       "file": "chapters/29-culture-personality-and-identity.qmd",
       "id": "fig-culture-triad-monkey-panda-banana",
       "type": "fig",
-      "line": 200,
+      "line": 176,
       "body_references": [
         {
           "id": "fig-culture-triad-monkey-panda-banana",
-          "line": 198,
+          "line": 174,
           "text": "Before reading on, choose the two things in @fig-culture-triad-monkey-panda-banana that most naturally belong together."
         }
       ],
@@ -1797,11 +1783,11 @@
       "file": "chapters/29-culture-personality-and-identity.qmd",
       "id": "tbl-culture-tight-loose",
       "type": "tbl",
-      "line": 309,
+      "line": 308,
       "body_references": [
         {
           "id": "tbl-culture-tight-loose",
-          "line": 303,
+          "line": 302,
           "text": "@tbl-culture-tight-loose translates the distinction into questions for a local setting. The potential trade-offs need evidence from that setting; they are not outcomes guaranteed by the country comparison."
         }
       ],
@@ -1811,11 +1797,11 @@
       "file": "chapters/29-culture-personality-and-identity.qmd",
       "id": "fig-culture-honor-study-redraw",
       "type": "fig",
-      "line": 374,
+      "line": 373,
       "body_references": [
         {
           "id": "fig-culture-honor-study-redraw",
-          "line": 372,
+          "line": 371,
           "text": "Cohen, Nisbett, Bowdle, and Schwarz (1996) tested an honor mechanism in a 1990s University of Michigan sample of White male students. In @fig-culture-honor-study-redraw, randomly assigned insult and control conditions produced a larger difference in mean cortisol change among students raised in the U.S. South than among those raised in the North. The experiment recruited 173 participants, with 169 included in the cortisol analysis.[^ch29-honor-design]"
         }
       ],
@@ -1825,11 +1811,11 @@
       "file": "chapters/29-culture-personality-and-identity.qmd",
       "id": "tbl-culture-face-honor-dignity",
       "type": "tbl",
-      "line": 383,
+      "line": 382,
       "body_references": [
         {
           "id": "tbl-culture-face-honor-dignity",
-          "line": 385,
+          "line": 384,
           "text": "The different readings of criticism, apology, concession, and insult in @tbl-culture-face-honor-dignity suggest a practical question: **What social value is at stake besides the material outcome\u2014face, honor, dignity, respect, belonging, legitimacy, or status?**"
         }
       ],
@@ -1839,11 +1825,11 @@
       "file": "chapters/29-culture-personality-and-identity.qmd",
       "id": "tbl-culture-incentive-meaning",
       "type": "tbl",
-      "line": 419,
+      "line": 418,
       "body_references": [
         {
           "id": "tbl-culture-incentive-meaning",
-          "line": 410,
+          "line": 409,
           "text": "The examples in @tbl-culture-incentive-meaning separate a design\u2019s intended purpose from the meaning it may acquire."
         }
       ],
@@ -1853,11 +1839,11 @@
       "file": "chapters/29-culture-personality-and-identity.qmd",
       "id": "tbl-culture-employment-blueprints",
       "type": "tbl",
-      "line": 464,
+      "line": 466,
       "body_references": [
         {
           "id": "tbl-culture-employment-blueprints",
-          "line": 455,
+          "line": 457,
           "text": "Early choices can also become embedded in structure. Baron and Hannan (2002) followed nearly 200 Silicon Valley technology start-ups from the mid-1990s. Their **employment blueprints** were founders' organizing models, which could be implicit rather than written plans. In @tbl-culture-employment-blueprints, the middle column lists the hiring emphasis followed by the basis of employee attachment; the final column shows how work is coordinated and controlled."
         }
       ],
@@ -1867,17 +1853,12 @@
       "file": "chapters/29-culture-personality-and-identity.qmd",
       "id": "tbl-culture-meaning-audit",
       "type": "tbl",
-      "line": 528,
+      "line": 536,
       "body_references": [
         {
           "id": "tbl-culture-meaning-audit",
-          "line": 514,
+          "line": 522,
           "text": "The questions in @tbl-culture-meaning-audit extend that meeting redesign to other consequential decisions:"
-        },
-        {
-          "id": "tbl-culture-meaning-audit",
-          "line": 530,
-          "text": "Use @tbl-culture-meaning-audit to identify how the same material option could carry different meanings for different people, then seek local evidence that could correct your interpretation."
         }
       ],
       "status": "PASS"
@@ -1940,28 +1921,42 @@
     },
     {
       "file": "chapters/31-storytelling.qmd",
-      "id": "fig-donation-information",
-      "type": "fig",
+      "id": "tbl-26-1",
+      "type": "tbl",
       "line": 81,
       "body_references": [
         {
-          "id": "fig-donation-information",
-          "line": 79,
-          "text": "The three bars in @fig-donation-information show why an emotionally stronger appeal is not automatically a more informative one. The study measured how much people gave, rather than whether the money reached its most effective use."
+          "id": "tbl-26-1",
+          "line": 72,
+          "text": "A reader may follow Sara closely and still leave without understanding how to change a meeting. Another may remember her embarrassment while forgetting the information that challenged her belief. Holding attention, making a choice understandable, and leaving a useful lesson are different jobs. To design the story, identify which job the message needs. Research and theory suggest several overlapping ways stories can affect readers, including absorption in the narrative, identification with a character, and imagining consequences (Green & Brock, 2000; Cohen, 2001; van Laer et al., 2014). The four families in @tbl-26-1 connect these mechanisms to a writing decision and a risk: earning attention, for example, is useful only if the suspense serves a relevant question."
         }
       ],
       "status": "PASS"
     },
     {
       "file": "chapters/31-storytelling.qmd",
-      "id": "tbl-26-1",
-      "type": "tbl",
-      "line": 100,
+      "id": "fig-donation-information",
+      "type": "fig",
+      "line": 170,
       "body_references": [
         {
-          "id": "tbl-26-1",
-          "line": 91,
-          "text": "A reader may follow Sara closely and still leave without understanding how to change a meeting. Another may remember her embarrassment while forgetting the information that challenged her belief. Holding attention, making a choice understandable, and leaving a useful lesson are different jobs. To design the story, identify which job the message needs. Research and theory suggest several overlapping ways stories can affect readers, including absorption in the narrative, identification with a character, and imagining consequences (Green & Brock, 2000; Cohen, 2001; van Laer et al., 2014). The four families in @tbl-26-1 connect these mechanisms to a writing decision and a risk: earning attention, for example, is useful only if the suspense serves a relevant question."
+          "id": "fig-donation-information",
+          "line": 168,
+          "text": "The three bars in @fig-donation-information show why an emotionally stronger appeal is not automatically a more informative one. The study measured how much people gave, rather than whether the money reached its most effective use."
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "chapters/32-message-design.qmd",
+      "id": "tbl-27-1",
+      "type": "tbl",
+      "line": 65,
+      "body_references": [
+        {
+          "id": "tbl-27-1",
+          "line": 56,
+          "text": "The simplest pitch might be a table comparing two forecasts. When would the owner gain anything from a story? @tbl-27-1 distinguishes five jobs a message can do. A case may contain a story, and an anecdote may also illustrate a concept."
         }
       ],
       "status": "PASS"
@@ -1970,11 +1965,11 @@
       "file": "chapters/32-message-design.qmd",
       "id": "tbl-27-story",
       "type": "tbl",
-      "line": 98,
+      "line": 111,
       "body_references": [
         {
           "id": "tbl-27-story",
-          "line": 88,
+          "line": 101,
           "text": "**STORY** is this book\u2019s drafting mnemonic: Shared reality, Trouble, Opportunity, Reasons, and Yes. \u201cYes\u201d names the decision being requested; a well-informed \u201cno\u201d remains a legitimate outcome. The tests in @tbl-27-story keep each part tied to that decision, from a recognizable opening to a request the audience can evaluate and decline."
         }
       ],
@@ -1984,31 +1979,17 @@
       "file": "chapters/32-message-design.qmd",
       "id": "tbl-27-claim-evidence",
       "type": "tbl",
-      "line": 135,
+      "line": 148,
       "body_references": [
         {
           "id": "tbl-27-claim-evidence",
-          "line": 125,
+          "line": 138,
           "text": "The owner needs to know whether using the software improves preparation enough to justify its cost. A demonstration that the software runs leaves that question open, just as observed adoption would not by itself show that users benefit. Even an established benefit may cost more to deliver than it is worth. Start by identifying the claim on which the decision depends, then use @tbl-27-claim-evidence to ask what evidence could test it and what that evidence would leave unestablished."
         },
         {
           "id": "tbl-27-claim-evidence",
-          "line": 240,
+          "line": 242,
           "text": "Build a **one-page STORY brief** for one research claim, policy, product, leadership request, or negotiation proposal. The single brief contains five rows: Shared reality, Trouble, Opportunity, Reasons, and Yes. In the Reasons row, identify the pivotal claim, classify it using @tbl-27-claim-evidence, give the strongest available evidence and comparison, state the uncertainty, and name what the evidence does not establish. At the bottom, answer three audit questions: Is any case presented as representative without a denominator? Can the audience meaningfully decline or revise the requested action? Which one sentence should be weakened or removed if the evidence is insufficient? Use the completed brief to deliver a 90-second message. Peer feedback identifies one unsupported inferential jump and one concrete repair. Working alone, mark every claim that needs outside evidence, check the pivotal one against its source, and revise the brief before delivering it again."
-        }
-      ],
-      "status": "PASS"
-    },
-    {
-      "file": "chapters/32-message-design.qmd",
-      "id": "tbl-27-1",
-      "type": "tbl",
-      "line": 218,
-      "body_references": [
-        {
-          "id": "tbl-27-1",
-          "line": 209,
-          "text": "An anecdote may illustrate a concept, and a case may contain a story. Use @tbl-27-1 to choose the form by the communication task; the labels describe overlapping uses rather than exclusive categories."
         }
       ],
       "status": "PASS"
@@ -2017,11 +1998,11 @@
       "file": "chapters/32-message-design.qmd",
       "id": "tbl-27-2",
       "type": "tbl",
-      "line": 232,
+      "line": 234,
       "body_references": [
         {
           "id": "tbl-27-2",
-          "line": 234,
+          "line": 236,
           "text": "Before sharing the draft, use @tbl-27-2 to check whether its emotional force, treatment of people, and requested action remain proportionate to the evidence. A vivid case needs revision if it leaves the audience with a mistaken impression of how common the problem is."
         }
       ],
@@ -2031,11 +2012,11 @@
       "file": "chapters/33-communication.qmd",
       "id": "fig-communication-projections",
       "type": "fig",
-      "line": 64,
+      "line": 44,
       "body_references": [
         {
           "id": "fig-communication-projections",
-          "line": 62,
+          "line": 42,
           "text": "Compare Africa and Greenland in @fig-communication-projections. A globe keeps their curved surfaces in proportion. A flat map has to choose which relationships to preserve. **Mercator** preserves local angles, so small shapes retain their proportions, but it greatly enlarges areas at high latitudes. Greenland can look as large as Africa even though Africa is about fourteen times its area. **Gall\u2013Peters** preserves relative area, so that difference is visible, but it stretches or flattens shapes."
         }
       ],
@@ -2050,7 +2031,7 @@
         {
           "id": "fig-communication-calibration-evidence",
           "line": 92,
-          "text": "In @fig-communication-calibration-evidence, compare each estimate with observed accuracy in the same medium. Voice conveyed tone more accurately in the task, while participants still expected more accuracy than they achieved. A different comparison asks what happens when people can get the other person\u2019s perspective directly. Eyal and colleagues (2018) examined that distinction, which the next section applies to questions and verification."
+          "text": "In @fig-communication-calibration-evidence, compare each estimate with observed accuracy in the same medium. Voice conveyed tone more accurately in the task, while participants still expected more accuracy than they achieved. A sender who expects that level of accuracy has little reason to rewrite an ambiguous sentence. For the manager, one way to spot the problem is to ask what, exactly, people expect to do at the meeting."
         }
       ],
       "status": "PASS"
@@ -2157,11 +2138,11 @@
       "file": "chapters/34-connection.qmd",
       "id": "tbl-34-listening-moves",
       "type": "tbl",
-      "line": 170,
+      "line": 182,
       "body_references": [
         {
           "id": "tbl-34-listening-moves",
-          "line": 160,
+          "line": 172,
           "text": "Attention fluctuates, and private concentration is hard for a partner to observe. Eye contact, nodding, generic advice, or \u201cexactly\u201d can accompany either careful listening or a rehearsed response. Silence can give space or leave someone wondering whether they were heard. The short [backchannels](33-communication.qmd#communication-is-coordination-and-repair) that keep an exchange moving are useful, but the moves in @tbl-34-listening-moves show more specifically what the listener has processed."
         }
       ],
@@ -2171,11 +2152,11 @@
       "file": "chapters/34-connection.qmd",
       "id": "tbl-29-2",
       "type": "tbl",
-      "line": 202,
+      "line": 214,
       "body_references": [
         {
           "id": "tbl-29-2",
-          "line": 192,
+          "line": 204,
           "text": "The manager sees a late section and wants to prevent another missed deadline. The colleague hears a judgment about reliability and wants the accusation corrected. Treating either account as the whole problem would leave the other concern unanswered. Start by separating the event, your own felt impact, and your interpretation. @tbl-29-2 is a self-check before listening: it helps identify which parts of your account the other person needs an opportunity to correct."
         }
       ],
@@ -2185,11 +2166,11 @@
       "file": "chapters/34-connection.qmd",
       "id": "tbl-34-honesty-styles",
       "type": "tbl",
-      "line": 256,
+      "line": 268,
       "body_references": [
         {
           "id": "tbl-34-honesty-styles",
-          "line": 248,
+          "line": 260,
           "text": "The alternatives in @tbl-34-honesty-styles show how attempts to protect a relationship can withhold useful information or deliver it in a damaging form."
         }
       ],
@@ -2199,11 +2180,11 @@
       "file": "chapters/34-connection.qmd",
       "id": "tbl-34-three-realities",
       "type": "tbl",
-      "line": 274,
+      "line": 286,
       "body_references": [
         {
           "id": "tbl-34-three-realities",
-          "line": 267,
+          "line": 279,
           "text": "Bradford and Robin (2021) distinguish three realities in an interaction: the actor's intent, observable behavior, and the recipient's experienced impact. @tbl-34-three-realities shows who has direct access to each. The distinction explains how both people can describe the same exchange sincerely while talking about different parts of it."
         }
       ],
@@ -2213,11 +2194,11 @@
       "file": "chapters/34-connection.qmd",
       "id": "tbl-29-net",
       "type": "tbl",
-      "line": 292,
+      "line": 304,
       "body_references": [
         {
           "id": "tbl-29-net",
-          "line": 284,
+          "line": 296,
           "text": "A useful opening follows five moves: **care, observation, impact, inquiry, and request**. For example: \u201cI want us to prepare well together. The agenda changed after I had prepared the original items. I felt frustrated because I lost preparation time. What was happening on your side? Could we agree on changes by noon, or flag an urgent exception?\u201d The statements and questions in @tbl-29-net keep the two kinds of knowledge distinct."
         }
       ],
@@ -2227,11 +2208,11 @@
       "file": "chapters/34-connection.qmd",
       "id": "tbl-34-conflict-observer",
       "type": "tbl",
-      "line": 434,
+      "line": 431,
       "body_references": [
         {
           "id": "tbl-34-conflict-observer",
-          "line": 426,
+          "line": 423,
           "text": "The observer uses @tbl-34-conflict-observer to record actual words, then offers one specific improvement."
         }
       ],
@@ -2241,11 +2222,11 @@
       "file": "chapters/35-negotiation-as-joint-decision-making.qmd",
       "id": "tbl-negotiation-high-low-road",
       "type": "tbl",
-      "line": 55,
+      "line": 49,
       "body_references": [
         {
           "id": "tbl-negotiation-high-low-road",
-          "line": 49,
+          "line": 43,
           "text": "The distinction is visible in the classroom choice in @tbl-negotiation-high-low-road. Assume these are the complete consequences and that your objective is your own monetary return. Only your choice determines which row occurs."
         }
       ],
@@ -2255,12 +2236,12 @@
       "file": "chapters/35-negotiation-as-joint-decision-making.qmd",
       "id": "tbl-bilateral-preparation",
       "type": "tbl",
-      "line": 85,
+      "line": 70,
       "body_references": [
         {
           "id": "tbl-bilateral-preparation",
-          "line": 78,
-          "text": "The buyer\u2019s first demand treated price and date as fixed. Ask what each side could do if talks ended, what it needs to learn and who can authorize a change (Raiffa, 1982; Lax & Sebenius, 1986; Thompson, 2015). @tbl-bilateral-preparation applies those questions to the opening refusal. @tbl-30-1 then contrasts common bargaining habits with ways to protect the interests and implementation of both sides."
+          "line": 63,
+          "text": "Once each side has considered its alternatives, the buyer can prepare a different conversation. @tbl-bilateral-preparation separates what each side needs from what it could vary and what it still has to verify (Raiffa, 1982; Lax & Sebenius, 1986; Thompson, 2015)."
         }
       ],
       "status": "PASS"
@@ -2269,12 +2250,12 @@
       "file": "chapters/35-negotiation-as-joint-decision-making.qmd",
       "id": "tbl-30-1",
       "type": "tbl",
-      "line": 98,
+      "line": 85,
       "body_references": [
         {
           "id": "tbl-30-1",
-          "line": 78,
-          "text": "The buyer\u2019s first demand treated price and date as fixed. Ask what each side could do if talks ended, what it needs to learn and who can authorize a change (Raiffa, 1982; Lax & Sebenius, 1986; Thompson, 2015). @tbl-bilateral-preparation applies those questions to the opening refusal. @tbl-30-1 then contrasts common bargaining habits with ways to protect the interests and implementation of both sides."
+          "line": 73,
+          "text": "The buyer can use @tbl-30-1 to check its preparation. For instance, if walking away now looks preferable to the proposed deal, treating agreement as the only successful outcome would give the buyer a reason to accept too little."
         }
       ],
       "status": "PASS"
@@ -2283,11 +2264,11 @@
       "file": "chapters/35-negotiation-as-joint-decision-making.qmd",
       "id": "tbl-negotiation-principled",
       "type": "tbl",
-      "line": 122,
+      "line": 109,
       "body_references": [
         {
           "id": "tbl-negotiation-principled",
-          "line": 108,
+          "line": 95,
           "text": "The choice between being soft and being hard is misleading. A buyer who accepts an unworkable schedule to preserve the relationship has not solved the problem; neither has a buyer who threatens the supplier into promising the impossible. @tbl-negotiation-principled contrasts those approaches with negotiating on the merits."
         }
       ],
@@ -2297,11 +2278,11 @@
       "file": "chapters/35-negotiation-as-joint-decision-making.qmd",
       "id": "tbl-negotiation-gateway-map",
       "type": "tbl",
-      "line": 136,
+      "line": 123,
       "body_references": [
         {
           "id": "tbl-negotiation-gateway-map",
-          "line": 126,
+          "line": 113,
           "text": "Use @tbl-negotiation-gateway-map to turn preparation into decisions about what can be varied, which standards apply, and who can commit and implement the agreement:"
         }
       ],
@@ -2311,11 +2292,11 @@
       "file": "chapters/35-negotiation-as-joint-decision-making.qmd",
       "id": "tbl-negotiation-cultural-goals",
       "type": "tbl",
-      "line": 189,
+      "line": 187,
       "body_references": [
         {
           "id": "tbl-negotiation-cultural-goals",
-          "line": 179,
+          "line": 177,
           "text": "Use the contrasts in @tbl-negotiation-cultural-goals to identify questions about this counterpart. They describe possible orientations, not two mutually exclusive kinds of person. Ingroup cooperation can coexist with strong competition against outsiders, as discussed in [Culture, Personality, and Identity](29-culture-personality-and-identity.qmd#chapter-29-start)."
         }
       ],
@@ -2325,26 +2306,12 @@
       "file": "chapters/35-negotiation-as-joint-decision-making.qmd",
       "id": "tbl-negotiation-status-authority",
       "type": "tbl",
-      "line": 206,
+      "line": 204,
       "body_references": [
         {
           "id": "tbl-negotiation-status-authority",
-          "line": 197,
+          "line": 195,
           "text": "The practical contrasts in @tbl-negotiation-status-authority help prevent a promising discussion from being mistaken for an authorized agreement."
-        }
-      ],
-      "status": "PASS"
-    },
-    {
-      "file": "chapters/36-distributive-negotiation.qmd",
-      "id": "tbl-31-preparation-test",
-      "type": "tbl",
-      "line": 112,
-      "body_references": [
-        {
-          "id": "tbl-31-preparation-test",
-          "line": 101,
-          "text": "Before entering the room, use @tbl-31-preparation-test to identify **both** sides\u2019 alternatives, possible trades, and unresolved questions. Each answer should inform a decision about how to bargain:"
         }
       ],
       "status": "PASS"
@@ -2353,12 +2320,26 @@
       "file": "chapters/36-distributive-negotiation.qmd",
       "id": "fig-zopa",
       "type": "fig",
-      "line": 118,
+      "line": 92,
       "body_references": [
         {
           "id": "fig-zopa",
-          "line": 122,
+          "line": 96,
           "text": "@fig-zopa shows the bargaining zone in the used-car case, assuming all non-price terms are equivalent. The seller\u2019s competing offer makes the reservation value \u20ac8,000. Suppose the buyer\u2019s reservation value is \u20ac10,000: above that, the buyer prefers another option."
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "chapters/36-distributive-negotiation.qmd",
+      "id": "tbl-31-preparation-test",
+      "type": "tbl",
+      "line": 152,
+      "body_references": [
+        {
+          "id": "tbl-31-preparation-test",
+          "line": 141,
+          "text": "Before entering the room, use @tbl-31-preparation-test to identify **both** sides\u2019 alternatives, possible trades, and unresolved questions. Each answer should inform a decision about how to bargain:"
         }
       ],
       "status": "PASS"
@@ -2367,11 +2348,11 @@
       "file": "chapters/36-distributive-negotiation.qmd",
       "id": "tbl-software-equal-gains",
       "type": "tbl",
-      "line": 172,
+      "line": 171,
       "body_references": [
         {
           "id": "tbl-software-equal-gains",
-          "line": 165,
+          "line": 164,
           "text": "The same principle gives different cost shares when the price changes, as @tbl-software-equal-gains shows. Before reading each row, work out who would buy alone."
         }
       ],
@@ -2381,11 +2362,11 @@
       "file": "chapters/36-distributive-negotiation.qmd",
       "id": "tbl-31-first-offer-matrix",
       "type": "tbl",
-      "line": 241,
+      "line": 240,
       "body_references": [
         {
           "id": "tbl-31-first-offer-matrix",
-          "line": 233,
+          "line": 232,
           "text": "Use @tbl-31-first-offer-matrix to pair each possible opening strategy with the risk you need to test. These are conservative preparation heuristics:"
         }
       ],
@@ -2395,11 +2376,11 @@
       "file": "chapters/36-distributive-negotiation.qmd",
       "id": "tbl-31-1",
       "type": "tbl",
-      "line": 255,
+      "line": 254,
       "body_references": [
         {
           "id": "tbl-31-1",
-          "line": 245,
+          "line": 244,
           "text": "A rationale gives the counterpart something to examine. \u201cComparable sales, adjusted for the recent service, put my asking price at \u20ac9,800\u201d is more informative than a bare demand. Use accurate comparisons that the counterpart can check. Keep the distinctions in @tbl-31-1 explicit: an opening offer aims to shape the discussion, while the reservation value determines when agreement is no better than walking away."
         }
       ],
@@ -2409,11 +2390,11 @@
       "file": "chapters/36-distributive-negotiation.qmd",
       "id": "tbl-negotiation-range-offers",
       "type": "tbl",
-      "line": 272,
+      "line": 271,
       "body_references": [
         {
           "id": "tbl-negotiation-range-offers",
-          "line": 263,
+          "line": 262,
           "text": "A **range offer** supplies two anchors. The distinction in @tbl-negotiation-range-offers matters more than merely using a range. Suppose a caterer would otherwise ask $100 per person; the examples follow the offer types studied by Ames and Mason (2015)."
         }
       ],
@@ -2484,7 +2465,7 @@
         {
           "id": "tbl-37-package-scores",
           "line": 196,
-          "text": "The four hypothetical packages in @tbl-37-package-scores give each party a separate score for contract length and delivery flexibility."
+          "text": "The four hypothetical packages in @tbl-37-package-scores give each party a separate score for contract length and delivery flexibility. Start with the short contract and fixed quantities. Can you find another row the buyer and supplier would *both* prefer? Now start from the buyer\u2019s favorite row and try again."
         },
         {
           "id": "tbl-37-package-scores",
@@ -2493,7 +2474,7 @@
         },
         {
           "id": "tbl-37-package-scores",
-          "line": 286,
+          "line": 282,
           "text": "Begin with @tbl-37-package-scores: identify the dominated package and compare each remaining package with the stated walk-away scores. Then use the opening supplier case to draft three more realistic packages. The reported case does not supply complete valuations or BATNAs, so label any scoring assumptions you introduce and identify the information needed to replace them. In pairs, assign roles and exchange rankings or conditional package preferences before revealing exact limits. Working alone, write two plausible priority maps and the question that would distinguish them. Revise one package after that check."
         }
       ],
@@ -2531,11 +2512,11 @@
       "file": "chapters/37-integrative-negotiation.qmd",
       "id": "tbl-meso-service-options",
       "type": "tbl",
-      "line": 270,
+      "line": 266,
       "body_references": [
         {
           "id": "tbl-meso-service-options",
-          "line": 264,
+          "line": 260,
           "text": "The illustrative menu in @tbl-meso-service-options varies both the start date and whether the customer buys a premium service."
         }
       ],
@@ -2573,16 +2554,16 @@
       "file": "chapters/38-designing-better-agreements.qmd",
       "id": "tbl-agreement-module-routing",
       "type": "tbl",
-      "line": 102,
+      "line": 104,
       "body_references": [
         {
           "id": "tbl-agreement-module-routing",
-          "line": 104,
+          "line": 106,
           "text": "Use @tbl-agreement-module-routing to check both the problem a module addresses and the conditions it needs. If no diagnosed problem fits, do not add a module. Complexity creates interpretation, monitoring, gaming, and enforcement costs of its own."
         },
         {
           "id": "tbl-agreement-module-routing",
-          "line": 317,
+          "line": 319,
           "text": "Choose **no more than one** optional module from @tbl-agreement-module-routing. State the diagnosed problem that justifies it and add only the information that module requires\u2014for example, two or three sincere packages for unclear priorities, one measurable contingent term for forecast disagreement, or one explicit escalation rule for process failure. If no module is justified, record \u201cnone.\u201d Multiple packages, full contingent-contract drafting, independent audits, detailed mediation or arbitration clauses, and multi-shock testing belong in an advanced agreement-design file, not in the minimum exercise."
         }
       ],
@@ -2592,21 +2573,21 @@
       "file": "chapters/38-designing-better-agreements.qmd",
       "id": "tbl-mpharm-packages",
       "type": "tbl",
-      "line": 136,
+      "line": 138,
       "body_references": [
         {
           "id": "tbl-mpharm-packages",
-          "line": 127,
+          "line": 129,
           "text": "Before reading the explanation, compare packages A\u2013E in @tbl-mpharm-packages. A negative upfront amount means that Chen pays MPharm at signing. All amounts are **millions of dollars**; Chen's gain is measured above his $20 million alternative and MPharm's above its assumed no-purchase payoff of zero."
         },
         {
           "id": "tbl-mpharm-packages",
-          "line": 180,
+          "line": 182,
           "text": "Package E avoids the initial payment by Chen and leaves MPharm **$18 million without approval** or **$38 million with approval**. The $20 million difference preserves a financial stake in approval. Whether that stake motivates enough effort depends on the cost of effort and how much it changes the approval chance. The comparison in @fig-contract-state-payoffs shows why the expected gains in @tbl-mpharm-packages need to be checked against the incentive to secure approval."
         },
         {
           "id": "tbl-mpharm-packages",
-          "line": 319,
+          "line": 321,
           "text": "For an advanced seminar, use MPharm. First evaluate a fixed-price offer and one contingent package privately in each role. Then compare the forecasts and explain why your valuations differ. Reproduce the gains in @tbl-mpharm-packages, inspect MPharm's payoff in each approval state, and propose an effort safeguard. Finally, compare one improvement with a signed fallback and choose a dispute procedure for a disagreement over whether the bonus trigger occurred. Report the economic calculation and the implementation judgment separately."
         }
       ],
@@ -2616,11 +2597,11 @@
       "file": "chapters/38-designing-better-agreements.qmd",
       "id": "fig-contract-state-payoffs",
       "type": "fig",
-      "line": 182,
+      "line": 184,
       "body_references": [
         {
           "id": "fig-contract-state-payoffs",
-          "line": 180,
+          "line": 182,
           "text": "Package E avoids the initial payment by Chen and leaves MPharm **$18 million without approval** or **$38 million with approval**. The $20 million difference preserves a financial stake in approval. Whether that stake motivates enough effort depends on the cost of effort and how much it changes the approval chance. The comparison in @fig-contract-state-payoffs shows why the expected gains in @tbl-mpharm-packages need to be checked against the incentive to secure approval."
         }
       ],
@@ -2630,11 +2611,11 @@
       "file": "chapters/38-designing-better-agreements.qmd",
       "id": "tbl-34-third-party-processes",
       "type": "tbl",
-      "line": 283,
+      "line": 285,
       "body_references": [
         {
           "id": "tbl-34-third-party-processes",
-          "line": 276,
+          "line": 278,
           "text": "When direct bargaining stalls, bringing in a third party can seem like the obvious next step. Yet the parties may want help finding their own agreement or need a final decision they cannot reach together. Choosing a process without resolving that difference can surrender control when assistance was intended, or prolong the dispute when finality was needed. A third party can repair a process or replace it. The mediation\u2013arbitration distinction in @tbl-34-third-party-processes follows the allocation of authority used in the UNCITRAL frameworks (UNCITRAL, 2022)."
         }
       ],
@@ -2656,28 +2637,33 @@
     },
     {
       "file": "chapters/39-behavior-design.qmd",
-      "id": "tbl-21-digital-loop",
+      "id": "tbl-writing-routine-test",
       "type": "tbl",
-      "line": 223,
+      "line": 132,
       "body_references": [
         {
-          "id": "tbl-21-digital-loop",
-          "line": 215,
-          "text": "An **investment** is effort that makes a later visit more valuable or sets up another cue. Saving an explanation creates useful material to return to; posting a follow-up question may generate the next reply alert (Eyal, 2014). In the student's writing routine, leaving notes and a selected comparison prepares the next start. Variable rewards and investment can thus support repetition, but neither is required for every habit: reliable, satisfying progress can also encourage return. @tbl-21-digital-loop examines when these features support the user's goal and when they make disengagement difficult."
+          "id": "tbl-writing-routine-test",
+          "line": 124,
+          "text": "In @tbl-writing-routine-test, the student keeps the papers and writing time available in both conditions. What changes is whether a specific comparison is waiting in the draft. The last row says what the student will look for before deciding what to try next."
+        },
+        {
+          "id": "tbl-writing-routine-test",
+          "line": 312,
+          "text": "Return to the student\u2019s test in @tbl-writing-routine-test. An earlier start is easy to count. The student also wanted to write a more useful comparison. The five questions in @tbl-behavior-design-workflow keep the purpose of the change in view. A blank [Behavior Redesign Canvas](../appendices/appendix-c-portable-course-tools.qmd#tool-behavior-redesign-canvas) is available for your own test."
         }
       ],
       "status": "PASS"
     },
     {
       "file": "chapters/39-behavior-design.qmd",
-      "id": "tbl-writing-routine-test",
+      "id": "tbl-21-digital-loop",
       "type": "tbl",
-      "line": 310,
+      "line": 237,
       "body_references": [
         {
-          "id": "tbl-writing-routine-test",
-          "line": 302,
-          "text": "Compare the filled example in @tbl-writing-routine-test with the fields in @tbl-behavior-design-workflow. The [Behavior Redesign Canvas](../appendices/appendix-c-portable-course-tools.qmd#tool-behavior-redesign-canvas) supplies the blank form."
+          "id": "tbl-21-digital-loop",
+          "line": 229,
+          "text": "An **investment** is effort that makes a later visit more valuable or sets up another cue. Saving an explanation creates useful material to return to; posting a follow-up question may generate the next reply alert (Eyal, 2014). In the student's writing routine, leaving notes and a selected comparison prepares the next start. Variable rewards and investment can thus support repetition, but neither is required for every habit: reliable, satisfying progress can also encourage return. @tbl-21-digital-loop examines when these features support the user's goal and when they make disengagement difficult."
         }
       ],
       "status": "PASS"
@@ -2686,16 +2672,16 @@
       "file": "chapters/39-behavior-design.qmd",
       "id": "tbl-behavior-design-workflow",
       "type": "tbl",
-      "line": 319,
+      "line": 321,
       "body_references": [
         {
           "id": "tbl-behavior-design-workflow",
-          "line": 302,
-          "text": "Compare the filled example in @tbl-writing-routine-test with the fields in @tbl-behavior-design-workflow. The [Behavior Redesign Canvas](../appendices/appendix-c-portable-course-tools.qmd#tool-behavior-redesign-canvas) supplies the blank form."
+          "line": 312,
+          "text": "Return to the student\u2019s test in @tbl-writing-routine-test. An earlier start is easy to count. The student also wanted to write a more useful comparison. The five questions in @tbl-behavior-design-workflow keep the purpose of the change in view. A blank [Behavior Redesign Canvas](../appendices/appendix-c-portable-course-tools.qmd#tool-behavior-redesign-canvas) is available for your own test."
         },
         {
           "id": "tbl-behavior-design-workflow",
-          "line": 376,
+          "line": 452,
           "text": "Choose one manageable everyday behavior you want to change and complete the record in @tbl-behavior-design-workflow:"
         }
       ],
@@ -2705,22 +2691,22 @@
       "file": "chapters/39-behavior-design.qmd",
       "id": "tbl-21-1",
       "type": "tbl",
-      "line": 370,
+      "line": 372,
       "body_references": [
         {
           "id": "tbl-21-1",
-          "line": 347,
+          "line": 349,
           "text": "The tools in @tbl-21-1 address different obstacles. Use the table to choose a change whose predicted effect you can observe, then carry that choice into the Practice Lab."
         },
         {
           "id": "tbl-21-1",
-          "line": 380,
-          "text": "3. **Redesign:** change one decisive point. Choose one primary technique from @tbl-21-1. Write the desired action, its cue or prompt, and the preparation that makes it feasible. If a competing action repeatedly wins, identify where added friction could interrupt it. If testing celebration, specify how and when you will acknowledge the completed step. If using identity, state the personally valued identity and the action that would express it. State which change you will test first."
+          "line": 404,
+          "text": "Michie and colleagues' (2013) **Behavior Change Technique Taxonomy** distinguishes 93 techniques in 16 groups, providing a common vocabulary for describing interventions. The practical families in @tbl-21-1 bring together techniques commonly used in everyday behavior change. A taxonomy identifies what an intervention contains; evidence about a particular technique's effects must come from studies of its use. Some familiar packages combine several techniques, as a writing group can combine scheduling, prompts, support, and feedback."
         },
         {
           "id": "tbl-21-1",
-          "line": 420,
-          "text": "Michie and colleagues' (2013) **Behavior Change Technique Taxonomy** distinguishes 93 techniques in 16 groups, providing a common vocabulary for describing interventions. The practical families in @tbl-21-1 bring together techniques commonly used in everyday behavior change. A taxonomy identifies what an intervention contains; evidence about a particular technique's effects must come from studies of its use. Some familiar packages combine several techniques, as a writing group can combine scheduling, prompts, support, and feedback."
+          "line": 456,
+          "text": "3. **Redesign:** change one decisive point. Choose one primary technique from @tbl-21-1. Write the desired action, its cue or prompt, and the preparation that makes it feasible. If a competing action repeatedly wins, identify where added friction could interrupt it. If testing celebration, specify how and when you will acknowledge the completed step. If using identity, state the personally valued identity and the action that would express it. State which change you will test first."
         }
       ],
       "status": "PASS"
@@ -2729,11 +2715,11 @@
       "file": "chapters/39-behavior-design.qmd",
       "id": "tbl-21-diagnosis",
       "type": "tbl",
-      "line": 438,
+      "line": 422,
       "body_references": [
         {
           "id": "tbl-21-diagnosis",
-          "line": 440,
+          "line": 424,
           "text": "Use the separate framework questions in @tbl-21-diagnosis to identify when the barrier calls for resources, access, treatment, or organizational change. Their components overlap, but a prompt at the right moment cannot substitute for missing capability or opportunity."
         }
       ],
@@ -2783,28 +2769,28 @@
     },
     {
       "file": "chapters/40-choice-architecture.qmd",
-      "id": "tbl-35-ethics",
+      "id": "tbl-subscription-entry-exit",
       "type": "tbl",
-      "line": 251,
+      "line": 243,
       "body_references": [
         {
-          "id": "tbl-35-ethics",
+          "id": "tbl-subscription-entry-exit",
           "line": 237,
-          "text": "For these digital paths, a technically available option may still be difficult to exercise. A cancellation route that requires exceptional time or persistence provides little practical freedom to leave. Use @tbl-35-ethics to examine both what the design offers and what using it actually requires, including the effort needed to refuse or correct a choice:"
+          "text": "Walk through @tbl-subscription-entry-exit once as a customer who wants to join and once as a customer who wants to leave. At each point record whether the next action is visible and how much work it takes to finish."
         }
       ],
       "status": "PASS"
     },
     {
       "file": "chapters/40-choice-architecture.qmd",
-      "id": "tbl-subscription-entry-exit",
+      "id": "tbl-35-ethics",
       "type": "tbl",
-      "line": 291,
+      "line": 265,
       "body_references": [
         {
-          "id": "tbl-subscription-entry-exit",
-          "line": 285,
-          "text": "Walk through @tbl-subscription-entry-exit once as a customer who wants to join and once as a customer who wants to leave. At each point record whether the next action is visible and how much work it takes to finish."
+          "id": "tbl-35-ethics",
+          "line": 251,
+          "text": "For these digital paths, a technically available option may still be difficult to exercise. A cancellation route that requires exceptional time or persistence provides little practical freedom to leave. Use @tbl-35-ethics to examine both what the design offers and what using it actually requires, including the effort needed to refuse or correct a choice:"
         }
       ],
       "status": "PASS"
@@ -2839,42 +2825,42 @@
     },
     {
       "file": "chapters/41-decision-hygiene.qmd",
-      "id": "tbl-ai-prediction-judgment-causation",
-      "type": "tbl",
-      "line": 166,
-      "body_references": [
-        {
-          "id": "tbl-ai-prediction-judgment-causation",
-          "line": 158,
-          "text": "AI is often valuable because it improves **prediction**, but prediction is only one task inside a decision. Building on Agrawal et al. (2019), @tbl-ai-prediction-judgment-causation separates forecasting from deciding what matters, what could change the outcome, and who can authorize an action.^[Agrawal et al. (2019) use *judgment* for assigning payoffs to consequences. In standard decision-science terminology, and throughout this book, that task is **valuation**. Elsewhere, **judgment** retains its broader meaning of forming beliefs and assessments.]"
-        }
-      ],
-      "status": "PASS"
-    },
-    {
-      "file": "chapters/41-decision-hygiene.qmd",
-      "id": "tbl-minimum-ai-use-record",
-      "type": "tbl",
-      "line": 189,
-      "body_references": [
-        {
-          "id": "tbl-minimum-ai-use-record",
-          "line": 180,
-          "text": "When a model materially informs a consequential decision, complete the five fields in @tbl-minimum-ai-use-record. The purpose is not to preserve every keystroke. It is to make the contribution, verification, authority, and correction path inspectable."
-        }
-      ],
-      "status": "PASS"
-    },
-    {
-      "file": "chapters/41-decision-hygiene.qmd",
       "id": "tbl-36-meeting",
       "type": "tbl",
-      "line": 240,
+      "line": 195,
       "body_references": [
         {
           "id": "tbl-36-meeting",
-          "line": 230,
+          "line": 185,
           "text": "Many organizations call a meeting before defining what must be decided. Participants hear a polished recommendation, then try to recover independent judgment from inside its frame. The stages in @tbl-36-meeting protect independent input before a recommendation can frame the discussion, then give challenge, decision, and review their own place:"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "chapters/41-decision-hygiene.qmd",
+      "id": "tbl-hiring-committee-record",
+      "type": "tbl",
+      "line": 220,
+      "body_references": [
+        {
+          "id": "tbl-hiring-committee-record",
+          "line": 213,
+          "text": "For the bike company, the line schedule is a particularly useful part of the record. A batch that sells out when only a few bikes were available leaves demand above that quantity unknown. In @tbl-hiring-committee-record, the team specifies what the figures at its next review could tell it before it knows how either model will sell."
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "chapters/41-decision-hygiene.qmd",
+      "id": "tbl-simplified-decision-journal",
+      "type": "tbl",
+      "line": 250,
+      "body_references": [
+        {
+          "id": "tbl-simplified-decision-journal",
+          "line": 239,
+          "text": "Consider how the record constrains a later interpretation. A university teacher hopes an AI-assisted feedback tool will save editing time. An initial test suggests it can, but some drafts need major correction; faster production could come at the expense of feedback students can use. Before a pilot, the teacher must decide which results would justify adoption and which would stop it. The case and numbers in @tbl-simplified-decision-journal are hypothetical. Its two-stage record preserves those commitments so that a later time saving cannot quietly replace the original standard of success."
         }
       ],
       "status": "PASS"
@@ -2883,11 +2869,11 @@
       "file": "chapters/41-decision-hygiene.qmd",
       "id": "tbl-35-decision-audit",
       "type": "tbl",
-      "line": 260,
+      "line": 287,
       "body_references": [
         {
           "id": "tbl-35-decision-audit",
-          "line": 250,
+          "line": 277,
           "text": "Use the six questions in @tbl-35-decision-audit to separate what was predicted, valued, and left out of the story, then identify a change to the next decision process:"
         }
       ],
@@ -2897,40 +2883,12 @@
       "file": "chapters/41-decision-hygiene.qmd",
       "id": "tbl-hygiene-process-outcome-response",
       "type": "tbl",
-      "line": 268,
+      "line": 295,
       "body_references": [
         {
           "id": "tbl-hygiene-process-outcome-response",
-          "line": 262,
+          "line": 289,
           "text": "The audit can reveal missing options, unsupported predictions, hidden values, ignored opportunity costs, contextual pressures, and missing feedback. Choose a response from @tbl-hygiene-process-outcome-response after rating the process and the result separately."
-        }
-      ],
-      "status": "PASS"
-    },
-    {
-      "file": "chapters/41-decision-hygiene.qmd",
-      "id": "tbl-hiring-committee-record",
-      "type": "tbl",
-      "line": 279,
-      "body_references": [
-        {
-          "id": "tbl-hiring-committee-record",
-          "line": 272,
-          "text": "In this hypothetical committee record, two assessors reach different forecasts about a candidate\u2019s reliability. Read @tbl-hiring-committee-record as an example of what the chair could preserve so the next review can identify what actually changed."
-        }
-      ],
-      "status": "PASS"
-    },
-    {
-      "file": "chapters/41-decision-hygiene.qmd",
-      "id": "tbl-simplified-decision-journal",
-      "type": "tbl",
-      "line": 317,
-      "body_references": [
-        {
-          "id": "tbl-simplified-decision-journal",
-          "line": 306,
-          "text": "Consider how the record constrains a later interpretation. A university teacher hopes an AI-assisted feedback tool will save editing time. An initial test suggests it can, but some drafts need major correction; faster production could come at the expense of feedback students can use. Before a pilot, the teacher must decide which results would justify adoption and which would stop it. The case and numbers in @tbl-simplified-decision-journal are hypothetical. Its two-stage record preserves those commitments so that a later time saving cannot quietly replace the original standard of success."
         }
       ],
       "status": "PASS"
@@ -2939,11 +2897,11 @@
       "file": "chapters/41-decision-hygiene.qmd",
       "id": "tbl-35-1",
       "type": "tbl",
-      "line": 354,
+      "line": 311,
       "body_references": [
         {
           "id": "tbl-35-1",
-          "line": 344,
+          "line": 301,
           "text": "To return to the main workflow, identify the obstacle, choose a change, and check its effect. If a review leaves the next step unclear, use the prompts in @tbl-35-1 to locate the unanswered question."
         }
       ],
@@ -2953,12 +2911,40 @@
       "file": "chapters/41-decision-hygiene.qmd",
       "id": "tbl-36-proportionality",
       "type": "tbl",
-      "line": 389,
+      "line": 346,
       "body_references": [
         {
           "id": "tbl-36-proportionality",
-          "line": 376,
+          "line": 333,
           "text": "Use @tbl-36-proportionality to select the protection that addresses the actual difficulty. A short note may be sufficient for a low-cost reversible choice; a repeated hiring process needs comparable evidence, independent judgments, and checks for unfair treatment. Remove a control when its burden exceeds its useful contribution."
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "chapters/41-decision-hygiene.qmd",
+      "id": "tbl-ai-prediction-judgment-causation",
+      "type": "tbl",
+      "line": 363,
+      "body_references": [
+        {
+          "id": "tbl-ai-prediction-judgment-causation",
+          "line": 355,
+          "text": "AI is often valuable because it improves **prediction**, but prediction is only one task inside a decision. Building on Agrawal et al. (2019), @tbl-ai-prediction-judgment-causation separates forecasting from deciding what matters, what could change the outcome, and who can authorize an action.^[Agrawal et al. (2019) use *judgment* for assigning payoffs to consequences. In standard decision-science terminology, and throughout this book, that task is **valuation**. Elsewhere, **judgment** retains its broader meaning of forming beliefs and assessments.]"
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "chapters/41-decision-hygiene.qmd",
+      "id": "tbl-minimum-ai-use-record",
+      "type": "tbl",
+      "line": 386,
+      "body_references": [
+        {
+          "id": "tbl-minimum-ai-use-record",
+          "line": 377,
+          "text": "When a model materially informs a consequential decision, complete the five fields in @tbl-minimum-ai-use-record. The purpose is not to preserve every keystroke. It is to make the contribution, verification, authority, and correction path inspectable."
         }
       ],
       "status": "PASS"
@@ -2967,11 +2953,11 @@
       "file": "chapters/42-deciding-with-data-and-ai.qmd",
       "id": "tbl-four-uses-of-data",
       "type": "tbl",
-      "line": 67,
+      "line": 51,
       "body_references": [
         {
           "id": "tbl-four-uses-of-data",
-          "line": 59,
+          "line": 43,
           "text": "Data analysis is the systematic use of observations to answer a question. **Descriptive, diagnostic, predictive, and prescriptive analytics** distinguish four purposes, not four products or mutually exclusive techniques (INFORMS, n.d.). The same records can serve several purposes. In @tbl-four-uses-of-data, Flint provides a common setting so that the change in question is easy to see."
         },
         {
@@ -2984,13 +2970,27 @@
     },
     {
       "file": "chapters/42-deciding-with-data-and-ai.qmd",
+      "id": "tbl-ai-flint-decision",
+      "type": "tbl",
+      "line": 86,
+      "body_references": [
+        {
+          "id": "tbl-ai-flint-decision",
+          "line": 77,
+          "text": "The distinctions in @tbl-ai-flint-decision show what turns the probability map into a programme: an objective, feasible actions, operating constraints, and authority to decide and review."
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "chapters/42-deciding-with-data-and-ai.qmd",
       "id": "tbl-ai-rain-losses",
       "type": "tbl",
-      "line": 139,
+      "line": 112,
       "body_references": [
         {
           "id": "tbl-ai-rain-losses",
-          "line": 141,
+          "line": 114,
           "text": "Expected loss weights each possible error by its probability: 70% for dry weather and 30% for rain. The comparison in @tbl-ai-rain-losses favors moving indoors for the first organizer and remaining outdoors for the second. Neither needs a different weather forecast. They face different consequences."
         }
       ],
@@ -3000,26 +3000,12 @@
       "file": "chapters/42-deciding-with-data-and-ai.qmd",
       "id": "fig-ai-same-forecast-different-values",
       "type": "fig",
-      "line": 147,
+      "line": 120,
       "body_references": [
         {
           "id": "fig-ai-same-forecast-different-values",
-          "line": 145,
+          "line": 118,
           "text": "With these hypothetical losses, the thresholds in @fig-ai-same-forecast-different-values are 20 percent and 60 percent, placing the same 30 percent forecast on opposite sides of the action threshold. At equality, the model leaves the organizer indifferent. A threshold of 50 percent would be appropriate only for equal error losses under these assumptions."
-        }
-      ],
-      "status": "PASS"
-    },
-    {
-      "file": "chapters/42-deciding-with-data-and-ai.qmd",
-      "id": "tbl-ai-flint-decision",
-      "type": "tbl",
-      "line": 206,
-      "body_references": [
-        {
-          "id": "tbl-ai-flint-decision",
-          "line": 197,
-          "text": "The distinctions in @tbl-ai-flint-decision show what turns the probability map into a programme: an objective, feasible actions, operating constraints, and authority to decide and review."
         }
       ],
       "status": "PASS"
@@ -3028,11 +3014,11 @@
       "file": "chapters/42-deciding-with-data-and-ai.qmd",
       "id": "fig-ai-risk-is-not-benefit",
       "type": "fig",
-      "line": 220,
+      "line": 164,
       "body_references": [
         {
           "id": "fig-ai-risk-is-not-benefit",
-          "line": 218,
+          "line": 162,
           "text": "Consider the two hypothetical groups in @fig-ai-risk-is-not-benefit. Without outreach, their expected dropout rates are 60 and 40 percent. Suppose valid intervention evidence suggested rates of 55 and 20 percent with outreach. The expected reductions would be 5 and 20 percentage points. Ranking only baseline risk would prioritize the first group; ranking expected benefit per equal-cost place, with equal value assigned to each prevented dropout, would prioritize the second."
         }
       ],
@@ -3056,11 +3042,11 @@
       "file": "chapters/42-deciding-with-data-and-ai.qmd",
       "id": "tbl-ai-decision-canvas",
       "type": "tbl",
-      "line": 377,
+      "line": 375,
       "body_references": [
         {
           "id": "tbl-ai-decision-canvas",
-          "line": 364,
+          "line": 362,
           "text": "Use @tbl-ai-decision-canvas to specify the decision, missing evidence, protected values, and review rule before selecting a product or writing a prompt. The separate fields make it possible to judge the tool by the contribution the decision actually needs."
         }
       ],
@@ -3070,11 +3056,11 @@
       "file": "appendices/appendix-b-evolutionary-explanations-of-value-choice-and-rationality.qmd",
       "id": "tbl-fitness-utility-welfare-morality",
       "type": "tbl",
-      "line": 83,
+      "line": 51,
       "body_references": [
         {
           "id": "tbl-fitness-utility-welfare-morality",
-          "line": 75,
+          "line": 43,
           "text": "Before judging whether a preference serves the person well, distinguish four questions. How strongly does the person favor an outcome, what experience follows, what evolutionary history is proposed, and what ought they to pursue? @tbl-fitness-utility-welfare-morality keeps these questions separate, so that an explanation of a preference is not mistaken for a reason to endorse it:"
         }
       ],
@@ -3084,11 +3070,11 @@
       "file": "appendices/appendix-b-evolutionary-explanations-of-value-choice-and-rationality.qmd",
       "id": "tbl-maslow-popular-kenrick",
       "type": "tbl",
-      "line": 108,
+      "line": 76,
       "body_references": [
         {
           "id": "tbl-maslow-popular-kenrick",
-          "line": 110,
+          "line": 78,
           "text": "The comparison in @tbl-maslow-popular-kenrick shows why the popular pyramid cannot stand in for either theoretical proposal. Keep three questions separate when using these accounts: when a motive develops, what activates it now, and what historical function is proposed for it. Those are different claims even when they concern the same behavior."
         }
       ],
@@ -3098,11 +3084,11 @@
       "file": "appendices/appendix-b-evolutionary-explanations-of-value-choice-and-rationality.qmd",
       "id": "tbl-rationality-standards",
       "type": "tbl",
-      "line": 128,
+      "line": 96,
       "body_references": [
         {
           "id": "tbl-rationality-standards",
-          "line": 118,
+          "line": 86,
           "text": "A quick choice of food might be consistent with a person's preference, sensible given limited time, and unhelpful for a long-term health goal. The standards in @tbl-rationality-standards can therefore produce different assessments of the same choice: consistency, feasible effort, and fit to the environment are distinct criteria. [Appendix A](appendix-a-rational-choice-and-decision-analysis.qmd) develops the formal benchmark. Here the task is to keep its purpose distinct from ecological and evolutionary questions."
         }
       ],
@@ -3112,11 +3098,11 @@
       "file": "appendices/appendix-b-evolutionary-explanations-of-value-choice-and-rationality.qmd",
       "id": "tbl-heuristics-fit-and-failure",
       "type": "tbl",
-      "line": 159,
+      "line": 127,
       "body_references": [
         {
           "id": "tbl-heuristics-fit-and-failure",
-          "line": 153,
+          "line": 121,
           "text": "A familiar cue can make a good shortcut when it tracks the outcome we care about. If the relationship changes, the same shortcut can mislead. The recognition and availability examples in @tbl-heuristics-fit-and-failure show why evaluation must specify which cues track the target and what could break that relationship."
         }
       ],
@@ -3126,11 +3112,11 @@
       "file": "appendices/appendix-b-evolutionary-explanations-of-value-choice-and-rationality.qmd",
       "id": "tbl-evolutionary-evidence",
       "type": "tbl",
-      "line": 200,
+      "line": 168,
       "body_references": [
         {
           "id": "tbl-evolutionary-evidence",
-          "line": 190,
+          "line": 158,
           "text": "A coherent evolutionary story can make a puzzling preference seem explained. Yet learning, current incentives, or cultural transmission might fit the same observation. Accepting the first plausible story would leave us unable to predict when the preference should change. An evolutionary account earns confidence by predicting evidence that distinguishes it from those alternatives. @tbl-evolutionary-evidence separates what each source of evidence can establish from the historical claims it leaves open."
         }
       ],
@@ -3140,11 +3126,11 @@
       "file": "appendices/appendix-b-evolutionary-explanations-of-value-choice-and-rationality.qmd",
       "id": "tbl-evolutionary-valuation-audit",
       "type": "tbl",
-      "line": 217,
+      "line": 185,
       "body_references": [
         {
           "id": "tbl-evolutionary-valuation-audit",
-          "line": 207,
+          "line": 175,
           "text": "Return to the invitation to give a prestigious talk from Chapter 6. Its prestige makes acceptance appealing, but accepting also commits time that could serve other priorities. Calling the attraction a status motive explains little about whether to accept. The useful question is what prestige predicts here and how those consequences fit the person's commitments. The questions in @tbl-evolutionary-valuation-audit unpack the attraction before asking whether to act on it:"
         }
       ],
@@ -3355,12 +3341,12 @@
         },
         {
           "id": "fig-random-sampling-vs-assignment",
-          "line": 368,
+          "line": 376,
           "text": "The markets receiving no offers were deliberately included and measured as **pure controls**. They are different from the people outside the evaluation in @fig-random-sampling-vs-assignment. Higher-level assignment, buffer areas, or network measurement may also help, but none should be treated as proof that interference has disappeared. State whose outcome depends on whose treatment and whether the study estimates an individual gain, an effect on others, or a broader policy effect."
         },
         {
           "id": "fig-random-sampling-vs-assignment",
-          "line": 460,
+          "line": 468,
           "text": "Suppose the clinic establishes that its new reminder improves attendance. A neighboring clinic wants to adopt it, but serves patients with different needs and uses a different booking system. The original comparison cannot by itself tell that clinic what to expect. The sampling step in @fig-random-sampling-vs-assignment supports inference to a defined population; extending the result to a different setting requires examining what else has changed."
         },
         {
@@ -3375,11 +3361,11 @@
       "file": "appendices/appendix-e-how-behavioral-evidence-is-built.qmd",
       "id": "tbl-clinic-assignment-flow",
       "type": "tbl",
-      "line": 281,
+      "line": 289,
       "body_references": [
         {
           "id": "tbl-clinic-assignment-flow",
-          "line": 283,
+          "line": 291,
           "text": "In @tbl-clinic-assignment-flow, compare receipt and observation separately. Some assigned messages did not arrive. Some attendance outcomes are missing. The outcome totals therefore tell us neither the exact number who received a message and were observed nor what happened to patients with missing records. Keep patients grouped by original assignment for the intention-to-treat analysis and address missing outcomes explicitly. A further comparison asks whether a patient who receives a reminder tells a household member about the appointment. The household member\u2019s outcome can then depend on another person\u2019s assignment."
         }
       ],
@@ -3389,11 +3375,11 @@
       "file": "appendices/appendix-e-how-behavioral-evidence-is-built.qmd",
       "id": "tbl-school-meals-noncompliance",
       "type": "tbl",
-      "line": 349,
+      "line": 357,
       "body_references": [
         {
           "id": "tbl-school-meals-noncompliance",
-          "line": 341,
+          "line": 349,
           "text": "The school-meal exercise in @tbl-school-meals-noncompliance uses invented changes in reading scores to separate assignment from participation. Ten pupils belong to a school assigned meals and ten to a comparison school; some pupils in each school receive meals. Every pupil's score change is observed."
         }
       ],
@@ -3403,11 +3389,11 @@
       "file": "appendices/appendix-e-how-behavioral-evidence-is-built.qmd",
       "id": "tbl-research-reactivity",
       "type": "tbl",
-      "line": 384,
+      "line": 392,
       "body_references": [
         {
           "id": "tbl-research-reactivity",
-          "line": 386,
+          "line": 394,
           "text": "Use @tbl-research-reactivity to identify which pathways your design needs to address. A systematic review found highly varied evidence under the Hawthorne label, with substantial uncertainty about mechanisms and magnitudes (McCambridge et al., 2014). More specifically, Zwane and colleagues (2011) randomly varied survey exposure across five field studies: surveys increased use of health products in three studies, but the two microlending studies did not detect changes in borrowing. Measurement can matter without having one predictable effect everywhere."
         }
       ],
@@ -3417,11 +3403,11 @@
       "file": "appendices/appendix-e-how-behavioral-evidence-is-built.qmd",
       "id": "tbl-claim-design-matching",
       "type": "tbl",
-      "line": 487,
+      "line": 495,
       "body_references": [
         {
           "id": "tbl-claim-design-matching",
-          "line": 476,
+          "line": 484,
           "text": "@tbl-claim-design-matching shows how wording can preserve or exceed what a design establishes. In particular, an effect of assignment should not become a claim about everyone who receives treatment, and a modeled pattern should not become proof of a human mechanism."
         }
       ],
@@ -3431,11 +3417,11 @@
       "file": "appendices/appendix-e-how-behavioral-evidence-is-built.qmd",
       "id": "tbl-evidence-design-card",
       "type": "tbl",
-      "line": 511,
+      "line": 519,
       "body_references": [
         {
           "id": "tbl-evidence-design-card",
-          "line": 495,
+          "line": 503,
           "text": "Complete @tbl-evidence-design-card before collecting data. Reading across the fields should reveal whether the measure, comparison, analysis, and intended claim fit together; an unresolved entry identifies a design decision that still needs attention."
         }
       ],
@@ -3445,11 +3431,11 @@
       "file": "appendices/appendix-e-how-behavioral-evidence-is-built.qmd",
       "id": "tbl-worked-reminder-design",
       "type": "tbl",
-      "line": 531,
+      "line": 539,
       "body_references": [
         {
           "id": "tbl-worked-reminder-design",
-          "line": 533,
+          "line": 541,
           "text": "@tbl-worked-reminder-design fixes the reminder comparison, attendance outcome, and analysis before the result is known. The data below are generated with a declared seed and fixed probabilities solely to make that workflow reproducible:"
         }
       ],
@@ -3464,11 +3450,11 @@
         {
           "id": "tbl-clinic-evidence-audit",
           "line": 25,
-          "text": "Return to the [clinic reminder study in Appendix D](appendix-e-how-behavioral-evidence-is-built.qmd#running-an-experimental-study-from-question-to-credible-evidence). In @tbl-clinic-evidence-audit follow one attendance comparison and check which records let a reader see how it was produced. Preregistration gives a plan to compare with the report. Code makes a calculation inspectable. Replication supplies new evidence."
+          "text": "Suppose a clinic reports that patients assigned to a shorter appointment reminder attended more often. A reader needs to know who was counted, which attendance period was used, and whether that was the comparison the clinic planned. Follow the records in @tbl-clinic-evidence-audit to see how those choices could change the finding. [Appendix D](appendix-e-how-behavioral-evidence-is-built.qmd#running-an-experimental-study-from-question-to-credible-evidence) develops the example from the investigator\u2019s side."
         },
         {
           "id": "tbl-clinic-evidence-audit",
-          "line": 223,
+          "line": 224,
           "text": "Use @tbl-clinic-evidence-audit to find where the comparisons became less informative. Ask what was measured, which results were selected, and what the replication examined. Propose the next study, the claim that the evidence currently supports and one change that would make the record easier to interpret."
         }
       ],
@@ -3506,11 +3492,11 @@
       "file": "appendices/appendix-f-when-evidence-breaks.qmd",
       "id": "tbl-research-safeguards",
       "type": "tbl",
-      "line": 177,
+      "line": 190,
       "body_references": [
         {
           "id": "tbl-research-safeguards",
-          "line": 165,
+          "line": 178,
           "text": "Choose among the safeguards in @tbl-research-safeguards according to the problem each can address. Recording an analysis plan makes later changes visible; sharing code makes calculations inspectable. Neither alone establishes that the outcome measures what the researcher intended."
         }
       ],
@@ -3520,11 +3506,11 @@
       "file": "appendices/appendix-f-when-evidence-breaks.qmd",
       "id": "tbl-famous-direct-replication-cases",
       "type": "tbl",
-      "line": 264,
+      "line": 265,
       "body_references": [
         {
           "id": "tbl-famous-direct-replication-cases",
-          "line": 245,
+          "line": 246,
           "text": "Read @tbl-famous-direct-replication-cases across each row, from the original claim to the later test or integrity update. A result that was not reproduced and a retraction change confidence for different reasons; the table keeps the tested procedure and the broader interpretation distinct."
         }
       ],
@@ -3534,26 +3520,12 @@
       "file": "appendices/appendix-f-when-evidence-breaks.qmd",
       "id": "tbl-famous-qualified-replication-cases",
       "type": "tbl",
-      "line": 280,
+      "line": 281,
       "body_references": [
         {
           "id": "tbl-famous-qualified-replication-cases",
-          "line": 268,
+          "line": 269,
           "text": "The cases in @tbl-famous-qualified-replication-cases belong in the same teaching map because they are often described casually as \u201cdebunked.\u201d That label discards the most useful information: what changed and what remains."
-        }
-      ],
-      "status": "PASS"
-    },
-    {
-      "file": "appendices/appendix-c-portable-course-tools.qmd",
-      "id": "tbl-canonical-tools",
-      "type": "tbl",
-      "line": 34,
-      "body_references": [
-        {
-          "id": "tbl-canonical-tools",
-          "line": 17,
-          "text": "In @tbl-canonical-tools, start with the task in the first column, follow the tool link to its instructions, and use the final column to check what your completed record should contain."
         }
       ],
       "status": "PASS"
@@ -3562,12 +3534,26 @@
       "file": "appendices/appendix-c-portable-course-tools.qmd",
       "id": "tbl-tool-levels",
       "type": "tbl",
-      "line": 45,
+      "line": 24,
       "body_references": [
         {
           "id": "tbl-tool-levels",
-          "line": 38,
-          "text": "If the outcome is still unknown, the **One-Page Decision Journal** helps preserve your reasoning. If you are reviewing a completed decision, the **Decision Audit Studio** helps separate the process from the result. Use @tbl-tool-levels to match the depth of the tool to the stakes and the record you need. Add another tool only when the first reveals a question it cannot answer. Each box is labelled by its role below; a quick check can start a discussion, but consequential decisions may require a fuller record."
+          "line": 17,
+          "text": "What do you need to do next? If a decision is still open, start a [Decision Journal](#tool-one-page-decision-journal) while you can still record your reasons. If you already know the outcome, use the [Decision Audit Studio](#tool-decision-audit-studio) to review the choice. If you have identified a particular difficulty, go to the corresponding task in the [tool directory](#twelve-canonical-tools). The labels in @tbl-tool-levels indicate how much work each tool involves and what you should have when you finish."
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "appendices/appendix-c-portable-course-tools.qmd",
+      "id": "tbl-canonical-tools",
+      "type": "tbl",
+      "line": 45,
+      "body_references": [
+        {
+          "id": "tbl-canonical-tools",
+          "line": 28,
+          "text": "In @tbl-canonical-tools, start with the task in the first column, follow the tool link to its instructions, and use the final column to check what your completed record should contain."
         }
       ],
       "status": "PASS"
@@ -3618,7 +3604,7 @@
       "file": "appendices/appendix-d-index-of-major-course-examples.qmd",
       "id": "tbl-extended-example-index",
       "type": "tbl",
-      "line": 131,
+      "line": 133,
       "body_references": [
         {
           "id": "tbl-extended-example-index",
@@ -3632,11 +3618,11 @@
       "file": "appendices/appendix-d-index-of-major-course-examples.qmd",
       "id": "tbl-linked-video-cases",
       "type": "tbl",
-      "line": 163,
+      "line": 165,
       "body_references": [
         {
           "id": "tbl-linked-video-cases",
-          "line": 135,
+          "line": 137,
           "text": "The chapter links and viewing questions in @tbl-linked-video-cases give each optional clip a specific job. Use the clip to examine that question, then return to the chapter's evidence before drawing a general conclusion. If a link is unavailable, the question can guide a replacement scene or written case. Appendix F provides the viewing protocol."
         }
       ],
@@ -3652,12 +3638,12 @@
     {
       "file": "chapters/01-understanding-decision-making.qmd",
       "id": "fig-normative-decision-loop",
-      "line": 80
+      "line": 76
     },
     {
       "file": "chapters/01-understanding-decision-making.qmd",
       "id": "fig-behavioral-decision-loop",
-      "line": 137
+      "line": 159
     },
     {
       "file": "chapters/02-structuring-a-decision.qmd",
@@ -3692,12 +3678,12 @@
     {
       "file": "chapters/06-valuation.qmd",
       "id": "fig-overlapping-motive-systems",
-      "line": 312
+      "line": 230
     },
     {
       "file": "chapters/06-valuation.qmd",
       "id": "tbl-maslow-kenrick-valuation",
-      "line": 316
+      "line": 234
     },
     {
       "file": "chapters/07-rationalization.qmd",
@@ -3722,7 +3708,7 @@
     {
       "file": "chapters/09-availability-affect-and-representativeness.qmd",
       "id": "fig-affect-availability",
-      "line": 55
+      "line": 37
     },
     {
       "file": "chapters/09-availability-affect-and-representativeness.qmd",
@@ -3737,7 +3723,7 @@
     {
       "file": "chapters/11-anchors-halos-and-decoys.qmd",
       "id": "fig-anchor-decoy",
-      "line": 52
+      "line": 98
     },
     {
       "file": "chapters/12-framing.qmd",
@@ -3747,7 +3733,7 @@
     {
       "file": "chapters/12-framing.qmd",
       "id": "fig-framing-view-and-context",
-      "line": 165
+      "line": 161
     },
     {
       "file": "chapters/13-priming-fluency-and-familiarity.qmd",
@@ -3770,9 +3756,14 @@
       "line": 14
     },
     {
+      "file": "chapters/17-prospect-theory.qmd",
+      "id": "tbl-fourfold-risk-attitudes",
+      "line": 140
+    },
+    {
       "file": "chapters/18-decisions-from-experience.qmd",
       "id": "fig-decision-experience-states",
-      "line": 49
+      "line": 47
     },
     {
       "file": "chapters/19-mental-accounting.qmd",
@@ -3797,12 +3788,12 @@
     {
       "file": "chapters/21-habits-wanting-and-self-control.qmd",
       "id": "fig-wanting-liking",
-      "line": 131
+      "line": 129
     },
     {
       "file": "chapters/21-habits-wanting-and-self-control.qmd",
       "id": "fig-urge-wave-observation",
-      "line": 290
+      "line": 282
     },
     {
       "file": "chapters/22-deciding-for-a-better-life.qmd",
@@ -3812,7 +3803,7 @@
     {
       "file": "chapters/22-deciding-for-a-better-life.qmd",
       "id": "fig-income-wellbeing-evidence-synthesis",
-      "line": 198
+      "line": 222
     },
     {
       "file": "parts/part-4.qmd",
@@ -3822,7 +3813,7 @@
     {
       "file": "chapters/23-strategic-interdependence.qmd",
       "id": "fig-level-k-reasoning-ladder",
-      "line": 128
+      "line": 126
     },
     {
       "file": "chapters/24-coordination-and-focal-points.qmd",
@@ -3832,7 +3823,7 @@
     {
       "file": "chapters/25-cooperation-and-social-preferences.qmd",
       "id": "fig-cooperation-architecture",
-      "line": 66
+      "line": 64
     },
     {
       "file": "chapters/25-cooperation-and-social-preferences.qmd",
@@ -3842,27 +3833,27 @@
     {
       "file": "chapters/25-cooperation-and-social-preferences.qmd",
       "id": "fig-social-preference-games-redraw",
-      "line": 180
+      "line": 178
     },
     {
       "file": "chapters/25-cooperation-and-social-preferences.qmd",
       "id": "fig-three-lenses-strategic-behavior",
-      "line": 335
+      "line": 333
     },
     {
       "file": "chapters/26-social-norms-and-conformity.qmd",
       "id": "fig-norm-message-diagnostic",
-      "line": 86
+      "line": 84
     },
     {
       "file": "chapters/26-social-norms-and-conformity.qmd",
       "id": "fig-social-pathways",
-      "line": 120
+      "line": 118
     },
     {
       "file": "chapters/26-social-norms-and-conformity.qmd",
       "id": "fig-social-learning-culture",
-      "line": 205
+      "line": 203
     },
     {
       "file": "chapters/27-markets-mispricing-and-bubbles.qmd",
@@ -3872,7 +3863,7 @@
     {
       "file": "chapters/27-markets-mispricing-and-bubbles.qmd",
       "id": "fig-behavioral-finance-audit",
-      "line": 137
+      "line": 135
     },
     {
       "file": "chapters/27-markets-mispricing-and-bubbles.qmd",
@@ -3892,12 +3883,12 @@
     {
       "file": "chapters/28-social-influence.qmd",
       "id": "fig-silence-mechanisms",
-      "line": 112
+      "line": 104
     },
     {
       "file": "chapters/29-culture-personality-and-identity.qmd",
       "id": "fig-culture-meaning-map",
-      "line": 45
+      "line": 42
     },
     {
       "file": "parts/part-5.qmd",
@@ -3917,17 +3908,17 @@
     {
       "file": "chapters/31-storytelling.qmd",
       "id": "fig-story-update",
-      "line": 59
+      "line": 56
     },
     {
       "file": "chapters/32-message-design.qmd",
       "id": "fig-story-evidence-braid",
-      "line": 82
+      "line": 95
     },
     {
       "file": "chapters/33-communication.qmd",
       "id": "fig-communication-iceberg",
-      "line": 40
+      "line": 52
     },
     {
       "file": "chapters/33-communication.qmd",
@@ -3942,32 +3933,32 @@
     {
       "file": "chapters/34-connection.qmd",
       "id": "fig-intent-behavior-impact-cycle",
-      "line": 278
+      "line": 290
     },
     {
       "file": "chapters/34-connection.qmd",
       "id": "fig-conversation-repair",
-      "line": 320
+      "line": 332
     },
     {
       "file": "parts/part-6.qmd",
       "id": "fig-part-6-route",
-      "line": 16
+      "line": 14
     },
     {
       "file": "chapters/35-negotiation-as-joint-decision-making.qmd",
       "id": "fig-negotiation-architecture",
-      "line": 76
+      "line": 61
     },
     {
       "file": "chapters/36-distributive-negotiation.qmd",
       "id": "fig-first-offer-information-matrix",
-      "line": 229
+      "line": 228
     },
     {
       "file": "chapters/37-integrative-negotiation.qmd",
       "id": "fig-camp-david-two-issue",
-      "line": 63
+      "line": 55
     },
     {
       "file": "chapters/38-designing-better-agreements.qmd",
@@ -3977,12 +3968,12 @@
     {
       "file": "chapters/38-designing-better-agreements.qmd",
       "id": "tbl-meso-service-menu",
-      "line": 87
+      "line": 89
     },
     {
       "file": "chapters/38-designing-better-agreements.qmd",
       "id": "fig-agreement-design",
-      "line": 109
+      "line": 111
     },
     {
       "file": "parts/part-7.qmd",
@@ -3992,7 +3983,7 @@
     {
       "file": "chapters/39-behavior-design.qmd",
       "id": "fig-behavior-design",
-      "line": 300
+      "line": 122
     },
     {
       "file": "chapters/40-choice-architecture.qmd",
@@ -4012,17 +4003,17 @@
     {
       "file": "chapters/41-decision-hygiene.qmd",
       "id": "fig-decision-audit",
-      "line": 270
+      "line": 209
     },
     {
       "file": "chapters/41-decision-hygiene.qmd",
       "id": "tbl-35-decision-journal",
-      "line": 334
+      "line": 267
     },
     {
       "file": "chapters/41-decision-hygiene.qmd",
       "id": "fig-master-loop-finale",
-      "line": 342
+      "line": 299
     },
     {
       "file": "appendices/appendix-b-evolutionary-explanations-of-value-choice-and-rationality.qmd",
@@ -4037,7 +4028,7 @@
     {
       "file": "appendices/appendix-e-how-behavioral-evidence-is-built.qmd",
       "id": "fig-participant-flow-threats",
-      "line": 274
+      "line": 282
     },
     {
       "file": "appendices/appendix-f-when-evidence-breaks.qmd",
@@ -4216,7 +4207,7 @@
     },
     {
       "file": "docs/chapters/17-prospect-theory.html",
-      "float_count": 3,
+      "float_count": 2,
       "missing_local_body_references": [],
       "unnumbered_tables": 0,
       "unresolved_references": []
@@ -4530,512 +4521,7 @@
       "unresolved_references": []
     }
   ],
-  "epub": [
-    {
-      "file": "EPUB/nav.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch001.xhtml",
-      "float_count": 1,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch002.xhtml",
-      "float_count": 3,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch003.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch004.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch005.xhtml",
-      "float_count": 3,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch006.xhtml",
-      "float_count": 2,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch007.xhtml",
-      "float_count": 4,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch008.xhtml",
-      "float_count": 8,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch009.xhtml",
-      "float_count": 4,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch010.xhtml",
-      "float_count": 4,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch011.xhtml",
-      "float_count": 4,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch012.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch013.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch014.xhtml",
-      "float_count": 3,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch015.xhtml",
-      "float_count": 2,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch016.xhtml",
-      "float_count": 2,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch017.xhtml",
-      "float_count": 2,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch018.xhtml",
-      "float_count": 5,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch019.xhtml",
-      "float_count": 1,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch020.xhtml",
-      "float_count": 2,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch021.xhtml",
-      "float_count": 4,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch022.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch023.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch024.xhtml",
-      "float_count": 2,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch025.xhtml",
-      "float_count": 3,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch026.xhtml",
-      "float_count": 3,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch027.xhtml",
-      "float_count": 3,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch028.xhtml",
-      "float_count": 8,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch029.xhtml",
-      "float_count": 5,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch030.xhtml",
-      "float_count": 6,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch031.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch032.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch033.xhtml",
-      "float_count": 2,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch034.xhtml",
-      "float_count": 7,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch035.xhtml",
-      "float_count": 7,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch036.xhtml",
-      "float_count": 7,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch037.xhtml",
-      "float_count": 10,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch038.xhtml",
-      "float_count": 2,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch039.xhtml",
-      "float_count": 10,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch040.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch041.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch042.xhtml",
-      "float_count": 4,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch043.xhtml",
-      "float_count": 2,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch044.xhtml",
-      "float_count": 4,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch045.xhtml",
-      "float_count": 5,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch046.xhtml",
-      "float_count": 10,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch047.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch048.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch049.xhtml",
-      "float_count": 7,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch050.xhtml",
-      "float_count": 6,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch051.xhtml",
-      "float_count": 8,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch052.xhtml",
-      "float_count": 6,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch053.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch054.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch055.xhtml",
-      "float_count": 6,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch056.xhtml",
-      "float_count": 5,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch057.xhtml",
-      "float_count": 11,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch058.xhtml",
-      "float_count": 7,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch059.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch060.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch061.xhtml",
-      "float_count": 11,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch062.xhtml",
-      "float_count": 5,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch063.xhtml",
-      "float_count": 10,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch064.xhtml",
-      "float_count": 6,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch065.xhtml",
-      "float_count": 4,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch066.xhtml",
-      "float_count": 3,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch067.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch068.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/ch069.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/cover.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    },
-    {
-      "file": "EPUB/text/title_page.xhtml",
-      "float_count": 0,
-      "missing_local_body_references": [],
-      "unnumbered_tables": 0,
-      "unresolved_references": []
-    }
-  ],
+  "epub": [],
   "issues": [],
   "limit": "Checks reference coverage. Meaningful explanation requires the accompanying editorial review."
 }

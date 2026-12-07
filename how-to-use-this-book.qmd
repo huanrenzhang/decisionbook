@@ -6,6 +6,35 @@ comments: false
 
 Start with a decision you want to understand, or read the seven parts in order to follow the complete argument. The book is written for advanced undergraduate and master's students and for professionals who want evidence they can use. Follow the main explanation first, then choose the optional theory, methods, or applications that help with your question.
 
+## Where to begin {#reading-routes}
+
+[]{#the-long-form-journey}
+
+If you are reading straight through, start with the friend’s lunchtime message in the [Preface](index.qmd). The four stages in @tbl-long-form-journey build on one another.
+
+| Focus | Parts | Central task |
+| --- | --- | --- |
+| Individual choice | I–III | Understand how judgments form and how people choose under uncertainty, risk, and delay. |
+| Social decisions and influence | IV–V | Examine interdependence, persuasion, communication, and connection. |
+| Negotiated agreement | VI | Develop a joint decision among parties with different interests and alternatives. |
+| Better decision processes | VII | Redesign behavior, choices, and organizational procedures, then examine the results. |
+
+: The book's main reading route. {#tbl-long-form-journey}
+
+If you have a particular decision in mind, use @tbl-reading-routes to enter at the point where you are stuck. Each link takes you to the case or method you can try first.
+
+| Your question | A route through two cases |
+| --- | --- |
+| Why do two people facing the same options choose differently? | Start with [the two job offers](chapters/02-structuring-a-decision.qmd#chapter-02-start), then explore [valuation](chapters/06-valuation.qmd#chapter-06-start). |
+| How much should one piece of evidence change my mind? | Start with [the hiring screen](chapters/14-base-rates-and-bayesian-updating.qmd#worked-update-the-same-screen-in-two-applicant-pools), then explore [forecast calibration](chapters/15-randomness-and-overconfidence.qmd#calibration-makes-confidence-answerable). |
+| Why do market prices sometimes depart from underlying value? | Start with [prices as signals](chapters/27-markets-mispricing-and-bubbles.qmd#prices-as-social-signals), then explore [learning from rare events](chapters/18-decisions-from-experience.qmd#chapter-18-start). |
+| Why is my team agreeing so readily? | Start with [public agreement](chapters/26-social-norms-and-conformity.qmd#chapter-26-start), then explore [unshared evidence](chapters/28-social-influence.qmd#match-the-safeguard-to-the-missing-step). |
+| Why did a reasonable message land badly? | Start with [the platform proposal](chapters/30-persuasion.qmd#chapter-30-start), then explore [the accountability email](chapters/33-communication.qmd#meaning-is-inferred-tested-and-repaired). |
+| What can I do after the other side says no? | Start with [the supplier’s refusal](chapters/35-negotiation-as-joint-decision-making.qmd#chapter-35-start), then explore [the package it might accept](chapters/37-integrative-negotiation.qmd#build-the-supplier-package). |
+| How can I change a routine that keeps getting in the way? | Start with [the writing routine](chapters/39-behavior-design.qmd#tbl-writing-routine-test), then explore [the enrollment form](chapters/40-choice-architecture.qmd#the-plausible-path-where-architecture-enters-the-loop). |
+
+: Short reading routes for a particular decision. {#tbl-reading-routes}
+
 ## Follow the argument and put it to work {#reading-layers}
 
 Each chapter's opening situation establishes a question that the main argument develops. Follow the explanation in words and the numerical examples first. **Mathematical analysis** boxes collect equations, model parameters, and derivations; you can skip them without losing the main argument and return when you want to work through a calculation. They can be expanded in the web edition and appear as separate boxes in the EPUB. [Appendix A](appendices/appendix-a-rational-choice-and-decision-analysis.qmd#rational-choice-and-decision-analysis) provides the fuller mathematical treatment of decision analysis.
@@ -17,19 +46,6 @@ A **Practice Lab** asks you to produce something: a forecast, a question, a deci
 Each chapter ends with **five multiple-choice questions**, and each part ends with a **ten-question review** connecting its chapters. Choose one answer from A–E for every question. In the web edition, open the practice section beneath its heading. **Check answers** becomes available when the set is complete; it reveals your score and explains every alternative. **Try again** starts a fresh attempt. The EPUB places a linked answer section after each complete set, so you can record your choices before checking. Some questions use the mathematical examples and the decision-analysis methods in Appendix A.
 
 **Footnotes** provide methodological details and qualifications that some readers may want to examine more closely. The main text identifies the study's comparison and outcome as part of explaining its result.
-
-[]{#the-long-form-journey}
-
-The route in @tbl-long-form-journey expands from individual choices to interaction and the design of decision processes. Each step adds a question that the earlier parts help us answer.
-
-| Focus | Parts | Central task |
-| --- | --- | --- |
-| Individual choice | I–III | Understand how judgments form and how people choose under uncertainty, risk, and delay. |
-| Social decisions and influence | IV–V | Examine interdependence, persuasion, communication, and connection. |
-| Negotiated agreement | VI | Develop a joint decision among parties with different interests and alternatives. |
-| Better decision processes | VII | Redesign behavior, choices, and organizational procedures, then examine the results. |
-
-: The book's main reading route. {#tbl-long-form-journey}
 
 []{#a-recurring-chapter-rhythm}
 
@@ -45,7 +61,7 @@ Finally, decide how you would discover that the proposal is causing harm. [Appen
 
 ## Find your place in the book {#follow-the-highlighted-loop}
 
-The [Preface map](index.qmd#fig-master-loop) gives a place to start when a decision is hard to diagnose. Use the chapter routes below to follow the question that matters for your case.
+The [Preface map](index.qmd#fig-master-loop) follows a decision from the first observation to what we can learn afterward.
 
 When you use the map, keep the four terms in @tbl-navigation-vocabulary distinct: interpreting what something means, predicting an outcome, forming an expectation, and deciding how much the outcome matters answer different questions.
 
@@ -62,29 +78,11 @@ Chapter 4 also introduces the technical use of *prediction* in theories of perce
 
 []{#use-the-recurring-cases-cumulatively}
 
-Follow the [committee](chapters/01-understanding-decision-making.qmd#the-hiring-decision-mapped-once) from evidence and priorities to [independent judgment and review](chapters/41-decision-hygiene.qmd#tbl-hiring-committee-record). Start with the [supplier’s delivery record](chapters/18-decisions-from-experience.qmd#worked-application-a-supplier-has-never-failed-us), then follow the [refusal](chapters/35-negotiation-as-joint-decision-making.qmd#chapter-35-start) into [package design](chapters/37-integrative-negotiation.qmd#build-the-supplier-package) and [implementation](chapters/38-designing-better-agreements.qmd#start-with-a-minimum-viable-agreement). Follow the [accountability message](chapters/33-communication.qmd#meaning-is-inferred-tested-and-repaired) into the [missed-deadline conversation](chapters/34-connection.qmd#repair-meaning-and-relationship).
+Follow the [prospective investor](chapters/01-understanding-decision-making.qmd#investment-decision-mapped) from a friend’s message to a choice about buying shares. Then take the same news [inside the bike company](chapters/26-social-norms-and-conformity.qmd#chapter-26-start) and examine [what the team records before committing a production line](chapters/41-decision-hygiene.qmd#production-decision-record). Start with the [supplier’s delivery record](chapters/18-decisions-from-experience.qmd#worked-application-a-supplier-has-never-failed-us), then follow the [refusal](chapters/35-negotiation-as-joint-decision-making.qmd#chapter-35-start) into [package design](chapters/37-integrative-negotiation.qmd#build-the-supplier-package) and [implementation](chapters/38-designing-better-agreements.qmd#start-with-a-minimum-viable-agreement). Follow the [accountability message](chapters/33-communication.qmd#meaning-is-inferred-tested-and-repaired) into the [missed-deadline conversation](chapters/34-connection.qmd#repair-meaning-and-relationship).
 
 When a familiar case returns, look for the new question it helps answer. [How to Read the Evidence in This Book](how-to-read-evidence.qmd#how-to-read-the-evidence-in-this-book) offers a short guide to evaluating the studies along the way.
 
-## Reading routes
-
-Use @tbl-reading-routes to choose a route that fits your question. The focused routes connect related chapters without requiring you to read the whole book first.
-
-| Your interest | Suggested route |
-| --- | --- |
-| The complete argument | Read the seven parts in order. |
-| Individual judgment and choice | Parts I–III. |
-| Markets and finance | Parts I–III, then the markets chapter in Part IV. |
-| Strategy and organizations | Parts I, IV, and VII. |
-| Persuasion and communication | Parts I and V. |
-| Negotiation | Part VI, drawing on Parts IV–V when needed. |
-| Formal decision analysis | Chapters 1–2 and Appendix A. |
-| Evolutionary explanations | Chapters 6 and 8, then Appendix B. |
-| Reviewing literature, designing research, or evaluating evidence | The evidence guide, then Appendices C–E. |
-
-: Reading routes matched to the reader's purpose. {#tbl-reading-routes}
-
-Appendix F distinguishes quick checks, twelve core tools, and specialized extensions so you can choose one useful record instead of completing every worksheet. Appendix G helps you find the major examples. The concept index points to a concept's main explanation and selected later uses.
+For a formal treatment, go from the job offers to [decision analysis in Appendix A](appendices/appendix-a-rational-choice-and-decision-analysis.qmd#rational-choice-and-decision-analysis). For an evolutionary account of value and choice, read Chapters 6 and 8 alongside [Tinbergen’s four questions in Appendix B](appendices/appendix-b-evolutionary-explanations-of-value-choice-and-rationality.qmd#four-questions-not-one-cause). If you remember the example but have forgotten the name of the concept, use the [example index](appendices/appendix-d-index-of-major-course-examples.qmd#extended-example-index).
 
 For a term paper or research project, [Appendix C](appendices/appendix-literature-review.qmd#conducting-and-writing-a-literature-review) explains how to search, evaluate, and synthesize a literature into a review with a defensible research gap. [Appendix D](appendices/appendix-e-how-behavioral-evidence-is-built.qmd#running-an-experimental-study-from-question-to-credible-evidence) develops that question into an experimental study, and [Appendix E](appendices/appendix-f-when-evidence-breaks.qmd#when-evidence-breaks-the-replication-crisis-and-research-integrity) examines replication, selective reporting, and research integrity. A literature review can also stand on its own; a new experiment is one possible next step.
 

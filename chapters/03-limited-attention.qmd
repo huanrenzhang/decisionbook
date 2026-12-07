@@ -164,7 +164,11 @@ For someone applying for emergency assistance, a clear deadline, a short list of
 
 ## How can we improve the search? {#designing-better-attention}
 
-Return to the hiring committee. Asking “Who impressed us?” invites people to recall memorable answers. If reliable follow-through matters, agree in advance on which examples or work samples could show it. Use comparable tasks to collect that evidence and give someone responsibility for checking what drops out of the discussion. A second pass before the vote can examine a concern the first review missed (Gawande, 2009; Klein, 2007). [Chapter 11](11-anchors-halos-and-decoys.qmd#halo-and-horn-effects) examines how an overall impression can otherwise fill gaps in a judgment.
+Think back to the [friend who sent the photo of her folding bike](../index.qmd). Within minutes you had looked up the price of one company's shares. How many other investments had you looked up? Checking the chart carefully could teach you quite a bit about that one stock while leaving the choice of which stock to examine entirely to your friend.
+
+Barber and Odean (2008) found a related pattern in brokerage records. In their sample, individual investors tended to buy more often than they sold when a stock was in the news, and after unusually large one-day price moves in either direction. A sharp fall could put a company on someone's list just as a sharp rise could. The authors point to a difference in the search each decision requires. When buying, investors have thousands of stocks to choose from. When selling, they usually start with the much shorter list they own.
+
+At lunch, try beginning the search again from the purpose of the money. If it is already set aside for something else, keeping it there is one option worth comparing with the shares. If what drew you to the stock was the sellout, look up how many bikes went on sale. A price chart can answer neither question, however closely you read it. [Chapter 11](11-anchors-halos-and-decoys.qmd#halo-and-horn-effects) examines how an overall impression can fill gaps like these.
 
 In @tbl-05-1, start with the evidence you needed. The question in the middle column helps identify which change is worth trying.
 
@@ -179,15 +183,9 @@ In @tbl-05-1, start with the evidence you needed. The question in the middle col
 | The team settled on an explanation too early. | Which alternative still fits the observations? | Take a short pause or ask for an independent review. |
 : Attention failures and design responses {#tbl-05-1}
 
-### Check for new blind spots {#head-up-displays-and-attentional-tunneling}
-
-In a NASA simulator study, eight airline pilots flew approaches with conventional instruments and with a **head-up display**, which superimposed flight information on the forward view. Tracking performance improved with the display. Responses to an unexpected runway obstacle were slower, and two pilots missed it altogether in the display condition (Fischer et al., 1980). The result illustrates **attentional tunneling**. The instrument cues supported the assigned task and could hold attention even with the obstacle in view.
-
-A team evaluating a dashboard can make the same two comparisons. Check how well users track the usual indicators and whether they notice an unexpected alert. For the hiring committee, check whether a revised evidence form helps members bring forward information about reliability and still gives them room to flag an unforeseen concern.
-
 ### How a setting directs the search {#attention-architecture-the-organization-chooses-what-can-be-seen}
 
-Agendas, roles, and displays create an **attention architecture** by giving some observations a route into the decision. A meeting that starts with “How do we cut costs?” gives people reasons to bring prices, headcount, and time estimates. To examine what a cut could put at risk, give the agenda a question about service, safety, or learning and ask someone to bring evidence. In @tbl-attention-architecture, consider what each design choice makes easy to notice before any vote.
+Agendas, roles, and displays create an **attention architecture** by giving some observations a route into the decision. A meeting that starts with “How do we cut costs?” gives people reasons to bring prices, headcount, and time estimates. To examine what a cut could put at risk, give the agenda a question about service, safety, or learning and ask someone to bring evidence. A checklist can preserve a recurring question, while imagining how a proposed cut might go wrong can reveal a concern the checklist missed (Gawande, 2009; Klein, 2007). In @tbl-attention-architecture, consider what each design choice makes easy to notice before any vote.
 
 | Design choice | What it makes visible | Failure when unmanaged |
 | --- | --- | --- |
@@ -224,9 +222,17 @@ A useful redesign therefore protects both entry and exit: reserve essential aler
 In this [short scene from *Focus*](https://youtu.be/E26V363_k8o), track how one person deliberately constructs the other person’s field of attention. After viewing, list the cues that were present, the cues that became psychologically prominent, and the decision that prominence supported.
 :::
 
+### Check for new blind spots {#head-up-displays-and-attentional-tunneling}
+
+Giving a cue more prominence can solve one search problem and create another. In a NASA simulator study, eight airline pilots flew approaches with conventional instruments and with a **head-up display**, which superimposed flight information on the forward view. Tracking performance improved with the display. Responses to an unexpected runway obstacle were slower, and two pilots missed it altogether in the display condition (Fischer et al., 1980). The result illustrates **attentional tunneling**. The instrument cues supported the assigned task and could hold attention even with the obstacle in view.
+
+A team evaluating a dashboard can make the same two comparisons. Check how well users track the usual indicators and whether they notice an unexpected alert while doing so. Both measures belong in the test of the revised display.
+
 ## Practice Lab
 
 Audit one consequential meeting, class, dashboard, or screening process. Record the decision task, the information available to the observer, the cues and demands that drew attention, and one consequential detail that was left out. Use the design questions above to identify where the problem arose. Choose one change and state how you would test whether it recovered the detail and whether anything else became harder to notice.
+
+If you suspect that attention carried over from unfinished work, build that possibility into the comparison. What was the person doing just before the meeting? What would you compare to distinguish the cost of switching tasks from a detail that was equally easy to miss on a fresh start?
 
 ## Take it forward
 
@@ -248,6 +254,10 @@ Attwell, D., & Laughlin, S. B. (2001). An energy budget for signaling in the gre
 
 ::: {.reference}
 Baddeley, A. (1992). Working memory. Science, 255(5044), 556–559.
+:::
+
+::: {.reference}
+Barber, B. M., & Odean, T. (2008). All that glitters: The effect of attention and news on the buying behavior of individual and institutional investors. *The Review of Financial Studies, 21*(2), 785–818. https://doi.org/10.1093/rfs/hhm079
 :::
 
 ::: {.reference}

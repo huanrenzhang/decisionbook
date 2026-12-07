@@ -41,7 +41,7 @@ The manager therefore needs to record more than whether the employee took initia
 
 The sociologist Robert K. Merton introduced the term self-fulfilling prophecy to describe a false definition of a situation that evokes behavior making the originally false belief come true (Merton, 1948). His classic example was a bank run. If enough people believe a bank is in trouble, they withdraw their money. Their withdrawals then create the very crisis they feared. The belief becomes real through the behavior it causes.
 
-The manager in the opening faces a similar possibility. Her expectation may reduce opportunities for initiative; the employee's response then seems to confirm what she believed. The hiring committee encounters the same problem after appointing someone: calling one recruit “high potential” and giving that person the best assignments changes the conditions under which its prediction will be judged.
+The manager in the opening faces a similar possibility. Her expectation may reduce opportunities for initiative; the employee's response then seems to confirm what she believed. A hiring committee encounters the same problem after appointing someone: calling one recruit “high potential” and giving that person the best assignments changes the conditions under which its prediction will be judged.
 
 Expectations can also prevent their predicted outcomes. A warning about failure may prompt preparation that makes the project succeed. Such a **self-defeating prediction** can be useful even though the forecasted event never occurs.
 
@@ -157,7 +157,7 @@ A useful expectation can concern what a bodily response means. Before a demandin
 
 The intervention supplied an interpretation to use during the task. For the anxious presenter, the practical question becomes “How can I use this readiness while following my preparation?” rather than treating every sign of arousal as a forecast of failure. [Chapter 6](06-valuation.qmd#reappraisal-and-emotional-learning) develops reappraisal as a way to change emotional meaning.
 
-The treatment examples distinguish taste reports, a physiological measure and outcomes following different kinds of intervention. A self-report answers what a person experienced. A hormone measure and a later health outcome require their own comparison before the same explanation can be applied to both.
+The presenter can use a racing heart as a cue to begin the first prepared sentence. That introduces a second route from expectation to outcome. A change in the meaning of a sensation may change what someone is willing to try.
 
 ## Ability beliefs and performance
 
@@ -165,7 +165,7 @@ Difficulty should help a student identify what needs practice. But if confusion 
 
 **Self-efficacy** refers to beliefs about one’s capability to carry out the actions a goal requires. Bandura’s account proposes that these beliefs influence which tasks people approach and how much effort they invest (Bandura, 1977, 1997). The relationship can also run the other way: successful practice builds both ability and confidence. A confident person’s better performance therefore does not, by itself, show what confidence caused.
 
-Self-efficacy is not the same as empty confidence. It is most useful when grounded in mastery experiences, modeling, feedback, and realistic strategies. False confidence can be dangerous. But low confidence can also become self-defeating if it prevents the very effort that would build ability.
+Self-efficacy is not the same as empty confidence. It is most useful when grounded in mastery experiences, modeling, feedback, and realistic strategies. False confidence can be dangerous. Low confidence can also sustain itself if it discourages the practice that would build ability.
 
 Dweck’s work on implicit theories of intelligence makes a related point. A fixed mindset treats ability as relatively stable; a growth mindset treats ability as developable through effort, strategy, and support (Dweck & Leggett, 1988; Dweck, 2006). Students with growth-oriented beliefs may respond differently to difficulty because failure carries a different meaning. Blackwell, Trzesniewski, and Dweck (2007) found that growth mindset interventions could improve motivation and academic trajectories in some settings.
 
@@ -178,16 +178,6 @@ Early learned-helplessness research found that animals exposed to uncontrollable
 
 Maier and Seligman's (2016) later review substantially revised the original animal account: passivity under prolonged aversive stimulation need not itself be learned, while detecting control can recruit processes that protect active responding.
 :::
-
-Expectations also shape performance through other people. Rosenthal and Jacobson’s famous study, Pygmalion in the Classroom, suggested that teacher expectations could influence student achievement (Rosenthal & Jacobson, 1968). Teachers were told that certain randomly selected students were likely to show intellectual growth. Those students later showed greater IQ gains than classmates who had not been singled out, especially among younger children. Later reviews find moderate teacher expectancy effects that vary across settings (Jussim & Harber, 2005).
-
-Expectancy effects can operate through multiple channels: teachers may provide more warmth, more challenging material, more response opportunities, more detailed feedback, and more patience to students from whom they expect growth (Harris & Rosenthal, 1985). Students then respond to the richer environment.
-
-The same logic applies to management. Eden (1992) described Pygmalion effects in organizations: leaders’ high expectations can improve subordinate performance when they produce confidence, support, challenge, and opportunity. McNatt’s (2000) meta-analysis found evidence for Pygmalion effects in management contexts. Low expectations can produce the opposite, sometimes called a Golem effect, where negative expectations undermine performance.
-
-“High expectations” need credible belief in capacity combined with resources, coaching, autonomy, and feedback. Empty slogans can become blame: “If you failed, you must not have believed enough.” That is not decision science; it is moralized optimism.
-
-For the manager, that means pairing a demanding assignment with clear authority, resources, and a way to obtain feedback.
 
 ::: {.callout-note .research-lens icon=false collapse=true}
 ## Research Lens: identity changes what difficulty means
@@ -204,6 +194,14 @@ Expectations can also become assumptions about what is worth attempting. Someone
 Levy and colleagues (2002) followed 660 adults aged 50 and older, linking earlier self-perceptions of aging to later survival. More positive perceptions were associated with longer survival, even after adjustment for several measured differences. Initial health, resources, and other unmeasured factors can influence both outlook and survival. The plausible behavioral question is narrower and testable: does an expectation change activity, help-seeking, practice, or engagement? A supportive message is most useful when it opens one of those routes and supplies realistic support.
 
 ## Expectations between people
+
+So far, the question has been what happens when people expect something of themselves. The manager in the opening expects something of *another* person. She controls which assignments the employee gets and therefore what the employee has a chance to learn. Classrooms let researchers investigate a similar possibility. Rosenthal and Jacobson’s famous study, Pygmalion in the Classroom, suggested that teacher expectations could influence student achievement (Rosenthal & Jacobson, 1968). Teachers were told that certain randomly selected students were likely to show intellectual growth. Those students later showed greater IQ gains than classmates who had not been singled out, especially among younger children. Later reviews find moderate teacher expectancy effects that vary across settings (Jussim & Harber, 2005).
+
+Expectancy effects can operate through multiple channels: teachers may provide more warmth, more challenging material, more response opportunities, more detailed feedback, and more patience to students from whom they expect growth (Harris & Rosenthal, 1985). Students then respond to the richer environment.
+
+The same logic applies to management. Eden (1992) described Pygmalion effects in organizations: leaders’ high expectations can improve subordinate performance when they produce confidence, support, challenge, and opportunity. McNatt’s (2000) meta-analysis found evidence for Pygmalion effects in management contexts. Low expectations can produce the opposite, sometimes called a Golem effect, where negative expectations undermine performance.
+
+A manager can act on high expectations by giving an employee meaningful authority, coaching, and feedback on a challenging assignment. That changes the opportunities available to the employee. Expectations can also change an interaction between people who have no formal authority over one another.
 
 Anticipating a difficult conversation can help us prepare. It can also change our manner in ways that make the other person harder to read. A relationship can deteriorate while each person believes they are simply responding to the other.
 

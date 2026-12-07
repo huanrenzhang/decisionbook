@@ -6,7 +6,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-ability}**Ability.** B=MAP component: [Ch. 39, Diagnose the moment with B=MAP](chapters/39-behavior-design.qmd#diagnose-the-moment-with-bmap). Here ability means momentary feasibility, not a fixed trait. *See also:* [B=MAP](#concept-b-map); [Motivation](#concept-motivation); [Prompt](#concept-prompt).
 
-[]{#concept-accessibility}**Accessibility.** Main treatment: [Ch. 13](chapters/13-priming-fluency-and-familiarity.qmd#chapter-13-start). Opening causal-inference case: [Ch. 1, Mars publicity](chapters/01-understanding-decision-making.qmd#context-examples-extension). Related: attention in [Ch. 3](chapters/03-limited-attention.qmd#chapter-03-start) and availability in [Ch. 9](chapters/09-availability-affect-and-representativeness.qmd#chapter-09-start). *See also:* [Cognitive ease](#concept-cognitive-ease); [Familiarity](#concept-familiarity); [Priming](#concept-priming).
+[]{#concept-accessibility}**Accessibility.** Main treatment: [Ch. 13](chapters/13-priming-fluency-and-familiarity.qmd#chapter-13-start). Causal-inference case in the research note: [Ch. 1, Mars publicity](chapters/01-understanding-decision-making.qmd#context-examples-extension). Related: attention in [Ch. 3](chapters/03-limited-attention.qmd#chapter-03-start) and availability in [Ch. 9](chapters/09-availability-affect-and-representativeness.qmd#chapter-09-start). *See also:* [Cognitive ease](#concept-cognitive-ease); [Familiarity](#concept-familiarity); [Priming](#concept-priming).
 
 []{#concept-acquisition-utility}**Acquisition utility.** Main treatment: [Ch. 19](chapters/19-mental-accounting.qmd#chapter-20-start). *See also:* [Transaction utility](#concept-transaction-utility); [Mental accounting](#concept-mental-accounting).
 
@@ -82,7 +82,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-attrition}**Attrition.** Main treatment: [Appendix D, Attrition and missing outcomes](appendices/appendix-e-how-behavioral-evidence-is-built.qmd#attrition-and-missing-outcomes). *See also:* [Noncompliance](#concept-noncompliance); [Treatment fidelity](#concept-treatment-fidelity).
 
-[]{#concept-audience-model}**Audience model.** Main persuasion diagnosis: [Ch. 30](chapters/30-persuasion.qmd#chapter-30-start). Story and message applications: [Chs. 31](chapters/31-storytelling.qmd#chapter-31-start) and [32](chapters/32-message-design.qmd#chapter-32-start). *See also:* [Model updating](#concept-model-updating); [Motive–message fit](#concept-motive-message-fit); [Persuasion](#concept-persuasion).
+[]{#concept-audience-model}**Audience model.** The [revised platform proposal in Ch. 30](chapters/30-persuasion.qmd#the-platform-proposal-redesigned) addresses employees’ concerns about monitoring as well as efficiency. Story and message applications: [Chs. 31](chapters/31-storytelling.qmd#chapter-31-start) and [32](chapters/32-message-design.qmd#chapter-32-start). *See also:* [Model updating](#concept-model-updating); [Motive–message fit](#concept-motive-message-fit); [Persuasion](#concept-persuasion).
 
 []{#concept-authority}**Authority.** Main treatment: [Ch. 28](chapters/28-social-influence.qmd#authority-and-responsibility). Process safeguard: [Ch. 41](chapters/41-decision-hygiene.qmd#chapter-41-start). *See also:* [Groupthink](#concept-groupthink); [Influence cues](#concept-influence-cues); [Responsibility](#concept-responsibility); [Pluralistic ignorance](#concept-pluralistic-ignorance).
 
@@ -132,7 +132,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-bounded-rationality}**Bounded rationality.** Main treatment: [Ch. 2](chapters/02-structuring-a-decision.qmd#chapter-02-start). Heuristic application: [Ch. 8](chapters/08-intuition-and-deliberation.qmd#chapter-08-start). Strategic application: [Ch. 23](chapters/23-strategic-interdependence.qmd#limited-strategic-depth-level-k). *See also:* [Rationality](#concept-rationality); [Satisficing](#concept-satisficing).
 
-[]{#concept-bracketing}**Bracketing.** Main treatment: [Ch. 19, Four operations: label, close, couple, and bracket](chapters/19-mental-accounting.qmd#four-operations-label-bracket-couple-and-close). *See also:* [Fungibility](#concept-fungibility); [Mental accounting](#concept-mental-accounting).
+[]{#concept-bracketing}**Bracketing.** Main treatment: [Ch. 19, Four operations: label, couple, close, and bracket](chapters/19-mental-accounting.qmd#four-operations-label-bracket-couple-and-close). *See also:* [Fungibility](#concept-fungibility); [Mental accounting](#concept-mental-accounting).
 
 []{#concept-brain-evolution}**Brain evolution.** Bennett's five-breakthrough first-approximation model and its limits: [Appendix B, Bennett's five proposed breakthroughs](appendices/appendix-b-evolutionary-explanations-of-value-choice-and-rationality.qmd#bennett-five-breakthroughs). Distinction between sensory prediction and model-based simulation: [Ch. 4](chapters/04-predictive-mind.qmd#chapter-04-start). *See also:* [Evolutionary explanation](#concept-evolutionary-explanation); [Mentalizing](#concept-mentalizing); [Valuation](#concept-valuation).
 
@@ -236,7 +236,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-context-dependent-memory}**Context-dependent memory.** Environmental retrieval cues, with limits and links to reconstructive memory. [Ch. 13](chapters/13-priming-fluency-and-familiarity.qmd#context-dependent-memory).
 
-[]{#concept-contextual-comparison}**Contextual comparison.** Main synthesis: [Ch. 11, Three forms of contextual comparison](chapters/11-anchors-halos-and-decoys.qmd#three-forms-of-contextual-comparison). *See also:* [Anchoring](#concept-anchoring); [Decoy effect](#concept-decoy-effect); [Halo effect](#concept-halo-effect).
+[]{#concept-contextual-comparison}**Contextual comparison.** Main synthesis: [Ch. 11, Match the correction to the comparison](chapters/11-anchors-halos-and-decoys.qmd#three-forms-of-contextual-comparison). *See also:* [Anchoring](#concept-anchoring); [Decoy effect](#concept-decoy-effect); [Halo effect](#concept-halo-effect).
 
 []{#concept-contingent-contract}**Contingent contract.** Main treatment: [Ch. 38](chapters/38-designing-better-agreements.qmd#chapter-38-start). *See also:* [Differing forecasts](#concept-differing-forecasts); [MESO (multiple equivalent simultaneous offers)](#concept-meso-multiple-equivalent-simultaneous-offers); [Agreement design](#concept-agreement-design).
 
@@ -256,7 +256,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-cultural-transmission}**Cultural transmission.** Main treatment: [Ch. 26](chapters/26-social-norms-and-conformity.qmd#chapter-26-start). *See also:* [Cumulative culture](#concept-cumulative-culture); [Social learning](#concept-social-learning).
 
-[]{#concept-culture}**Culture.** Main treatment: [Ch. 29](chapters/29-culture-personality-and-identity.qmd#chapter-29-start). Focal points and shared conventions: [Ch. 24](chapters/24-coordination-and-focal-points.qmd#culture-and-coordination). Historical coordination demands: [rice and wheat](chapters/29-culture-personality-and-identity.qmd#how-livelihoods-can-shape-cultural-learning). Persistence and change: [social climate](chapters/29-culture-personality-and-identity.qmd#a-social-climate-can-outlast-its-founders). Social-learning foundation: [Ch. 26](chapters/26-social-norms-and-conformity.qmd#chapter-26-start). *See also:* [Cultural differences in negotiation](#concept-cultural-differences-in-negotiation); [Identity](#concept-identity); [Meaning audit](#concept-meaning-audit).
+[]{#concept-culture}**Culture.** Main treatment: [Ch. 29](chapters/29-culture-personality-and-identity.qmd#chapter-29-start). Hiring and socialization in [organizations](chapters/29-culture-personality-and-identity.qmd#organizations-are-local-cultures). Focal points and shared conventions: [Ch. 24](chapters/24-coordination-and-focal-points.qmd#culture-and-coordination). Historical coordination demands: [rice and wheat](chapters/29-culture-personality-and-identity.qmd#how-livelihoods-can-shape-cultural-learning). Persistence and change: [social climate](chapters/29-culture-personality-and-identity.qmd#a-social-climate-can-outlast-its-founders). Social-learning foundation: [Ch. 26](chapters/26-social-norms-and-conformity.qmd#chapter-26-start). *See also:* [Cultural differences in negotiation](#concept-cultural-differences-in-negotiation); [Identity](#concept-identity); [Meaning audit](#concept-meaning-audit).
 
 []{#concept-cumulative-culture}**Cumulative culture.** Main treatment: [Ch. 26](chapters/26-social-norms-and-conformity.qmd#chapter-26-start). *See also:* [Cultural transmission](#concept-cultural-transmission); [Social learning](#concept-social-learning).
 
@@ -300,11 +300,11 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-decomposition}**Decomposition.** Structured-judgment treatment: [Ch. 41, Define and decompose before evaluating](chapters/41-decision-hygiene.qmd#define-and-decompose-before-evaluating). *See also:* [Aggregation of judgments](#concept-aggregation-of-judgments); [Structured judgment](#concept-structured-judgment).
 
-[]{#concept-decoy-effect}**Decoy effect.** Benchmark challenge: [Ch. 1, Subscription menu](chapters/01-understanding-decision-making.qmd#representation-and-comparison). Main treatment: [Ch. 11](chapters/11-anchors-halos-and-decoys.qmd#the-decoy-changes-the-comparison). Choice deferral and overload: [Ch. 40](chapters/40-choice-architecture.qmd#choice-overload-contrast-and-decoys). *See also:* [Choice overload](#concept-choice-overload); [Contrast principle](#concept-contrast-principle); [Regularity principle](#concept-regularity-principle).
+[]{#concept-decoy-effect}**Decoy effect.** Benchmark challenge: [Ch. 1, Subscription menu](chapters/01-understanding-decision-making.qmd#the-subscription-option-nobody-chose). Main treatment: [Ch. 11](chapters/11-anchors-halos-and-decoys.qmd#the-decoy-changes-the-comparison). Choice deferral and overload: [Ch. 40](chapters/40-choice-architecture.qmd#choice-overload-contrast-and-decoys). *See also:* [Choice overload](#concept-choice-overload); [Contrast principle](#concept-contrast-principle); [Regularity principle](#concept-regularity-principle).
 
 []{#concept-default-mode-network}**Default mode network.** Internally directed cognition and coordination with control networks. [Ch. 3](chapters/03-limited-attention.qmd#attention-brain-networks).
 
-[]{#concept-defaults}**Defaults.** Opening organ-donation case: [Ch. 1](chapters/01-understanding-decision-making.qmd#the-path-from-intention-to-action). Main treatment: [Ch. 40](chapters/40-choice-architecture.qmd#chapter-40-start). Competing-mechanism audit: [Ch. 17](chapters/17-prospect-theory.qmd#chapter-17-start). *See also:* [Active choice](#concept-active-choice); [Status quo bias](#concept-status-quo-bias); [Switching costs](#concept-switching-costs).
+[]{#concept-defaults}**Defaults.** Organ-donation comparison: [Ch. 1](chapters/01-understanding-decision-making.qmd#the-path-from-intention-to-action). Main treatment: [Ch. 40](chapters/40-choice-architecture.qmd#chapter-40-start). Competing-mechanism audit: [Ch. 17](chapters/17-prospect-theory.qmd#chapter-17-start). *See also:* [Active choice](#concept-active-choice); [Status quo bias](#concept-status-quo-bias); [Switching costs](#concept-switching-costs).
 
 []{#concept-dehumanization}**Dehumanization.** Denying human qualities as a route to moral disengagement: [Ch. 7](chapters/07-rationalization.qmd#dehumanization-and-moral-disengagement).
 
@@ -514,7 +514,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-habituation}**Habituation.** Reduced responding to repeated stimulation, distinguished from habit formation and reward prediction: [Ch. 21](chapters/21-habits-wanting-and-self-control.qmd#habituation-and-reward-expectations). *See also:* [Habit](#concept-habit); [Dopamine and reward prediction error](#concept-dopamine-and-reward-prediction-error).
 
-[]{#concept-halo-effect}**Halo effect.** Main treatment: [Ch. 11](chapters/11-anchors-halos-and-decoys.qmd#chapter-11-start). Structured-judgment safeguard: [Ch. 41](chapters/41-decision-hygiene.qmd#chapter-41-start). *See also:* [Horn effect](#concept-horn-effect); [Contextual comparison](#concept-contextual-comparison).
+[]{#concept-halo-effect}**Halo effect.** Main treatment: [Ch. 11](chapters/11-anchors-halos-and-decoys.qmd#halo-and-horn-effects). Structured-judgment safeguard: [Ch. 41](chapters/41-decision-hygiene.qmd#chapter-41-start). *See also:* [Horn effect](#concept-horn-effect); [Contextual comparison](#concept-contextual-comparison).
 
 []{#concept-happiness}**Happiness.** Main treatment: [Ch. 22](chapters/22-deciding-for-a-better-life.qmd#chapter-22-start). *See also:* [Experienced utility](#concept-experienced-utility); [Life evaluation](#concept-life-evaluation); [Subjective well-being](#concept-subjective-well-being).
 
@@ -540,7 +540,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-hormones-and-context}**Hormones and context.** Testosterone, oxytocin, experimental contrasts, and the limits of chemical personality labels: [Ch. 6](chapters/06-valuation.qmd#hormones-and-social-context).
 
-[]{#concept-horn-effect}**Horn effect.** Main treatment: [Ch. 11](chapters/11-anchors-halos-and-decoys.qmd#chapter-11-start). *See also:* [Halo effect](#concept-halo-effect).
+[]{#concept-horn-effect}**Horn effect.** Main treatment: [Ch. 11](chapters/11-anchors-halos-and-decoys.qmd#halo-and-horn-effects). *See also:* [Halo effect](#concept-halo-effect).
 
 []{#concept-hot-stove-effect}**Hot-stove effect.** Main treatment: [Ch. 18](chapters/18-decisions-from-experience.qmd#chapter-18-start). *See also:* [Decisions from experience](#concept-decisions-from-experience); [Sampling policy](#concept-sampling-policy).
 
@@ -560,7 +560,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-illusion-of-control}**Illusion of control.** Control beliefs about chance outcomes, separated from merely valuing choice. [Ch. 15](chapters/15-randomness-and-overconfidence.qmd#illusion-of-control).
 
-[]{#concept-illusory-truth-effect}**Illusory truth effect.** Main treatment: [Ch. 13](chapters/13-priming-fluency-and-familiarity.qmd#chapter-13-start). Message-design safeguard: [Ch. 32](chapters/32-message-design.qmd#chapter-32-start). *See also:* [Familiarity](#concept-familiarity); [Fluency](#concept-fluency); [Repetition](#concept-repetition).
+[]{#concept-illusory-truth-effect}**Illusory truth effect.** Main treatment: [Ch. 13](chapters/13-priming-fluency-and-familiarity.qmd#repetition-and-perceived-truth). Message-design safeguard: [Ch. 32](chapters/32-message-design.qmd#chapter-32-start). *See also:* [Familiarity](#concept-familiarity); [Fluency](#concept-fluency); [Repetition](#concept-repetition).
 
 []{#concept-impact-bias}**Impact bias.** Main treatment: [Ch. 22](chapters/22-deciding-for-a-better-life.qmd#chapter-22-start). *See also:* [Affective forecasting](#concept-affective-forecasting); [Focalism](#concept-focalism); [Projection bias](#concept-projection-bias).
 
@@ -588,7 +588,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-informational-influence}**Informational influence.** Main treatment and contrast with normative influence: [Ch. 26](chapters/26-social-norms-and-conformity.qmd#conformity-is-an-outcome-not-a-mechanism). *See also:* [Conformity](#concept-conformity); [Normative influence](#concept-normative-influence); [Social learning](#concept-social-learning).
 
-[]{#concept-information-cascade}**Information cascade.** Main treatment: [Ch. 26](chapters/26-social-norms-and-conformity.qmd#chapter-26-start). Market application: [Ch. 27](chapters/27-markets-mispricing-and-bubbles.qmd#chapter-27-start). *See also:* [Conformity](#concept-conformity); [Social learning](#concept-social-learning).
+[]{#concept-information-cascade}**Information cascade.** Main treatment: [Ch. 26](chapters/26-social-norms-and-conformity.qmd#social-proof-is-a-cue-a-cascade-is-a-mechanism). Market application: [Ch. 27](chapters/27-markets-mispricing-and-bubbles.qmd#chapter-27-start). *See also:* [Conformity](#concept-conformity); [Social learning](#concept-social-learning).
 
 []{#concept-information-verification}**Information verification.** Distinguishing claims from impressions of honesty: [Ch. 33](chapters/33-communication.qmd#lie-detection). Negotiation treatment: [Ch. 35](chapters/35-negotiation-as-joint-decision-making.qmd#chapter-35-start) and [Ch. 38, Verify consequential claims](chapters/38-designing-better-agreements.qmd#replace-lie-detection-with-claim-verification). *See also:* [Deception](#concept-deception); [Lie detection](#concept-lie-detection); [Staged disclosure](#concept-staged-disclosure).
 
@@ -696,7 +696,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-mentalizing}**Mentalizing.** Bennett's proposed evolutionary stage for representing one's own and others' minds: [Appendix B](appendices/appendix-b-evolutionary-explanations-of-value-choice-and-rationality.qmd#bennett-five-breakthroughs). Decision applications: [Ch. 23](chapters/23-strategic-interdependence.qmd#chapter-23-start) and [Ch. 33](chapters/33-communication.qmd#chapter-33-start). *See also:* [Brain evolution](#concept-brain-evolution); [Mind-reading](#concept-mind-reading); [Strategic interdependence](#concept-strategic-interdependence).
 
-[]{#concept-mere-exposure}**Mere exposure.** Main treatment: [Ch. 13](chapters/13-priming-fluency-and-familiarity.qmd#repetition-can-become-liking-and-truth). *See also:* [Familiarity](#concept-familiarity); [Liking](#concept-liking); [Repetition](#concept-repetition).
+[]{#concept-mere-exposure}**Mere exposure.** Main treatment: [Ch. 13](chapters/13-priming-fluency-and-familiarity.qmd#when-a-familiar-design-grows-more-appealing). *See also:* [Familiarity](#concept-familiarity); [Liking](#concept-liking); [Repetition](#concept-repetition).
 
 []{#concept-meso-multiple-equivalent-simultaneous-offers}**MESO (multiple equivalent simultaneous offers).** Worked example and equivalence check in [Ch. 37](chapters/37-integrative-negotiation.qmd#compare-equivalent-simultaneous-offers). Implementation in [Ch. 38](chapters/38-designing-better-agreements.qmd#start-with-a-minimum-viable-agreement). *See also:* [Contingent contract](#concept-contingent-contract) and [Integrative negotiation](#concept-integrative-negotiation).
 
@@ -722,7 +722,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-motivation}**Motivation.** Valuation and motive systems: [Ch. 6](chapters/06-valuation.qmd#motives-change-the-decision-landscape). Evolutionary and developmental comparison: [Appendix B](appendices/appendix-b-evolutionary-explanations-of-value-choice-and-rationality.qmd#maslow-and-kenrick). B=MAP component: [Ch. 39](chapters/39-behavior-design.qmd#diagnose-the-moment-with-bmap). *See also:* [Ability](#concept-ability); [Maslow's hierarchy of needs](#concept-maslow-hierarchy-of-needs); [Prompt](#concept-prompt).
 
-[]{#concept-motive-message-fit}**Motive–message fit.** Opening museum-message case: [Ch. 1](chapters/01-understanding-decision-making.qmd#social-meaning-accessibility-and-active-motive). Valuation treatment: [Ch. 6, Motives change the decision landscape](chapters/06-valuation.qmd#motives-change-the-decision-landscape). *See also:* [Audience model](#concept-audience-model); [Persuasion](#concept-persuasion); [Valuation](#concept-valuation).
+[]{#concept-motive-message-fit}**Motive–message fit.** Museum advertising experiment in the research note: [Ch. 1](chapters/01-understanding-decision-making.qmd#social-meaning-accessibility-and-active-motive). Valuation treatment: [Ch. 6, Motives change the decision landscape](chapters/06-valuation.qmd#motives-change-the-decision-landscape). *See also:* [Audience model](#concept-audience-model); [Persuasion](#concept-persuasion); [Valuation](#concept-valuation).
 
 []{#concept-multiattribute-value}**Multiattribute value.** Practical use: [Ch. 2, Make values and trade-offs inspectable](chapters/02-structuring-a-decision.qmd#make-values-and-trade-offs-inspectable). Formal treatment: [Appendix A](appendices/appendix-a-rational-choice-and-decision-analysis.qmd#multiattribute-value). *See also:* [Cardinal value](#concept-cardinal-value); [Trade-offs](#concept-trade-offs); [Valuation](#concept-valuation).
 
@@ -734,7 +734,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-naive-diversification}**Naive diversification.** The 1/n allocation rule and how the menu can shape a portfolio. [Ch. 19](chapters/19-mental-accounting.qmd#when-the-menu-becomes-the-portfolio).
 
-[]{#concept-narrative-persuasion}**Narrative persuasion.** Main treatment: [Ch. 31](chapters/31-storytelling.qmd#chapter-31-start). Message construction: [Ch. 32](chapters/32-message-design.qmd#chapter-32-start). *See also:* [Identification with a character](#concept-character-identification); [Transportation](#concept-transportation); [Story–evidence braid](#concept-story-evidence-braid).
+[]{#concept-narrative-persuasion}**Narrative persuasion.** Main treatment: [Ch. 31](chapters/31-storytelling.qmd#four-mechanisms-of-narrative-persuasion). Message construction: [Ch. 32](chapters/32-message-design.qmd#chapter-32-start). *See also:* [Identification with a character](#concept-character-identification); [Transportation](#concept-transportation); [Story–evidence braid](#concept-story-evidence-braid).
 
 []{#concept-narrator}**Narrator.** Main treatment: [Ch. 7](chapters/07-rationalization.qmd#chapter-07-start). *See also:* [Confabulation](#concept-confabulation); [Post-choice rationalization](#concept-post-choice-rationalization); [Reasons versus causes](#concept-reasons-versus-causes).
 
@@ -912,7 +912,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-rationality}**Rationality.** Foundational benchmark and context-sensitive tests: [Ch. 1](chapters/01-understanding-decision-making.qmd#a-rational-benchmark). Prescriptive repair: [Ch. 2](chapters/02-structuring-a-decision.qmd#chapter-02-start). Formal foundation: [Appendix A](appendices/appendix-a-rational-choice-and-decision-analysis.qmd). Comparison of coherence, epistemic, instrumental, procedural, ecological, and resource standards—and their distinction from evolutionary explanation: [Appendix B](appendices/appendix-b-evolutionary-explanations-of-value-choice-and-rationality.qmd#rationality-has-more-than-one-benchmark). Risk benchmark: [Ch. 16](chapters/16-risk-and-uncertainty.qmd#chapter-16-start). Strategic benchmark: [Ch. 23](chapters/23-strategic-interdependence.qmd#chapter-23-start). *See also:* [Bounded rationality](#concept-bounded-rationality); [Ecological rationality](#concept-ecological-rationality); [Resource rationality](#concept-resource-rationality).
 
-[]{#concept-reactance}**Reactance.** Main treatment: [Ch. 30](chapters/30-persuasion.qmd#chapter-30-start). Choice-design safeguard: [Ch. 40](chapters/40-choice-architecture.qmd#chapter-40-start). *See also:* [Autonomy](#concept-autonomy); [Persuasion](#concept-persuasion).
+[]{#concept-reactance}**Reactance.** Main treatment: [Ch. 30](chapters/30-persuasion.qmd#resistance-and-reactance). Choice-design safeguard: [Ch. 40](chapters/40-choice-architecture.qmd#chapter-40-start). *See also:* [Autonomy](#concept-autonomy); [Persuasion](#concept-persuasion).
 
 []{#concept-reason-giving}**Reason-giving.** Conditional compliance evidence: [Ch. 28](chapters/28-social-influence.qmd#social-influence-cues). *See also:* [Influence cues](#concept-influence-cues); [Logos](#concept-logos).
 
@@ -932,7 +932,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-regression-to-the-mean}**Regression to the mean.** Main treatment: [Ch. 15](chapters/15-randomness-and-overconfidence.qmd#chapter-15-start). *See also:* [Random variation](#concept-random-variation); [Small samples](#concept-small-samples).
 
-[]{#concept-regularity-principle}**Regularity principle.** Opening decoy test: [Ch. 1, Subscription menu](chapters/01-understanding-decision-making.qmd#representation-and-comparison). Main contextual-comparison treatment: [Ch. 11](chapters/11-anchors-halos-and-decoys.qmd#the-decoy-changes-the-comparison). *See also:* [Decoy effect](#concept-decoy-effect); [Rationality](#concept-rationality).
+[]{#concept-regularity-principle}**Regularity principle.** Subscription-menu comparison: [Ch. 1, Subscription menu](chapters/01-understanding-decision-making.qmd#the-subscription-option-nobody-chose). Main contextual-comparison treatment: [Ch. 11](chapters/11-anchors-halos-and-decoys.qmd#the-decoy-changes-the-comparison). *See also:* [Decoy effect](#concept-decoy-effect); [Rationality](#concept-rationality).
 
 []{#concept-relationship-quality}**Relationship quality.** Responsiveness, trust, affection, conflict, strain, safety, and repair within important ties: [Ch. 22, How choices affect relationships and social support](chapters/22-deciding-for-a-better-life.qmd#connection-is-part-of-the-outcome). Communication and repair: [Ch. 34](chapters/34-connection.qmd#chapter-34-start). *See also:* [Perceived support](#concept-perceived-support); [Social connection](#concept-social-connection); [Verified understanding](#concept-verified-understanding).
 
@@ -1094,7 +1094,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-stay-on-your-side-of-the-net}**Stay on your side of the net.** State observed behavior and experienced impact; ask about intent: [Ch. 34](chapters/34-connection.qmd#cross-the-net-carefully).
 
-[]{#concept-story-evidence-braid}**Story–evidence braid.** Main message-design treatment: [Ch. 32](chapters/32-message-design.qmd#chapter-32-start). Narrative foundation: [Ch. 31](chapters/31-storytelling.qmd#chapter-31-start). *See also:* [Evidence-aligned message](#concept-evidence-aligned-message); [Narrative persuasion](#concept-narrative-persuasion).
+[]{#concept-story-evidence-braid}**Story–evidence braid.** Main message-design treatment: [Ch. 32](chapters/32-message-design.qmd#the-story-evidence-braid). Narrative foundation: [Ch. 31](chapters/31-storytelling.qmd#chapter-31-start). *See also:* [Evidence-aligned message](#concept-evidence-aligned-message); [Narrative persuasion](#concept-narrative-persuasion).
 
 []{#concept-strategic-interdependence}**Strategic interdependence.** Main treatment: [Ch. 23](chapters/23-strategic-interdependence.qmd#chapter-23-start). Coordination application: [Ch. 24](chapters/24-coordination-and-focal-points.qmd#chapter-24-start). Negotiation application: [Ch. 35](chapters/35-negotiation-as-joint-decision-making.qmd#chapter-35-start). *See also:* [Game theory](#concept-game-theory); [Strategic uncertainty](#concept-strategic-uncertainty).
 

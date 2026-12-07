@@ -22,9 +22,7 @@ The training participants might improve because of the programme, because unusua
 
 ## Examine the comparison, measure, and estimate {#read-each-boundary-in-four-moves}
 
-A useful account of evidence identifies the comparison, the outcome, and the explanation being tested. Methodological details in the footnotes let you examine a result more closely.
-
-For the training example, knowing that the outcome was a short knowledge test directs attention to what participants learned. A follow-up measure of workplace performance would answer a different practical question.
+Suppose the provider shows you the test behind the advertised 20% gain. Trainees answered more questions correctly at the end of the course than at the start. You now know what improved and when. If the purchasing decision turns on whether staff will do better work, you still need a workplace measure. If it turns on whether the training caused the improvement, you also need a credible comparison with what would have happened without it.
 
 []{#separate-size-from-certainty}
 
@@ -69,7 +67,7 @@ For any claim you might use, ask:
 5. **Where might the finding change?** Consider the population, task, and setting.
 6. **What evidence would change my confidence?** Make the belief open to revision.
 
-You do not need to become a methods specialist before reading the book. Keep these questions nearby, and return to them when a result surprises you or seems useful. [Appendix C](appendices/appendix-literature-review.qmd#conducting-and-writing-a-literature-review) shows how to use them across a literature, explain what is known, and identify what remains unresolved. [Appendix D](appendices/appendix-e-how-behavioral-evidence-is-built.qmd#running-an-experimental-study-from-question-to-credible-evidence) turns a research question into a study; [Appendix E](appendices/appendix-f-when-evidence-breaks.qmd#when-evidence-breaks-the-replication-crisis-and-research-integrity) explains how replication and research integrity shape the evidence available to us.
+What would you say to the training provider now? “Show me how comparable employees performed at work, with and without the course, and over what period.” That request identifies evidence that could change the purchase decision. Use the same questions when a finding in this book surprises you. [Appendix C](appendices/appendix-literature-review.qmd#conducting-and-writing-a-literature-review) shows how to use them across a literature, explain what is known, and identify what remains unresolved. [Appendix D](appendices/appendix-e-how-behavioral-evidence-is-built.qmd#running-an-experimental-study-from-question-to-credible-evidence) turns a research question into a study; [Appendix E](appendices/appendix-f-when-evidence-breaks.qmd#when-evidence-breaks-the-replication-crisis-and-research-integrity) explains how replication and research integrity shape the evidence available to us.
 
 After applying the questions to the training claim, try the comparison in [Chapter 40](chapters/40-choice-architecture.qmd#choice-architecture-the-environment-gets-a-vote). DellaVigna and Linos (2022) compare published nudge studies with government trials. Ask which differences concern the interventions and which concern how results became available.
 

@@ -58,11 +58,11 @@ Before choosing an intervention, compare the tools available:
 
 The choice among the instruments in @tbl-35-policy-tools depends on the obstacle. A reminder may help someone who forgets an appointment; an unaffordable service calls for a response to cost. Likewise, a clearer menu cannot supply a useful option that the institution never offered.
 
-## The plausible path: where architecture enters the loop
+## Follow the employee through enrollment {#the-plausible-path-where-architecture-enters-the-loop}
 
 []{#fig-choice-architecture}
 
-To locate the barrier a design must address, trace the proposal from its objective to what the person can choose, understand, do, and correct:
+Take the employee’s place at the retirement form. You want to save for later and still cover next month’s bills. Before accepting 6 percent, can you see what would come out of your next paycheck? If you accept today, can you find where to change it next month? Following the same person through those two visits brings five design choices into view.
 
 1. **Objective.** What outcome is being improved, for whom, and according to whose values?
 2. **Menu.** Which options are available, missing, grouped, ordered, or made normal?
@@ -232,6 +232,20 @@ Keep records of the paths shown, provide understandable controls, and examine ou
 
 Dark patterns are not only hypothetical. Design research has catalogued interfaces that obstruct, sneak, pressure, or misdirect, and a large crawl documented such patterns across shopping websites (Gray et al., 2018; Mathur et al., 2019). Continuous personalization and experimentation raise the governance burden: the same system can expose different people to different paths while leaving no shared interface for outsiders to inspect.
 
+[]{#worked-example-subscription-and-cancellation-sludge}
+
+Walk through @tbl-subscription-entry-exit once as a customer who wants to join and once as a customer who wants to leave. At each point record whether the next action is visible and how much work it takes to finish.
+
+| Path | What the customer can do | What the design requires |
+| --- | --- | --- |
+| Join | Accept the visible subscription offer. | One click at the point of choice. |
+| Leave | Look for the cancellation route and confirm the request. | Nine screens in the opening example before the commitment ends. |
+: Entry and exit in the illustrative subscription design {#tbl-subscription-entry-exit}
+
+Suppose a retention screen says it protects customers from cancelling by mistake. Give someone who intends to cancel a concrete task: stop the next renewal and find confirmation that the charges will end. Record where they hesitate, whether the next action is visible, and whether they finish. Someone who gives up halfway still counts as a retained subscriber. A retention metric alone would register that failure as success.
+
+A defensible redesign makes the current plan, renewal date, total cost, data consequences, and cancellation control visible in the same account area. Leaving should require confirmation proportionate to the consequences, not endurance. A brief, freely dismissible offer to pause or change plans may be legitimate when it does not obscure cancellation. Evaluation should include successful cancellation, time and errors, unwanted renewals, complaints, and differential burden—not only retained revenue.
+
 []{#ethics-and-governance-helping-steering-or-manipulating}
 
 For these digital paths, a technically available option may still be difficult to exercise. A cancellation route that requires exceptional time or persistence provides little practical freedom to leave. Use @tbl-35-ethics to examine both what the design offers and what using it actually requires, including the effort needed to refuse or correct a choice:
@@ -270,7 +284,7 @@ A null result narrows the inquiry only when the study can distinguish the explan
 
 ## Apply the plausible-path design cycle
 
-Use a short record linking the target outcome, diagnosed barrier, proposed change, comparison, and review date. Include a competing intervention and a possible harm. The two examples below show why following the full path can change the diagnosis.
+Use a short record linking the target outcome, diagnosed barrier, proposed change, comparison, and review date. Include a competing intervention and a possible harm. Now try the same approach in a clinic, where a missing step can cost someone a visit they wanted.
 
 
 
@@ -279,20 +293,6 @@ Use a short record linking the target outcome, diagnosed barrier, proposed chang
 Suppose a clinic wants to reduce missed appointments. A reminder seems a direct way to recover unused slots, but a patient who cannot reach the clinic gains no transport from another message. The same missed visit can call for a different intervention. Before spending effort on reminders, the team checks whether missed visits cluster by time, transport access, language, cost, waiting time, or difficulty cancelling.
 
 If forgetting is important, a reminder can state the time, place, preparation, and one-tap paths to confirm, reschedule, or cancel. The message arrives while action is possible. The clinic measures attendance, timely cancellation, rescheduling, staff burden, and subgroup effects. If transport or unpredictable work is the real barrier, reminders alone will disappoint; flexible scheduling or service redesign is needed.
-
-[]{#worked-example-subscription-and-cancellation-sludge}
-
-Walk through @tbl-subscription-entry-exit once as a customer who wants to join and once as a customer who wants to leave. At each point record whether the next action is visible and how much work it takes to finish.
-
-| Path | What the customer can do | What the design requires |
-| --- | --- | --- |
-| Join | Accept the visible subscription offer. | One click at the point of choice. |
-| Leave | Look for the cancellation route and confirm the request. | Nine screens in the opening example before the commitment ends. |
-: Entry and exit in the illustrative subscription design {#tbl-subscription-entry-exit}
-
-A digital service can be joined with one prominent button but requires a search, password re-entry, retention offers, and a telephone call to leave. The business may describe each screen as an opportunity to prevent an accidental cancellation. The full path reveals a different objective: friction is asymmetric, the expected revenue from inattention accrues to the designer, and exit exists formally while being costly in practice.
-
-A defensible redesign makes the current plan, renewal date, total cost, data consequences, and cancellation control visible in the same account area. Leaving should require confirmation proportionate to the consequences, not endurance. A brief, freely dismissible offer to pause or change plans may be legitimate when it does not obscure cancellation. Evaluation should include successful cancellation, time and errors, unwanted renewals, complaints, and differential burden—not only retained revenue.
 
 ## Practice Lab: architecture autopsy and redesign
 

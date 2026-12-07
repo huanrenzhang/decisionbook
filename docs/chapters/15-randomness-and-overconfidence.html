@@ -615,9 +615,9 @@ window.Quarto = {
   <li><a href="#learning-goals" id="toc-learning-goals" class="nav-link active" data-scroll-target="#learning-goals">Learning goals</a></li>
   <li><a href="#which-sequence-looks-random" id="toc-which-sequence-looks-random" class="nav-link" data-scroll-target="#which-sequence-looks-random">Randomness and apparent patterns</a></li>
   <li><a href="#small-samples-swing-widely" id="toc-small-samples-swing-widely" class="nav-link" data-scroll-target="#small-samples-swing-widely">Small samples swing widely</a></li>
+  <li><a href="#regression-to-the-mean" id="toc-regression-to-the-mean" class="nav-link" data-scroll-target="#regression-to-the-mean">Regression to the mean</a></li>
   <li><a href="#streaks-require-a-process-model" id="toc-streaks-require-a-process-model" class="nav-link" data-scroll-target="#streaks-require-a-process-model">Streaks require a process model</a></li>
   <li><a href="#clusters-and-the-search-for-causes" id="toc-clusters-and-the-search-for-causes" class="nav-link" data-scroll-target="#clusters-and-the-search-for-causes">Clusters and the search for causes</a></li>
-  <li><a href="#regression-to-the-mean" id="toc-regression-to-the-mean" class="nav-link" data-scroll-target="#regression-to-the-mean">Regression to the mean</a></li>
   <li><a href="#superstition" id="toc-superstition" class="nav-link" data-scroll-target="#superstition">Superstition and the illusion of control</a></li>
   <li><a href="#confidence-must-face-a-distribution" id="toc-confidence-must-face-a-distribution" class="nav-link" data-scroll-target="#confidence-must-face-a-distribution">Overconfidence: three different errors</a></li>
   <li><a href="#calibration-makes-confidence-answerable" id="toc-calibration-makes-confidence-answerable" class="nav-link" data-scroll-target="#calibration-makes-confidence-answerable">Calibration makes confidence answerable</a>
@@ -745,28 +745,7 @@ SE(\hat p)=\sqrt{\frac{p(1-p)}{n}}.
 </div>
 </div>
 <p>Selection magnifies the problem. The branch reached headquarters’ agenda because its quarter was unusually bad, just as a fund enters a performance ranking because its returns were unusually good. In both cases, temporary variation has helped select the evidence we are about to explain.</p>
-<p>When decisions cannot wait or populations are inherently small, the available sample must still inform action. Report uncertainty and identify which conclusion depends on one or two observations. Where cases are sufficiently comparable, shrinkage methods pull unstable estimates toward the wider average rather than taking each small sample at face value; the regression section below explains that logic.</p>
-</section>
-<section id="streaks-require-a-process-model" class="level2">
-<h2 data-anchor-id="streaks-require-a-process-model">Streaks require a process model</h2>
-<p>After five reds at roulette, black may feel due. Under independent fair spins, it is not. The wheel has no memory. The <strong>gambler’s fallacy</strong> treats short-run balancing as a physical correction because the sequence is expected to look representative quickly (Clotfelter &amp; Cook, 1993).</p>
-<p>Clotfelter and Cook studied actual bets in Maryland’s daily numbers lottery. Money placed on a particular number fell sharply after that number was drawn, then gradually recovered over several months. Players behaved as if a recent winner had temporarily used up its chance, although successive draws were independent. The pattern is consistent with the gambler’s fallacy. The diagnostic distinction is between a process that resets, such as an independent draw, and one that changes after each outcome, such as drawing cards without replacement.</p>
-<p>The opposite intuition appears after success: a basketball player who has made several shots seems more likely to make the next. That <strong>hot-hand belief</strong> could misread random clustering, or it could reflect genuine state dependence through confidence, fatigue, strategy, defense, learning, or shot selection.</p>
-<p>Gilovich, Vallone, and Tversky (1985) famously argued that observers saw more hot-hand dependence than basketball data supported. Later work identified a finite-sample bias in common comparisons of success following success and showed that some earlier tests understated streakiness (Miller &amp; Sanjurjo, 2018). Resolving the question requires specifying and testing the process:</p>
-<ol type="1">
-<li>What would independent outcomes produce?</li>
-<li>Was the streak pattern chosen before or after examining the data?</li>
-<li>Did opportunities, difficulty, strategy, or selection change during the run?</li>
-<li>Does the pattern replicate with a statistic suited to the sampling process?</li>
-</ol>
-</section>
-<section id="clusters-and-the-search-for-causes" class="level2">
-<h2 data-anchor-id="clusters-and-the-search-for-causes">Clusters and the search for causes</h2>
-<p>A cluster of failures deserves attention because it may reveal a preventable cause. Yet searching more units, periods, or subgroups gives chance more opportunities to produce an impressive cluster (Nickerson, 2002). The practical challenge is to investigate a possible hazard without treating the most striking pattern as its own explanation.</p>
-<p>A disease cluster may reveal a local exposure; a manufacturing cluster may reveal a faulty machine; a set of related forecast errors may reveal a missing variable. The test needs a denominator that includes the number of units, periods, outcomes, subgroups, and models searched. It also needs a mechanism or independent replication that was not selected by the same extreme pattern.</p>
-<p>A useful sequence is:</p>
-<p><strong>Describe → compare with chance → specify a mechanism → predict new observations → replicate.</strong></p>
-<p>Stopping after description rewards the most surprising pattern. Jumping directly to a favored mechanism invites confirmation. A new prediction forces the proposed cause to do work outside the data that suggested it.</p>
+<p>When decisions cannot wait or populations are inherently small, the available sample must still inform action. Report uncertainty and identify which conclusion depends on one or two observations. Where cases are sufficiently comparable, shrinkage methods pull unstable estimates toward the wider average rather than taking each small sample at face value; the branch’s next quarter shows why this adjustment can make sense.</p>
 </section>
 <section id="regression-to-the-mean" class="level2">
 <h2 data-anchor-id="regression-to-the-mean">Regression to the mean</h2>
@@ -813,6 +792,27 @@ Y=\theta+\varepsilon,
 </div>
 </div>
 </div>
+</section>
+<section id="streaks-require-a-process-model" class="level2">
+<h2 data-anchor-id="streaks-require-a-process-model">Streaks require a process model</h2>
+<p>The branch’s initial result gave us some information about its next quarter. Does a run of five reds at roulette give us information about the next spin? Black may feel due. Under independent fair spins, it is not. The wheel has no memory. The <strong>gambler’s fallacy</strong> treats short-run balancing as a physical correction because the sequence is expected to look representative quickly (Clotfelter &amp; Cook, 1993).</p>
+<p>Clotfelter and Cook studied actual bets in Maryland’s daily numbers lottery. Money placed on a particular number fell sharply after that number was drawn, then gradually recovered over several months. Players behaved as if a recent winner had temporarily used up its chance, although successive draws were independent. The pattern is consistent with the gambler’s fallacy. The diagnostic distinction is between a process that resets, such as an independent draw, and one that changes after each outcome, such as drawing cards without replacement.</p>
+<p>The opposite intuition appears after success: a basketball player who has made several shots seems more likely to make the next. That <strong>hot-hand belief</strong> could misread random clustering, or it could reflect genuine state dependence through confidence, fatigue, strategy, defense, learning, or shot selection.</p>
+<p>Gilovich, Vallone, and Tversky (1985) famously argued that observers saw more hot-hand dependence than basketball data supported. Later work identified a finite-sample bias in common comparisons of success following success and showed that some earlier tests understated streakiness (Miller &amp; Sanjurjo, 2018). Resolving the question requires specifying and testing the process:</p>
+<ol type="1">
+<li>What would independent outcomes produce?</li>
+<li>Was the streak pattern chosen before or after examining the data?</li>
+<li>Did opportunities, difficulty, strategy, or selection change during the run?</li>
+<li>Does the pattern replicate with a statistic suited to the sampling process?</li>
+</ol>
+</section>
+<section id="clusters-and-the-search-for-causes" class="level2">
+<h2 data-anchor-id="clusters-and-the-search-for-causes">Clusters and the search for causes</h2>
+<p>A cluster of failures deserves attention because it may reveal a preventable cause. Yet searching more units, periods, or subgroups gives chance more opportunities to produce an impressive cluster (Nickerson, 2002). The practical challenge is to investigate a possible hazard without treating the most striking pattern as its own explanation.</p>
+<p>A disease cluster may reveal a local exposure; a manufacturing cluster may reveal a faulty machine; a set of related forecast errors may reveal a missing variable. The test needs a denominator that includes the number of units, periods, outcomes, subgroups, and models searched. It also needs a mechanism or independent replication that was not selected by the same extreme pattern.</p>
+<p>A useful sequence is:</p>
+<p><strong>Describe → compare with chance → specify a mechanism → predict new observations → replicate.</strong></p>
+<p>Stopping after description rewards the most surprising pattern. Jumping directly to a favored mechanism invites confirmation. A new prediction forces the proposed cause to do work outside the data that suggested it.</p>
 </section>
 <section id="superstition" class="level2">
 <h2 data-anchor-id="superstition">Superstition and the illusion of control</h2>
@@ -925,7 +925,7 @@ Figure&nbsp;15.2: As information accumulated, mean confidence rose without a cor
 <p>The <strong>outside view</strong> starts with the completion-time distribution of comparable projects, then adjusts for differences with predictive evidence (Kahneman &amp; Lovallo, 1993; Lovallo &amp; Kahneman, 2003). The inside view still matters: a project’s steps reveal dependencies and possible delays. Comparing the two prevents a coherent plan from erasing what happened to other coherent plans.</p>
 <p>For the branch manager, the same distinction applies to the rescue plan. A compelling account of why it should work is an inside view. Results from other branches facing comparable conditions provide an outside view. Their disagreement is a reason to examine the assumptions, rather than average the two claims mechanically.</p>
 <p><span id="fig-monty-hall-protocol"></span> <span id="research-lens-information-protocols-change-probability-puzzles"></span></p>
-<p>The <a href="../chapters/14-base-rates-and-bayesian-updating.html#monty-hall-and-the-hosts-rule">two host rules in Chapter 14</a> show how the same visible outcome can carry different information. When a branch reaches headquarters because it had a particularly bad quarter, ask what other branches could have been selected and by which rule.</p>
+<p>To choose comparable branches, ask which others would have come to headquarters’ attention under the same rule. As in <a href="../chapters/14-base-rates-and-bayesian-updating.html#monty-hall-and-the-hosts-rule">the two host procedures in Chapter 14</a>, selection changes what an observation tells us.</p>
 </section>
 <section id="calibration-makes-confidence-answerable" class="level2">
 <h2 data-anchor-id="calibration-makes-confidence-answerable">Calibration makes confidence answerable</h2>
@@ -1044,7 +1044,6 @@ Table&nbsp;15.2: A minimal forecast ledger
 <details class="exercise-disclosure"><summary>Open exercise</summary>
 <div>
 <p>Choose one event that will resolve within four weeks. Produce a complete forecast ledger: an unambiguous event and resolution source, a numerical probability, two reference classes, an inside-view mechanism, one argument against, and a dated update trigger. For a quantity such as cost or completion time, add the 10th, 50th, and 90th percentiles and explain every adjustment away from the outside-view distribution. When the date arrives, enter the outcome and score without revising the original entry. Keep the ledger and identify which assumptions the outcome gives you reason to reconsider. One result may reveal a missing pathway, but calibration and systematic overconfidence require a longer record.</p>
-<p>For the branch manager, put the inside estimate beside a record of comparable quarters and state which dependencies could make the two cases differ. The delay calculation above answers a related outside-view question. Multiplying independent no-delay probabilities is appropriate if the causes are independent. If several delays share a cause, record that dependence before treating the result as a forecast.</p>
 </div>
 </details>
 </section>

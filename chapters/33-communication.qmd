@@ -33,7 +33,19 @@ Words give another person evidence about what we mean. Their interpretation also
 
 []{#shared-reality-in-communication}
 
-The manager and employees need to establish what problem they are meeting to solve. The feeling that they understand or attach similar meaning to the same event is one example of **shared reality** (Echterhoff et al., 2009). That perceived commonality does not require agreement on every issue, and it does not establish truth. Both sides could agree that someone ignored a deadline when the records show that the new date never reached them. Communication must make interpretations clear enough to examine, while evidence tests whether those interpretations fit what happened.
+The manager and employees need to establish what problem they are meeting to solve. The feeling that they have a common understanding of the same event is one example of **shared reality** (Echterhoff et al., 2009). That perceived commonality does not require agreement on every issue, and it does not establish truth. Both sides could agree that someone ignored a deadline when the records show that the new date never reached them. Communication must make interpretations clear enough to examine, while evidence tests whether those interpretations fit what happened.
+
+## A message is a projection {#communication-as-projection}
+
+Before the manager writes, several things are relevant at once: what happened, why the deadline slipped, who can fix the process, and how people might take the news. A message puts those dimensions into a sequence of words. Opening with “accountability” directs attention differently from opening with the handoff that failed. Even if the manager eventually covers every point, the listeners encounter them one at a time and may give some more attention than others.
+
+Compare Africa and Greenland in @fig-communication-projections. A globe keeps their curved surfaces in proportion. A flat map has to choose which relationships to preserve. **Mercator** preserves local angles, so small shapes retain their proportions, but it greatly enlarges areas at high latitudes. Greenland can look as large as Africa even though Africa is about fourteen times its area. **Gall–Peters** preserves relative area, so that difference is visible, but it stretches or flattens shapes.
+
+![One Earth, two projections. The three red circles have equal area on the globe. Mercator enlarges them toward the poles; Gall–Peters preserves their area while changing their shape. Both maps are cropped at 85° north and south. Map data: [Natural Earth](https://www.naturalearthdata.com/).](../figures/communication-projections.svg){#fig-communication-projections fig-alt="A globe and two world maps highlight Africa in a solid fill and Greenland with hatching. Three circles of equal size on the globe appear larger toward the poles on Mercator. On Gall–Peters they change shape but retain equal area. Greenland appears about as large as Africa on Mercator. On Gall–Peters, Africa is about fourteen times the area of Greenland." .phone-fit width=100%}
+
+An account of an event works like a projection: it can preserve what happened in sequence while giving little sense of the pressures people faced, or explain those pressures while leaving the timeline hard to follow. The listener then has to infer the larger situation. Two people can hear the same account and build different versions of it. One hears “accountability” and thinks of assigning blame; another hears a chance to clarify who owns the work. Their attention and prior experience help determine which interpretation seems plausible.
+
+What would let either person discover the misunderstanding before tomorrow’s meeting? Reading the word “accountability” more carefully can tell the employee little about which meaning the manager intended. A reply can give them both some new evidence.
 
 ## Meaning is inferred, tested, and repaired
 
@@ -55,23 +67,11 @@ Power and culture also supply context. “You might revise this” can sound lik
 
 Social categories can offer expectations about unfamiliar people, but a stereotype can crowd out information about the individual. Knowing someone's profession or cultural background does not tell us whether their silence means respect, confusion, or dissent. [Culture, Personality, and Identity](29-culture-personality-and-identity.qmd#chapter-29-start) develops this distinction. In the conversation itself, use context to generate questions, then update from the person's answer.
 
-## A message is a projection {#communication-as-projection}
-
-Before the manager writes, several things are relevant at once: what happened, why the deadline slipped, who can fix the process, and how people might take the news. A message puts those dimensions into a sequence of words. Opening with “accountability” directs attention differently from opening with the handoff that failed. Even if the manager eventually covers every point, the listeners encounter them one at a time and may give some more attention than others.
-
-Compare Africa and Greenland in @fig-communication-projections. A globe keeps their curved surfaces in proportion. A flat map has to choose which relationships to preserve. **Mercator** preserves local angles, so small shapes retain their proportions, but it greatly enlarges areas at high latitudes. Greenland can look as large as Africa even though Africa is about fourteen times its area. **Gall–Peters** preserves relative area, so that difference is visible, but it stretches or flattens shapes.
-
-![One Earth, two projections. The three red circles have equal area on the globe. Mercator enlarges them toward the poles; Gall–Peters preserves their area while changing their shape. Both maps are cropped at 85° north and south. Map data: [Natural Earth](https://www.naturalearthdata.com/).](../figures/communication-projections.svg){#fig-communication-projections fig-alt="A globe and two world maps highlight Africa in a solid fill and Greenland with hatching. Three circles of equal size on the globe appear larger toward the poles on Mercator. On Gall–Peters they change shape but retain equal area. Greenland appears about as large as Africa on Mercator. On Gall–Peters, Africa is about fourteen times the area of Greenland." .phone-fit width=100%}
-
-An account of an event works like a projection: it can preserve what happened in sequence while giving little sense of the pressures people faced, or explain those pressures while leaving the timeline hard to follow. The listener then has to infer the larger situation. Two people can hear the same account and build different versions of it. One hears “accountability” and thinks of assigning blame; another hears a chance to clarify who owns the work. Their attention and prior experience help determine which interpretation seems plausible.
-
-The listener can check that interpretation and look at the situation from another angle. “Are we deciding who was at fault, or who owns the next handoff?” gets evidence about intent. “What did the delay actually affect?” puts the event back in proportion. A small problem can deserve a conversation without becoming the defining fact about the project. The speaker can help by stating what matters for the decision and inviting the listener to say what they took from the message.
-
 ## Communication is coordination and repair
 
 []{#fig-communication-grounding}
 
-The original email reached both employees intact. They prepared for different conversations. The follow-up above checks the interpretation by asking what action the manager intends and giving the manager a chance to correct it.
+Nothing went wrong with the delivery of the original email. What the reply adds is evidence about what the employee took the message to mean.
 
 The transmission model associated with Shannon and Weaver’s mathematical theory of communication (Shannon & Weaver, 1949) explains how a sender transmits a signal through a channel to a receiver and how noise can interfere. Human coordination adds a further task: checking what the receiver understood the signal to mean.
 
@@ -89,7 +89,7 @@ This is especially clear in email and text communication. Kruger and colleagues 
 
 ![Sender forecasts, receiver confidence and observed tone-decoding accuracy. Percentage values are approximate. Kruger et al. (2005), Study 2, 29 dyads.](../figures/tone-decoding-estimates.svg){#fig-communication-calibration-evidence fig-alt="For email, senders forecast about 78 percent, receivers estimate about 89 percent, and observed accuracy is about 56 percent. For voice the corresponding values are 78, 91 and 73 percent. A 50 percent line marks chance accuracy." .phone-fit}
 
-In @fig-communication-calibration-evidence, compare each estimate with observed accuracy in the same medium. Voice conveyed tone more accurately in the task, while participants still expected more accuracy than they achieved. A different comparison asks what happens when people can get the other person’s perspective directly. Eyal and colleagues (2018) examined that distinction, which the next section applies to questions and verification.
+In @fig-communication-calibration-evidence, compare each estimate with observed accuracy in the same medium. Voice conveyed tone more accurately in the task, while participants still expected more accuracy than they achieved. A sender who expects that level of accuracy has little reason to rewrite an ambiguous sentence. For the manager, one way to spot the problem is to ask what, exactly, people expect to do at the meeting.
 
 | If a message is easy to misread, add... | Example |
 | --- | --- |
@@ -211,7 +211,7 @@ The manager's first email treated understanding as private: the sender knew the 
 
 At the meeting, each person first maps where they believed ownership changed. The manager asks for examples rather than motives. Participants reflect what they heard before defending a view. Differences become visible: one handoff was never defined, one deadline changed without reaching operations, and one employee interpreted an ambiguous sentence through a previous experience of blame. Those differences explain why the same instruction produced different responses. With the missing deadline message and unclear handoff identified, the group can assign the next action while keeping unresolved questions visible.
 
-This is the boundary between communication and [persuasion](30-persuasion.qmd#chapter-30-start). Persuasion seeks a warranted change in another person's model. Communication makes the models mutually testable. Either can support the other, but a communicator has not established shared meaning merely because the other person complied.
+The manager could ask everyone to accept her preferred explanation for the delay. That would be a task for [persuasion](30-persuasion.qmd#chapter-30-start). Here the meeting has achieved something important even if members still disagree about the cause. They know where their accounts differ and who owns the next handoff.
 
 ## Practice Lab
 
@@ -228,7 +228,7 @@ Choose a recent high-stakes email, message, or instruction. Produce a one-page g
 ## Take it forward
 
 
-Choose one interpretation you have been treating as settled in a conversation. Turn it into a question, listen to the answer, and offer a summary the other person can correct. The useful outcome is an understanding both people can work with, even when they still disagree.
+Choose one interpretation you have been treating as settled in a conversation. Turn it into a question and offer a summary the other person can correct. Whether they feel able to correct you depends in part on how you received their last objection. [Connection](34-connection.qmd#chapter-34-start) takes up that part of listening.
 
 ## Chapter practice {#practice-c33}
 

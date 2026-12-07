@@ -259,6 +259,10 @@ Barber, B. M., & Odean, T. (2000). Trading is hazardous to your wealth: The comm
 :::
 
 ::: {.reference}
+Barber, B. M., & Odean, T. (2008). All that glitters: The effect of attention and news on the buying behavior of individual and institutional investors. *The Review of Financial Studies, 21*(2), 785–818. https://doi.org/10.1093/rfs/hhm079
+:::
+
+::: {.reference}
 Barberis, N., & Thaler, R. (2003). A survey of behavioral finance. In G. M. Constantinides, M. Harris, & R. Stulz (Eds.), Handbook of the economics of finance (Vol. 1B, pp. 1053–1128). Elsevier.
 :::
 
@@ -676,6 +680,10 @@ Burger, J. M., Soroka, S., Gonzago, K., Murphy, E., & Somervell, E. (2001). The 
 
 ::: {.reference}
 Burnham, T. C., & Hare, B. (2007). Engineering human cooperation: Does involuntary neural activation increase public goods contributions? *Human Nature, 18*(2), 88–108. https://doi.org/10.1007/s12110-007-9012-2
+:::
+
+::: {.reference}
+Bursztyn, L., Ederer, F., Ferman, B., & Yuchtman, N. (2014). Understanding mechanisms underlying peer effects: Evidence from a field experiment on financial decisions. *Econometrica, 82*(4), 1273–1301. https://doi.org/10.3982/ECTA11991
 :::
 
 ::: {.reference}
@@ -1811,6 +1819,10 @@ Godden, D. R., & Baddeley, A. D. (1975). Context-dependent memory in two natural
 :::
 
 ::: {.reference}
+Goetzmann, W. N., & Zhu, N. (2005). Rain or shine: Where is the weather effect? *European Financial Management, 11*(5), 559–578. https://doi.org/10.1111/j.1354-7798.2005.00298.x
+:::
+
+::: {.reference}
 Goffman, E. (1955). On face-work: An analysis of ritual elements in social interaction. Psychiatry, 18(3), 213-231.
 :::
 
@@ -2140,6 +2152,10 @@ Hill, H., & Johnston, A. (2007). The hollow-face illusion: Object-specific knowl
 
 ::: {.reference}
 Hills, T. T., Todd, P. M., Lazer, D., Redish, A. D., Couzin, I. D., & the Cognitive Search Research Group. (2015). Exploration versus exploitation in space, mind, and society. *Trends in Cognitive Sciences, 19*(1), 46–54.
+:::
+
+::: {.reference}
+Hirshleifer, D., & Shumway, T. (2003). Good day sunshine: Stock returns and the weather. *The Journal of Finance, 58*(3), 1009–1032. https://doi.org/10.1111/1540-6261.00556
 :::
 
 ::: {.reference}

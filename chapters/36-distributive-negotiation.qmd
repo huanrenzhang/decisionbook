@@ -36,7 +36,7 @@ Know what you can do without the deal before deciding what to accept. That alter
 - Make or answer a first offer using independent analysis and a defensible rationale.
 - Conduct and audit a concession sequence from opening through close.
 
-## 1. Prepare: the case before the vocabulary {#prepare-the-case-before-the-vocabulary}
+## 1. Prepare your alternative and target {#prepare-the-case-before-the-vocabulary}
 
 The five answers describe different parts of preparation. Start with the firm €8,000 offer: if this negotiation fails, you can accept it instead. That course of action is your **BATNA**, the best alternative to a negotiated agreement (Fisher et al., 2011).
 
@@ -87,41 +87,15 @@ These examples express differences in a common monetary measure. When important 
 ::::
 
 
-### Prepare your own side before approaching the table {#the-negotiation-before-the-negotiation}
-
-Before meeting the buyer, confirm that the competing offer is still available and on what terms. Gather comparable sales, inspect any condition differences, and decide which facts you need to learn. Preparing this evidence gives your target a basis and helps you recognize when an attractive price comes with an unattractive condition.
-
-Preparation also includes authority and process. If someone else must approve the sale, agree on the limit before the conversation. If an inspection could change the price, decide how that information will be handled rather than discovering the rule under pressure.
-
-Improve the alternative while it is still possible to do so: seek another buyer, obtain another quote, test another supplier, or extend an offer's validity. Record its expiry and the cost of exercising it. A competing offer that disappears tomorrow provides different leverage from one available throughout the negotiation. Likewise, accepting the first package above your reservation value can end the search before a better attainable package has been considered. The reservation value is an acceptance threshold, not the target.
-
-
-[]{#a-complete-preparation-test}
-
-Before entering the room, use @tbl-31-preparation-test to identify **both** sides’ alternatives, possible trades, and unresolved questions. Each answer should inform a decision about how to bargain:
-
-| Domain | Decision to make before bargaining |
-| --- | --- |
-| Alternatives | What are each side's BATNA and current reservation value? How could ours improve, and how might theirs change over time? |
-| Surplus | Is a positive ZOPA plausible? What facts support that estimate, and what would falsify it? |
-| Aspiration | What is our ambitious but defensible target? What objective standard supports it? |
-| Unknowns | Which facts, constraints, stakeholders, and approvals do we need to learn? What question could reveal each one? |
-| Issues and priorities | Which issues matter to each side, how strongly, and where might priorities differ? |
-| Trades and forecasts | What can be exchanged across issues? Where do predictions differ enough for a contingent term? |
-| Process | Who decides, in what sequence, by what deadline, and how will agreement be documented and implemented? |
-: Preparation as a set of decisions rather than a list of wishes {#tbl-31-preparation-test}
-
-Prepare at least one tough question you would prefer not to hear, then answer it truthfully without surrendering private information. For example, a job candidate asked about current pay can say, “I prefer to discuss the responsibilities and compensation for this role. What range have you budgeted?” That states a boundary and asks a relevant question; it does not invent a competing offer or misrepresent current salary. Also prepare one question whose answer could make you abandon your favored strategy. That second question protects preparation from becoming confirmation bias.
-
 ### Map the bargaining zone
 
 ![A positive zone of possible agreement (ZOPA) exists when the buyer’s maximum exceeds the seller’s minimum; the overlap is the bargaining surplus. If the buyer’s maximum were below the seller’s minimum, tactics alone could not create agreement: the parties would need to add issues or walk away.](../figures/zopa.svg){#fig-zopa fig-alt="Number line showing seller reservation at 8,000 euros, buyer reservation at 10,000 euros, and a 2,000-euro zone between them." .phone-fit}
 
-A distributive negotiation occurs when parties divide a resource and their interests are directly opposed on at least one issue. The clearest example is a single-issue price negotiation.
+Every extra euro of price goes to the seller and comes from the buyer. While the other terms stay fixed, bargaining divides a given gain. This is the simplest case of **distributive negotiation**.
 
 @fig-zopa shows the bargaining zone in the used-car case, assuming all non-price terms are equivalent. The seller’s competing offer makes the reservation value €8,000. Suppose the buyer’s reservation value is €10,000: above that, the buyer prefers another option.
 
-The bargaining zone, also called the zone of possible agreement or ZOPA, lies between €8,000 and €10,000. Prices strictly inside that interval are better than the alternatives for both sides; an endpoint leaves one party indifferent. At €8,000, the seller is just indifferent between selling and walking away, while the buyer gets a very favorable deal. At €10,000, the buyer is just indifferent between buying and walking away, while the seller gets a very favorable deal. At €9,000, the surplus is split evenly.
+Prices between €8,000 and €10,000 improve on both parties’ alternatives. At either endpoint one party is indifferent. The €9,000 midpoint leaves each side €1,000 better off. That calculation tells the seller what an even split would mean *if* the buyer’s limit were known. At the table the seller still has to estimate it.
 
 The bargaining surplus is the overlap between the parties’ reservation values: **€2,000** in this case. Changing the price reallocates that surplus. At a settlement of €9,200, the seller receives **€1,200** above the competing offer, while the buyer pays **€800** less than its maximum. The negotiated gain is different from the final price.
 
@@ -153,6 +127,31 @@ The two shares add to the total bargaining surplus. These comparisons assume the
 
 A positive surplus means mutually beneficial prices exist. If the seller instead requires €12,000 and the buyer will pay at most €10,000, there is no acceptable price overlap. Another issue might change that calculation, but pressure alone cannot make an inferior deal worthwhile.
 
+### Prepare your own side before approaching the table {#the-negotiation-before-the-negotiation}
+
+Before meeting the buyer, confirm that the competing offer is still available and on what terms. Gather comparable sales, inspect any condition differences, and decide which facts you need to learn. Preparing this evidence gives your target a basis and helps you recognize when an attractive price comes with an unattractive condition.
+
+Preparation also includes authority and process. If someone else must approve the sale, agree on the limit before the conversation. If an inspection could change the price, decide how that information will be handled rather than discovering the rule under pressure.
+
+Improve the alternative while it is still possible to do so: seek another buyer, obtain another quote, test another supplier, or extend an offer's validity. Record its expiry and the cost of exercising it. A competing offer that disappears tomorrow provides different leverage from one available throughout the negotiation. Likewise, accepting the first package above your reservation value can end the search before a better attainable package has been considered. The reservation value is an acceptance threshold, not the target.
+
+
+[]{#a-complete-preparation-test}
+
+Before entering the room, use @tbl-31-preparation-test to identify **both** sides’ alternatives, possible trades, and unresolved questions. Each answer should inform a decision about how to bargain:
+
+| Domain | Decision to make before bargaining |
+| --- | --- |
+| Alternatives | What are each side's BATNA and current reservation value? How could ours improve, and how might theirs change over time? |
+| Surplus | Is a positive ZOPA plausible? What facts support that estimate, and what would falsify it? |
+| Aspiration | What is our ambitious but defensible target? What objective standard supports it? |
+| Unknowns | Which facts, constraints, stakeholders, and approvals do we need to learn? What question could reveal each one? |
+| Issues and priorities | Which issues matter to each side, how strongly, and where might priorities differ? |
+| Trades and forecasts | What can be exchanged across issues? Where do predictions differ enough for a contingent term? |
+| Process | Who decides, in what sequence, by what deadline, and how will agreement be documented and implemented? |
+: Preparation as a set of decisions rather than a list of wishes {#tbl-31-preparation-test}
+
+Prepare at least one tough question you would prefer not to hear, then answer it truthfully without surrendering private information. For example, a job candidate asked about current pay can say, “I prefer to discuss the responsibilities and compensation for this role. What range have you budgeted?” That states a boundary and asks a relevant question; it does not invent a competing offer or misrepresent current salary. Also prepare one question whose answer could make you abandon your favored strategy. That second question protects preparation from becoming confirmation bias.
 
 ### Decide what an equal split would equalize {#sharing-gains-above-alternatives}
 

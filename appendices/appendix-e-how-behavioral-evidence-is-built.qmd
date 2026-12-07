@@ -16,7 +16,7 @@ A clinic introduces a shorter appointment reminder, and attendance rises. The st
 
 Before planning that comparison, the clinic needs to establish what earlier reminder research has already answered. [Appendix C](appendix-literature-review.qmd#review-to-study) explains how a literature review can identify the remaining uncertainty and show why a new study would matter.
 
-This appendix follows an imagined study from that question to a report another researcher could examine. The final worked example uses generated data so you can reproduce its calculations. Read the appendix as a methods chapter or return to the relevant phase while planning your own study.
+If the clinic can assign different reminders before appointments take place, it can compare attendance over the same period. What must it decide before sending the messages, and which records will it need afterward? The [worked study](#worked-study-from-question-to-report) lets you follow that comparison from the protocol through the calculation, using generated patient outcomes.
 
 ## The experimental workflow
 
@@ -24,11 +24,11 @@ The five phases in @tbl-experimental-workflow turn the clinic's question into a 
 
 | Phase | What you do | What you preserve |
 | --- | --- | --- |
-| **1. Define** | Turn the topic into a testable question; define the construct, outcome, comparison, population, and estimand | Research question, theory, hypotheses, construct definitions |
-| **2. Design** | Choose the experimental design; create treatments and measures; plan assignment, power, exclusions, and analysis | Protocol, materials, code, design calculation, preregistration, ethics approval |
-| **3. Implement** | Recruit, assign, deliver, measure, and monitor without steering the study toward a preferred result | Recruitment and assignment logs, timestamps, deviations, attrition, treatment fidelity |
-| **4. Analyze** | Freeze the data, execute the planned analysis, check robustness, and label exploration | Immutable raw data, cleaning scripts, analysis code, output log, deviation record |
-| **5. Report and preserve** | Report estimates and uncertainty, match the claim to the design, share what can be shared, and archive what must be protected | Manuscript, tables and figures, reproducibility package, access conditions, correction path |
+| [**1. Define**](#define-the-question) | Turn the topic into a testable question; define the construct, outcome, comparison, population, and estimand | Research question, theory, hypotheses, construct definitions |
+| [**2. Design**](#design-the-comparison) | Choose the experimental design; create treatments and measures; plan assignment, power, exclusions, and analysis | Protocol, materials, code, design calculation, preregistration, ethics approval |
+| [**3. Implement**](#run-the-study) | Recruit, assign, deliver, measure, and monitor without steering the study toward a preferred result | Recruitment and assignment logs, timestamps, deviations, attrition, treatment fidelity |
+| [**4. Analyze**](#analyze-the-planned-comparison) | Freeze the data, execute the planned analysis, check robustness, and label exploration | Immutable raw data, cleaning scripts, analysis code, output log, deviation record |
+| [**5. Report and preserve**](#report-reproduce-and-extend) | Report estimates and uncertainty, match the claim to the design, share what can be shared, and archive what must be protected | Manuscript, tables and figures, reproducibility package, access conditions, correction path |
 : Running an experimental study from definition to preservation {#tbl-experimental-workflow}
 
 The [design card](#the-one-page-evidence-design-card) collects the decisions to make before data collection. In the sections below, return to the clinic whenever a technical distinction becomes difficult to follow: what would it change about the reminder comparison?
@@ -265,6 +265,14 @@ Low power causes more than missed significance. Conditional on passing a signifi
 
 After data collection, observed power computed from the observed effect adds little. Report the estimate, compatible interval, design assumptions, and what effect sizes the study could or could not distinguish.
 
+### Ethics is part of identification
+
+Before the first patient is recruited, ask who may participate, who bears the burden of follow-up, and who can see the attendance records. The Belmont principles give these design decisions an ethical basis: **respect for persons**, **beneficence**, and **justice**. Respect requires meaningful information and voluntary participation where consent applies. Beneficence requires risks to be minimized and justified by potential value. Justice asks who bears research burdens and who can benefit.
+
+Ethics also affects evidence. Coercive recruitment selects participants. Privacy fears change answers. An intervention that cannot be implemented ethically may have little policy relevance. Excluding affected groups for convenience can make the sample uninformative about those who bear the decision.
+
+Institutional review, data-protection law, registration, and local procedures change over time. Check current requirements with the relevant institution before collecting data.
+
 ## Run the study
 
 ### 8. Protect the assignment during implementation
@@ -488,7 +496,7 @@ External validity is not a yes/no property of a study. It is an argument support
 
 For the clinic, the first sentence should identify which reminder groups were compared, how attendance differed, and how uncertain the estimate is. The explanation of why the reminder helped must stay within what that comparison can establish.
 
-Return to the clinic after following the workflow. The design card ties the reminder question to the eligible patients, the assignment contrast and the outcome window. The generated-data example then shows how that fixed record constrains the claim reported after observation.
+The clinic can record those decisions on one page. Once the results arrive, the original record gives readers a way to check whether the reported comparison is the one the clinic set out to make.
 
 ## The one-page evidence design card
 
@@ -559,17 +567,9 @@ ci = (effect - 1.96 * se, effect + 1.96 * se)
 
 The generated data contain 380 attendances among 600 control assignments and 417 among 600 treatment assignments. Attendance was therefore 63.3% under the standard reminder and 69.5% under the plain-language reminder. The estimated ITT difference is **6.2 percentage points**, with an approximate 95% confidence interval from **0.8 to 11.5 percentage points**.
 
-**Design-matched interpretation.** The estimate concerns assignment to the reminder package in the simulated study population.
+**What the result would let the clinic say.** In this simulation, patients assigned to the plain-language reminder attended more often. To determine whether clearer wording helped patients understand when to come, the clinic would need a measure of comprehension and a comparison that separates wording from the other changes in the message.
 
-**Implementing the study in a clinic.** Preserve records of eligibility, assignment, message delivery, outcome collection, and every protocol deviation, alongside the analysis code and access conditions. Use them to check recruitment, delivery, missing outcomes, and spillovers.
-
-## Ethics is part of identification
-
-The Belmont principles remain a useful starting point: **respect for persons**, **beneficence**, and **justice**. Respect requires meaningful information and voluntary participation where consent applies. Beneficence requires risks to be minimized and justified by potential value. Justice asks who bears research burdens and who can benefit.
-
-Ethics also affects evidence. Coercive recruitment selects participants. Privacy fears change answers. An intervention that cannot be implemented ethically may have little policy relevance. Excluding affected groups for convenience can make the sample uninformative about those who bear the decision.
-
-Institutional review, data-protection law, registration, and local procedures change over time. Check current requirements with the relevant institution before collecting data.
+**What a reader could check.** The assignment and attendance records let another researcher check the calculation. Delivery logs, missing records, and deviations help explain what the clinic actually compared. If a second clinic obtains a smaller estimate, the question becomes whether the results conflict and how far either travels. [Appendix E](appendix-f-when-evidence-breaks.qmd#how-to-interpret-a-replication) shows how to compare the two.
 
 ## Key ideas
 

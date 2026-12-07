@@ -165,21 +165,27 @@ Important decisions usually involve several objectives. A job can affect income,
 
 The student should explain what “learning” means before assigning it a weight. Is it valuable in itself, or mainly because it opens future opportunities? Counting both without checking their overlap can exaggerate the advantage. Health may instead be a threshold: an option is unacceptable if its expected demands exceed what she can sustain.
 
-The separate columns in @tbl-prediction-value keep forecasts open to an evidence check and values open to discussion. A weight such as “health: 30 percent” is hard to interpret until the relevant range and trade-off are specified, and uncertainty should remain visible in the entries.
+The student can now fill in the comparison she started on her laptop. In @tbl-prediction-value, read across each row. Which claims could an employer help her check, and which questions must she answer for herself?
 
 | Alternative | Prediction: consequences, evidence, and uncertainty | Valuation, thresholds, and safeguards |
 | --- | --- | --- |
-| Option A | What is expected to happen, when, and across what plausible range? What evidence and causal assumption support the forecast? | Which consequences matter, to whom, and why? What must be true before committing? |
-| Option B | What is expected to happen, when, and across what plausible range? What evidence and causal assumption support the forecast? | Which consequences matter, to whom, and why? What must be true before committing? |
-| Status quo or delay | What follows if no new action is taken? Is inaction really neutral? | What is preserved, lost, or postponed? When will the decision be reopened? |
+| Accept consulting | The firm promises structured training. Ask how much time recent hires spent in training and what a typical week looked like. | How much would dependable training be worth if she had less say over her early assignments? |
+| Accept the start-up | Early responsibility could accelerate learning if someone has time to supervise. Who would guide her first project? | She values work on sustainability. What workload would make the job untenable even if the work were meaningful? |
+| Request more time before deciding | An extension could allow a conversation with future colleagues. Will the offers remain open, and until when? | Would the information gained be worth the risk of losing an offer? |
 
 : A prediction–value table for comparing alternatives {#tbl-prediction-value}
 
 The table should preserve uncertainty rather than hiding it. If one option looks best only because every uncertain input has been entered at its most favorable value, the apparent precision is misleading.
 
+## Check what the choice depends on {#stress-test-the-recommendation}
+
+The comparison may favor the start-up because the student expects close supervision and values early responsibility. If she would prefer consulting without that supervision, an unanswered question about who will guide her work could reverse the choice. A high total score would hide this dependence unless its assumptions remained visible.
+
+A **robust recommendation** remains preferred across specified, plausible changes in the assumptions. A **fragile recommendation** reverses after a small credible change. **Sensitivity analysis** examines that dependence: which forecast or priority would have to change, and by how much, for another option to become preferable? For the student, checking supervision may matter more than refining every entry in the table. [Chapter 41](41-decision-hygiene.qmd#challenge-the-assumptions) develops the practical checks and safeguards for decisions that depend on uncertain assumptions.
+
 ## Assess the value of further information {#gather-information-only-when-it-can-change-action}
 
-When a consequential choice feels uncertain, another question or report can seem like progress. But the offer deadline still approaches, and an answer that leaves every action unchanged may consume time without improving the choice.
+Once the student knows which assumption could reverse her choice, she can decide whether to spend part of the time before Friday checking it. Who would supervise her first project is one such question. What if the only available report concerns something else?
 
 Information has instrumental value when it can improve action enough to justify its costs. Those costs include money, delay, attention, privacy, processing, false reassurance, and strategic exposure.
 
@@ -202,12 +208,6 @@ If every plausible result leaves action unchanged, the inquiry may still serve c
 
 The [technical appendix](../appendices/appendix-a-rational-choice-and-decision-analysis.qmd#rational-choice-and-decision-analysis) formalizes the expected value of information. For now, the student can ask the employers about ordinary working hours and decide in advance which answers would change the offer she accepts or the terms she requests.
 
-## Check what the choice depends on {#stress-test-the-recommendation}
-
-The comparison may favor the start-up because the student expects close supervision and values early responsibility. If she would prefer consulting without that supervision, an unanswered question about who will guide her work could reverse the choice. A high total score would hide this dependence unless its assumptions remained visible.
-
-A **robust recommendation** remains preferred across specified, plausible changes in the assumptions. A **fragile recommendation** reverses after a small credible change. **Sensitivity analysis** examines that dependence: which forecast or priority would have to change, and by how much, for another option to become preferable? For the student, checking supervision may matter more than refining every entry in the table. [Chapter 41](41-decision-hygiene.qmd#challenge-the-assumptions) develops the practical checks and safeguards for decisions that depend on uncertain assumptions.
-
 ## Match analysis to the decision {#use-proportionate-analysis}
 
 The offer deadline still approaches. The student could keep interviewing employees and adjusting scores, but further analysis has a cost. **Bounded rationality** recognizes that search, attention, time, memory, and computation are scarce (Simon, 1955, 1956). People often **satisfice**: they search until an alternative meets an aspiration level rather than proving that it is the best possible option. That can be reasonable when further search costs more than it is likely to improve the decision.
@@ -218,9 +218,7 @@ A familiar, inexpensive, reversible choice usually needs less analysis than a co
 
 []{#produce-a-decision-recommendation-not-merely-a-score}
 
-By Friday, the student's task is to make a choice whose reasons she can explain. She may prefer the start-up if supervision is available and the workload is sustainable, or consulting if those conditions fail. She now knows what she would give up and which answers could change her mind. The comparison has given her a basis for choosing despite the uncertainty that remains.
-
-The student can now finish a provisional decision record. Her feasible options are the two offers and a request for more time or a different arrangement, where the employers allow it. Accepting one gives up the best of the other feasible paths. Her forecast is that early responsibility at the start-up will be valuable if someone has time to guide her. Her priority is meaningful responsibility without losing the chance to learn. Ask who would supervise her and what time is protected for that work. If that answer changes which consequences she expects, she can update the choice before the deadline. A disagreement about what responsibility is worth would call for a different conversation.
+By Friday, the student can make a conditional recommendation. She favors the start-up if someone can guide her first project and the working week is sustainable. If supervision is unavailable, the consulting firm's training may matter more. If the workload is the obstacle, she can ask whether the terms could change before declining. Her record now connects each unanswered question to a decision she can still make.
 
 [Appendix A](../appendices/appendix-a-rational-choice-and-decision-analysis.qmd#value-of-information) works through the value of that question. If interview preparation becomes a reason to sign even after the forecast changes, [Chapter 7](07-rationalization.qmd#organizational-rationalization-and-escalation) explains why an earlier commitment can become difficult to reconsider.
 

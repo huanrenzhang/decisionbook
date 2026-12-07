@@ -37,7 +37,7 @@ A plan can lose its appeal when its effort becomes immediate. Understanding that
 
 The discounted-utility model represents a stream of outcomes by reducing the present weight of outcomes that arrive later (Samuelson, 1937). In its simple **exponential** form, each additional period of delay reduces the weight by the same proportion.
 
-With preferences and relevant circumstances held fixed, exponential discounting preserves the relative ranking of two future outcomes as time passes. If €120 in thirteen months is preferred to €100 in twelve months, moving both rewards eleven months closer should not reverse the preference.
+With preferences and relevant circumstances held fixed, exponential discounting preserves the relative ranking of two future outcomes as time passes. If €120 in thirteen months is preferred to €100 in twelve months, that preference should still hold twelve months later, when the €100 is available immediately and the €120 is a month away.
 
 The benchmark is useful even when it is not descriptively accurate. It forces a decision-maker to state the outcome stream, time horizon, assumptions, and trade-off between present and future. It also separates two ideas that ordinary language blends:
 
@@ -195,68 +195,6 @@ A multiple price list seems to turn patience into a number: at which row does a 
 
 Incentive-compatible payment can improve a task, but it does not solve every identification problem. Cross-domain comparisons require matched procedures and explicit assumptions. A reported association between patience and education, saving, or health is not by itself evidence that changing one stable discount parameter will change those outcomes.
 
-A person can wait because the payment is credible, because current needs allow it or because the future reward feels concrete. A dated choice comparison changes what is visible. A credibility check instead changes what the person knows about whether the payment will arrive.
-
-## Making future outcomes vivid and personally relevant {#the-future-must-become-believable-and-self-relevant}
-
-Delayed outcomes often lose because they are represented poorly. The immediate reward is sensory and specific; the future reward is verbal and vague. **Episodic future thinking** asks people to imagine a personally relevant future event connected to the delayed outcome. Peters and Büchel (2010) found that individualized future-event cues reduced delay discounting in their task, with the vividness of episodic imagination predicting the change. Making a future concrete can increase its present decision weight.
-
-Subjective time also matters. Calendar structure, temporal landmarks, and imagined events can change how long a delay feels. Zauberman and colleagues (2009) found that nonlinear perception of time contributes to observed discounting. A distant future may be undervalued because it feels both far away and poorly represented.
-
-[]{#future-self-continuity}
-
-There is a further distance to cross: the distance between the person choosing now and the person who will receive the benefit. Consider putting money aside for retirement. The sacrifice belongs to someone vividly present—you today—while the benefit belongs to an older person whose routines, needs, and appearance may be difficult to imagine. Saving can then feel less like keeping money for yourself and more like giving it to someone you barely know.
-
-**Future-self continuity** is the felt connection between who one is now and who one will become. The hypothesis is that a stronger connection gives the later person's welfare more weight in today's decision (Hershfield, 2011). This adds a social dimension to temporal discounting: a reward can lose value because its recipient feels psychologically distant as well as because its delivery is delayed. The calendar interval stays the same, but the beneficiary becomes more or less personally important.
-
-[]{#self-friends-and-strangers-in-the-brain}
-
-:::::::: {.callout-note .research-lens icon=false collapse="true"}
-## Research Lens: what imaging and future-self portraits can show
-
-Neuroimaging offers evidence relevant to this idea. The **medial prefrontal cortex (mPFC)** lies along the brain's frontal midline. Its ventral portion (vmPFC) is lower; its dorsal portion (dmPFC) is higher. Across 107 imaging studies, Denny and colleagues (2012) found that judgments about oneself more often involved relatively ventral mPFC, whereas judgments about others more often involved relatively dorsal mPFC. Both kinds of judgment engaged overlapping regions. The result describes a graded difference in involvement, rather than activation physically moving from one location to another.
-
-Who the other person is also matters. Mitchell, Macrae, and Banaji (2006) found that thinking about a person described as similar to oneself recruited a ventral region also involved in self-related thought, while thinking about a dissimilar person recruited a more dorsal region. Similarity and friendship are different, however. Krienen, Tu, and Buckner (2010) found stronger responses in anterior mPFC and rostral anterior cingulate regions for oneself and actual friends than for strangers, even when a friend held dissimilar views. These findings connect personal relevance with neural representation, but do not establish a fixed three-step anatomical ladder from self to friend to stranger.
-
-Ersner-Hershfield, Wimmer, and Knutson (2009) brought the comparison into the future. Eighteen young adults judged traits describing themselves now, themselves ten years later, and another person. Thinking about the present self elicited greater activity than thinking about the future self in the **rostral anterior cingulate cortex (rACC)**, a neighboring frontal midline region also sensitive to the self–other distinction. Participants with a larger present–future difference in right rACC activity subsequently discounted delayed money more steeply.[^future-self-neural-evidence] This is consistent with a less personally connected representation of the future self.
-
-### Giving the future self a face {#age-progressed-future-self}
-
-The practical question follows naturally: can making the later beneficiary easier to recognize increase willingness to provide for that person? An age-progressed photograph gives an abstract future self a familiar face. The proposed mechanism is a reduction in felt distance: today's sacrifice becomes a contribution to someone whose welfare feels more closely connected to one's own.
-
-Hershfield and colleagues (2011) tested this approach using age-progressed images and avatars. In Study 1, 50 participants were randomly assigned to interact with a current or older version of their own avatar in virtual reality. Those in the older-avatar condition allocated an average \$172 of a hypothetical \$1,000 windfall to retirement, compared with \$80 in the current-avatar condition. These were stated allocations, not observed pension deposits.
-
-Study 2 compared an older avatar of oneself with an older avatar of someone else, while asking participants to discuss their similarities to the depicted person. Its 21 participants showed a pattern of greater willingness to favor future rewards in the self condition, including on a task with real delayed payments. The combined test across three outcomes was suggestive rather than conclusive (*p* = .056).
-
-A later field experiment connected the idea to actual saving. Robalino and colleagues (2023) randomized 48,853 retirement-account holders in Mexico to receive ordinary saving messages or invitations to see an aged selfie, followed by a saving prompt and contribution link. Over one month, one-time contributions occurred among approximately 1.7% of the intervention group and 1.5% of controls. That modest difference concerned an outcome added after preregistration; the preregistered participation outcomes—recurring-deposit enrollment and any voluntary contribution—showed no statistically significant effects. The study tests the whole invitation-and-image intervention, and cannot isolate a photograph's effect or establish that greater future-self continuity was the mechanism.
-
-The evidence supports making the future beneficiary concrete, while leaving the precise mechanism open. Seeing an older self may strengthen connection, increase attention, or make future needs easier to imagine. For a decision aid, the useful sequence is to picture an ordinary day in that person's life, identify what today's action could make possible, and choose an affordable step. Making the beneficiary feel closer can support patience when the delayed benefit is credible and the present sacrifice is feasible.
-::::::::
-
-:::: {#research-lens-a-future-reward-can-motivate-now}
-::: {.callout-note .research-lens icon=false collapse=true}
-## Research Lens: a future reward can motivate now
-
-Reward-related brain activity is not reserved for immediate gratification. Kable and Glimcher (2007) found that activity in the ventral striatum, medial prefrontal cortex, and posterior cingulate tracked the subjective value of delayed monetary rewards. These findings challenge a strict division between an impulsive reward system and a patient frontal system.
-
-[Chapter 21](21-habits-wanting-and-self-control.qmd#dopamine-anticipation-and-effort) distinguishes anticipating a reward, working to obtain it, and enjoying it. For a delayed goal, the practical task includes making the future benefit meaningful enough to pursue and the present effort feasible.
-:::
-::::
-
-[]{#development-and-peer-context}
-
-:::::::: {.callout-note .research-lens icon=false collapse="true"}
-## Research Lens: development and decisions with peers
-
-The person weighing now against later is also developing. An adolescent may explain a danger clearly in a quiet conversation and still approach it differently when friends are watching. Understanding the consequence and assigning it enough weight in that setting are separate accomplishments.
-
-O'Brien and colleagues (2011) randomly assigned one hundred participants aged eighteen to twenty to make choices about hypothetical money either alone or while two friends of the same age and sex watched. Those observed by friends showed a stronger preference for immediate rewards. The delay and amounts did not change; the social setting did. Because the study included no older comparison group, it does not establish that this effect is unique to adolescence. In a separate simulated-driving study with adolescent, young-adult, and adult groups, Chein and colleagues (2011) found that peer observation increased adolescent risk taking and reward-related neural responses. The scans did not measure dopamine release or demonstrate that teenagers cannot understand risk.
-
-Development therefore needs a more careful description than an emotional brain waiting for a rational part to turn on. Across four longitudinal samples, Mills and colleagues (2016) found different trajectories for cortical gray matter and cerebral white matter between childhood and early adulthood. These MRI measures neither count individual neurons nor identify a birthday when judgment becomes mature. As Somerville (2016) explains, a claim about brain maturity depends on which property is measured and which capacity it is supposed to establish. The familiar age of twenty-five is not a universal neurological deadline.
-
-The practical response is to give young people opportunities to choose with feedback while examining the audience, urgency, and consequences around the choice. A private decision before a public commitment may reveal whether peer approval is changing its appeal. Safe opportunities for exploration can make learning possible without treating every dangerous experience as necessary for development. The question becomes how to support judgment in this setting, rather than whether someone possesses an adult amount of self-control.
-::::::::
-
 ## Scarcity and trust: when now is rational
 
 Waiting can preserve a long-term goal, so choosing an immediate reward is easily read as weak self-control. But a person who cannot cover an urgent need, or cannot trust the promised payment, faces a different trade-off. Advising patience may increase the hardship. Before trying to change the preference, examine what waiting would actually cost.
@@ -286,6 +224,68 @@ These studies leave room for both lasting disadvantage and meaningful change. A 
 []{#ethics-whose-future-is-being-protected}
 
 A policy that asks people to bear costs now for a collective or delayed benefit needs to show who carries those costs. Celebrating patience can hide present hardship for people with little liquidity; the full time path and its distribution belong in the comparison.
+
+## Making future outcomes vivid and personally relevant {#the-future-must-become-believable-and-self-relevant}
+
+Suppose the payment is reliable and waiting is affordable. A delayed benefit may still seem vague beside an immediate pleasure. Would making the future easier to picture change the choice? **Episodic future thinking** asks people to imagine a personally relevant future event connected to the delayed outcome. Peters and Büchel (2010) found that individualized future-event cues reduced delay discounting in their task, with the vividness of episodic imagination predicting the change. Making a future concrete can increase its present decision weight.
+
+Subjective time also matters. Calendar structure, temporal landmarks, and imagined events can change how long a delay feels. Zauberman and colleagues (2009) found that nonlinear perception of time contributes to observed discounting. A distant future may be undervalued because it feels both far away and poorly represented.
+
+[]{#future-self-continuity}
+
+There is a further distance to cross: the distance between the person choosing now and the person who will receive the benefit. Consider putting money aside for retirement. The sacrifice belongs to someone vividly present—you today—while the benefit belongs to an older person whose routines, needs, and appearance may be difficult to imagine. Saving can then feel less like keeping money for yourself and more like giving it to someone you barely know.
+
+**Future-self continuity** is the felt connection between who one is now and who one will become. The hypothesis is that a stronger connection gives the later person's welfare more weight in today's decision (Hershfield, 2011). This adds a social dimension to temporal discounting: a reward can lose value because its recipient feels psychologically distant as well as because its delivery is delayed. The calendar interval stays the same, but the beneficiary becomes more or less personally important.
+
+[]{#self-friends-and-strangers-in-the-brain}
+
+:::::::: {.callout-note .research-lens icon=false collapse="true"}
+## Research Lens: how people represent their future selves {#research-lens-what-imaging-and-future-self-portraits-can-show}
+
+Neuroimaging offers evidence relevant to this idea. The **medial prefrontal cortex (mPFC)** lies along the brain's frontal midline. Its ventral portion (vmPFC) is lower; its dorsal portion (dmPFC) is higher. Across 107 imaging studies, Denny and colleagues (2012) found that judgments about oneself more often involved relatively ventral mPFC, whereas judgments about others more often involved relatively dorsal mPFC. Both kinds of judgment engaged overlapping regions. The result describes a graded difference in involvement, rather than activation physically moving from one location to another.
+
+Who the other person is also matters. Mitchell, Macrae, and Banaji (2006) found that thinking about a person described as similar to oneself recruited a ventral region also involved in self-related thought, while thinking about a dissimilar person recruited a more dorsal region. Similarity and friendship are different, however. Krienen, Tu, and Buckner (2010) found stronger responses in anterior mPFC and rostral anterior cingulate regions for oneself and actual friends than for strangers, even when a friend held dissimilar views. These findings connect personal relevance with neural representation, but do not establish a fixed three-step anatomical ladder from self to friend to stranger.
+
+Ersner-Hershfield, Wimmer, and Knutson (2009) brought the comparison into the future. Eighteen young adults judged traits describing themselves now, themselves ten years later, and another person. Thinking about the present self elicited greater activity than thinking about the future self in the **rostral anterior cingulate cortex (rACC)**, a neighboring frontal midline region also sensitive to the self–other distinction. Participants with a larger present–future difference in right rACC activity subsequently discounted delayed money more steeply.[^future-self-neural-evidence] This is consistent with a less personally connected representation of the future self.
+
+These associations motivate a further test. Researchers can vary the portrait someone sees and observe whether that changes a saving decision.
+::::::::
+
+### Giving the future self a face {#age-progressed-future-self}
+
+Would you set more aside for retirement if you could look at the older person who would spend it? An age-progressed photograph offers a way to ask whether making the beneficiary recognizable changes a saving decision.
+
+Hershfield and colleagues (2011) tested this approach using age-progressed images and avatars. In Study 1, 50 participants were randomly assigned to interact with a current or older version of their own avatar in virtual reality. Those in the older-avatar condition allocated an average \$172 of a hypothetical \$1,000 windfall to retirement, compared with \$80 in the current-avatar condition. These were stated allocations, not observed pension deposits.
+
+Study 2 compared an older avatar of oneself with an older avatar of someone else, while asking participants to discuss their similarities to the depicted person. Its 21 participants showed a pattern of greater willingness to favor future rewards in the self condition, including on a task with real delayed payments. The combined test across three outcomes was suggestive rather than conclusive (*p* = .056).
+
+A later field experiment connected the idea to actual saving. Robalino and colleagues (2023) randomized 48,853 retirement-account holders in Mexico to receive ordinary saving messages or invitations to see an aged selfie, followed by a saving prompt and contribution link. Over one month, one-time contributions occurred among approximately 1.7% of the intervention group and 1.5% of controls. That modest difference concerned an outcome added after preregistration; the preregistered participation outcomes—recurring-deposit enrollment and any voluntary contribution—showed no statistically significant effects. The study tests the whole invitation-and-image intervention, and cannot isolate a photograph's effect or establish that greater future-self continuity was the mechanism.
+
+The evidence supports making the future beneficiary concrete, while leaving the precise mechanism open. Seeing an older self may strengthen connection, increase attention, or make future needs easier to imagine. For a decision aid, the useful sequence is to picture an ordinary day in that person's life, identify what today's action could make possible, and choose an affordable step. Making the beneficiary feel closer can support patience when the delayed benefit is credible and the present sacrifice is feasible.
+
+:::: {#research-lens-a-future-reward-can-motivate-now}
+::: {.callout-note .research-lens icon=false collapse=true}
+## Research Lens: a future reward can motivate now
+
+Reward-related brain activity is not reserved for immediate gratification. Kable and Glimcher (2007) found that activity in the ventral striatum, medial prefrontal cortex, and posterior cingulate tracked the subjective value of delayed monetary rewards. These findings challenge a strict division between an impulsive reward system and a patient frontal system.
+
+[Chapter 21](21-habits-wanting-and-self-control.qmd#dopamine-anticipation-and-effort) distinguishes anticipating a reward, working to obtain it, and enjoying it. For a delayed goal, the practical task includes making the future benefit meaningful enough to pursue and the present effort feasible.
+:::
+::::
+
+[]{#development-and-peer-context}
+
+:::::::: {.callout-note .research-lens icon=false collapse="true"}
+## Research Lens: development and decisions with peers
+
+The person weighing now against later is also developing. An adolescent may explain a danger clearly in a quiet conversation and still approach it differently when friends are watching. Understanding the consequence and assigning it enough weight in that setting are separate accomplishments.
+
+O'Brien and colleagues (2011) randomly assigned one hundred participants aged eighteen to twenty to make choices about hypothetical money either alone or while two friends of the same age and sex watched. Those observed by friends showed a stronger preference for immediate rewards. The delay and amounts did not change; the social setting did. Because the study included no older comparison group, it does not establish that this effect is unique to adolescence. In a separate simulated-driving study with adolescent, young-adult, and adult groups, Chein and colleagues (2011) found that peer observation increased adolescent risk taking and reward-related neural responses. The scans did not measure dopamine release or demonstrate that teenagers cannot understand risk.
+
+Development therefore needs a more careful description than an emotional brain waiting for a rational part to turn on. Across four longitudinal samples, Mills and colleagues (2016) found different trajectories for cortical gray matter and cerebral white matter between childhood and early adulthood. These MRI measures neither count individual neurons nor identify a birthday when judgment becomes mature. As Somerville (2016) explains, a claim about brain maturity depends on which property is measured and which capacity it is supposed to establish. The familiar age of twenty-five is not a universal neurological deadline.
+
+The practical response is to give young people opportunities to choose with feedback while examining the audience, urgency, and consequences around the choice. A private decision before a public commitment may reveal whether peer approval is changing its appeal. Safe opportunities for exploration can make learning possible without treating every dangerous experience as necessary for development. The question becomes how to support judgment in this setting, rather than whether someone possesses an adult amount of self-control.
+::::::::
 
 ## Make delayed goals easier to act on now {#design-the-bridge-not-only-the-destination}
 

@@ -32,29 +32,11 @@ Feelings, memorable examples, and resemblance can guide useful judgments. They b
 - Redesign one risk judgment so that feeling, story, and statistical evidence remain visible but separate.
 
 
-## When value substitutes for evidence: affect answers first
-
-Concern about a harmful outcome gives us a reason to investigate and a reason to care. It does not yet tell us how likely the outcome is. The difficulty begins when the feeling answers both questions at once.
-
-The affect heuristic occurs when people use feelings of goodness or badness as a guide to judgment. If something feels good, people tend to judge its benefits as high and its risks as low. If something feels bad, people tend to judge its risks as high and its benefits as low (Slovic et al., 2002).
-
-Researchers can investigate that substitution by changing information about benefits while measuring judgments about risk. Alhakami and Slovic (1994) found that perceived risks and perceived benefits of activities were often negatively related in people’s judgments, even though risks and benefits can both be high. Finucane and colleagues (2000) then manipulated information about technologies: presenting benefits more favorably could also lower judged risk, although the message had supplied no corresponding evidence about safety. The same feeling was answering two questions. [Chapter 6](06-valuation.qmd#emotion-tells-the-mind-what-matters) separates what an outcome means to us from how likely it is.
-
-The same distinction matters when deciding what deserves protection. In @fig-affect-panda-sea-star, notice which species first draws your concern and what features prompt that response. This is a judgment about appeal; deciding how to allocate conservation funds requires evidence about what each intervention would accomplish.
-
-![A giant panda cub and ochre sea stars invite a comparison of immediate emotional appeal.](../figures/affect-panda-sea-star.png){#fig-affect-panda-sea-star fig-alt="A fluffy giant panda cub rests its tilted head against a tree fork and hugs the branch. Beside it, purple and orange ochre sea stars with thick, textured arms cling to wet intertidal rocks among mussels and algae. Both scenes receive equal visual space; the illustration provides no evidence about their relative conservation value." width="88%"}
-
-For a hypothetical exercise, suppose independent evidence showed that protecting the less immediately appealing species would prevent more ecosystem damage per unit of spending. How would you revise an initial allocation? The question separates visual appeal from the evidence needed to pursue a specified conservation goal.
-
-For the product failure, concern may identify a consequence worth preventing. It cannot tell us the failure rate without knowing how many comparable products were used, under which conditions, and for how long. Record the concern, then estimate that rate separately.
-
-The source of the feeling matters. Schwarz and Clore (1983) found that current mood influenced reported life satisfaction and that drawing attention to the weather could reduce this effect by making an incidental source salient. Different emotions also carry different appraisals: fear and anger are both negative, yet experiments have linked them to different perceptions of certainty, control, and risk (Lerner & Keltner, 2001). Ask: **Is this feeling information about the option, or information carried into it?**
-
 ## When recall substitutes for frequency: availability
 
 []{#fig-affect-availability}
 
-The same product failure can feel alarming and come easily to mind after several reports. Before estimating frequency, check whether those reports describe independent events. Compare the number of distinct failures with the number of comparable uses or units at risk.
+Start with the three reports in the opening. Close your news feed and try to remember a product that worked without incident yesterday. Which case came to mind more easily? To estimate a failure rate, you would need a count of distinct failures and a count of comparable uses over the same period.
 
 The availability heuristic occurs when people judge frequency, probability, or importance by how easily examples come to mind (Tversky & Kahneman, 1973). If examples are easy to recall or imagine, the event feels common or likely. If examples are hard to recall, the event feels rare or unlikely.
 
@@ -71,6 +53,24 @@ Associative memory provides one connection between availability and affect. A cu
 Recalling more examples of a trait would seem to strengthen the judgment. Yet the effort of retrieving them can supply a competing signal. Schwarz and colleagues (1991) asked participants to recall either six or twelve examples of assertive behavior. People who had to recall twelve examples often rated themselves as less assertive than those who recalled six, because retrieving twelve examples was difficult. The experience of difficulty became information. People did not simply count examples; they used ease of retrieval as a cue.
 
 A team responding to a recent crisis should therefore ask whether the event revealed a new failure mechanism, changed an estimated frequency, or merely became easier to recall. These possibilities call for different responses. A broader record of comparable opportunities can help the team learn from the event without organizing every future decision around it.
+
+## When value substitutes for evidence: affect answers first
+
+Suppose you have now checked the reports and found that all three describe the same incident. You may still feel alarmed by the injury it caused. That reaction identifies a consequence worth preventing. Trouble arises if the strength of the feeling also supplies your estimate of how often the injury occurs.
+
+The affect heuristic occurs when people use feelings of goodness or badness as a guide to judgment. If something feels good, people tend to judge its benefits as high and its risks as low. If something feels bad, people tend to judge its risks as high and its benefits as low (Slovic et al., 2002).
+
+Researchers can investigate that substitution by changing information about benefits while measuring judgments about risk. Alhakami and Slovic (1994) found that perceived risks and perceived benefits of activities were often negatively related in people’s judgments, even though risks and benefits can both be high. Finucane and colleagues (2000) then manipulated information about technologies: presenting benefits more favorably could also lower judged risk, although the message had supplied no corresponding evidence about safety. The same feeling was answering two questions. [Chapter 6](06-valuation.qmd#emotion-tells-the-mind-what-matters) separates what an outcome means to us from how likely it is.
+
+The same distinction matters when deciding what deserves protection. In @fig-affect-panda-sea-star, notice which species first draws your concern and what features prompt that response. This is a judgment about appeal; deciding how to allocate conservation funds requires evidence about what each intervention would accomplish.
+
+![A giant panda cub and ochre sea stars invite a comparison of immediate emotional appeal.](../figures/affect-panda-sea-star.png){#fig-affect-panda-sea-star fig-alt="A fluffy giant panda cub rests its tilted head against a tree fork and hugs the branch. Beside it, purple and orange ochre sea stars with thick, textured arms cling to wet intertidal rocks among mussels and algae. Both scenes receive equal visual space; the illustration provides no evidence about their relative conservation value." width="88%"}
+
+For a hypothetical exercise, suppose independent evidence showed that protecting the less immediately appealing species would prevent more ecosystem damage per unit of spending. How would you revise an initial allocation? The question separates visual appeal from the evidence needed to pursue a specified conservation goal.
+
+Where a feeling comes from also matters. Imagine looking at the bike company's share price and remembering the *other* stock you passed up. “I'd hate to miss out again” names a regret you can understand. How much does that memory tell you about the chance that this stock will rise? Even feelings that are equally unpleasant can prompt different judgments. Experiments have linked fear and anger to different perceptions of certainty, control, and risk (Lerner & Keltner, 2001).
+
+Could even the weather at lunch change the decision? In Schwarz and Clore's (1983) telephone study, people called on rainy days gave lower ratings of their life satisfaction. Asking about the weather first reduced that difference. Extending this explanation to stock buying takes different evidence. Across 26 countries, Hirshleifer and Shumway (2003) found that morning sunshine in the city of the main stock exchange was associated with higher market returns that day. Goetzmann and Zhu (2005) examined six years of individual investors' trades in five U.S. cities. They found little difference between sunny and cloudy days in the tendency to buy or sell shares. The market index tells us how prices moved. Testing whether sunshine made someone more willing to buy would require evidence about how that person's feelings and choices changed.
 
 ## When category fit substitutes for probability: representativeness {#when-category-fit-substitutes-for-probability-resemblance}
 
@@ -108,13 +108,11 @@ The corrective is an **independence audit**. List each reason for the judgment, 
 
 [Chapter 13](13-priming-fluency-and-familiarity.qmd#repetition-can-become-liking-and-truth) explains why repetition can nevertheless increase a claim's apparent credibility. The source trail tells us whether the added confidence has earned any new support.
 
-The point of naming the three heuristics is therefore to trace how the judgment formed. If one exposure generated all three responses, the labels do not supply three independent causes or three pieces of corroboration.
-
 ## Check the evidence behind an impression {#one-risk-three-shortcuts}
 
 Suppose a board must decide whether to suspend employee travel after a vivid aviation accident. Protecting employees is the objective, but a suspension must also be compared with the risks and costs of the available alternatives. Affect supplies dread and a protective impulse. Availability makes images of the accident easy to retrieve. Representativeness encourages the board to treat another flight as “the same kind of danger.” None of those responses is meaningless: the event may reveal a new hazard, and employee concern has value. But the target decision also requires exposure, a time window, relevant base rates, changes in the underlying process, and comparison with the risks created by alternative travel.
 
-The board can preserve what the event revealed while checking the response it suggests. Name the concern, identify whether it arises from one report or several independent incidents, and determine which features make future flights comparable. A denominator and reference class then help estimate the risk, while investigation of the incident may reveal a new hazard that an older average conceals. The order of inquiry can vary; the important step is to keep these questions distinct.
+The board needs two kinds of evidence. A record of comparable flights helps it estimate the rate of accidents. An investigation of this incident could reveal a defect that earlier flights never encountered. If the second shows that conditions have changed, the board has a reason to reconsider which flights belong in the first.
 
 []{#from-an-impression-to-a-distribution}
 
@@ -159,6 +157,14 @@ Combs, B., & Slovic, P. (1979). Newspaper coverage of causes of death. Journalis
 
 ::: {.reference}
 Finucane, M. L., Alhakami, A., Slovic, P., & Johnson, S. M. (2000). The affect heuristic in judgments of risks and benefits. *Journal of Behavioral Decision Making, 13*(1), 1–17.
+:::
+
+::: {.reference}
+Goetzmann, W. N., & Zhu, N. (2005). Rain or shine: Where is the weather effect? *European Financial Management, 11*(5), 559–578. https://doi.org/10.1111/j.1354-7798.2005.00298.x
+:::
+
+::: {.reference}
+Hirshleifer, D., & Shumway, T. (2003). Good day sunshine: Stock returns and the weather. *The Journal of Finance, 58*(3), 1009–1032. https://doi.org/10.1111/1540-6261.00556
 :::
 
 ::: {.reference}

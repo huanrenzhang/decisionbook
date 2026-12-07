@@ -117,6 +117,20 @@ When motivation fluctuates, preparing an easier first action and a timely prompt
 
 The techniques below change different parts of this situation: what the person is trying to achieve, how demanding the action is, what prompts it, what makes it worth repeating, and what support and feedback are available. Start with the obstacle the observation record identifies. Several tools can eventually work together, but adding them all at once would make it difficult to learn which change helped.
 
+The student suspects that choosing a starting point is delaying the first sentence. Try leaving the same two studies available on comparable writing mornings and varying whether the draft ends with a specific next sentence to write. Record whether writing begins before opening email. If it starts equally often in both conditions, the next test can ask whether having the sources ready makes a difference on its own.
+
+[]{#fig-behavior-design}
+
+In @tbl-writing-routine-test, the student keeps the papers and writing time available in both conditions. What changes is whether a specific comparison is waiting in the draft. The last row says what the student will look for before deciding what to try next.
+
+| Record | Writing test |
+| --- | --- |
+| Goal and owner | The student wants to draft a study comparison before checking messages. |
+| Change and comparison | Keep the same two papers and the writing slot available. Leave a specific sentence to draft on test mornings and compare with similarly prepared mornings without that prompt. |
+| Observation | Record whether writing starts before opening the inbox and whether a sentence comparing the studies is drafted. |
+| Review | Keep the prompt if starting before email becomes more common across comparable mornings. If writing still stalls, record where. After a lapse, prepare the next comparison and restart at the next scheduled session. |
+: A test record for changing one part of a writing routine {#tbl-writing-routine-test}
+
 ## Change friction in both directions {#friction-rewards-and-commitment}
 
 **Friction** is the time, effort, steps, cost, or uncertainty involved in carrying out an action. In B=MAP, reducing these demands increases **ability at that moment**: the action becomes more feasible with the resources the person has. This can happen without any change in intelligence, discipline, or skill. A prepared draft is easier to begin than a folder that must first be searched and organized.
@@ -295,19 +309,7 @@ The manager's subsequent conduct remains part of the design. As [Chapter 28](28-
 
 ## Evaluate the change and whose goals it serves {#habit-design-is-power}
 
-The student suspects that choosing a starting point is delaying the first sentence. Try leaving the same two studies available on comparable writing mornings and varying whether the draft ends with a specific next sentence to write. Record whether writing begins before opening email. If it starts equally often in both conditions, the next test can ask whether having the sources ready makes a difference on its own.
-
-[]{#fig-behavior-design}
-
-Compare the filled example in @tbl-writing-routine-test with the fields in @tbl-behavior-design-workflow. The [Behavior Redesign Canvas](../appendices/appendix-c-portable-course-tools.qmd#tool-behavior-redesign-canvas) supplies the blank form.
-
-| Record | Writing test |
-| --- | --- |
-| Goal and owner | The student wants to draft a study comparison before checking messages. |
-| Change and comparison | Keep the same two papers and the writing slot available. Leave a specific sentence to draft on test mornings and compare with similarly prepared mornings without that prompt. |
-| Observation | Record whether writing starts before opening the inbox and whether a sentence comparing the studies is drafted. |
-| Review | Keep the prompt if starting before email becomes more common across comparable mornings. If writing still stalls, record where. After a lapse, prepare the next comparison and restart at the next scheduled session. |
-: A test record for changing one part of a writing routine {#tbl-writing-routine-test}
+Return to the student’s test in @tbl-writing-routine-test. An earlier start is easy to count. The student also wanted to write a more useful comparison. The five questions in @tbl-behavior-design-workflow keep the purpose of the change in view. A blank [Behavior Redesign Canvas](../appendices/appendix-c-portable-course-tools.qmd#tool-behavior-redesign-canvas) is available for your own test.
 
 | Step | Required output | Governing question |
 | --- | --- | --- |
@@ -321,7 +323,7 @@ Compare the filled example in @tbl-writing-routine-test with the fields in @tbl-
 For the student, the prediction might be: leaving the draft open with a specific comparison to make will make writing more likely to begin before email. Starting is the first thing to observe; whether the paragraph offers an accurate, useful comparison is a separate question to return to when evaluating the change.
 
 
-The meeting example makes a further question unavoidable: who gets to decide what counts as better behavior? The student can choose a writing arrangement, while a manager or platform designer changes conditions for other people. More reporting or longer engagement may serve the organization without serving those asked to participate.
+When someone else designs the routine, who gets to decide what counts as better behavior? The student can choose a writing arrangement, while a manager or platform designer changes conditions for other people. More reporting or longer engagement may serve the organization without serving those asked to participate.
 
 Ask whether affected people can understand the arrangement, question its goals, choose otherwise, and discover its costs. A streak may encourage practice while making rest feel like failure; a reporting dashboard may improve coordination while exposing staff to surveillance. These effects belong in the evaluation alongside the behavior the designer hopes to increase.
 
@@ -371,25 +373,7 @@ The tools in @tbl-21-1 address different obstacles. Use the table to choose a ch
 
 The student can start with the writing test above and use the extensions when the observation points to a different obstacle. A missed reminder, unavailable papers and resistance to the task are different results. Changing only one condition in the first test gives the student a clearer next question.
 
-## Practice Lab: behavior-design studio
-
-Choose one manageable everyday behavior you want to change and complete the record in @tbl-behavior-design-workflow:
-
-1. **Define:** write the observable target, competing action, and recurring situation.
-2. **Diagnose:** name the cue, the current action's immediate function, and the main obstacle. Use B=MAP to distinguish willingness, feasibility, and the prompt.
-3. **Redesign:** change one decisive point. Choose one primary technique from @tbl-21-1. Write the desired action, its cue or prompt, and the preparation that makes it feasible. If a competing action repeatedly wins, identify where added friction could interrupt it. If testing celebration, specify how and when you will acknowledge the completed step. If using identity, state the personally valued identity and the action that would express it. State which change you will test first.
-4. **Measure:** record what happens before the change, predict what will improve, and choose one measure of follow-through and one of the valued outcome for a short reversible test.
-5. **Review:** set a date and a rule for keeping, revising, or stopping the change. Add a way to resume after a lapse and one cost or unintended effect that would make you reconsider.
-
-Conclude with one sentence: “If this diagnosis is useful, we should observe…” Name the action or event that would support the explanation, along with one result that would send you back to the diagnosis.
-
-## Take it forward
-
-Tomorrow morning, the student opens a laptop onto a prepared comparison, with the inbox closed and the necessary papers ready. Opening the laptop supplies the prompt; preparation makes the response feasible. After drafting the sentence, the student can pause to notice: “I have started, and I know what to work on next.” A useful result, an enjoyable working experience, or supportive feedback may make returning worthwhile. A detour toward email still calls for diagnosis: the next change may concern a cue, a writing skill, discomfort, or unavailable time. Choose one recurring occasion in your own day, prepare the response it should prompt, and decide what result would lead you to revise the arrangement.
-
-The next chapter, [Choice Architecture](40-choice-architecture.qmd#chapter-40-start), widens the view from a particular action to the sequence of choices through which people must pass.
-
-::: {.callout-note icon=false}
+::: {.callout-note icon=false collapse=true}
 ## Optional Media Lab
 
 Before viewing, identify a behavior and the obstacle you suspect prevents it. After viewing, state one change the proposed framework suggests, the result you predict, and how you would check it.
@@ -462,6 +446,24 @@ Effects varied across studies, and indications of publication bias suggest the a
 A new semester supplies a date. A new desk, timetable, or commute changes the conditions of action. Either may provide an opening, but a useful plan specifies what will happen differently when the next opportunity arrives.
 :::
 ::::
+
+## Practice Lab: behavior-design studio
+
+Choose one manageable everyday behavior you want to change and complete the record in @tbl-behavior-design-workflow:
+
+1. **Define:** write the observable target, competing action, and recurring situation.
+2. **Diagnose:** name the cue, the current action's immediate function, and the main obstacle. Use B=MAP to distinguish willingness, feasibility, and the prompt.
+3. **Redesign:** change one decisive point. Choose one primary technique from @tbl-21-1. Write the desired action, its cue or prompt, and the preparation that makes it feasible. If a competing action repeatedly wins, identify where added friction could interrupt it. If testing celebration, specify how and when you will acknowledge the completed step. If using identity, state the personally valued identity and the action that would express it. State which change you will test first.
+4. **Measure:** record what happens before the change, predict what will improve, and choose one measure of follow-through and one of the valued outcome for a short reversible test.
+5. **Review:** set a date and a rule for keeping, revising, or stopping the change. Add a way to resume after a lapse and one cost or unintended effect that would make you reconsider.
+
+Conclude with one sentence: “If this diagnosis is useful, we should observe…” Name the action or event that would support the explanation, along with one result that would send you back to the diagnosis.
+
+## Take it forward
+
+Imagine two endings to the student’s test. With a sentence waiting in the draft, writing begins before email on more mornings. The student has reason to keep preparing that first step and can now check the quality of the paragraphs. Or the student opens the draft on time and still gets stuck comparing the methods. Sitting down was never the whole problem. Taking one pair of papers to a tutor would test a more promising explanation than adding another reminder.
+
+The next chapter, [Choice Architecture](40-choice-architecture.qmd#chapter-40-start), widens the view from a particular action to the sequence of choices through which people must pass.
 
 [^ch39-addiction-care]: Addiction can involve impaired control and continued behavior despite serious harm. Some substance withdrawals are medically dangerous; the mild routine exercises in this chapter are not a treatment protocol.
 

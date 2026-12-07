@@ -16,7 +16,7 @@ aliases:
 
 []{#opening-puzzle-200-saved-or-400-lost}Recall the outbreak decision in [Framing](12-framing.qmd#chapter-12-start): saving 200 of 600 people and losing 400 describe the same certain outcome, yet the gain wording attracted far more support than the loss wording (Tversky & Kahneman, 1981). The alternatives had stayed the same while the preferred risk changed.
 
-If the comparison begins with everyone dying, 200 survivors appear as a gain worth protecting. If it begins with everyone surviving, 400 deaths appear as a loss that a gamble might avoid. Representing the outcome is already part of evaluating it.
+Which comparison would make the sure program attractive? If it begins with everyone dying, 200 survivors appear as a gain worth protecting. If it begins with everyone surviving, 400 deaths appear as a loss that a gamble might avoid. Representing the outcome is already part of evaluating it.
 
 ::: {.callout-note .core-idea icon=false}
 ## Core Idea
@@ -76,7 +76,7 @@ The value function describes how the impact of a gain or loss changes with its s
 
 Concavity over gains tends to support risk aversion; convexity over losses tends to support risk seeking. But the value function alone is not the whole theory. Probability weighting can reverse those tendencies, especially for rare events.
 
-Tversky and Kahneman (1992) fitted the model to monetary choices from 25 graduate students at Berkeley and Stanford.
+The mathematical analysis gives one way to express these comparisons and the parameter estimates from a monetary-choice study.
 
 :::: {#math-prospect-value}
 ::: {.callout-note .research-lens .mathematical-analysis icon=false collapse=true}
@@ -133,33 +133,22 @@ For commonly fitted parameter values below one, the curve is inverse-S shaped: s
 
 ![Illustrative prospect value and probability weighting. The reference point marks where a change becomes a gain or a loss.](../figures/prospect-value-and-weight.svg){#fig-prospect-theory-map fig-alt="The first panel shows a concave gain curve and a steeper loss curve that is convex. Both meet at a reference change of zero. The second panel compares a possible gain’s decision weight with its objective probability. The model assigns relatively more weight to sufficiently small probabilities and less to moderate and high ones." .phone-fit}
 
-In @fig-prospect-theory-map, first locate the reference point and see which part of the value curve the outcome occupies. Then compare the decision weight with the objective probability. The two functions jointly shape the risky-choice predictions summarized in @tbl-fourfold-risk-attitudes.
+In @fig-prospect-theory-map, first locate the reference point and see which part of the value curve the outcome occupies. Then compare the decision weight with the objective probability. For a tiny chance of a prize, diminishing sensitivity reduces the appeal of a very large gain, while extra weight on the chance of winning can make the gamble attractive. Which influence prevails?
 
 ### Certainty, possibility, and risk attitudes {#certainty-and-possibility-are-psychological-boundaries}
 
-A probability change from 95% to 100% removes all chance of failure. A change from 45% to 50% does not. Prospect theory captures the special impact of certainty: the final step to 100% can matter more than an equal numerical increase in the middle of the scale. This **certainty effect** helps explain the sure option in the first Allais pair and risk aversion for high-probability gains.
-
-The move from 0% to a small positive probability creates a possibility that did not exist before. This **possibility effect** can make a tiny chance of a jackpot compelling and a tiny chance of catastrophe worth insuring.
-
-Very small probabilities may also be ignored, rounded to zero, or never encountered. The next chapter examines how descriptions and experience change their influence.
-
-| Framed outcome | Small probability | Large probability |
-| --- | --- | --- |
-| Gain | A small chance of a prize can draw people toward the gamble. | A sure gain can draw people toward the safe option. |
-| Loss | A small chance of a severe loss can make paying to avoid it attractive. | A chance of avoiding a likely loss can draw people toward the gamble. |
-: Patterns the model can produce under the illustrated assumptions {#tbl-fourfold-risk-attitudes}
-
+[]{#tbl-fourfold-risk-attitudes}
 []{#the-fourfold-pattern-of-risk-attitudes}
 
-We can now combine the two influences. Curvature describes the value of the possible gain or loss; weighting describes the influence of its probability. Crossing the gain–loss domain with the probability range in @tbl-prospect-fourfold gives four recurring patterns under commonly used parameterizations.
+Consider someone who buys a lottery ticket and insures their home. Both choices give a small chance considerable importance. What differs is the consequence: the ticket creates a chance of a gain, while the policy covers a potential financial loss. Compare those two cells in @tbl-prospect-fourfold, then follow each row to see how the prediction can change when the outcome becomes likely. The table compares a gamble with its expected monetary value for certain. These common predictions come from the value curve and probability weights together.
 
 | Domain | High probability | Low probability |
 | --- | --- | --- |
-| **Gain** | Risk aversion: protect a likely gain; prefer a sure amount to a slightly larger gamble | Risk seeking: pursue a small chance of a large gain; lottery-like choice |
-| **Loss** | Risk seeking: gamble to avoid a likely loss; escalation or “break even” attempt | Risk aversion: pay to remove a small chance of catastrophe; insurance-like choice |
+| **Gain** | Risk averse. Take the sure gain. | Risk seeking. Take the chance of a prize. |
+| **Loss** | Risk seeking. Gamble for a chance to avoid the loss. | Risk averse. Pay to cover the possible loss. |
 : The fourfold pattern predicted by cumulative prospect theory {#tbl-prospect-fourfold}
 
-A person can buy insurance and a lottery ticket: the probability range and gain–loss domain differ.
+These predictions assume the person has represented the small chance in the first place. A rare event may instead be ignored or never encountered, a distinction the [next chapter](18-decisions-from-experience.qmd#chapter-18-start) explores.
 
 []{#worked-calculation-a-low-probability-gain}
 

@@ -591,7 +591,10 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#underpowered-studies-create-a-selection-problem" id="toc-underpowered-studies-create-a-selection-problem" class="nav-link" data-scroll-target="#underpowered-studies-create-a-selection-problem">Underpowered studies create a selection problem</a></li>
   <li><a href="#flexible-analysis-creates-many-paths-to-a-result" id="toc-flexible-analysis-creates-many-paths-to-a-result" class="nav-link" data-scroll-target="#flexible-analysis-creates-many-paths-to-a-result">Flexible analysis creates many paths to a result</a></li>
   <li><a href="#publication-bias-changes-what-readers-can-see" id="toc-publication-bias-changes-what-readers-can-see" class="nav-link" data-scroll-target="#publication-bias-changes-what-readers-can-see">Publication bias changes what readers can see</a></li>
-  <li><a href="#honest-error-questionable-practice-and-misconduct-are-not-the-same" id="toc-honest-error-questionable-practice-and-misconduct-are-not-the-same" class="nav-link" data-scroll-target="#honest-error-questionable-practice-and-misconduct-are-not-the-same">Distinguishing error, questionable practices, and misconduct</a></li>
+  <li><a href="#honest-error-questionable-practice-and-misconduct-are-not-the-same" id="toc-honest-error-questionable-practice-and-misconduct-are-not-the-same" class="nav-link" data-scroll-target="#honest-error-questionable-practice-and-misconduct-are-not-the-same">Distinguishing error, questionable practices, and misconduct</a>
+  <ul class="collapse">
+  <li><a href="#what-to-do-when-you-find-a-serious-problem" id="toc-what-to-do-when-you-find-a-serious-problem" class="nav-link" data-scroll-target="#what-to-do-when-you-find-a-serious-problem">When the underlying record may be wrong</a></li>
+  </ul></li>
   <li><a href="#why-incentives-matter-without-removing-responsibility" id="toc-why-incentives-matter-without-removing-responsibility" class="nav-link" data-scroll-target="#why-incentives-matter-without-removing-responsibility">Why incentives matter without removing responsibility</a></li>
   <li><a href="#safeguards-what-each-reform-can-and-cannot-do" id="toc-safeguards-what-each-reform-can-and-cannot-do" class="nav-link" data-scroll-target="#safeguards-what-each-reform-can-and-cannot-do">Safeguards and complementary checks</a></li>
   <li><a href="#how-to-interpret-a-replication" id="toc-how-to-interpret-a-replication" class="nav-link" data-scroll-target="#how-to-interpret-a-replication">Interpreting and responding to uncertain evidence</a></li>
@@ -634,7 +637,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Readers may already have used the original findings to recommend a policy, redesign a workplace, or teach a general lesson about behavior. The published studies may all have followed recognizable scientific procedures. Why, then, did their collective picture prove so much more convincing than the later evidence—and how could a reader have recognized the problem earlier?</p>
 <p>To answer, follow a result from the original question to the article you read. Sampling variation matters, but so do decisions about what to measure, which analysis to report, and which results become visible. The same trail helps distinguish an uncertain effect from a flawed record; a failed replication alone cannot tell you that someone fabricated data.</p>
 <p><span id="fig-selected-evidence-pipeline"></span></p>
-<p>Return to the <a href="../appendices/appendix-e-how-behavioral-evidence-is-built.html#running-an-experimental-study-from-question-to-credible-evidence">clinic reminder study in Appendix D</a>. In <a href="#tbl-clinic-evidence-audit" class="quarto-xref">Table&nbsp;<span>E.1</span></a> follow one attendance comparison and check which records let a reader see how it was produced. Preregistration gives a plan to compare with the report. Code makes a calculation inspectable. Replication supplies new evidence.</p>
+<p>Suppose a clinic reports that patients assigned to a shorter appointment reminder attended more often. A reader needs to know who was counted, which attendance period was used, and whether that was the comparison the clinic planned. Follow the records in <a href="#tbl-clinic-evidence-audit" class="quarto-xref">Table&nbsp;<span>E.1</span></a> to see how those choices could change the finding. <a href="../appendices/appendix-e-how-behavioral-evidence-is-built.html#running-an-experimental-study-from-question-to-credible-evidence">Appendix D</a> develops the example from the investigator’s side.</p>
 <div id="tbl-clinic-evidence-audit" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-clinic-evidence-audit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -819,10 +822,23 @@ Figure&nbsp;E.1: Selective reporting inflates the visible mean in this teaching 
 <p>Between honest error and formally established misconduct sits a wide range of <strong>questionable research practices</strong>: undisclosed outcome switching, opportunistic exclusions, misleading rounding, inadequate recordkeeping, selective citation, ghost variables, or presenting exploratory results as confirmatory. Some acts may be reckless or prohibited; others reflect weak training or ambiguous norms. The label does not remove the need to identify the exact action, evidence, intent standard, and policy.</p>
 <p>Survey evidence suggests that fabrication and falsification occur, but prevalence estimates are difficult because the behavior is sensitive and definitions vary. Fanelli’s (2009) meta-analysis of survey studies found that 1.97% of scientists admitted at least one instance of fabricating, falsifying, or modifying data or results, while substantially larger shares admitted other questionable practices.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
 <p>An impossible value or duplicated observation warrants investigation, but the immediate task is to reproduce the discrepancy and check its provenance. Coding, versioning, and transcription errors can produce alarming patterns without fabrication. The correction procedure below keeps that distinction visible.</p>
+<section id="what-to-do-when-you-find-a-serious-problem" class="level3">
+<h3 data-anchor-id="what-to-do-when-you-find-a-serious-problem">When the underlying record may be wrong</h3>
+<p>If a calculation cannot be reproduced or a group of observations appears twice, the immediate question is how the discrepancy arose and which estimates it affects. The following steps preserve the information needed to answer it.</p>
+<ol type="1">
+<li>Preserve the original files, metadata, logs, outputs, and correspondence. Do not alter source data.</li>
+<li>Reproduce the discrepancy with a written, versioned procedure.</li>
+<li>Check benign explanations: versions, filters, merges, coding, duplicated exports, unit conventions, and undocumented but legitimate decisions.</li>
+<li>Describe the observable problem precisely. Separate what is known from what is inferred.</li>
+<li>Use the relevant journal correction process or institutional research-integrity officer when misconduct may be involved. Requirements differ by jurisdiction and institution.</li>
+<li>Protect confidential data and good-faith reporters. Do not circulate identifiable allegations beyond those who need to assess them.</li>
+<li>Correct the public claim proportionately: erratum, corrected analysis, expression of concern, retraction, or a documented explanation that resolves the discrepancy.</li>
+</ol>
+</section>
 </section>
 <section id="why-incentives-matter-without-removing-responsibility" class="level2">
 <h2 data-anchor-id="why-incentives-matter-without-removing-responsibility">Why incentives matter without removing responsibility</h2>
-<p>The one hundred teams in the opening example work within institutions that reward some contributions more visibly than others. Individual responsibility remains, but the incentives affect which findings readers eventually see.</p>
+<p>Which findings would reach readers if a journal rewarded surprising results but a department gave little credit for checking them? Both the original studies and the replications in the opening example depend on people finding the time and resources to do the work. Individual responsibility remains, but the incentives affect which findings readers eventually see.</p>
 <p>Novel, clean, and positive results are easier to tell as stories. Hiring, promotion, funding, journal space, and media attention can reward speed and surprise more visibly than careful null results, replications, data curation, or corrections. When many career decisions depend on a small number of papers, researchers and institutions may optimize for publication rather than cumulative information.</p>
 <p>The design task is therefore two-level:</p>
 <ul>
@@ -917,17 +933,7 @@ Table&nbsp;E.3: Safeguards solve different credibility problems
 </ol>
 <p>A failed replication can reveal that the effect was absent, smaller than thought, badly measured, analytically fragile, or conditional on an unrecognized feature. A successful replication can increase confidence under that protocol while leaving external validity open. Both outcomes are information.</p>
 <p><span id="how-to-read-a-behavioral-science-claim"></span></p>
-<p>Use the short audit in <a href="../how-to-read-evidence.html">How to Read Evidence</a>, then look up the study in the <a href="#famous-findings-after-replication">evidence-status map</a>. Record the original comparison, the later update, and the sentence you would now be willing to teach. This last step forces the evidence review to change the claim.</p>
-<p><span id="what-to-do-when-you-find-a-serious-problem"></span></p>
-<ol type="1">
-<li>Preserve the original files, metadata, logs, outputs, and correspondence. Do not alter source data.</li>
-<li>Reproduce the discrepancy with a written, versioned procedure.</li>
-<li>Check benign explanations: versions, filters, merges, coding, duplicated exports, unit conventions, and undocumented but legitimate decisions.</li>
-<li>Describe the observable problem precisely. Separate what is known from what is inferred.</li>
-<li>Use the relevant journal correction process or institutional research-integrity officer when misconduct may be involved. Requirements differ by jurisdiction and institution.</li>
-<li>Protect confidential data and good-faith reporters. Do not circulate identifiable allegations beyond those who need to assess them.</li>
-<li>Correct the public claim proportionately: erratum, corrected analysis, expression of concern, retraction, or a documented explanation that resolves the discrepancy.</li>
-</ol>
+<p>Use the short audit in <a href="../how-to-read-evidence.html">How to Read Evidence</a>, then choose a study from the <a href="#famous-findings-after-replication">evidence-status map</a>. Set the original comparison beside the later evidence and write the sentence you would now be willing to teach. If you are updating a literature review, enter the new study in <a href="../appendices/appendix-literature-review.html#tbl-literature-evidence-matrix">Appendix C’s evidence matrix</a>, marking any data shared with earlier reports.</p>
 </section>
 <section id="study-and-practice" class="level2">
 <h2 data-anchor-id="study-and-practice">Study and practice</h2>

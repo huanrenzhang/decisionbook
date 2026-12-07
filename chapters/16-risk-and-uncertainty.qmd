@@ -77,8 +77,6 @@ Multiply each possible monetary outcome by its probability, then add the weighte
 
 Expected utility theory weights the value of each final consequence by its probability. For monetary choices, that means considering how the outcome changes total wealth and what that wealth is worth to the person. It states conditions under which consistent choices can be represented *as if* they maximize expected utility (von Neumann & Morgenstern, 1944).
 
-The independence axiom is central. If one lottery is preferred to another, mixing both with the same third lottery in the same proportion should preserve the ranking. Common components should cancel. The Allais pattern below shows why this attractive requirement is descriptively fragile.
-
 ### Curvature and attitudes toward a mean-preserving risk
 
 - A **linear** utility function implies risk neutrality: a sure amount and a lottery with that same average are equally attractive.
@@ -162,7 +160,7 @@ A globally concave utility function over money cannot explain paying for an unfa
 
 ## The Allais paradox: certainty and the independence axiom {#the-allais-pattern-certainty-does-not-cancel-cleanly}
 
-Expected utility gives us a consistent way to compare risky options. The following choices test whether people preserve that consistency when a sure outcome becomes available. Consider two pairs of choices, with monetary units scaled to “millions.”
+One requirement of expected utility is the **independence axiom**. If you prefer one lottery to another, mixing each with the same third lottery in the same proportion should preserve your preference. Consider two pairs of choices, with monetary units scaled to millions. Before reading on, choose A or B and then C or D.
 
 **Pair 1**
 
@@ -212,12 +210,17 @@ The [uncertain-reward discussion in Chapter 21](21-habits-wanting-and-self-contr
 :::
 ::::
 
-[]{#risk-process-check}
+::: {.callout-caution .evidence-and-boundary-conditions icon=false}
+## Evidence Boundary: interpreting neural evidence about risk
 
-::: {.callout-tip icon=false}
-## Process check: evaluate a risky choice using the evidence available
-
-The distinction between [process and outcome](01-understanding-decision-making.qmd#outcome-is-not-process) matters whenever uncertainty can obscure the quality of a choice (Baron & Hershey, 1988): a well-supported choice can lose, while a reckless choice can be rescued by luck. Preserve the probabilities, alternatives, constraints, and reasons available before the uncertainty resolves; otherwise the result can replace the information that was available when the choice was made.
+Risk, value, salience, arousal, and learning recruit distributed and
+overlapping processes (Mohr et al., 2010; Bartra et al., 2013). A claim
+such as “insula activation proves loss aversion” therefore commits
+**reverse inference**: a nonspecific neural pattern is treated as a
+unique psychological explanation (Poldrack, 2006). As [Chapter
+6](06-valuation.qmd#research-lens-value-is-distributed-not-a-single-center)
+explains, neural evidence is useful when it distinguishes mechanisms or
+improves prediction—not when it merely relabels a behavioral result.
 :::
 
 ## Risk communication: show the denominator and the consequence
@@ -236,19 +239,6 @@ Responsible risk communication reports:
 
 Natural frequencies and icon arrays can make rare outcomes more legible (Gigerenzer & Edwards, 2003). But visual clarity cannot replace a relevant reference class. “1 in 1,000” among whom, under which baseline care, over what period?
 
-::: {.callout-caution .evidence-and-boundary-conditions icon=false}
-## Evidence Boundary: interpreting neural evidence about risk
-
-Risk, value, salience, arousal, and learning recruit distributed and
-overlapping processes (Mohr et al., 2010; Bartra et al., 2013). A claim
-such as “insula activation proves loss aversion” therefore commits
-**reverse inference**: a nonspecific neural pattern is treated as a
-unique psychological explanation (Poldrack, 2006). As [Chapter
-6](06-valuation.qmd#research-lens-value-is-distributed-not-a-single-center)
-explains, neural evidence is useful when it distinguishes mechanisms or
-improves prediction—not when it merely relabels a behavioral result.
-:::
-
 ## Match risk exposure to the capacity to bear it {#worked-application-should-we-insure-this-exposure}
 
 Return to the insurance quote. Declining it saves money the team can use elsewhere, but accepting an unaffordable loss could interrupt the very service that money supports. The team needs to identify which exposure it can carry and which protection the contract actually buys. Four questions organize that comparison:
@@ -263,6 +253,14 @@ The team may discover that it can absorb minor incidents but cannot finance a ma
 []{#ethics-who-receives-the-expected-benefit-and-who-bears-the-tail}
 
 For the insurance decision, identify whose losses the policy covers and whose remain exposed. A policy that protects the organization’s balance sheet may leave clients carrying the cost of interrupted service. Those people’s capacity to bear the harm, and their ability to understand and refuse the exposure, belong in the decision alongside the premium.
+
+[]{#risk-process-check}
+
+::: {.callout-tip icon=false}
+## Process check: evaluate a risky choice using the evidence available
+
+The distinction between [process and outcome](01-understanding-decision-making.qmd#outcome-is-not-process) matters whenever uncertainty can obscure the quality of a choice (Baron & Hershey, 1988): a well-supported choice can lose, while a reckless choice can be rescued by luck. Preserve the probabilities, alternatives, constraints, and reasons available before the uncertainty resolves; otherwise the result can replace the information that was available when the choice was made.
+:::
 
 ### Diversification and shared risks {#extension-one-project-or-a-portfolio}
 
@@ -292,6 +290,8 @@ For fractions between zero and one, this is maximized at $f=0.20$. The favorable
 
 
 ## Stocking for uncertain demand {#newsvendor-worked-example}
+
+Insurance makes the cost of a rare loss visible. A retailer faces losses in both directions. Too much stock ties up money in unsold goods, while too little costs sales. Which mistake is more expensive?
 
 A shop must order seasonal wetsuits before knowing demand. Consider an illustrative contract: each suit costs $110, sells for $190 during the season, and can be cleared for $90 afterward. Ordering one suit too few sacrifices an $80 margin. Ordering one too many loses $20 after clearance. These mistakes have different prices, even though each misses demand by exactly one unit.
 

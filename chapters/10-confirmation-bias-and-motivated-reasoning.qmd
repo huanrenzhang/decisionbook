@@ -68,17 +68,21 @@ This pattern is sometimes called **biased assimilation**: people interpret evide
 
 In the app example, each colleague can find genuine comments supporting a preferred explanation. The question is whether the same inclusion rules and standards of evidence were applied to both kinds of comment.
 
-Belief protection becomes more consequential when beliefs are tied to identity, status, morality, or prior commitment. Kunda's (1990) account of **motivated reasoning** explains how people can recruit plausible reasons for a desired conclusion. In Kahan's (2013) study, greater cognitive reflection was associated with more ideologically patterned responses on the task examined. This is a separate claim from the weak intelligence–myside correlation: the question is how reasoning is being used in a particular setting. [Chapter 7](07-rationalization.qmd#reasoning-as-a-social-instrument) examines the social work an explanation can do.
+### When a conclusion is worth defending
+
+Imagine that the project leader personally championed the simplified menu. The customer comments are the same, but the decision now bears on her standing with the team. Beyond what she already believes, she may have a reason to *want* one explanation to win. Kunda's (1990) account of **motivated reasoning** explains how people can recruit plausible reasons for a desired conclusion. In Kahan's (2013) study, greater cognitive reflection was associated with more ideologically patterned responses on the task examined. This is a separate claim from the weak intelligence–myside correlation: the question is how reasoning is being used in a particular setting. [Chapter 7](07-rationalization.qmd#reasoning-as-a-social-instrument) examines the social work an explanation can do.
 
 []{#barnum-effect}
+
+::: {.callout-note .research-lens icon=false collapse=true}
+## Why a vague personality profile can feel accurate
 
 Beliefs need not concern a disputed policy to receive selective support. A vague description of ourselves can invite us to supply its confirming examples. The Barnum effect or Forer effect occurs when people accept general descriptions as uniquely true of themselves. Forer (1949) gave students a personality description supposedly based on a test, but actually composed of vague statements that could apply to many people. Students rated the description as highly accurate. Selective recall is one plausible contributor, alongside the breadth and favorable character of many statements. A horoscope, personality reading, or vague leadership profile can feel personal because the mind supplies the evidence.
 
 For example, consider this invented description: “You enjoy company when you feel understood, but sometimes need time alone; you value independence while also caring how others see you.” Before treating it as insight, ask who it excludes. Contrasting tendencies cover many situations, and almost anyone can retrieve a matching episode. A useful assessment should distinguish among people or predict behavior under specified conditions. Recognition alone is an undemanding test. [Chapter 29](29-culture-personality-and-identity.qmd#big-five-personality) contrasts such impressions with measured personality dimensions and evidence across repeated observations.
+:::
 
 A fair test does not require abandoning a well-supported belief after one weak anomaly. The question is whether the new observation is more consistent with that belief or a plausible rival, given the quality of the evidence. Confidence should be difficult to move when the support is strong, not because an objection has been ruled out in advance.
-
-For the app, define two predictions before reading another set of comments. If simplicity is the main problem, what pattern should appear? If missing capability is the problem, what different pattern should appear? The best next observation need not be hostile to a preferred belief; it must be informative about the alternatives.
 
 ::: {.callout-note .watch-and-test .predict-first icon=false}
 ## Watch and test: are you testing the rule—or collecting agreement?
@@ -131,6 +135,8 @@ Use an **attribution audit** before converting an action into a judgment of char
 The audit reveals repairable systems and testable alternatives that a premature character verdict would hide.
 
 
+The same test applies to a missed deadline. Before attributing it to carelessness, ask what date the colleague received and what record would settle that question. [Chapter 33](33-communication.qmd#meaning-is-inferred-tested-and-repaired) follows a question that makes an interpretation testable. [Chapter 34](34-connection.qmd#repair-meaning-and-relationship) follows the repair when a mistaken interpretation has affected the relationship.
+
 ## When both sides feel objective
 
 Negotiators who both want a fair settlement might expect that shared aim to help them agree. Yet knowing which side one represents can change what fairness appears to require, leaving both parties sincerely convinced that the other is unreasonable.
@@ -161,11 +167,9 @@ Confidence is a related but distinct forecasting problem. [Chapter 15](15-random
 
 Choose one consequential belief held by you or a team. Produce a **disconfirmation protocol** with five entries: the current claim and confidence; the observation that would materially reduce confidence; the strongest competing account; a person assigned to develop that account without reputational penalty; and a dated prediction recorded before group discussion. Specify how each possible result changes action rather than merely the story.
 
-The same test applies to a missed deadline. Before attributing it to carelessness, ask what date the colleague received and what record would settle that question. [Chapter 33](33-communication.qmd#meaning-is-inferred-tested-and-repaired) follows a question that makes an interpretation testable. [Chapter 34](34-connection.qmd#repair-meaning-and-relationship) follows the repair when a mistaken interpretation has affected the relationship.
-
 ## Take it forward
 
-The two colleagues do not need to agree that either is biased. They need to agree on what the next test will measure and how its possible results bear on their competing accounts. Write those commitments before examining the evidence, while a change of mind is still possible.
+Give the two colleagues one task for a customer to attempt. Before watching, have each write down where the customer would get stuck if their explanation were right. A customer who cannot find an existing function suggests a different redesign from one who finds the right menu and discovers the function is missing. Both problems could occur. Recording which one occurred gives the team a reason to change a specific part of the app.
 
 
 ## Chapter practice {#practice-c10}

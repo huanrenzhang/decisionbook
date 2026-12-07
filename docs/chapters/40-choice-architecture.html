@@ -585,7 +585,7 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#learning-goals" id="toc-learning-goals" class="nav-link active" data-scroll-target="#learning-goals">Learning goals</a></li>
   <li><a href="#from-behavior-design-to-choice-architecture" id="toc-from-behavior-design-to-choice-architecture" class="nav-link" data-scroll-target="#from-behavior-design-to-choice-architecture">From behavior design to choice architecture</a></li>
-  <li><a href="#the-plausible-path-where-architecture-enters-the-loop" id="toc-the-plausible-path-where-architecture-enters-the-loop" class="nav-link" data-scroll-target="#the-plausible-path-where-architecture-enters-the-loop">The plausible path: where architecture enters the loop</a></li>
+  <li><a href="#the-plausible-path-where-architecture-enters-the-loop" id="toc-the-plausible-path-where-architecture-enters-the-loop" class="nav-link" data-scroll-target="#the-plausible-path-where-architecture-enters-the-loop">Follow the employee through enrollment</a></li>
   <li><a href="#construct-and-explain-the-choice" id="toc-construct-and-explain-the-choice" class="nav-link" data-scroll-target="#construct-and-explain-the-choice">Construct and explain the choice</a>
   <ul class="collapse">
   <li><a href="#menus-and-screening" id="toc-menus-and-screening" class="nav-link" data-scroll-target="#menus-and-screening">Construct the menu: options, order, and overload</a></li>
@@ -739,9 +739,9 @@ Table&nbsp;40.1: Different tools for different barriers
 <p>The choice among the instruments in <a href="#tbl-35-policy-tools" class="quarto-xref">Table&nbsp;<span>40.1</span></a> depends on the obstacle. A reminder may help someone who forgets an appointment; an unaffordable service calls for a response to cost. Likewise, a clearer menu cannot supply a useful option that the institution never offered.</p>
 </section>
 <section id="the-plausible-path-where-architecture-enters-the-loop" class="level2">
-<h2 data-anchor-id="the-plausible-path-where-architecture-enters-the-loop">The plausible path: where architecture enters the loop</h2>
+<h2 data-anchor-id="the-plausible-path-where-architecture-enters-the-loop">Follow the employee through enrollment</h2>
 <p><span id="fig-choice-architecture"></span></p>
-<p>To locate the barrier a design must address, trace the proposal from its objective to what the person can choose, understand, do, and correct:</p>
+<p>Take the employee’s place at the retirement form. You want to save for later and still cover next month’s bills. Before accepting 6 percent, can you see what would come out of your next paycheck? If you accept today, can you find where to change it next month? Following the same person through those two visits brings five design choices into view.</p>
 <ol type="1">
 <li><strong>Objective.</strong> What outcome is being improved, for whom, and according to whose values?</li>
 <li><strong>Menu.</strong> Which options are available, missing, grouped, ordered, or made normal?</li>
@@ -883,12 +883,51 @@ Figure&nbsp;40.2: Masking seldom-used controls simplifies a remote. Keep the con
 <p>Audit the platform’s metric against the user’s objective. Time on site can rise while satisfaction falls, and a successful purchase may be followed by a difficult cancellation. Personalization adds another problem: different users may encounter different terms or obstacles, making a single screenshot an inadequate audit.</p>
 <p>Keep records of the paths shown, provide understandable controls, and examine outcomes across relevant groups. Users need a way to correct a mistaken recommendation or challenge an unwanted consequence.</p>
 <p>Dark patterns are not only hypothetical. Design research has catalogued interfaces that obstruct, sneak, pressure, or misdirect, and a large crawl documented such patterns across shopping websites (Gray et al., 2018; Mathur et al., 2019). Continuous personalization and experimentation raise the governance burden: the same system can expose different people to different paths while leaving no shared interface for outsiders to inspect.</p>
+<p><span id="worked-example-subscription-and-cancellation-sludge"></span></p>
+<p>Walk through <a href="#tbl-subscription-entry-exit" class="quarto-xref">Table&nbsp;<span>40.2</span></a> once as a customer who wants to join and once as a customer who wants to leave. At each point record whether the next action is visible and how much work it takes to finish.</p>
+<div id="tbl-subscription-entry-exit" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-subscription-entry-exit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;40.2: Entry and exit in the illustrative subscription design
+</figcaption>
+<div aria-describedby="tbl-subscription-entry-exit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Path</th>
+<th>What the customer can do</th>
+<th>What the design requires</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Join</td>
+<td>Accept the visible subscription offer.</td>
+<td>One click at the point of choice.</td>
+</tr>
+<tr class="even">
+<td>Leave</td>
+<td>Look for the cancellation route and confirm the request.</td>
+<td>Nine screens in the opening example before the commitment ends.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Suppose a retention screen says it protects customers from cancelling by mistake. Give someone who intends to cancel a concrete task: stop the next renewal and find confirmation that the charges will end. Record where they hesitate, whether the next action is visible, and whether they finish. Someone who gives up halfway still counts as a retained subscriber. A retention metric alone would register that failure as success.</p>
+<p>A defensible redesign makes the current plan, renewal date, total cost, data consequences, and cancellation control visible in the same account area. Leaving should require confirmation proportionate to the consequences, not endurance. A brief, freely dismissible offer to pause or change plans may be legitimate when it does not obscure cancellation. Evaluation should include successful cancellation, time and errors, unwanted renewals, complaints, and differential burden—not only retained revenue.</p>
 <p><span id="ethics-and-governance-helping-steering-or-manipulating"></span></p>
-<p>For these digital paths, a technically available option may still be difficult to exercise. A cancellation route that requires exceptional time or persistence provides little practical freedom to leave. Use <a href="#tbl-35-ethics" class="quarto-xref">Table&nbsp;<span>40.2</span></a> to examine both what the design offers and what using it actually requires, including the effort needed to refuse or correct a choice:</p>
+<p>For these digital paths, a technically available option may still be difficult to exercise. A cancellation route that requires exceptional time or persistence provides little practical freedom to leave. Use <a href="#tbl-35-ethics" class="quarto-xref">Table&nbsp;<span>40.3</span></a> to examine both what the design offers and what using it actually requires, including the effort needed to refuse or correct a choice:</p>
 <div id="tbl-35-ethics" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-35-ethics-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;40.2: An ethical choice-architecture audit
+Table&nbsp;40.3: An ethical choice-architecture audit
 </figcaption>
 <div aria-describedby="tbl-35-ethics-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -963,49 +1002,10 @@ Table&nbsp;40.2: An ethical choice-architecture audit
 </section>
 <section id="apply-the-plausible-path-design-cycle" class="level2">
 <h2 data-anchor-id="apply-the-plausible-path-design-cycle">Apply the plausible-path design cycle</h2>
-<p>Use a short record linking the target outcome, diagnosed barrier, proposed change, comparison, and review date. Include a competing intervention and a possible harm. The two examples below show why following the full path can change the diagnosis.</p>
+<p>Use a short record linking the target outcome, diagnosed barrier, proposed change, comparison, and review date. Include a competing intervention and a possible harm. Now try the same approach in a clinic, where a missing step can cost someone a visit they wanted.</p>
 <p><span id="worked-example-missed-appointments"></span></p>
 <p>Suppose a clinic wants to reduce missed appointments. A reminder seems a direct way to recover unused slots, but a patient who cannot reach the clinic gains no transport from another message. The same missed visit can call for a different intervention. Before spending effort on reminders, the team checks whether missed visits cluster by time, transport access, language, cost, waiting time, or difficulty cancelling.</p>
 <p>If forgetting is important, a reminder can state the time, place, preparation, and one-tap paths to confirm, reschedule, or cancel. The message arrives while action is possible. The clinic measures attendance, timely cancellation, rescheduling, staff burden, and subgroup effects. If transport or unpredictable work is the real barrier, reminders alone will disappoint; flexible scheduling or service redesign is needed.</p>
-<p><span id="worked-example-subscription-and-cancellation-sludge"></span></p>
-<p>Walk through <a href="#tbl-subscription-entry-exit" class="quarto-xref">Table&nbsp;<span>40.3</span></a> once as a customer who wants to join and once as a customer who wants to leave. At each point record whether the next action is visible and how much work it takes to finish.</p>
-<div id="tbl-subscription-entry-exit" class="quarto-float quarto-figure quarto-figure-center">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-subscription-entry-exit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;40.3: Entry and exit in the illustrative subscription design
-</figcaption>
-<div aria-describedby="tbl-subscription-entry-exit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Path</th>
-<th>What the customer can do</th>
-<th>What the design requires</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Join</td>
-<td>Accept the visible subscription offer.</td>
-<td>One click at the point of choice.</td>
-</tr>
-<tr class="even">
-<td>Leave</td>
-<td>Look for the cancellation route and confirm the request.</td>
-<td>Nine screens in the opening example before the commitment ends.</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
-<p>A digital service can be joined with one prominent button but requires a search, password re-entry, retention offers, and a telephone call to leave. The business may describe each screen as an opportunity to prevent an accidental cancellation. The full path reveals a different objective: friction is asymmetric, the expected revenue from inattention accrues to the designer, and exit exists formally while being costly in practice.</p>
-<p>A defensible redesign makes the current plan, renewal date, total cost, data consequences, and cancellation control visible in the same account area. Leaving should require confirmation proportionate to the consequences, not endurance. A brief, freely dismissible offer to pause or change plans may be legitimate when it does not obscure cancellation. Evaluation should include successful cancellation, time and errors, unwanted renewals, complaints, and differential burden—not only retained revenue.</p>
 </section>
 <section id="practice-lab-architecture-autopsy-and-redesign" class="level2">
 <h2 data-anchor-id="practice-lab-architecture-autopsy-and-redesign">Practice Lab: architecture autopsy and redesign</h2>

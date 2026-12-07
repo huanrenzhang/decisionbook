@@ -21,7 +21,7 @@ Artifact: `docs/Decision-in-the-Making.epub`
 | Navigation has 20 compact top-level items | **PASS** |
 | Every navigation target exists | **PASS** |
 | Navigation omits the redundant generated title-page entry | **PASS** |
-| Preface contains the current hiring-committee opening | **PASS** |
+| Preface contains the folding-bike investment opening | **PASS** |
 | Preface contains the current closing sentence | **PASS** |
 | Visible contents suppresses automatic ordered-list counters | **PASS** |
 | All Part titles appear in order | **PASS** |
@@ -59,7 +59,7 @@ Artifact: `docs/Decision-in-the-Making.epub`
 | The manifest identifies one packaged cover image | **PASS** |
 | Chapter 4 prediction distinction uses an EPUB-safe two-column table | **PASS** |
 | Chapter 4 contains no stale manual Table 6.1 caption | **PASS** |
-| Chapter 4 asks for a first judgment and reveals the image before extensions and questions | **PASS** |
+| Chapter 4 develops visual context and reveals the opening image before extensions, formal distinctions, and practice | **PASS** |
 | Required content: Understanding Decision Making | **PASS** |
 | Required content: Structuring a Decision | **PASS** |
 | Required content: Alternatives, Trade-offs, and Information | **PASS** |
@@ -102,7 +102,7 @@ Artifact: `docs/Decision-in-the-Making.epub`
 | Required content: The same-name rule | **PASS** |
 | Required content: freeze → compare → update | **PASS** |
 | Required content: Preface | **PASS** |
-| Required content: Five hands rise for one candidate, two for another. A decision is made. | **PASS** |
+| Required content: At lunch, a friend sends you a photo of a folding electric bike tucked under her desk. | **PASS** |
 | Required content: We should pay attention to our decisions while they are still in the making. | **PASS** |
 | Required content: Predictive processing and predictive judgment ask different questions | **PASS** |
 | Required content: Prediction is not responsibility | **PASS** |

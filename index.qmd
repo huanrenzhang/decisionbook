@@ -5,59 +5,49 @@ comments: false
 
 # Preface {.unnumbered}
 
-Five hands rise for one candidate, two for another. A decision is made.
+At lunch, a friend sends you a photo of a folding electric bike tucked under her desk. “Finally got mine. The first batch sold out in a day.” You ask how it rides. “Come try it,” she writes. “I bought a few shares of stock, too.”
 
-Each member of the hiring committee can explain their vote. They cite the candidates’ qualifications, their interviews, and the needs of the organization. These considerations should guide the choice: what the job requires and which candidate is most likely to meet those requirements.
+You open the company’s share-price chart. It has been climbing for six months. You remember another company this friend mentioned last year. You meant to look into it. By the time you did, the price had doubled. You scroll back to this morning’s price and feel a little late already.
 
-But their judgments may also reflect influences they have not considered. The order of the interviews may affect how candidates are compared, while the first opinion voiced may guide the discussion. Even how tired or anxious a member feels may influence their judgment without appearing among the reasons they give for their vote. A recent conflict with a colleague, or a successful collaboration many years ago, may shape which qualities they notice and how much weight they give them.
+At breakfast, you had no plans to buy a stock. What changed by lunch?
 
-Would the committee have chosen the same person if the interview order had been reversed, or if someone else had spoken first? Explaining why a candidate deserves the job is different from explaining how the committee came to prefer that candidate. To understand the vote, we need to look upstream, at how members interpreted the evidence, formed expectations, and influenced one another before raising their hands.
+Suppose someone asks why you’re considering buying shares. You might point to the bike’s design or how quickly the first batch sold. Those are reasons to investigate the company. They leave out something that mattered to this particular decision, though. Had your friend sent the photo and offered you a ride, would you have looked up the stock? And would buying feel quite so urgent if you had forgotten last year’s missed opportunity?
 
-To improve decision making, we first need to understand how decisions are made. A committee that lacks relevant information needs a different response from one whose members hesitate to question the first speaker. Understanding how the choice takes shape helps us identify what to change and why that change might help. This leads to the central question of the book: **what shapes a choice before it is made, and how can we use that understanding to choose better?**
+Explaining why a choice might be worthwhile and explaining how it came to appeal to us are different tasks. Both matter if we want to choose well. The distinction leads to the central question of this book. **What shapes a choice before it is made, and how can we use that understanding to choose better?**
 
 ## Follow the decision upstream
 
-Consider what might lie behind the divided vote. Two members could agree that one candidate is more creative and the other more reliable, yet disagree about which quality matters more. Further evidence could help resolve uncertainty about the candidates’ abilities, but it would not by itself settle a difference in priorities. That requires a conversation about what the team needs.
+Your friend can tell you whether the bike fits under a desk. A different question matters to a prospective shareholder. How well would the company have to do for the shares to be worth buying at today’s price? Knowing how many bikes were in that first batch could change your view of the sellout. Knowing that you may need the money for a move this summer could change your choice even if your forecast for the company stays exactly the same.
 
-The available options deserve attention too. A vote between two candidates can obscure a third possibility: reopening the search if neither applicant meets the team’s needs.
+Even the words “Am I too late?” narrow the decision. They make it sound as if the choice is between buying now and missing out. A few minutes earlier, you had other uses for the money. You can still compare those uses, keep the money available, or wait until you know more.
 
 The decision map in @fig-master-loop brings these questions together. It follows how we notice and interpret information, construct options, anticipate consequences, and judge how much those consequences matter. Once we choose and commit, the resulting outcomes give us an opportunity to learn.
 
 ![A map for following how a choice takes shape. The steps can overlap or repeat.](figures/master-loop.svg){#fig-master-loop fig-alt="Context and information shape what people notice, the options they consider, what they predict and value, and what they choose. Learning from an outcome can lead them to revisit any of those questions. People, institutions and design can influence each step." .phone-fit}
 
-Considering another option may reveal information we need, while experience can change what attracts our attention next time.
-
-An important gap in evidence calls for investigation. Conflicting priorities call for discussion. If the committee has reduced its options to two names, it can ask whether reopening the search would address the problem.
-
-The early chapters examine how judgments form and how we can check them. A quick impression may draw on useful experience or give too much weight to a vivid story. Taking more time can help us examine the judgment, but it can also help us defend our first answer. The question is what supports that answer and what could change it.
+Where a judgment took shape helps determine what to do next. Counting customers could improve a forecast. Looking at your moving expenses could clarify how much a loss would matter. Spending another hour with the share-price chart might do little for either question. The early chapters examine how judgments like these form and how we can check them.
 
 ## Decide together
 
-When people decide together, the process must also bring their knowledge into the conversation. A hiring committee can know more than any one of its members, yet fail to use what it knows.
+“Sold out in a day” sounds rather different to the person who has to find a way to make more bikes. The company could give the folding model a line that currently makes its regular commuter bike. The head of sales wants the change. Before the people who run the line commit to it, what do they need to hear, and from whom?
 
-After an influential member endorses a candidate, others may follow because they assume that person has better information. Later endorsements may echo the first judgment without adding independent evidence. Someone with a reservation may stay silent because challenging the emerging agreement feels uncomfortable or disloyal. The group can become more confident while important doubts remain unspoken.
+Someone taking part in that meeting might go along because she trusts the head of sales to know the customers. She might also go along because everyone seems keen to move ahead and she would rather keep her reservations to herself. The team would hear agreement in either case. Only one of those responses tells us what she believes.
 
-Connection matters because people need to be able to share those doubts. Feeling heard and respected can make it easier to explain a concern, correct a misunderstanding, or consider another perspective. Relationships that allow honest disagreement can therefore support clearer communication, fuller information sharing, and more constructive conflict resolution.
+Connection matters because people need room to voice those reservations. A colleague who feels heard can explain what worries her about a delivery promise. Someone who disagrees can ask what would help her keep it. That exchange can change the plan even when neither person changes their mind about how popular the bike will be.
 
-A member who emphasizes reliability may be trying to protect an overloaded team. Another may worry that meeting today’s demands leaves too little time to develop tomorrow’s ideas. Hearing both concerns gives the committee a reason to consider staffing and work design alongside the names on the ballot.
+Suppose an established dealer is counting on deliveries of the commuter bike. The company would like room to test the new model. The dealer may have flexibility about some deliveries and firm promises to customers about others. A conversation could uncover a workable schedule, provided both sides can keep the commitments they make. When [Part VI opens with a supplier’s refusal](chapters/35-negotiation-as-joint-decision-making.qmd#chapter-35-start), these questions return. What can each side do without agreement, and which terms could serve both?
 
-The candidate also has a choice. Availability at key times may matter to the employer, while flexible hours may matter to the candidate. When [Part VI opens with a supplier’s refusal](chapters/35-negotiation-as-joint-decision-making.qmd#chapter-35-start), the same questions return. What can each side do without agreement, and which terms could serve both?
-
-These connections explain the book’s movement through **choice, influence, and agreement**. How we judge affects how we persuade; how we communicate affects what we can learn from one another; and what we learn can change the decisions and agreements available to us.
+These connections explain the book’s movement through **choice, influence, and agreement**. How we judge affects how we persuade. How we communicate affects what we can learn from one another, and what we learn can change the agreements available to us.
 
 ## Ask what makes the choice better
 
-Even a welcome agreement can rest on mistaken expectations about life afterward. The committee may expect a successful appointment; the candidate may anticipate meaningful work, financial security, or more time for family. An attractive offer can promise these things while revealing little about an ordinary working day.
-
-The book also follows choices into the lives that result from them. How do we weigh a possible gain against the risk of loss, or a benefit years away against a demand we face today? Why can a sincere plan give way to a familiar habit?
+The book also follows choices into the lives that result from them. Someone considering a better-paid job can see the salary difference immediately. It takes more imagination to picture an ordinary Tuesday with a longer commute, or to anticipate what that extra income would make possible. How do we weigh a future benefit against a demand we face today? Why can a sincere plan give way to a familiar habit?
 
 We will also examine how accurately people anticipate what they will enjoy, how experience changes what they value, and how decisions affect relationships and meaning. Better decisions require us to consider whose life is meant to improve and in what way. When we shape choices for others, that responsibility includes asking whether they can understand the arrangement, question it, and choose differently.
 
 ## Put understanding to work
 
-[Chapter 41](chapters/41-decision-hygiene.qmd#tbl-hiring-committee-record) returns to the committee with a record of its forecasts, disagreements, and later review.
-
-The final part of the book develops this practical approach. It considers how to support useful routines, make choices easier to understand, and improve how organizations gather and evaluate evidence. A proposed change needs a clear purpose, conditions that make it workable, and a way to assess whether it helps.
+In [Chapter 41](chapters/41-decision-hygiene.qmd#production-decision-record), the bike company faces a practical problem. Once sales figures come in, people may remember having predicted them. What should the team write down while members still disagree? The final part of the book develops this practical approach. It considers how to support useful routines, make choices easier to understand, and improve how organizations gather and evaluate evidence.
 
 Assessing a decision requires care, because even the best choice given the information available can have a poor outcome. A route selected after checking traffic can still lead to a delay if an accident occurs after departure. A stock investment can lose value when geopolitical tensions escalate, and a business strategy can lead to losses when an unexpected technological development disrupts the market. To learn from the outcome, we need to consider what information was available when we chose, whether we used it well, and what we have reason to change next time. Recording our expectations before the result gives us something more reliable to consult than hindsight alone.
 

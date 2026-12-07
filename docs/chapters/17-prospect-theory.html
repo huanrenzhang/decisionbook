@@ -661,7 +661,7 @@ window.Quarto = {
 </blockquote>
 </div>
 <p><span id="opening-puzzle-200-saved-or-400-lost"></span>Recall the outbreak decision in <a href="../chapters/12-framing.html#chapter-12-start">Framing</a>: saving 200 of 600 people and losing 400 describe the same certain outcome, yet the gain wording attracted far more support than the loss wording (Tversky &amp; Kahneman, 1981). The alternatives had stayed the same while the preferred risk changed.</p>
-<p>If the comparison begins with everyone dying, 200 survivors appear as a gain worth protecting. If it begins with everyone surviving, 400 deaths appear as a loss that a gamble might avoid. Representing the outcome is already part of evaluating it.</p>
+<p>Which comparison would make the sure program attractive? If it begins with everyone dying, 200 survivors appear as a gain worth protecting. If it begins with everyone surviving, 400 deaths appear as a loss that a gamble might avoid. Representing the outcome is already part of evaluating it.</p>
 <div class="core-idea callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -728,7 +728,7 @@ window.Quarto = {
 <li><strong>Loss aversion:</strong> a loss can have greater impact than an equally sized gain. How much greater can depend on the amount and the shape of the value function.</li>
 </ul>
 <p>Concavity over gains tends to support risk aversion; convexity over losses tends to support risk seeking. But the value function alone is not the whole theory. Probability weighting can reverse those tendencies, especially for rare events.</p>
-<p>Tversky and Kahneman (1992) fitted the model to monetary choices from 25 graduate students at Berkeley and Stanford.</p>
+<p>The mathematical analysis gives one way to express these comparisons and the parameter estimates from a monetary-choice study.</p>
 <div id="math-prospect-value">
 <div class="research-lens mathematical-analysis callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
@@ -804,54 +804,16 @@ Figure&nbsp;17.1: Illustrative prospect value and probability weighting. The ref
 </figcaption>
 </figure>
 </div>
-<p>In <a href="#fig-prospect-theory-map" class="quarto-xref">Figure&nbsp;<span>17.1</span></a>, first locate the reference point and see which part of the value curve the outcome occupies. Then compare the decision weight with the objective probability. The two functions jointly shape the risky-choice predictions summarized in <a href="#tbl-fourfold-risk-attitudes" class="quarto-xref">Table&nbsp;<span>17.1</span></a>.</p>
+<p>In <a href="#fig-prospect-theory-map" class="quarto-xref">Figure&nbsp;<span>17.1</span></a>, first locate the reference point and see which part of the value curve the outcome occupies. Then compare the decision weight with the objective probability. For a tiny chance of a prize, diminishing sensitivity reduces the appeal of a very large gain, while extra weight on the chance of winning can make the gamble attractive. Which influence prevails?</p>
 </section>
 <section id="certainty-and-possibility-are-psychological-boundaries" class="level3">
 <h3 data-anchor-id="certainty-and-possibility-are-psychological-boundaries">Certainty, possibility, and risk attitudes</h3>
-<p>A probability change from 95% to 100% removes all chance of failure. A change from 45% to 50% does not. Prospect theory captures the special impact of certainty: the final step to 100% can matter more than an equal numerical increase in the middle of the scale. This <strong>certainty effect</strong> helps explain the sure option in the first Allais pair and risk aversion for high-probability gains.</p>
-<p>The move from 0% to a small positive probability creates a possibility that did not exist before. This <strong>possibility effect</strong> can make a tiny chance of a jackpot compelling and a tiny chance of catastrophe worth insuring.</p>
-<p>Very small probabilities may also be ignored, rounded to zero, or never encountered. The next chapter examines how descriptions and experience change their influence.</p>
-<div id="tbl-fourfold-risk-attitudes" class="quarto-float quarto-figure quarto-figure-center">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-fourfold-risk-attitudes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;17.1: Patterns the model can produce under the illustrated assumptions
-</figcaption>
-<div aria-describedby="tbl-fourfold-risk-attitudes-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Framed outcome</th>
-<th>Small probability</th>
-<th>Large probability</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Gain</td>
-<td>A small chance of a prize can draw people toward the gamble.</td>
-<td>A sure gain can draw people toward the safe option.</td>
-</tr>
-<tr class="even">
-<td>Loss</td>
-<td>A small chance of a severe loss can make paying to avoid it attractive.</td>
-<td>A chance of avoiding a likely loss can draw people toward the gamble.</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
-<p><span id="the-fourfold-pattern-of-risk-attitudes"></span></p>
-<p>We can now combine the two influences. Curvature describes the value of the possible gain or loss; weighting describes the influence of its probability. Crossing the gain–loss domain with the probability range in <a href="#tbl-prospect-fourfold" class="quarto-xref">Table&nbsp;<span>17.2</span></a> gives four recurring patterns under commonly used parameterizations.</p>
+<p><span id="tbl-fourfold-risk-attitudes"></span> <span id="the-fourfold-pattern-of-risk-attitudes"></span></p>
+<p>Consider someone who buys a lottery ticket and insures their home. Both choices give a small chance considerable importance. What differs is the consequence: the ticket creates a chance of a gain, while the policy covers a potential financial loss. Compare those two cells in <a href="#tbl-prospect-fourfold" class="quarto-xref">Table&nbsp;<span>17.1</span></a>, then follow each row to see how the prediction can change when the outcome becomes likely. The table compares a gamble with its expected monetary value for certain. These common predictions come from the value curve and probability weights together.</p>
 <div id="tbl-prospect-fourfold" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-prospect-fourfold-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;17.2: The fourfold pattern predicted by cumulative prospect theory
+Table&nbsp;17.1: The fourfold pattern predicted by cumulative prospect theory
 </figcaption>
 <div aria-describedby="tbl-prospect-fourfold-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -870,20 +832,20 @@ Table&nbsp;17.2: The fourfold pattern predicted by cumulative prospect theory
 <tbody>
 <tr class="odd">
 <td><strong>Gain</strong></td>
-<td>Risk aversion: protect a likely gain; prefer a sure amount to a slightly larger gamble</td>
-<td>Risk seeking: pursue a small chance of a large gain; lottery-like choice</td>
+<td>Risk averse. Take the sure gain.</td>
+<td>Risk seeking. Take the chance of a prize.</td>
 </tr>
 <tr class="even">
 <td><strong>Loss</strong></td>
-<td>Risk seeking: gamble to avoid a likely loss; escalation or “break even” attempt</td>
-<td>Risk aversion: pay to remove a small chance of catastrophe; insurance-like choice</td>
+<td>Risk seeking. Gamble for a chance to avoid the loss.</td>
+<td>Risk averse. Pay to cover the possible loss.</td>
 </tr>
 </tbody>
 </table>
 </div>
 </figure>
 </div>
-<p>A person can buy insurance and a lottery ticket: the probability range and gain–loss domain differ.</p>
+<p>These predictions assume the person has represented the small chance in the first place. A rare event may instead be ignored or never encountered, a distinction the <a href="../chapters/18-decisions-from-experience.html#chapter-18-start">next chapter</a> explores.</p>
 <p><span id="worked-calculation-a-low-probability-gain"></span></p>
 <p>Consider a 1% chance of €10,000 and otherwise zero. Its expected monetary value is €100. Under expected utility with linear utility, €100 certain and the lottery are equal.</p>
 <p>With the illustrative prospect-theory parameters, a reference point of zero, and no ticket price, this lottery is as attractive as approximately <strong>€372 for certain</strong>. The small chance receives enough extra weight to outweigh the value function’s diminishing sensitivity to the size of the prize.</p>

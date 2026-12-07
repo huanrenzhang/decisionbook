@@ -22,7 +22,7 @@ To answer, follow a result from the original question to the article you read. S
 
 []{#fig-selected-evidence-pipeline}
 
-Return to the [clinic reminder study in Appendix D](appendix-e-how-behavioral-evidence-is-built.qmd#running-an-experimental-study-from-question-to-credible-evidence). In @tbl-clinic-evidence-audit follow one attendance comparison and check which records let a reader see how it was produced. Preregistration gives a plan to compare with the report. Code makes a calculation inspectable. Replication supplies new evidence.
+Suppose a clinic reports that patients assigned to a shorter appointment reminder attended more often. A reader needs to know who was counted, which attendance period was used, and whether that was the comparison the clinic planned. Follow the records in @tbl-clinic-evidence-audit to see how those choices could change the finding. [Appendix D](appendix-e-how-behavioral-evidence-is-built.qmd#running-an-experimental-study-from-question-to-credible-evidence) develops the example from the investigator’s side.
 
 | Stage | What could change the clinic finding | Record or check that makes it inspectable |
 | --- | --- | --- |
@@ -147,9 +147,22 @@ Survey evidence suggests that fabrication and falsification occur, but prevalenc
 
 An impossible value or duplicated observation warrants investigation, but the immediate task is to reproduce the discrepancy and check its provenance. Coding, versioning, and transcription errors can produce alarming patterns without fabrication. The correction procedure below keeps that distinction visible.
 
+### When the underlying record may be wrong {#what-to-do-when-you-find-a-serious-problem}
+
+If a calculation cannot be reproduced or a group of observations appears twice, the immediate question is how the discrepancy arose and which estimates it affects. The following steps preserve the information needed to answer it.
+
+1. Preserve the original files, metadata, logs, outputs, and correspondence. Do not alter source data.
+2. Reproduce the discrepancy with a written, versioned procedure.
+3. Check benign explanations: versions, filters, merges, coding, duplicated exports, unit conventions, and undocumented but legitimate decisions.
+4. Describe the observable problem precisely. Separate what is known from what is inferred.
+5. Use the relevant journal correction process or institutional research-integrity officer when misconduct may be involved. Requirements differ by jurisdiction and institution.
+6. Protect confidential data and good-faith reporters. Do not circulate identifiable allegations beyond those who need to assess them.
+7. Correct the public claim proportionately: erratum, corrected analysis, expression of concern, retraction, or a documented explanation that resolves the discrepancy.
+
+
 ## Why incentives matter without removing responsibility
 
-The one hundred teams in the opening example work within institutions that reward some contributions more visibly than others. Individual responsibility remains, but the incentives affect which findings readers eventually see.
+Which findings would reach readers if a journal rewarded surprising results but a department gave little credit for checking them? Both the original studies and the replications in the opening example depend on people finding the time and resources to do the work. Individual responsibility remains, but the incentives affect which findings readers eventually see.
 
 Novel, clean, and positive results are easier to tell as stories. Hiring, promotion, funding, journal space, and media attention can reward speed and surprise more visibly than careful null results, replications, data curation, or corrections. When many career decisions depend on a small number of papers, researchers and institutions may optimize for publication rather than cumulative information.
 
@@ -197,19 +210,7 @@ A failed replication can reveal that the effect was absent, smaller than thought
 
 []{#how-to-read-a-behavioral-science-claim}
 
-Use the short audit in [How to Read Evidence](../how-to-read-evidence.qmd), then look up the study in the [evidence-status map](#famous-findings-after-replication). Record the original comparison, the later update, and the sentence you would now be willing to teach. This last step forces the evidence review to change the claim.
-
-[]{#what-to-do-when-you-find-a-serious-problem}
-
-
-1. Preserve the original files, metadata, logs, outputs, and correspondence. Do not alter source data.
-2. Reproduce the discrepancy with a written, versioned procedure.
-3. Check benign explanations: versions, filters, merges, coding, duplicated exports, unit conventions, and undocumented but legitimate decisions.
-4. Describe the observable problem precisely. Separate what is known from what is inferred.
-5. Use the relevant journal correction process or institutional research-integrity officer when misconduct may be involved. Requirements differ by jurisdiction and institution.
-6. Protect confidential data and good-faith reporters. Do not circulate identifiable allegations beyond those who need to assess them.
-7. Correct the public claim proportionately: erratum, corrected analysis, expression of concern, retraction, or a documented explanation that resolves the discrepancy.
-
+Use the short audit in [How to Read Evidence](../how-to-read-evidence.qmd), then choose a study from the [evidence-status map](#famous-findings-after-replication). Set the original comparison beside the later evidence and write the sentence you would now be willing to teach. If you are updating a literature review, enter the new study in [Appendix C’s evidence matrix](appendix-literature-review.qmd#tbl-literature-evidence-matrix), marking any data shared with earlier reports.
 
 ## Study and practice
 

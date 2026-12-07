@@ -13,9 +13,7 @@ aliases:
 
 Suppose one job offer pays more while another leaves more time and flexibility. A salary comparison favors the first; a comparison of daily life may favor the second. Then an employer offers to negotiate, changing the menu you thought you had to choose from. What looked like a simple ranking now depends on which terms can change and what the alternatives would mean for your life. Which assumptions determine the recommendation, and which further question is worth asking?
 
-This appendix puts the reasoning from [Chapter 1](../chapters/01-understanding-decision-making.qmd#chapter-01-start) and [Chapter 2](../chapters/02-structuring-a-decision.qmd#chapter-02-start) into mathematical form. Use the equations to expose an assumption or test a recommendation. Start with feasible options, beliefs, and values; then use the information and sensitivity sections to find out what could change the answer. The final section asks when further analysis is worth its own cost.
-
-Start with the menu in [Chapter 2](../chapters/02-structuring-a-decision.qmd#chapter-02-start). Here you can formalize what is feasible, separate consequences from values, and check which assumptions could reverse a recommendation. The [risky-choice example in Chapter 16](../chapters/16-risk-and-uncertainty.qmd#fig-risky-decision-map) gives the expected-utility calculation a concrete interpretation.
+The prospective investor in [Chapter 1](../chapters/01-understanding-decision-making.qmd#investment-decision-mapped) has to compare buying the bike company’s shares with other uses for the money. The student in [Chapter 2](../chapters/02-structuring-a-decision.qmd#chapter-02-start) needs to decide what to do by Friday. The same formal tools serve both purposes. If the disagreement is about what can be done, start with the [feasible set](#feasible-and-consideration-sets). If it is about what could happen or how much it matters, separate [beliefs and values](#consequences-beliefs-and-expected-utility). The [value-of-information example](#value-of-information) works through whether one more question about a job could justify delaying the choice.
 
 ## 1. Feasible and consideration sets {#feasible-and-consideration-sets}
 
@@ -282,6 +280,8 @@ $$
 
 With finite expectations, a fixed action set, and costless accurate revelation of the relevant state, $EVPI\geq 0$. It is a gross upper bound on the value of any signal about that $\theta$ for the same decision.
 
+For a numerical example, suppose the student values the start-up at 8 if good supervision is available and 2 otherwise. The consulting offer is worth 6 either way. These are illustrative utilities on a common cardinal scale. If she considers the two states equally likely, the start-up's expected utility is 5, so she would take the consulting job for 6. If she could learn the state before deciding, she would take the start-up with supervision and consulting without it. That gives an average of 7. Perfect information is worth 1 utility unit here. A conversation that only partly resolves the uncertainty can be worth less.
+
 Now suppose a test, pilot, interview, or study produces a finite or countable signal $Y$, with likelihood $p(y\mid\theta)$. A coherent joint probability model implies
 
 $$
@@ -361,6 +361,8 @@ p^*
 $$
 
 An interior threshold requires $0<p^*<1$, equivalently $u(L)<u(c)<u(H)$. Weak inequalities allow boundary thresholds at zero or one. When $p^*\in[0,1]$, $a$ is preferred when $p>p^*$. If the plausible range for $p$ lies entirely on one side of the threshold, the ranking is robust to that uncertainty. If the range crosses the threshold, information about $p$ may have decision value.
+
+For the two job offers above, the threshold is $(6-2)/(8-2)=2/3$. With a one-half chance of good supervision, the student prefers consulting. An employer’s answer could support a switch to the start-up if it raised that probability above two-thirds. At exactly two-thirds, the offers tie under these assumptions.
 
 ### Weight threshold
 

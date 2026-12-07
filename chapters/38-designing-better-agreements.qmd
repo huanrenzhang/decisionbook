@@ -58,7 +58,7 @@ For the supplier's forecast-and-capacity obligation, the minimum record could lo
 
 The named roles, shared log, and response rules in @tbl-agreement-minimum-example make the operational promise testable before complexity accumulates.[^ch38-legal-terms]
 
-## Complete the minimum agreement: implementation and review
+## What happens when the urgent order arrives? {#complete-the-minimum-agreement-implementation-and-review}
 
 []{#turn-the-supplier-package-into-operating-rules}
 
@@ -70,7 +70,9 @@ Use the [priority map from Chapter 37](37-integrative-negotiation.qmd#preparing-
 
 
 
-In this illustrative design, the buyer submits the rolling forecast and the supplier confirms capacity within two working days. Their shared record distinguishes requested volume from accepted orders, so an urgent request cannot silently become a commitment. A monthly operating review examines forecasts, quality, and delays; designated sponsors can revise the agreed bands and investment milestones at a quarterly review.
+Try the record with two versions of the same call. In the first, the buyer can point to the urgent request in its forecast, but the supplier has yet to confirm capacity. The buyer still needs an answer before counting on delivery. In the second, both parties can see that the supplier confirmed the order. Now the question is what caused the delay and which agreed response applies. One entry in the shared log changes what each side can reasonably claim.
+
+Operational leads can review forecasts, quality, and delays each month. Designated sponsors can use a quarterly review to revise the volume bands and investment milestones if the arrangement no longer fits.
 
 No agreement can anticipate every disruption. It should also allocate authority over the cases it has not specified. Operational leads might be allowed to rearrange deliveries within an approved cost and safety limit, while a change to exclusivity or annual volume requires sponsor approval. State the purpose of the delegated authority, the boundaries it must respect, and the circumstances requiring escalation. This gives people room to respond to new information without treating every unexpected event as permission to rewrite the deal.
 
@@ -80,7 +82,7 @@ The parties also specify opportunities to correct a failure, exceptions requirin
 
 Before relying on the signature, ask each side to explain these operating terms and failure rules in its own words. Resolve discrepancies, make material costs visible, and confirm that responsibilities sit with people able to carry them. A contingent bonus must not reward gaming, and a package menu must not hide an unattractive common term; either party still needs a meaningful opportunity to refuse the proposed agreement.
 
-Test the six fields against the opening event: the buyer asks for an urgent batch, capacity is uncertain, and production is approaching. Can both parties identify the next action, who must take it, and which commitment follows? A clear answer shows what the added terms contribute; an unanswered question shows where the agreement still needs work.
+The log can settle whether someone confirmed this order. It cannot settle how much capacity the parties should reserve for the next one. If they expect different levels of demand, they may need a term whose obligations depend on what actually happens.
 
 []{#optional-module-1-reveal-priorities-through-packages}
 []{#check-equivalence-before-calling-the-offers-mesos}

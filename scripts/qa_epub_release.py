@@ -28,6 +28,7 @@ CONTAINER = "urn:oasis:names:tc:opendocument:xmlns:container"
 NCX = "http://www.daisy.org/z3986/2005/ncx/"
 MATHML = "http://www.w3.org/1998/Math/MathML"
 ONLINE_ONLY_FIGURES = {"fig-hollow-face-illusion"}
+PREFACE_OPENING = "At lunch, a friend sends you a photo of a folding electric bike tucked under her desk."
 
 EXPECTED_PARTS = [
     "Part I. How a Choice Takes Shape",
@@ -102,7 +103,7 @@ REQUIRED_CONTENT = [
     "The same-name rule",
     "freeze → compare → update",
     "Preface",
-    "Five hands rise for one candidate, two for another. A decision is made.",
+    PREFACE_OPENING,
     "We should pay attention to our decisions while they are still in the making.",
     "Predictive processing and predictive judgment ask different questions",
     "Prediction is not responsibility",
@@ -271,8 +272,8 @@ def main() -> int:
         if preface_path in names:
             preface_text = normalized_text(ET.fromstring(archive.read(preface_path)))
         check(
-            "Preface contains the current hiring-committee opening",
-            "Five hands rise for one candidate, two for another. A decision is made." in preface_text,
+            "Preface contains the folding-bike investment opening",
+            PREFACE_OPENING in preface_text,
             preface_path,
         )
         check(
@@ -655,13 +656,14 @@ def main() -> int:
         ] if chapter_four_root is not None else []
         reveal_sequence = [
             "fig-recognition-two-tone",
-            "tbl-two-meanings-prediction",
+            "fig-context-b13-demonstration",
             "fig-recognition-grayscale",
             "perception-comparisons",
+            "tbl-two-meanings-prediction",
             "practice-c04",
         ]
         check(
-            "Chapter 4 asks for a first judgment and reveals the image before extensions and questions",
+            "Chapter 4 develops visual context and reveals the opening image before extensions, formal distinctions, and practice",
             [identifier for identifier in chapter_four_ids if identifier in reveal_sequence] == reveal_sequence,
         )
 

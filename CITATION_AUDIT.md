@@ -2,9 +2,9 @@
 
 Canonical chapters: **42**
 
-Unique references in the master union: **1303**
+Unique references in the master union: **1307**
 
-Chapter reference blocks: **1313**
+Chapter reference blocks: **1317**
 
 Unresolved author–year citations: **0**
 
@@ -14,13 +14,13 @@ Unresolved author–year citations: **0**
 | --- | ---: | ---: |
 | Understanding Decision Making {#normative-descriptive-and-prescriptive} | 19 | 0 |
 | Structuring a Decision {#building-a-better-decision} | 11 | 0 |
-| Limited Attention {#attention-what-becomes-evidence} | 54 | 0 |
+| Limited Attention {#attention-what-becomes-evidence} | 55 | 0 |
 | Predictive Mind {#the-predictive-mind-perception-is-inference} | 53 | 0 |
 | Expectations {#expectations-when-predictions-become-causes} | 39 | 0 |
 | Valuation {#valuation-how-options-become-worth-choosing} | 85 | 0 |
 | Rationalization {#narrator-after-choice} | 23 | 0 |
 | Intuition and Deliberation {#fast-and-frugal-thinking} | 52 | 0 |
-| Availability, Affect, and Representativeness {#what-feels-likely} | 17 | 0 |
+| Availability, Affect, and Representativeness {#what-feels-likely} | 19 | 0 |
 | Confirmation Bias and Motivated Reasoning {#beliefs-that-defend-themselves} | 19 | 0 |
 | Anchors, Halos, and Decoys {#when-context-rewrites-comparison} | 17 | 0 |
 | Framing | 18 | 0 |
@@ -37,7 +37,7 @@ Unresolved author–year citations: **0**
 | Strategic Interdependence | 18 | 0 |
 | Coordination and Focal Points | 20 | 0 |
 | Cooperation and Social Preferences | 51 | 0 |
-| Social Norms and Conformity | 33 | 0 |
+| Social Norms and Conformity | 34 | 0 |
 | Markets, Mispricing, and Bubbles {#prices-as-social-signals} | 73 | 0 |
 | Social Influence | 26 | 0 |
 | Culture, Personality, and Identity | 64 | 0 |

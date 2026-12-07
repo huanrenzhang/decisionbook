@@ -82,6 +82,16 @@ The departments face the same selection problem. Suppose either common standard 
 
 If A expects B to adopt standard A, choosing A makes sense. If both expect standard B, their choices can sustain that outcome instead. Everyone can respond sensibly to what they expect and still end up at a convention that nobody selected through a joint comparison of the alternatives.
 
+Both standards can pass the equilibrium test while the departments are still arguing about which one to use. @tbl-equilibrium-boundary separates what the payoff matrix settles from what we still need to learn about the people choosing.
+
+| Equilibrium can clarify | Equilibrium alone cannot establish |
+| --- | --- |
+| Whether each strategy is a best response to the others. | Whether players understand the game or hold those expectations. |
+| Whether anyone gains by changing their strategy alone. | Whether the outcome is fair or best for the people affected. |
+| Which strategy combinations remain stable under specified rules. | Which equilibrium people select when several exist. |
+| How changing incentives alters that stability. | Whether the proposed payoffs capture actual motives. |
+: Questions answered by equilibrium analysis and questions requiring further evidence {#tbl-equilibrium-boundary}
+
 ## When everyone knows—but no one knows that everyone knows {#private-mutual-common-knowledge}
 
 Knowing which outcome would be good is only the beginning. In a coordination problem, what matters is also what you know about what other people know.
@@ -255,8 +265,6 @@ Words can matter even without a binding commitment. In a stag-hunt experiment, C
 
 A **credible commitment** goes further by changing the cost or feasibility of departing from a future action. Booking shared training, allocating an implementation budget, making an irreversible investment, or signing an enforceable contract can strengthen a plan when it makes withdrawal harder and the other party understands that consequence. Schelling (1960) emphasized the strategic value of limiting one's future freedom: the restriction can change someone else's response.
 
-The practical sequence is to make the desired outcome identifiable, make the shared expectation visible, and make the promised action credible. A failure can arise at any stage. More explanation of the plan's merits may leave uncertainty about others' knowledge unresolved; a public promise may leave the incentive to withdraw unchanged.
-
 The same mechanism can serve competitive purposes. In 1999, Ford promised UK buyers a refund if it cut prices before the end of the year (Motor Trader, 1999b). The strategic logic is that a later reduction would then cost Ford money on qualifying earlier sales as well as on new ones. Yet a contemporary report described buyers postponing purchases until January, when they expected the guarantee to expire and prices to fall (Motor Trader, 1999a). The report illustrates how a commitment might shift expectations in an unintended direction, without isolating its causal effect on purchases.
 
 Commitment has a cost: the flexibility surrendered. A public promise to use one system may persuade the other department to invest, but it can also make managers defend that system after serious defects emerge. A useful commitment specifies the response it is intended to change and preserves a clear review condition. If persistence mainly protects an earlier decision rather than a worthwhile future arrangement, the escalation problem discussed in [Strategic Interdependence](23-strategic-interdependence.qmd#research-lens-the-50-auction-and-competitive-escalation) deserves attention.
@@ -278,23 +286,11 @@ Begin with a joint pilot that uses the same evaluation criteria and records cost
 
 The diagnostic also marks a boundary. If one department benefits from abandoning the agreement even when the other fulfills it, reassurance alone will not solve the problem. The incentives or the agreement itself need to change.
 
-After specifying the game, keep the answers supplied by equilibrium analysis separate from questions that require evidence about the people involved. @tbl-equilibrium-boundary collects that distinction: identifying a stable combination is one step in evaluating a joint decision.
-
-| Equilibrium can clarify | Equilibrium alone cannot establish |
-| --- | --- |
-| Whether each strategy is a best response to the others. | Whether players understand the game or hold those expectations. |
-| Whether anyone gains by changing their strategy alone. | Whether the outcome is fair or best for the people affected. |
-| Which strategy combinations remain stable under specified rules. | Which equilibrium people select when several exist. |
-| How changing incentives alters that stability. | Whether the proposed payoffs capture actual motives. |
-: Questions answered by equilibrium analysis and questions requiring further evidence {#tbl-equilibrium-boundary}
-
 ## Practice Lab
 
 Choose a real situation in which two people or groups must adopt compatible actions. Specify their options and construct a payoff matrix, stating the assumptions behind the numbers. Mark each player's best responses and identify any pure-strategy equilibria. If more than one coordinated outcome could work, explain why the people have not settled on one: different expectations, uncertainty about what others know, fear of acting alone, conflicting benefits, or an unassigned role.
 
 Propose one change that addresses the identified obstacle. State whose expectation or incentive should change and what behavior would count as evidence that the diagnosis was useful. If you propose communication, explain how participants will know that others received and understood it, and whether it changes any incentive to act. If you propose a guarantee, calculate what it protects against; if you propose a rule, explain how the people bearing its costs can take part in choosing it.
-
-For the system migration, begin by making each department’s payoff and next action explicit. Then ask who knows the others’ plan and what would make the stated switch credible. A shared calendar can make a deadline visible. A demonstrable commitment to switch addresses a different reason for waiting.
 
 ## Take it forward
 

@@ -83,6 +83,16 @@ If speed were the problem, slowing down would be the remedy. Yet expertise often
 
 **System 1** groups relatively autonomous processes, such as recognizing a familiar calculation. **System 2** groups processes that depend on working memory and cognitive control, such as holding both prices in mind and checking their sum (Schneider & Shiffrin, 1977; Shiffrin & Schneider, 1977). Practice can make part of an effortful task automatic. Controlled attention can also interrupt a familiar response when the task changes. The two labels describe families of processes (Evans & Stanovich, 2013).
 
+Use @tbl-04-1 to follow what happens when two responses compete. One may arrive with little effort, while keeping the instruction in mind and checking the response can draw on working memory.
+
+| Feature | System 1 | System 2 |
+| --- | --- | --- |
+| Cognitive demands | Relatively autonomous; little demand on working memory | Depends on working memory and cognitive control |
+| Typical speed and effort | Often fast and effortless, especially with practice | Often slower and more effortful |
+| Common contributions | Supplies impressions, habitual responses, and skilled recognition | Maintains goals, compares alternatives, simulates, and checks responses |
+| Sources of error | Misleading cues or poorly learned associations can supply a convincing answer | Limited capacity or selective reasoning can leave an error intact or defend it |
+: System 1 and System 2 compared on the same dimensions {#tbl-04-1}
+
 The Stroop task lets you experience competing responses. In @fig-stroop-interference-lab, name the **ink colour**, rather than read the printed word. Move left to right at an even pace, starting with the neutral row and then the conflict row. Reading is so practiced that a colour name printed in a different colour supplies a competing response before the instructed answer is ready. People are typically slower and more error-prone when controlled attention must resolve this conflict between a fluent but task-irrelevant response and the current goal (Stroop, 1935).
 
 ![A self-contained Stroop activity. Neutral strings carry ink colour without a competing colour name; incongruent colour words add a practised, task-irrelevant reading response.](../figures/stroop-interference-lab.svg){#fig-stroop-interference-lab fig-alt="Two large rows ask the reader to name ink colour. The neutral row contains red, blue, green, and orange strings of X characters. The conflict row contains colour words printed in incongruent colours." width=100%}
@@ -211,9 +221,9 @@ A person can also report little anxiety while showing signs of physiological str
 
 A useful reflective check begins by examining a feeling rather than assuming that suppressing it improves judgment. Worry about an outage may identify a consequence worth protecting against, while fatigue may intensify that worry without making the outage more likely. Name the consequence, then check its probability using evidence appropriate to the forecast.
 
-## Moral intuition and reasoning {#moral-intuition-and-reasoning}
+### Moral intuition and reasoning {#moral-intuition-and-reasoning}
 
-Imagine that a runaway trolley will kill five people unless you divert it onto a track where it kills one. Now imagine that saving the five requires pushing a bystander from a bridge into the trolley's path. Many people judge diversion more acceptable than pushing. Counting lives alone leaves this difference unexplained: people also respond to how harm is caused and whether a person is being used as a means.
+In the outage example, evidence can help settle how likely a failure is. Some disagreements survive even when everyone accepts the same forecast. Imagine that a runaway trolley will kill five people unless you divert it onto a track where it kills one. Now imagine that saving the five requires pushing a bystander from a bridge into the trolley's path. Many people judge diversion more acceptable than pushing. Counting lives alone leaves this difference unexplained: people also respond to how harm is caused and whether a person is being used as a means.
 
 Greene and colleagues (2001) compared brain activity while participants considered personal moral dilemmas, impersonal moral dilemmas, and nonmoral problems. Personal dilemmas more strongly engaged several regions associated with emotional processing; other contrasts implicated working memory. These associations helped motivate a dual-process account of moral judgment. They did not reveal a single moral center, show that emotion and reasoning operate independently, or establish which answer was right. Later experiments separated personal force from proximity and contact: its effect on acceptability depended on whether harm was intended as a means rather than foreseen as a side effect (Greene et al., 2009). The description of an action can change what people think they are authorizing.
 
@@ -232,16 +242,6 @@ Skilled recognition and a poorly learned impression can both arrive with confide
 3. **Was feedback informative?** It must arrive in a form that can connect the judgment to what happened, without confusing luck or later intervention with predictive skill.
 
 A structured check becomes more valuable as stakes, novelty, irreversibility, and uncertainty increase. The check need not be elaborate: comparing a candidate's work sample with the interview impression may be more informative than another hour discussing how convincing the person seemed. An expert judgment also deserves examination when the event is rare or past feedback could not have calibrated it.
-
-The contrasts in @tbl-04-1 summarize common processing features, not two kinds of person or two fixed locations in the brain.
-
-| Feature | System 1 | System 2 |
-| --- | --- | --- |
-| Cognitive demands | Relatively autonomous; little demand on working memory | Depends on working memory and cognitive control |
-| Typical speed and effort | Often fast and effortless, especially with practice | Often slower and more effortful |
-| Common contributions | Supplies impressions, habitual responses, and skilled recognition | Maintains goals, compares alternatives, simulates, and checks responses |
-| Sources of error | Misleading cues or poorly learned associations can supply a convincing answer | Limited capacity or selective reasoning can leave an error intact or defend it |
-: System 1 and System 2 compared on the same dimensions {#tbl-04-1}
 
 ## Practice Lab
 

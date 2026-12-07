@@ -43,19 +43,19 @@ Asking someone why they chose invites **introspection**, examination of their ow
 
 A reason can describe a consideration that preceded the choice, justify the choice to an audience, or express a value the person genuinely endorses. It can also be assembled afterward from whatever information is now available. These roles overlap: people often know their goals and conscious deliberations while missing how presentation order, mood, habit, or social pressure influenced them.
 
-Nisbett and Wilson (1977) reviewed evidence that people sometimes report culturally plausible theories of why they responded rather than direct knowledge of the process. In the well-known stocking display, identical items were arranged from left to right. The rightmost item was chosen more frequently, yet participants explained their preferences in terms of fabric and workmanship and rejected position as a cause. Unnoticed influences can shape behavior while the mind produces a coherent account.
-
 []{#choice-blindness-and-the-confidence-of-explanation}
 
-The sequence in @fig-choice-blindness-swap uses illustrated faces to show how the face experiment separates the original selection from the option presented for explanation. Its interest lies in the reasons offered for an undetected substitution: a participant can discuss details of the rejected face as though they motivated the choice (Johansson et al., 2005).
+Look at the card being explained in @fig-choice-blindness-swap. If a participant points to a detail on this face, what would that detail tell us about the earlier choice? In the trials where the substitution went undetected, people sometimes gave reasons for preferring the very face they had rejected (Johansson et al., 2005).
 
 ![A choice-blindness switch: face A is selected, but face B is returned and presented for explanation. If the switch is unnoticed, reasons may be offered for the rejected face. The portraits are fictional illustrations, not the original experimental stimuli.](../figures/choice-blindness-swap.svg){#fig-choice-blindness-swap .phone-fit fig-alt="Three stages use two distinct illustrated faces. Face A, with long dark hair, is selected over face B, with short auburn hair. The cards are covertly exchanged. Face B is then returned with the question why did you choose this face." width=640}
 
 The effect is not confined to faces. In a marketplace study, participants tasted jam or smelled tea, received a covertly switched sample, and sometimes explained why they preferred the option they had not selected (Hall et al., 2010). In a self-transforming moral survey, some participants failed to notice that an item had been reversed and then argued for the position now displayed as their own (Hall et al., 2012). Once an outcome is represented as **my choice** or **my view**, its features supply material for an explanation. The account may express a current preference or value, but it cannot be assumed to recover the cause of the earlier selection.
 
+Nisbett and Wilson (1977) reviewed evidence that people sometimes report culturally plausible theories of why they responded rather than direct knowledge of the process. In the well-known stocking display, identical items were arranged from left to right. The rightmost item was chosen more frequently, yet participants explained their preferences in terms of fabric and workmanship and rejected position as a cause. Unnoticed influences can shape behavior while the mind produces a coherent account.
+
 []{#the-interpreter-and-confabulation}
 
-The switched face exposes a gap between the choice and its explanation. Neurological cases show another way such gaps can arise. **Confabulation** is a sincerely offered, inaccurate account produced without awareness of its inaccuracy: a plausible explanation is experienced as knowledge.
+In the face experiment, the researcher knew which face had been chosen. In the stocking display, the items were identical. What happens when the information that guided an action is available to one part of the nervous system but inaccessible to the person explaining it? Neurological cases offer a way to examine that question. **Confabulation** is a sincerely offered, inaccurate account produced without awareness of its inaccuracy: a plausible explanation is experienced as knowledge.
 
 Research with split-brain patients inspired the idea of an interpreter: the language-dominant hemisphere can construct an account of behavior from the information available to it, even when the action was initiated by information it could not access (Gazzaniga & LeDoux, 1978; Gazzaniga, 2000). A well-known illustration paired a chicken claw shown to the left hemisphere with a snowy scene shown to the right. The patient selected a chicken with the right hand and a shovel with the left. Asked to explain, the speaking left hemisphere linked the shovel to cleaning a chicken shed, although the snow scene had guided that selection. The explanation made sense of the information available to the speaker while missing the information responsible for the other hand's response (Gazzaniga, 2000).
 
@@ -97,7 +97,7 @@ Moral rationalization is especially consequential. People can reframe questionab
 
 The description of the people affected can change too. Bandura's (1999) account identifies **dehumanization** as a route to moral disengagement: representing people as lacking human qualities can help make their suffering seem less deserving of concern. Describing a group as vermin is an extreme example. This is an account of how harm can become justifiable to an actor, not a complete causal explanation of violence. Institutions, incentives, authority, and opportunities to resist still require examination.
 
-A practical warning follows from the moral-disengagement account: a vocabulary containing only cost, compliance, and performance may leave harm or consent out of the discussion. Suppose the hiring committee calls an unpaid week of trial work “a chance to prove commitment.” The label may hide who can afford to participate and what work the organization receives. A **moral judgment** asks whether that burden is justified, whose consent is meaningful, and whether the same standard would be acceptable from the applicant's side. Understanding how the label persuades does not settle those questions. [Chapter 28](28-social-influence.qmd#authority-and-responsibility) examines what happens when authority supplies the justification instead.
+A practical warning follows from the moral-disengagement account: a vocabulary containing only cost, compliance, and performance may leave harm or consent out of the discussion. Suppose a hiring committee calls an unpaid week of trial work “a chance to prove commitment.” The label may hide who can afford to participate and what work the organization receives. A **moral judgment** asks whether that burden is justified, whose consent is meaningful, and whether the same standard would be acceptable from the applicant's side. Understanding how the label persuades does not settle those questions. [Chapter 28](28-social-influence.qmd#authority-and-responsibility) examines what happens when authority supplies the justification instead.
 
 ## Organizations have narrators too
 
@@ -151,7 +151,7 @@ Ask what the reviewer can claim to have anticipated in @tbl-narrator-record. A d
 
 []{#record-before-review-after}
 
-A usable decision record has two moments. **Before choosing**, write the live alternatives, the best forgone option, probabilistic forecasts, key assumptions, values and trade-offs, current emotion, and the observations that would trigger revision. **At review**, reopen that untouched record and add the outcome, surprises, which assumptions survived, the role of luck, and one process change.
+Suppose the trial team now says, “We always knew we could finish early.” The June forecast gives the reviewer a fair question to ask. Did the team foresee help from a second group, or did that help make an earlier finish possible? Keep the original entry and append what happened so that later readers can tell the difference.
 
 []{#the-rationalization-detector}
 
@@ -190,7 +190,7 @@ Retrieve one consequential decision and produce a two-page review. Page one uses
 
 ## Take it forward
 
-Before your next consequential choice, write the reason you expect to act and what would change your mind. At review, read that entry before explaining the outcome. The story can still develop, but it will have an earlier account to answer to.
+Imagine explaining tomorrow why you looked into the folding-bike shares. “I could see a market for that bike” might be entirely sincere. Today you still remember the moment your friend mentioned buying shares and how quickly last year’s missed opportunity came to mind. Which details would survive in tomorrow’s account? Before your next consequential choice, write down what drew you to it, why you are considering it, and what would change your mind. Read that entry when you come back to explain what happened.
 
 [^ch07-forced-compliance-sample]: The original study recruited 71 male introductory psychology students and excluded eleven for reasons including suspicion, refusal, or revealing the experimental arrangement. The reported comparisons therefore describe the retained groups (Festinger & Carlsmith, 1959).
 

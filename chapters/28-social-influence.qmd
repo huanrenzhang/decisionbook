@@ -55,12 +55,6 @@ In **low-balling**, the action stays the same while an important cost is disclos
 
 These studies show why an earlier interaction belongs in the explanation of a later choice. Before continuing, ask whether the new terms serve the original purpose and whether the costs were visible when the commitment was made.
 
-[]{#who-is-asked-to-volunteer}
-
-The burden also depends on who receives the request. Babcock and colleagues (2017) studied tasks that benefit a group but bring relatively little advancement to the person doing them. In one experiment, three participants waited for someone to volunteer. If nobody did, each earned \$1; if someone volunteered, that person earned \$1.25 and the others earned \$2. Helping was better than collective failure, but letting someone else help paid more. Women volunteered more often when groups were drawn from mixed-sex sessions. The difference disappeared when sessions contained only women or only men, pointing to expectations about who would step forward rather than a fixed difference in willingness to help.
-
-Further experiments found that women were more likely to be asked and more likely to accept a request. This can create a self-reinforcing allocation: expecting one colleague to say yes makes that colleague the obvious person to ask next time. Meeting minutes, routine administration, and organizing events can then accumulate with the same people. Making these contributions visible, assigning them explicitly, or rotating responsibility changes the allocation process. Advising an overburdened person to refuse more often leaves the pattern of requests largely untouched.
-
 ## Scarcity, liking, and shared identity
 
 A request need not create an obligation to influence a choice. It can also change how desirable an option feels. In their first experiment, Worchel, Lee, and Adewole (1975) asked participants to evaluate cookies presented in jars containing either two or ten. Scarce cookies were rated as more desirable, and a reduction attributed to other people’s demand increased desirability more than an accidental reduction. The study measured evaluations of the same product under different supply cues, not a general increase in purchases or actual product quality. “Only two left” can therefore make demand or a lost opportunity salient without establishing that the item is worth buying.
@@ -107,22 +101,20 @@ It is also contested. Aldag and Fuller (1993) found that research did not convin
 
 A bad result can follow from uncertainty, missing expertise, poor incentives, implementation failure, or chance. Unanimity can reflect genuinely convergent evidence or shared values. A meta-analysis found no significant overall effect of cohesion on decision quality; poorer decisions appeared under additional conditions such as directive leadership, and the result depended partly on what “cohesion” meant (Mullen et al., 1994).
 
-For Lena’s team, the next step is to distinguish the causes hidden by the shared silence. Collecting independent judgments addresses a different failure from assigning responsibility for action. The diagnostic table below pairs each possible failure with a suitable safeguard.
-
 []{#fig-silence-mechanisms}
 
 
 A safeguard earns its place by revealing evidence, disagreement, or responsibility that the group previously lacked. Psychological safety—a shared belief that interpersonal risk taking is safe—was associated with learning behavior in 51 work teams (Edmondson, 1999). That association gives a reason to examine the cost of speaking. A colleague who raises a concern needs to see it considered, with a response that makes the next concern possible to raise.
 
-The informational and normative routes in [Social Norms and Conformity: When Other People Become Evidence](26-social-norms-and-conformity.qmd#social-norms-and-conformity-when-other-people-become-evidence) can contribute to apparent consensus without being identical to groupthink. [Decision Hygiene](41-decision-hygiene.qmd#decision-hygiene-build-a-process-that-can-learn) carries the safeguards forward as a repeatable process for independent evidence, structured disagreement, explicit authority, and learning.
+[Chapter 26](26-social-norms-and-conformity.qmd#social-norms-and-conformity-when-other-people-become-evidence) showed why people might withhold a judgment they have already formed. Lena’s team faces another possibility. Could its members speak quite freely and still overlook the fault?
 
 ## When the group knows more than the discussion reveals
 
-There is another possibility in the safety thread: nobody is hiding a doubt, but each person holds only part of the relevant evidence. One has the new test result, another remembers a similar fault, and Sam has yesterday’s reassuring supplier report. A meeting can repeat that shared report while leaving the two warning signs unconnected.
+Suppose each person in the safety thread holds a different piece of evidence. Lena has the new test result, a colleague remembers a similar fault, and Sam has yesterday’s reassuring supplier report. A meeting can repeat that shared report while leaving the two warning signs unconnected.
 
 Stasser and Titus (1985) studied this problem by distributing information about candidates among group members. Some facts were shared; others were known to only one member. In the hidden-profile condition, combining the unshared facts could reveal an alternative that each person’s initial information made less attractive. Discussion tended to favor shared and preference-consistent information, so having the relevant facts somewhere in the group did not ensure that they shaped its choice.
 
-For Lena’s team, an evidence round should precede advocacy: what did each person observe that others may not know? Record the observations together before asking for a vote. This addresses **shared-information bias**. A private poll alone would preserve initial judgments while leaving the missing evidence unpooled.
+For Lena’s team, an evidence round gives each person time to describe an observation others may have missed. The same procedure would serve the [bike company’s production meeting](26-social-norms-and-conformity.qmd#independence-before-discussion). Everyone has heard that the folding bike sold out. Before debating expansion, put the size of the first batch, the count of paid deposits, and the commuter orders that a changeover would delay beside one another. A private poll can reveal disagreement. Pooling what each person knows addresses a different difficulty, **shared-information bias**.
 
 ## Bystanders and pluralistic ignorance
 
@@ -146,13 +138,19 @@ An organization can make a similar comparison between private views and beliefs 
 
 The unanswered safety email raises a separate possibility: all seven recipients may agree that the issue deserves attention, while each expects another person to act. Here the missing information concerns ownership. Naming an investigator, confirming receipt, setting a response time, and specifying a backup if the investigation stalls would address that gap. These arrangements still leave room to question the manager’s reassurance and to obtain any evidence the group lacks.
 
-Return to the safety email and name the observation that would change the diagnosis. An independent reply can reveal a private doubt, a round of unique facts can reveal unshared evidence, and assigning a named inspector can show whether the problem was an unowned action.
+## Who is expected to volunteer? {#who-is-asked-to-volunteer}
+
+Assigning the inspection settles who acts today. If the same colleague is asked every time, the team has also decided who repeatedly bears the cost.
+
+Babcock and colleagues (2017) studied tasks that benefit a group but bring relatively little advancement to the person doing them. In one experiment, three participants waited for someone to volunteer. If nobody did, each earned \$1; if someone volunteered, that person earned \$1.25 and the others earned \$2. Helping was better than collective failure, but letting someone else help paid more. Women volunteered more often when groups were drawn from mixed-sex sessions. The difference disappeared when sessions contained only women or only men, pointing to expectations about who would step forward rather than a fixed difference in willingness to help.
+
+Further experiments found that women were more likely to be asked and more likely to accept a request. This can create a self-reinforcing allocation: expecting one colleague to say yes makes that colleague the obvious person to ask next time. Meeting minutes, routine administration, and organizing events can then accumulate with the same people. Making these contributions visible, assigning them explicitly, or rotating responsibility changes the allocation process. Advising an overburdened person to refuse more often leaves the pattern of requests largely untouched.
 
 ## Match the safeguard to the missing step
 
 An invitation to speak may uncover a withheld doubt, but it still leaves Lena’s inspection unassigned. Naming an inspector solves that ownership problem without supplying evidence the inspector does not hold. An anonymous poll can expose mistaken beliefs about colleagues’ views, but it cannot create expertise absent from the group. A mismatched safeguard can leave everyone feeling that the matter has been handled while the original gap remains.
 
-Use @tbl-group-failure-pathways to select the next observation and action. Its safeguards are practical responses to the studied failures, rather than a validated package. Several pathways may coexist, so record what each safeguard is expected to change.
+Use @tbl-group-failure-pathways to select the next observation and action. The safeguards apply findings from different studies to the safety email. [Chapter 41](41-decision-hygiene.qmd#decision-hygiene-build-a-process-that-can-learn) develops them into a repeatable decision process. Several pathways may coexist, so record what each safeguard is expected to change.
 
 ::: {.callout-note icon=false}
 ## Diagnose the pathway

@@ -21,7 +21,7 @@ The conflict changed the programme. The city brought in a new contractor and dir
 
 Concentrating work where dangerous pipes are most likely can remove more of them with limited money and crews. Spreading inspections more widely can answer residents who fear being overlooked. Those aims can pull the next excavation in different directions. **How should the city use these predictions when residents contest the priorities built around them—and who has authority to decide whose claim comes first?**
 
-The [previous chapter](41-decision-hygiene.qmd#ai-accountable-judgment) separated forecasts from the priorities and authority that turn them into a choice. Flint shows why that separation matters: residents could dispute the excavation policy without resolving their dispute by improving the pipe estimates. We begin with why data analysis has become more accessible, distinguish the questions it can answer, and then examine how AI can help turn evidence into better decisions. Throughout, the test is whether the resulting process works better for the people affected.
+The [previous chapter](41-decision-hygiene.qmd#ai-accountable-judgment) separated forecasts from the priorities and authority that turn them into a choice. Flint shows why that separation matters: residents could dispute the excavation policy without resolving their dispute by improving the pipe estimates. Put yourself at the meeting where tomorrow’s excavation sites will be chosen. A resident wants to know why her street has been passed over. What can the city answer by consulting the records, and what must it defend as a choice about its priorities?
 
 ::: {.callout-note .core-idea icon=false}
 ## Core Idea
@@ -37,22 +37,6 @@ More recorded data and cheaper computation make it feasible to inform many more 
 - Explain how AI, machine learning, and algorithms relate, and match tools to a specific decision task.
 - Explain why probability thresholds, data labels, and evaluation criteria embody human choices.
 - Design a small, testable decision workflow using data and, where useful, AI, with a baseline, an owner, and a learning rule.
-
-## More data and cheaper computation {#data-and-computation}
-
-**Data-driven decision making** uses observations and analysis to inform choices and learn from their results. A decision once informed by memory and occasional reports may now leave a continuous digital record. Payments record purchases, booking systems record demand, sensors record equipment conditions, and inspections update information about properties. Documents, photographs, and messages add evidence that does not begin as a tidy spreadsheet. Much of this information is produced while people carry out ordinary work. Reusing appropriate records can make learning less expensive than collecting every observation afresh.
-
-The scale of recorded activity has grown rapidly. In 2014, IDC estimated that the data created and copied worldwide during 2013 amounted to **4.4 zettabytes** and projected **44 zettabytes for 2020**—ten times as much. A zettabyte is a trillion gigabytes. The estimate included copies and transient data (IDC, 2014). The practical opportunity is the growing range of activities that can be observed, compared, and learned from.
-
-Availability has several meanings. Data may exist somewhere without being accessible, lawful to use for this purpose, or relevant to this decision. A city's property database can contain millions of entries and still omit the pipe material needed for a particular house. More rows can improve precision when the observations are informative, but they do not automatically correct selective coverage, inaccurate labels, or a poorly chosen outcome.
-
-At the same time, better hardware, more efficient methods, and reusable software have reduced the cost of many analytical tasks. Spreadsheets, databases, and statistical tools let small organizations summarize records, compare groups, and update estimates without building a computing system from scratch. Cloud services can make computing capacity available when needed. What matters economically is the cost of obtaining a useful result at the required scale and quality, rather than the number of calculations alone.
-
-A recent example concerns the cost of using an already trained AI model. Stanford's 2025 AI Index reports that the inference price of achieving approximately GPT-3.5-level performance on the MMLU benchmark fell from **US\$20 per million tokens in November 2022 to US\$0.07 in October 2024**—a reduction of more than 280-fold. Tokens are the pieces of text a language model processes. The same report documents falling hardware costs and improving energy efficiency (Stanford Institute for Human-Centered Artificial Intelligence, 2025).
-
-The combination matters: more useful observations can improve an analysis, while cheaper processing can make it worth repeating frequently and for smaller decisions. A bakery can examine sales by product and hour; a maintenance team can update inspection priorities after each new finding. Data-informed decision making becomes practical in places where a bespoke analysis for every choice would once have cost too much.
-
-The complete process still includes collecting and cleaning records, checking results, changing work, and monitoring consequences. Training a new model can also be expensive even when using an existing one is cheap. The opportunity is therefore to lower the cost of useful evidence and bring it closer to action. To realize that opportunity, first specify what the analysis needs to answer.
 
 ## Four questions data analysis can answer {#four-uses-of-data}
 
@@ -76,53 +60,42 @@ Data analysis is the systematic use of observations to answer a question. **Desc
 
 These purposes connect **hindsight, insight, and foresight** to action. They do not form a universal ladder of increasing value or difficulty. A reliable count revealing an overlooked street can be more useful than a sophisticated forecast of the wrong target. In practice, the questions recur: an action produces outcomes to describe, unexpected results prompt diagnosis, and new evidence changes predictions and plans. The method should follow the question.
 
-[]{#ai-a-short-guide}
+## Turn predictions into an allocation policy {#flint-lead-pipes}
 
-:::::::: {.callout-note .research-lens icon=false collapse="true"}
-## AI, machine learning, and algorithms
+Using predictions to allocate scarce resources requires a policy: which cases take priority, how limited capacity is used, and who can revise the rule. Flint's contested excavation plan shows why that policy cannot be read directly from the probability map. Agrawal and colleagues develop this conflict in chapter 15 of *Power and Prediction*, “The New Judges” (Agrawal et al., 2022a). The technical task was a form of **supervised learning**: use properties with observed service-line materials to learn relationships that help estimate materials at other properties. Features included information about parcels and buildings, historical records, and inspection findings. The work used predictive models including gradient-boosted decision trees, alongside methods for deciding where additional inspection would be informative (Abernethy et al., 2018; Webb et al., 2020).
 
-The four purposes of analysis do not map onto four kinds of AI. A descriptive table may need only a database query; an allocation problem may be solved with conventional optimization. AI offers additional tools, particularly when the task involves complex patterns, language, or images. A pipe-risk model, a chatbot, and a chess-playing program can all be described as AI while doing different jobs. The following terms help identify what each tool contributes.
+A **decision tree** divides cases through a sequence of feature-based splits. A tree ensemble combines many trees; in boosting, successive trees help improve the model's predictions under a specified loss function. The resulting score can express an estimated probability of a class, rather than only a yes-or-no label (James et al., 2023). Here the target was the material of the service line.
 
-**Artificial intelligence (AI)** is the broad field of building computer systems that perform tasks associated with intelligence: recognizing patterns, working with language, reasoning, and planning. Such systems can use inputs such as records, text, images, or sound to produce predictions, recommendations, content, or actions (National Institute of Standards and Technology, 2023; OECD, 2024).
+How did the change in priorities play out? Model-guided targeting found hazardous pipes in about **80 percent** of excavations. When the new contractor largely bypassed high-risk areas in **2018**, the hit rate fell to **15 percent**. A **2019** legal settlement required the city to return to model-guided prioritization, after which the hit rate recovered to about **70 percent** (Agrawal et al., 2022a, chapter 15; Webb et al., 2020).[^ch42-flint-hit-rates]
 
-An **algorithm** is a step-by-step procedure for carrying out a task. Sorting names alphabetically uses an algorithm; so does training a pipe-risk model. Algorithms are building blocks of ordinary software as well as AI. Some AI systems reason with explicitly supplied rules or search through possible moves; others learn patterns from data.
+The earlier technical paper asked a further question: could the search become more efficient still? It compared an actual unnecessary-visit rate of 18.8 percent with 2.0 percent under a proposed procedure in a **backtesting simulation** (Abernethy et al., 2018).
 
-**Machine learning** is a major approach within AI in which a learning algorithm uses data to build or adjust a **model**. The model captures patterns that can be applied to new inputs. In Flint, examples linking property characteristics to observed pipe materials help the model estimate what lies beneath an uninspected property. **Training** builds or adjusts the model; **inference** applies it to an input to produce an output (James et al., 2023; OECD, 2024).
+[^ch42-flint-hit-rates]: The hit rate is the share of excavations that uncover a service line containing hazardous material. Agrawal and colleagues report the approximate 80 percent and 70 percent rates for model-guided phases; Webb and colleagues report 15 percent for the whole of 2018. These are successive phases of the field programme, with changing excavation locations and remaining pipe stock, rather than randomized groups of otherwise identical properties.
 
-These capabilities extend beyond numerical forecasts. **Generative AI** produces content such as text, images, audio, or video using patterns learned from data. **Large language models (LLMs)** are machine-learning models that work with language; those used in chatbots can draft an explanation, summarize a document, or suggest questions. Other AI tools can flag unusual transactions, recognize objects in images, or help plan a sequence of actions (OECD, 2024).
+The residents' objections exposed a question that the probability map could not answer: how much weight should the city give to reassurance and visible coverage across neighborhoods relative to finding hazardous pipes quickly? The settlement changed who could settle that trade-off and which priorities the programme had to follow. In Agrawal and colleagues' account, better prediction became a struggle over decision authority (Agrawal et al., 2022a).
 
-For decision making, the useful question is which task needs help: estimating demand, finding relevant information, generating alternatives, or planning how to act. Specifying that task gives us something concrete to test—and keeps the choice of technology connected to the decision it should improve.
+The distinctions in @tbl-ai-flint-decision show what turns the probability map into a programme: an objective, feasible actions, operating constraints, and authority to decide and review.
 
-[]{#image-recognition-a-historical-gain-in-predictive-capability}
+| Decision component | In a pipe-replacement program |
+| --- | --- |
+| Prediction target | Which service-line materials are likely at this property, and how uncertain is the estimate? |
+| Public objective | How should exposure, access, fairness, disruption, and replacement progress count? |
+| Feasible action | Inspect, excavate, replace, gather records, or investigate an uncertain area. |
+| Operational constraints | Crew time, access, street works, budgets, and the ability to respond to findings. |
+| Authority and review | Who approves the plan, explains exceptions, hears challenges, and changes it when evidence warrants? |
+: Decisions in a pipe-replacement program {#tbl-ai-flint-decision}
 
-Image classification shows how much a defined task can improve. In the ImageNet competition, the best classification error fell from **28.2 percent in 2010** to **3.57 percent in 2015**, when an ensemble of residual neural networks won. These are **top-five error rates**: an image counts as an error when its correct category is absent from the system's five proposed labels (Russakovsky et al., 2015; He et al., 2016). The widely reproduced human reference of about 5 percent came from a particular trained annotator, not a universal limit on human vision.[^ch42-imagenet-comparison]
+Today’s allocation also shapes what the city can learn tomorrow. If crews inspect only properties with high scores, the next dataset contains more information about those properties and less about the rest. A low score in a poorly documented neighborhood may be unreliable; the estimated risk and the amount of evidence behind it are different things. Spending some inspection capacity to learn can improve later decisions, although it may reduce the immediate number of hazardous lines found. **Active learning** studies the selection of informative observations; choosing how much present capacity to devote to future learning remains a decision about costs and benefits.
 
-The result illustrates gains in capability made possible by the combination of training data, algorithms, and computing resources. Tasks such as sorting images or flagging cases for inspection became more plausible candidates for automation or assistance. It does not directly measure the price of computation, nor establish reliable performance on every new image source. Images from a different setting, different error costs, and a different workflow still require evaluation. Falling costs and improving performance are distinct changes; together they expand the tasks worth testing.
-::::::::
-
-## What becomes possible when prediction becomes cheap? {#cheap-prediction}
-
-A bakery wants every customer to find fresh bread, yet producing enough for an unexpectedly busy day can leave shelves full at closing. Baking less cuts waste but risks losing customers. A better demand forecast helps with both pressures. What changes when producing that forecast becomes cheap enough to do repeatedly, by product and time of day?
-
-In *Prediction Machines*, Agrawal, Gans, and Goldfarb frame the economic significance of AI as a fall in the cost of prediction (Agrawal et al., 2022b). Their use of **prediction** includes filling in missing information about the present: whether a transaction is fraudulent, what an image contains, or which material lies underground. It is broader than forecasting the future. *Power and Prediction* extends the argument from improving individual tasks to reorganizing the systems in which decisions depend on one another (Agrawal et al., 2022a).
-
-The earlier cost comparison explains why this matters for repeated decisions. When producing a useful estimate becomes inexpensive, a small organization may be able to classify more incoming requests, inspect more documents, or update forecasts more frequently. Problems once handled by one broad rule may support more differentiated responses.
-
-The opportunity reaches beyond doing the same work faster. If a bakery can anticipate demand by product and time, it may change when batches are baked, how staff are scheduled, and when unsold stock is offered elsewhere. These are linked decisions. Improving a forecast without changing the production schedule may achieve little; redesigning the schedule without reliable forecasts may create new waste.
-
-The unit of change is often a task rather than a whole occupation. Acemoglu and Restrepo (2019) distinguish the displacement of workers from automated tasks from the creation of new tasks in which labor is useful. These forces can work in opposite directions, so a productivity gain alone does not settle what happens to employment. For a service team, automating routine replies might shift work toward unusual cases, verification, and customer recovery. The relevant decision is how to organize the resulting mix of work: which tasks disappear, which expand, and what skills and authority the remaining tasks require.
-
-Cheaper prediction can therefore increase the value of its **complements**: useful observations, clear objectives, good interventions, implementation capacity, and feedback. If the city cannot obtain access to a property, a better pipe-risk score cannot make the excavation happen. If nobody is authorized to adjust a production schedule, a better demand forecast may remain an attractive dashboard.
-
-Before selecting a tool, complete the connection: **If we could estimate this more accurately, we would change this decision.** If the intended action is unclear, the project may need work on its objective or options before another forecast.
+This is one reason a map should distinguish predicted risk from uncertainty and missing information. An uninspected property should not look as though it has been verified safe. A color-coded display can otherwise give incomplete records the authority of physical inspection.
 
 ## Separate the forecast from the value of its consequences {#separate-prediction-and-valuation}
 
-A prediction describes possibilities and uncertainty. **Valuation** assigns importance to consequences: money, time, safety, dignity, fairness, enjoyment, or other ends. A **choice** commits to an available action. A decision process needs all three, together with evidence about what the actions can change.
+The Flint residents could agree with an estimate and still disagree about the next excavation. A prediction describes possibilities and uncertainty. **Valuation** assigns importance to consequences: money, time, safety, dignity, fairness, enjoyment, or other ends. A **choice** commits to an available action. A decision process needs all three, together with evidence about what the actions can change.
 
 Values enter early because they help determine which outcomes deserve prediction. Evidence can then reveal a trade-off that people had overlooked. What matters is keeping the contributions visible, so a disagreement about probabilities does not quietly become a disagreement about priorities—or the reverse.
 
-Return to the [worked hiring comparison in Chapter 1](01-understanding-decision-making.qmd#tbl-hiring-loop). The committee needed a forecast about each candidate and a judgment about which outcomes mattered. An AI system could assist with a forecast. The committee still had to specify the criteria, assess the evidence, authorize a choice, and identify what it could learn after hiring.
+Consider what a sales forecast could do for the folding-bike company. A model might estimate how many bikes customers would buy if enough were available. Once the first batch sold out, later customers could no longer appear as buyers in its sales records. Even a forecast that accounted for those customers would leave the team a choice. How many promised commuter-bike deliveries is it prepared to put at risk to meet that demand? The investor in [Chapter 1](01-understanding-decision-making.qmd#investment-decision-mapped) faced the same distinction between what to expect and how much the consequences matter.
 
 Agrawal and colleagues use *judgment* in a narrower sense for assigning payoffs to consequences. Here we retain the book's term *valuation*, so that *judgment* can continue to describe forming beliefs and assessments more broadly (Agrawal et al., 2019).
 
@@ -180,38 +153,9 @@ This is the concern behind **Goodhart's law**: turning a measure into a target c
 
 Before discussing model sophistication, finish two sentences: **“The outcome we can measure is…”** and **“The consequence we actually care about is…”** If they differ, explain why the first is an acceptable proxy, how it could fail, and who bears the cost of that failure.
 
-## Turn predictions into an allocation policy {#flint-lead-pipes}
-
-Using predictions to allocate scarce resources requires a policy: which cases take priority, how limited capacity is used, and who can revise the rule. Flint's contested excavation plan shows why that policy cannot be read directly from the probability map. Agrawal and colleagues develop this conflict in chapter 15 of *Power and Prediction*, “The New Judges” (Agrawal et al., 2022a). The technical task was a form of **supervised learning**: use properties with observed service-line materials to learn relationships that help estimate materials at other properties. Features included information about parcels and buildings, historical records, and inspection findings. The work used predictive models including gradient-boosted decision trees, alongside methods for deciding where additional inspection would be informative (Abernethy et al., 2018; Webb et al., 2020).
-
-A **decision tree** divides cases through a sequence of feature-based splits. A tree ensemble combines many trees; in boosting, successive trees help improve the model's predictions under a specified loss function. The resulting score can express an estimated probability of a class, rather than only a yes-or-no label (James et al., 2023). Here the target was the material of the service line.
-
-The field record makes the contrast clear. Model-guided targeting found hazardous pipes in about **80 percent** of excavations. When the new contractor largely bypassed high-risk areas in **2018**, the hit rate fell to **15 percent**. A **2019** legal settlement required the city to return to model-guided prioritization, after which the hit rate recovered to about **70 percent** (Agrawal et al., 2022a, chapter 15; Webb et al., 2020).[^ch42-flint-hit-rates]
-
-The earlier technical paper asked a further question: could the search become more efficient still? It compared an actual unnecessary-visit rate of 18.8 percent with 2.0 percent under a proposed procedure in a **backtesting simulation** (Abernethy et al., 2018).
-
-[^ch42-flint-hit-rates]: The hit rate is the share of excavations that uncover a service line containing hazardous material. Agrawal and colleagues report the approximate 80 percent and 70 percent rates for model-guided phases; Webb and colleagues report 15 percent for the whole of 2018. These are successive phases of the field programme, with changing excavation locations and remaining pipe stock, rather than randomized groups of otherwise identical properties.
-
-The residents' objections exposed a question that the probability map could not answer: how much weight should the city give to reassurance and visible coverage across neighborhoods relative to finding hazardous pipes quickly? The settlement changed who could settle that trade-off and which priorities the programme had to follow. In Agrawal and colleagues' account, better prediction became a struggle over decision authority (Agrawal et al., 2022a).
-
-The distinctions in @tbl-ai-flint-decision show what turns the probability map into a programme: an objective, feasible actions, operating constraints, and authority to decide and review.
-
-| Decision component | In a pipe-replacement program |
-| --- | --- |
-| Prediction target | Which service-line materials are likely at this property, and how uncertain is the estimate? |
-| Public objective | How should exposure, access, fairness, disruption, and replacement progress count? |
-| Feasible action | Inspect, excavate, replace, gather records, or investigate an uncertain area. |
-| Operational constraints | Crew time, access, street works, budgets, and the ability to respond to findings. |
-| Authority and review | Who approves the plan, explains exceptions, hears challenges, and changes it when evidence warrants? |
-: Decisions in a pipe-replacement program {#tbl-ai-flint-decision}
-
-There is also a learning problem. If crews inspect only properties with high scores, the next dataset contains more information about those properties and less about the rest. A low score in a poorly documented neighborhood may be unreliable; the estimated risk and the amount of evidence behind it are different things. Spending some inspection capacity to learn can improve later decisions, although it may reduce the immediate number of hazardous lines found. **Active learning** studies the selection of informative observations; choosing how much present capacity to devote to future learning remains a decision about costs and benefits.
-
-This is one reason a map should distinguish predicted risk from uncertainty and missing information. An uninspected property should not look as though it has been verified safe. A color-coded display can otherwise give incomplete records the authority of physical inspection.
-
 ## Predicting risk and estimating intervention benefits {#risk-is-not-treatment-benefit}
 
-A university has more students at risk of leaving than its advisers can contact. An algorithm identifies those most likely to leave, so directing outreach to them seems sensible. But the students facing the greatest risk may be facing problems a call cannot change, while others could stay with timely advice. Which ranking should determine who receives the limited places: risk of leaving or benefit from the intervention?
+Moving an event indoors leaves the weather outside unchanged. In many decisions, the action can change the very outcome we hope to predict. A university, for instance, has more students at risk of leaving than its advisers can contact. An algorithm identifies those most likely to leave, so directing outreach to them seems sensible. But the students facing the greatest risk may be facing problems a call cannot change, while others could stay with timely advice. Which ranking should determine who receives the limited places: risk of leaving or benefit from the intervention?
 
 The risk estimate describes what is expected under the existing conditions. Allocating outreach requires an additional estimate: how much this particular intervention would change the outcome. Both groups may deserve support, while needing different forms of it.
 
@@ -228,6 +172,62 @@ The same distinction is useful in business. A customer with a high purchase prob
 Even a credible benefit estimate does not finish the allocation decision. A university may protect a minimum level of access, prioritize people facing severe disadvantage, or provide a different intervention where outreach is insufficient. Those commitments should be explicit. The figure makes the causal input visible alongside those allocation priorities.
 
 Discovering which students benefit most introduces a further challenge: searching many possible groups can uncover apparently large effects by chance. One approach uses separate data to discover group definitions and to estimate their effects. The [research note on discovering who benefits](../appendices/appendix-e-how-behavioral-evidence-is-built.qmd#discovering-who-benefits) explains this separation and its limits. A flexible model can help investigate differences in benefit, provided the underlying comparison supports a causal interpretation.
+
+## More data and cheaper computation {#data-and-computation}
+
+**Data-driven decision making** uses observations and analysis to inform choices and learn from their results. A decision once informed by memory and occasional reports may now leave a continuous digital record. Payments record purchases, booking systems record demand, sensors record equipment conditions, and inspections update information about properties. Documents, photographs, and messages add evidence that does not begin as a tidy spreadsheet. Much of this information is produced while people carry out ordinary work. Reusing appropriate records can make learning less expensive than collecting every observation afresh.
+
+The scale of recorded activity has grown rapidly. In 2014, IDC estimated that the data created and copied worldwide during 2013 amounted to **4.4 zettabytes** and projected **44 zettabytes for 2020**—ten times as much. A zettabyte is a trillion gigabytes. The estimate included copies and transient data (IDC, 2014). The practical opportunity is the growing range of activities that can be observed, compared, and learned from.
+
+Availability has several meanings. Data may exist somewhere without being accessible, lawful to use for this purpose, or relevant to this decision. A city's property database can contain millions of entries and still omit the pipe material needed for a particular house. More rows can improve precision when the observations are informative, but they do not automatically correct selective coverage, inaccurate labels, or a poorly chosen outcome.
+
+At the same time, better hardware, more efficient methods, and reusable software have reduced the cost of many analytical tasks. Spreadsheets, databases, and statistical tools let small organizations summarize records, compare groups, and update estimates without building a computing system from scratch. Cloud services can make computing capacity available when needed. What matters economically is the cost of obtaining a useful result at the required scale and quality, rather than the number of calculations alone.
+
+A recent example concerns the cost of using an already trained AI model. Stanford's 2025 AI Index reports that the inference price of achieving approximately GPT-3.5-level performance on the MMLU benchmark fell from **US\$20 per million tokens in November 2022 to US\$0.07 in October 2024**—a reduction of more than 280-fold. Tokens are the pieces of text a language model processes. The same report documents falling hardware costs and improving energy efficiency (Stanford Institute for Human-Centered Artificial Intelligence, 2025).
+
+The combination matters: more useful observations can improve an analysis, while cheaper processing can make it worth repeating frequently and for smaller decisions. A bakery can examine sales by product and hour; a maintenance team can update inspection priorities after each new finding. Data-informed decision making becomes practical in places where a bespoke analysis for every choice would once have cost too much.
+
+The complete process still includes collecting and cleaning records, checking results, changing work, and monitoring consequences. Training a new model can also be expensive even when using an existing one is cheap. The opportunity is therefore to lower the cost of useful evidence and bring it closer to action. The practical question is which decisions we can afford to revisit when the evidence becomes cheaper.
+
+## What becomes possible when prediction becomes cheap? {#cheap-prediction}
+
+A bakery wants every customer to find fresh bread, yet producing enough for an unexpectedly busy day can leave shelves full at closing. Baking less cuts waste but risks losing customers. A better demand forecast helps with both pressures. What changes when producing that forecast becomes cheap enough to do repeatedly, by product and time of day?
+
+In *Prediction Machines*, Agrawal, Gans, and Goldfarb frame the economic significance of AI as a fall in the cost of prediction (Agrawal et al., 2022b). Their use of **prediction** includes filling in missing information about the present: whether a transaction is fraudulent, what an image contains, or which material lies underground. It is broader than forecasting the future. *Power and Prediction* extends the argument from improving individual tasks to reorganizing the systems in which decisions depend on one another (Agrawal et al., 2022a).
+
+The earlier cost comparison explains why this matters for repeated decisions. When producing a useful estimate becomes inexpensive, a small organization may be able to classify more incoming requests, inspect more documents, or update forecasts more frequently. Problems once handled by one broad rule may support more differentiated responses.
+
+The opportunity reaches beyond doing the same work faster. If a bakery can anticipate demand by product and time, it may change when batches are baked, how staff are scheduled, and when unsold stock is offered elsewhere. These are linked decisions. Improving a forecast without changing the production schedule may achieve little; redesigning the schedule without reliable forecasts may create new waste.
+
+The unit of change is often a task rather than a whole occupation. Acemoglu and Restrepo (2019) distinguish the displacement of workers from automated tasks from the creation of new tasks in which labor is useful. These forces can work in opposite directions, so a productivity gain alone does not settle what happens to employment. For a service team, automating routine replies might shift work toward unusual cases, verification, and customer recovery. The relevant decision is how to organize the resulting mix of work: which tasks disappear, which expand, and what skills and authority the remaining tasks require.
+
+Cheaper prediction can therefore increase the value of its **complements**: useful observations, clear objectives, good interventions, implementation capacity, and feedback. If the city cannot obtain access to a property, a better pipe-risk score cannot make the excavation happen. If nobody is authorized to adjust a production schedule, a better demand forecast may remain an attractive dashboard.
+
+Before selecting a tool, complete the connection: **If we could estimate this more accurately, we would change this decision.** If the intended action is unclear, the project may need work on its objective or options before another forecast.
+
+[]{#ai-a-short-guide}
+
+:::::::: {.callout-note .research-lens icon=false collapse="true"}
+## AI, machine learning, and algorithms
+
+The four purposes of analysis do not map onto four kinds of AI. A descriptive table may need only a database query; an allocation problem may be solved with conventional optimization. AI offers additional tools, particularly when the task involves complex patterns, language, or images. A pipe-risk model, a chatbot, and a chess-playing program can all be described as AI while doing different jobs. The following terms help identify what each tool contributes.
+
+**Artificial intelligence (AI)** is the broad field of building computer systems that perform tasks associated with intelligence: recognizing patterns, working with language, reasoning, and planning. Such systems can use inputs such as records, text, images, or sound to produce predictions, recommendations, content, or actions (National Institute of Standards and Technology, 2023; OECD, 2024).
+
+An **algorithm** is a step-by-step procedure for carrying out a task. Sorting names alphabetically uses an algorithm; so does training a pipe-risk model. Algorithms are building blocks of ordinary software as well as AI. Some AI systems reason with explicitly supplied rules or search through possible moves; others learn patterns from data.
+
+**Machine learning** is a major approach within AI in which a learning algorithm uses data to build or adjust a **model**. The model captures patterns that can be applied to new inputs. In Flint, examples linking property characteristics to observed pipe materials help the model estimate what lies beneath an uninspected property. **Training** builds or adjusts the model; **inference** applies it to an input to produce an output (James et al., 2023; OECD, 2024).
+
+These capabilities extend beyond numerical forecasts. **Generative AI** produces content such as text, images, audio, or video using patterns learned from data. **Large language models (LLMs)** are machine-learning models that work with language; those used in chatbots can draft an explanation, summarize a document, or suggest questions. Other AI tools can flag unusual transactions, recognize objects in images, or help plan a sequence of actions (OECD, 2024).
+
+For decision making, the useful question is which task needs help: estimating demand, finding relevant information, generating alternatives, or planning how to act. Specifying that task gives us something concrete to test—and keeps the choice of technology connected to the decision it should improve.
+
+[]{#image-recognition-a-historical-gain-in-predictive-capability}
+
+Image classification shows how much a defined task can improve. In the ImageNet competition, the best classification error fell from **28.2 percent in 2010** to **3.57 percent in 2015**, when an ensemble of residual neural networks won. These are **top-five error rates**: an image counts as an error when its correct category is absent from the system's five proposed labels (Russakovsky et al., 2015; He et al., 2016). The widely reproduced human reference of about 5 percent came from a particular trained annotator, not a universal limit on human vision.[^ch42-imagenet-comparison]
+
+The result illustrates gains in capability made possible by the combination of training data, algorithms, and computing resources. Tasks such as sorting images or flagging cases for inspection became more plausible candidates for automation or assistance. It does not directly measure the price of computation, nor establish reliable performance on every new image source. Images from a different setting, different error costs, and a different workflow still require evaluation. Falling costs and improving performance are distinct changes; together they expand the tasks worth testing.
+::::::::
 
 ## Choose tools by the work they must do {#ai-workbench}
 
@@ -353,8 +353,6 @@ Using that opportunity draws on the whole book:
 
 These connections give the chapter its practical test: identify the uncertainty a tool could reduce, decide what action would follow, and compare that arrangement with the existing process. A model’s score matters because of what it enables people to do.
 
-Return to the hiring committee from the Preface. A validated forecast might help it anticipate who will deliver reliably. The committee still has to decide what reliability and time for new work are worth, where candidates can challenge the information used, and what the later review will measure. The forecast fits into that record alongside the decision and its consequences.
-
 ## Practice Lab: improve a decision with data {#practice-lab-build-a-small-ai-decision-system}
 
 Work with a recurring decision that is important enough to improve but small enough to test: scheduling staff, classifying incoming requests, prioritizing maintenance inspections, or preparing a document review. First state whether the missing contribution is descriptive, diagnostic, predictive, or prescriptive. A spreadsheet or simple comparison may be sufficient; add AI when it has a defined job. If using real records, use data authorized for this purpose and the chosen tool. The exercise can also use fictional cases. Working alone, record your assessment before seeing the analysis and preserve that version. You can study how the output changes your judgment, but you cannot use your own two assessments as evidence about disagreement between independent people.
@@ -398,9 +396,9 @@ Flint needed a replacement policy it could explain to anxious residents and eval
 
 More available data and cheaper computation make this discipline feasible for more recurring decisions. Choose one this week. State the question, identify the relevant records, and begin with a simple analysis. Use AI where it improves a defined contribution. Make the values behind the choice explicit, keep an identifiable owner, and preserve a record that later evidence can challenge.
 
-Return finally to the hiring committee that opened the book. AI might help compare applications or estimate later performance. The committee still has to define which kinds of performance matter, examine how evidence was selected and presented, hear disagreement, and justify its choice. It then needs to check what happened without letting the outcome rewrite the original reasoning. Attention, prediction, valuation, influence, design, and learning meet in that one decision.
+Go back to lunch. Your friend’s message is still on the screen. This time, when you read “sold out in a day,” you have a question for the person who scheduled the first batch. You also have one your friend can answer. “What made you buy the shares?” Perhaps she has looked into what the company earns on a bike. Perhaps she simply loves riding hers. You would learn something different from each reply.
 
-The [decision map in the Preface](../index.qmd#fig-master-loop) gives us a common reference from the first chapter to the last. We can ask which part a tool improves, which judgment still needs attention, and what later evidence would justify a change. The more a machine can tell us about what may happen, the more clearly we need to decide what is worth making happen.
+The [decision map in the Preface](../index.qmd#fig-master-loop) began while you were still deciding what to do with your money. You can still compare other uses for the money. The people inside the factory can still ask what a larger run would displace. Think of a choice that is still yours to make. What would you like to know now that you didn’t think to ask the first time?
 
 [^ch42-imagenet-comparison]: Russakovsky et al. (2015) report 5.1% top-five error for a trained annotator on 1,500 test images; a second, less-trained annotator had 12.0% error on 258 images. The often-used human line is therefore a task- and annotator-specific reference. The paper also notes changes in challenge categories between 2010 and 2012. The historical sequence shows progress in the benchmark family, rather than the same test administered unchanged each year. He et al. (2016) report the 2015 winning ensemble's 3.57% error on the full test set.
 

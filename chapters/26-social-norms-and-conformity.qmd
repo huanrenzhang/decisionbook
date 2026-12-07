@@ -16,9 +16,9 @@ aliases:
 > — Ralph Waldo Emerson, [“Self-Reliance”](https://www.gutenberg.org/cache/epub/16643/pg16643-images.html), 1841
 :::
 
-A hiring committee hears the chair describe a candidate as “an obvious leader.” Around the table, heads nod. One member had doubts about the work sample but now wonders whether the others saw something she missed; another shares those doubts but does not want to hold up the decision. Their agreement looks the same from outside, although one may be revising a belief and the other withholding it.
+At the company that made your friend’s folding e-bike, the head of sales opens a meeting with the news you heard at lunch. “The first batch sold out in a day. I think we should give it a production line.” That line currently makes the company’s dependable commuter bike. The factory manager knows how small the first batch was. The colleague who handles preorders can see how many people have paid a deposit for the next one. Before either of them speaks, heads start to nod.
 
-What would the committee need to know before treating the nods as independent support?
+One person at the table takes those nods as a sign that colleagues have seen strong orders. Another has doubts and lets the proposal pass without a word. From the head of the table, those responses look much the same. What could the team learn by asking each person separately?
 
 ::: {.callout-note .core-idea icon=false}
 ## Core Idea
@@ -36,11 +36,11 @@ Other people can provide information we could not obtain alone. Their agreement 
 
 []{#audit-social-evidence-before-following-it}
 
-A new employee watches how colleagues handle an approaching deadline. Several submit without a final check, and the most experienced person says the check is unnecessary. Following them could save time because they know the system—or copy a mistake that nobody has tested.
+When your friend mentioned buying shares in the bike company, you could reasonably wonder what she knew. Now suppose she had tried to buy the shares and her order never went through. You would still know she wanted them. Would you feel the same pull to buy?
 
-People often learn selectively from prestigious, successful, similar, or numerous others. Those cues can be useful when they track relevant knowledge (Henrich & Gil-White, 2001; Boyd & Richerson, 1985). They are also fallible: prestige can spill across domains, success can reflect luck, and a majority can repeat one person's claim. Shared attention and teaching make cultural learning possible (Tomasello, 1999; Tomasello et al., 2005; Boyd et al., 2011).
+Bursztyn et al. (2014) tested a version of that question with a brokerage in Brazil. One member of a pair of socially connected clients could request an investment. A lottery determined whether the client could actually buy it. Among pairs where the first client wanted to buy, 42% of second clients chose to invest when told nothing about their peer. The figure rose to 71% when they learned that the peer wanted the investment but lost the lottery, and to 93% when they learned that the peer wanted it and won. A peer’s choice could convey information even when the peer did not acquire the asset. Knowing the peer actually owned it had an additional effect.
 
-For the employee, the next useful step is to ask what the check was designed to catch and whether colleagues have independent evidence that it can be omitted. That question uses their experience while keeping the underlying problem in view.
+People often learn selectively from prestigious, successful, similar, or numerous others. Those cues can be useful when they track relevant knowledge (Henrich & Gil-White, 2001; Boyd & Richerson, 1985). Prestige can also spill across domains, success can reflect luck, and a majority can repeat one person’s claim. Shared attention and teaching make cultural learning possible (Tomasello, 1999; Tomasello et al., 2005; Boyd et al., 2011). A further question arises when you must give your answer in front of everyone else.
 
 
 ## Why we conform: informational and normative influence {#conformity-is-an-outcome-not-a-mechanism}
@@ -49,15 +49,15 @@ For the employee, the next useful step is to ask what the check was designed to 
 
 Sherif's autokinetic studies asked people to estimate the apparent movement of a stationary light in darkness. Individual estimates varied; group estimates converged (Sherif, 1936). Under ambiguity, other judgments provided information and a shared norm emerged.
 
-Asch’s line-judgment studies made the answer much easier to see. A participant compared a target line with three alternatives, but heard other people give their answers first. Those people were working with the experimenter and deliberately agreed on a wrong line in twelve critical trials. Across 123 male college students, **36.8% of critical responses** followed the wrong majority; a separate group of 37 judging independently made errors on **0.7%** of those comparisons (Asch, 1956).
-
-Unanimity mattered. In the supporting-partner conditions summarized by Asch (1955), a truthful ally reduced erroneous answers to roughly one quarter of the frequency under a unanimous majority. The lines had not become clearer; the social situation had changed. Deutsch and Gerard (1955) distinguished **informational influence**, following others to be correct, from **normative influence**, following to avoid disapproval or visible deviance. Real situations mix them.
-
-Asch-type conformity varies across periods, cultures, tasks, and response conditions (Bond & Smith, 1996). In @fig-asch-line-comparison, which comparison line matches the target? Make your own judgment, then imagine that everyone before you publicly answered B. Consider whether this would change your private belief, your public response, or both.
+Asch’s line-judgment studies made the answer much easier to see. Try the task in @fig-asch-line-comparison. Which line matches the target? Now imagine hearing everyone before you answer B. Would you change your judgment, your public answer, or both?
 
 ![An Asch-style line comparison: which comparison line matches the target? Choose before imagining a unanimous group answering B.](../figures/asch-line-comparison.svg){#fig-asch-line-comparison fig-alt="A target vertical line appears beside comparison lines A, B, and C. A is shorter than the target, B is longer, and C has the same length." width=100%}
 
-The committee’s nods illustrate the distinction in @tbl-social-alignment-mechanisms: learning something and withholding a doubt can produce the same public agreement.
+In Asch’s experiment, a participant heard the other people’s choices before giving an answer. Those people were working with the experimenter and deliberately agreed on a wrong line in twelve critical trials. Across 123 male college students, **36.8% of critical responses** followed the wrong majority; a separate group of 37 judging independently made errors on **0.7%** of those comparisons (Asch, 1956).
+
+Unanimity mattered. In the supporting-partner conditions summarized by Asch (1955), a truthful ally reduced erroneous answers to roughly one quarter of the frequency under a unanimous majority. The lines had not become clearer; the social situation had changed. Deutsch and Gerard (1955) distinguished **informational influence**, following others to be correct, from **normative influence**, following to avoid disapproval or visible deviance. Real situations mix them.
+
+The nods at the bike company illustrate the distinction in @tbl-social-alignment-mechanisms. A colleague can revise a forecast in light of someone else’s information. A colleague who still expects weak demand can nod to avoid being the one who delays production.
 
 | Observation | Candidate process | What not to infer |
 | --- | --- | --- |
@@ -67,9 +67,7 @@ The committee’s nods illustrate the distinction in @tbl-social-alignment-mecha
 | Behavior expresses membership or local meaning. | Identity or cultural signaling | That outsiders attach the same meaning. |
 : Similar public alignment can have different causes {#tbl-social-alignment-mechanisms}
 
-An **information cascade** is a particular social-learning pattern: later actors follow visible earlier actions even when their private signals point elsewhere. It belongs within the informational account above; the apparent consensus may add little independent evidence.
-
-Conformity is not inherently defective. Shared conventions make traffic, queues, meetings, and safety routines possible. The danger is that public agreement does not reveal private belief. Group size, task ambiguity, status, public response, and unanimity change the pressure; even one dissenter can make disagreement socially possible. The organizational question is therefore: **What would someone hesitate to say here, even if it were true?**
+Conformity is not inherently defective. Shared conventions make traffic, queues, meetings, and safety routines possible. The danger is that public agreement does not reveal private belief. The degree of conformity in Asch-style tasks varies across periods, cultures, and response conditions (Bond & Smith, 1996). Who spoke first, whether responding was public, and whether anyone dissented all matter when interpreting a committee’s apparent agreement. The organizational question is therefore: **What would someone hesitate to say here, even if it were true?**
 
 ::: {.callout-tip icon=false}
 ## Try the social prediction {#illustration-not-evidence}
@@ -119,14 +117,16 @@ An **information cascade** develops when later actors set aside their private si
 
 []{#fig-social-pathways}
 
-| What can be observed | Committee A | Committee B |
-| --- | --- | --- |
-| Private work-sample assessments before discussion | Two favor A and three favor B. | Two favor A and three favor B. |
-| Public vote after the chair speaks | All five favor A. | All five favor A. |
-| Private judgment after the vote | All five favor A. | Two favor A and three favor B. |
-: Two hypothetical committees with the same public agreement {#tbl-private-public-judgments}
+Imagine two versions of the bike company’s meeting. In both, five people publicly support moving the line after the head of sales recommends it. Compare the private judgments in @tbl-private-public-judgments. What would be lost if the team kept only the minutes of the meeting?
 
-Before reading @tbl-private-public-judgments, ask what another public vote could reveal. Committee A’s private judgments changed. Ask which independent evidence, if any, members learned and how it changed their forecasts. Committee B’s members kept their judgments but changed what they said publicly. Ask what speaking up would have cost and which protected way of recording disagreement would reveal it. These comparisons can help distinguish learning from pressure. Both can operate in one group.
+| What can be observed | Meeting A | Meeting B |
+| --- | --- | --- |
+| Private recommendations before discussion | Two favor moving the line. | Two favor moving the line. |
+| Public recommendations after the head of sales speaks | All five favor moving it. | All five favor moving it. |
+| Private recommendations afterward | All five favor moving it. | Only the original two favor moving it. |
+: Two hypothetical production meetings with the same public agreement {#tbl-private-public-judgments}
+
+In meeting A, private judgments changed. Ask what people heard and whether it gave them new evidence about future orders. In meeting B, people kept their judgments but changed what they said publicly. Ask what speaking up would have cost and how they could raise a concern safely. Both learning and pressure can operate in one meeting.
 
 Digital counts make the dual role visible. Ratings, likes, downloads, and bestseller labels report earlier choices and influence later choices. In Salganik et al.'s (2006) Music Lab experiments, participants could listen to, rate, and download the same 48 songs. Random assignment placed them in an independent condition, with no popularity information, or in one of eight social worlds, each displaying only its own download counts.
 
@@ -146,7 +146,7 @@ Digital influence also raises questions about informed consent and opportunities
 
 Across these studies, agreement has different meanings. In Sherif's uncertain task, it helped establish a shared judgment; in Asch's clear task, a unanimous group could pull answers away from visible evidence; in the music market, popularity helped generate later popularity. Before treating agreement as evidence, ask about **relevant experience**, **independent sources**, **different perspectives**, and **how judgments were combined**. Ten people repeating one report do not supply ten independent observations. Different job roles can supply new information, but only if their observations enter the discussion.
 
-For the hiring committee, these findings motivate a procedure that preserves initial views before public discussion changes them. The following sequence applies the evidence; its usefulness still depends on the task and how the group responds:
+At the bike company, the head of sales could collect initial estimates of next month’s orders before making a recommendation. The discussion then has a starting point for tracing whose information changed a view. A team can adapt the sequence to its own decision.
 
 1. Elicit initial judgments, forecasts, or concerns privately.
 2. Preserve reasons and confidence, not only a vote.
@@ -175,13 +175,11 @@ Use @tbl-22-1 to audit the cue behind an apparent consensus before treating the 
 
 Redesign one hiring, investment, safety, or project meeting. Produce a before-and-after process map showing when private signals are collected, what social information is displayed, whose judgments may be correlated, how one dissenter receives an ally, and how revisions are recorded. Add one descriptive norm message, one injunctive version, and—only if the trend is verified—one dynamic version. Name the reference group and state the backfire risk of each.
 
-The next step depends on the question. [Chapter 27](27-markets-mispricing-and-bubbles.qmd#prices-as-social-signals) applies social signals to prices. To follow the committee’s disagreement directly, continue to [Chapter 28](28-social-influence.qmd#chapter-28-start), where agreement, unused evidence and unassigned responsibility have different remedies.
-
 ## Take it forward
 
-The committee can start its next meeting with written assessments of the work sample, collected before the chair speaks. When members later agree, their reasons and revisions remain visible. The group still benefits from discussion, while preserving evidence that a quick round of nods would have concealed.
+The colleague with the list of paid deposits can now tell the team something it did not learn from a show of hands. Members can compare their initial forecasts with what they think after hearing that number. If everyone still prefers to move the line, they can say which assumptions about future sales and existing orders their agreement depends on.
 
-When many people learn from the same visible signal and from one another, social evidence can become a feedback system. [Markets, Mispricing, and Bubbles](27-markets-mispricing-and-bubbles.qmd#chapter-27-start) provides a demanding application: price is both an aggregate outcome of earlier judgments and an input into later attention, prediction, and action.
+[Chapter 28](28-social-influence.qmd#when-the-group-knows-more-than-the-discussion-reveals) returns to the information that can remain unheard in a meeting. The next chapter follows a different clue from the music experiment. If a download count can both record earlier choices and influence the next listener, what happens when the public signal is a price and people can profit from anticipating its next move? [Markets, Mispricing, and Bubbles](27-markets-mispricing-and-bubbles.qmd#chapter-27-start) examines that feedback.
 
 ::: {.callout-note .research-lens icon=false collapse=true}
 ## Research Lens: social learning and cumulative culture
@@ -275,6 +273,10 @@ Boyd, R., & Richerson, P. J. (1985). Culture and the evolutionary process. Unive
 
 ::: {.reference}
 Boyd, R., Richerson, P. J., & Henrich, J. (2011). The cultural niche: Why social learning is essential for human adaptation. Proceedings of the National Academy of Sciences, 108(Supplement 2), 10918–10925.
+:::
+
+::: {.reference}
+Bursztyn, L., Ederer, F., Ferman, B., & Yuchtman, N. (2014). Understanding mechanisms underlying peer effects: Evidence from a field experiment on financial decisions. *Econometrica, 82*(4), 1273–1301. https://doi.org/10.3982/ECTA11991
 :::
 
 ::: {.reference}

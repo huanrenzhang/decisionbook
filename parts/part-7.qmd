@@ -5,7 +5,7 @@ numbered: false
 
 # Part VII. Designing Better Decisions {.unnumbered}
 
-The committee knows it should hear independent judgments, yet the most senior member still speaks first. A student plans to study, yet the phone remains beside the keyboard. Knowing the problem has not changed the situation that keeps producing it: reservations go unspoken and study time slips away. What could change in the meeting or at the desk to make the intended action easier?
+The bike company wants independent forecasts, yet the head of sales still announces a preferred plan before anyone else speaks. A student plans to study, yet the phone remains beside the keyboard. In the meeting, reservations go unspoken. At the desk, study time slips away. What could change in either setting to make the intended action easier?
 
 Research gives us more discriminating questions than “Which technique works?” In the field experiments examined in [Chapter 39](../chapters/39-behavior-design.qmd#fig-vaccination-plans), prompting a concrete plan increased attendance at workplace vaccination clinics, while another planning intervention did not increase gym attendance. The useful question is what each intervention changed, and why those conditions might matter. Part VII follows that question from personal routines to organizational decisions.
 
@@ -17,7 +17,7 @@ Each intervention is a proposal to test. We need to identify whose goal it serve
 
 []{#fig-part-7-route}
 
-Build a test of a [writing routine](../chapters/39-behavior-design.qmd#tbl-writing-routine-test), inspect [entry and exit](../chapters/40-choice-architecture.qmd#tbl-subscription-entry-exit) in a subscription, and return to the [hiring record](../chapters/41-decision-hygiene.qmd#tbl-hiring-committee-record). Each step gives the decision a different observation to learn from.
+Build a test of a [writing routine](../chapters/39-behavior-design.qmd#tbl-writing-routine-test), inspect [entry and exit](../chapters/40-choice-architecture.qmd#tbl-subscription-entry-exit) in a subscription, and plan the [bike company’s review](../chapters/41-decision-hygiene.qmd#production-decision-record). Each step gives the decision a different observation to learn from.
 
 ## Questions to carry forward
 
@@ -25,4 +25,4 @@ Build a test of a [writing routine](../chapters/39-behavior-design.qmd#tbl-writi
 - What small change to the conditions addresses that obstacle?
 - What evidence will show improvement, failure, or harm?
 
-We return to the hiring committee with a more useful question than whether its members are rational. How could its next decision be made easier to examine, challenge, and improve?
+In the factory meeting, one change is available before anyone speaks. Each person can write down a forecast. What could the group learn from the differences?

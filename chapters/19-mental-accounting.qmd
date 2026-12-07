@@ -43,15 +43,15 @@ Labels and budgets help us manage resources, but they can also hide the alternat
 
 Money is **fungible** when one unrestricted unit can substitute for another otherwise-equivalent unit of equal value. A €20 note received as salary can buy the same groceries as €20 won in a raffle. Taxes, withdrawal penalties, timing, or other constraints can make nominally equal amounts economically different; the source label alone cannot change their purchasing power.
 
-Mental accounting describes how people organize financial activities into accounts (Thaler, 1985, 1999). Label a €6 saving as part of the shopping trip and it may feel different from the same amount saved elsewhere. Coding concerns whether the event enters the account as a gain, loss, or fee. Closing asks when the saving or loss counts as settled. Coupling links payment to consumption. Bracketing asks whether to evaluate the €6 by itself or with other spending.
+Mental accounting describes how people organize financial activities into accounts (Thaler, 1985, 1999). Label a €6 saving as part of the shopping trip and it may feel different from the same amount saved elsewhere. Coding concerns whether the event enters the account as a gain, loss, or fee. Coupling links payment to consumption. Closing asks when the saving or loss counts as settled. Bracketing asks whether to evaluate the €6 by itself or with other spending.
 
 []{#fig-mental-accounting-map}
 
 Borrowing while saving might reflect a psychological boundary or an actual withdrawal penalty. Establish which constraint is operating before prescribing greater flexibility.
 
-## Four operations: label, close, couple, and bracket {#four-operations-label-bracket-couple-and-close}
+## Four operations: label, couple, close, and bracket {#four-operations-label-bracket-couple-and-close}
 
-The shopping example shows one account boundary: the saving belongs to a particular purchase. Other boundaries concern where money came from, which outcomes are considered together, and when a past payment feels settled. Following these operations shows both what mental accounts make easier and what they can hide.
+The shopping trip raises a question about labeling: where does the €6 saving belong? A prepaid membership poses two questions about time. Does paying affect whether you use it, and when will you admit that some of the money was lost? Finally, investments raise a question about scope: should each asset be judged alone or as part of the portfolio?
 
 ### Label: how categories change value {#label-acquisition-utility-and-transaction-utility}
 
@@ -99,13 +99,19 @@ If preferences, remaining wealth, and all future consequences are the same, the 
 
 A strong budgeting rule does two things at once: it protects goals before temptation, and it allows deliberate exceptions when the original categories no longer serve the whole plan.
 
-### Close: sunk costs, realized outcomes, and targets {#close-sunk-costs-and-the-pain-of-closing-an-account}
-
-[Chapter 2](02-structuring-a-decision.qmd#sunk-costs-and-escalation-of-commitment) explains why irrecoverable costs alone cannot justify the next investment. Mental accounting helps explain why they nevertheless enter the comparison: abandoning an activity can feel like closing its account in the red. This can contribute to **escalation of commitment**, as the person invests further to avoid acknowledging the loss.
+### Couple: when consumption repays a purchase
 
 Vince prepays for a tennis season and later develops a painful elbow. He continues playing because stopping would “waste” the membership. Yet if a friend offered the same painful game for free, he would refuse.
 
-The payment is unrecoverable. Under a forward-looking benchmark, the choice should compare the future benefits and costs of playing: enjoyment, exercise, time, and injury. Paying in the past does not make playing now healthier. But mental accounting opens the tennis account with a negative balance. Attendance appears to repay the payment; quitting closes the account with an explicit loss (Arkes & Blumer, 1985).
+Why should paying last month affect whether he plays today? **Coupling** links consumption to its payment. Each game may feel like getting something back for the membership. If the pain makes the next game a poor use of his time, that link can work against him (Arkes & Blumer, 1985). We can test its strength by asking what happens as the payment grows less salient.
+
+Gourville and Soman (1998) found gym attendance rose after periodic payments and then declined as the payment became less salient. In a field experiment with theatre season tickets, randomly assigned discounts reduced attendance relative to full-price tickets during the first part of the season; the difference faded over time (Arkes & Blumer, 1985). Sunk costs can motivate consumption, but their salience decays.
+
+A visible per-use charge keeps a “running meter” in mind; delayed billing or a flat rate can weaken that connection. Weak coupling may make an experience easier to enjoy, but it can also obscure cumulative spending. The design should leave total cost recoverable even when each use carries no immediate reminder.
+
+### Close: sunk costs, realized outcomes, and targets {#close-sunk-costs-and-the-pain-of-closing-an-account}
+
+Vince can skip one painful game and leave the membership open. Giving up the season altogether forces him to reckon with the unused payment. [Chapter 2](02-structuring-a-decision.qmd#sunk-costs-and-escalation-of-commitment) explains why that irrecoverable cost alone cannot justify another game. Mental accounting helps explain why they nevertheless enter the comparison: abandoning an activity can feel like closing its account in the red. This can contribute to **escalation of commitment**, as the person invests further to avoid acknowledging the loss.
 
 Arkes and Blumer (1985) identified reluctance to appear wasteful as one contributor to sunk-cost effects. Abandoning the activity makes the earlier expense visible as a loss; continuing offers the hope that something worthwhile will eventually balance the account.
 
@@ -142,14 +148,6 @@ A daily earnings target can supply another rule for closing an account. A high-w
 New York taxi-driver data produced a famous claim: drivers appeared to stop sooner on high-wage days and work longer on low-wage days, as if a daily income target defined the account (Camerer et al., 1997). Later analyses found that conclusions depend on reference-point specification, changing opportunities, driver experience, and empirical method (Farber, 2005, 2008; Crawford & Meng, 2011).
 
 This debate makes daily income targets a useful test case for distinguishing reference dependence from responses to changing work opportunities.
-
-### Couple: when consumption repays a purchase
-
-Return to the prepaid tennis season: the payment keeps influencing whether to play. How long does that influence last? A gym membership buys access throughout the paid period, yet a fresh bill can make going feel more urgent, as if each visit repays the purchase. Researchers describe this link between payment and consumption as **coupling**.
-
-Gourville and Soman (1998) found gym attendance rose after periodic payments and then declined as the payment became less salient. In a field experiment with theatre season tickets, randomly assigned discounts reduced attendance relative to full-price tickets during the first part of the season; the difference faded over time (Arkes & Blumer, 1985). Sunk costs can motivate consumption, but their salience decays.
-
-A visible per-use charge keeps a “running meter” in mind; delayed billing or a flat rate can weaken that connection. Weak coupling may make an experience easier to enjoy, but it can also obscure cumulative spending. The design should leave total cost recoverable even when each use carries no immediate reminder.
 
 ### Bracket: which outcomes belong together? {#bracket-one-decision-or-a-portfolio}
 

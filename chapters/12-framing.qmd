@@ -55,7 +55,7 @@ My daughter once fell from a small toddler chair. I first checked that she was n
 The fall had not changed, but calling it a somersault offered a more playful interpretation. I had acknowledged the hurt and then given her another way to understand what happened.
 :::
 
-The fall was given a different meaning while the event itself remained fixed. Other changes to a message can operate differently. A **prime** changes the mental context before or around a judgment; **fluency** concerns the ease of processing it; a **default** changes what happens without an active response. A donation form can combine reassuring language, readable typography, and an opt-out default, so finding a change in participation would not by itself identify a framing effect.
+Calling the fall a somersault changed its interpretation. Compare that with three other ways of influencing a choice. A **prime** changes the mental context before or around a judgment; **fluency** concerns the ease of processing it; a **default** changes what happens without an active response. A donation form can combine reassuring language, readable typography, and an opt-out default, so finding a change in participation would not by itself identify a framing effect.
 
 []{#choosing-and-rejecting}
 
@@ -80,11 +80,7 @@ One classic category is attribute framing. An object or outcome is described in 
 
 The equivalence has to be checked. “70% employed” and “30% not employed” complement one another only if they use the same population, date, and definition. “Low volatility” and “limited upside,” or “experienced” and “old,” are not equivalent facts: they introduce different attributes or inferences. Calling them frames must not hide that change in information.
 
-Another category is goal framing, where messages emphasize either the benefits of performing an action or the costs of failing to perform it. For example, a health message might say, “If you exercise regularly, you improve your heart health,” or “If you do not exercise regularly, you increase your risk of heart disease.” Rothman and Salovey (1997) argued that gain-framed messages may be more effective for prevention behaviors, while loss-framed messages may be more effective for detection behaviors, though later research shows that effects depend on behavior type, audience, and context. Meta-analyses suggest that framing can influence health behavior, but effects are often modest and variable (Gallagher & Updegraff, 2012; O’Keefe & Jensen, 2007).
-
-A gain frame invites the audience to consider what acting could achieve; a loss frame emphasizes what failing to act could cost. Whether either improves understanding or changes behavior depends on the particular message and setting.
-
-A third category is **risky-choice framing**, illustrated by Tversky and Kahneman's (1981) hypothetical disease problem. Six hundred people are at risk, and the chooser must select one of two programs.
+The same equivalence test applies when people choose between programs with uncertain outcomes. In **risky-choice framing**, the description changes which gains or losses receive emphasis. Consider Tversky and Kahneman's (1981) hypothetical disease problem. Six hundred people are at risk, and the chooser must select one of two programs.
 
 ::: {.callout-note .predict-first icon=false}
 ## Choose before reading the result
@@ -106,9 +102,11 @@ The rows of @tbl-disease-framing preserve the same final possibilities and proba
 
 If equivalent frames produce different choices, the ethical answer is not to search for a perfectly neutral sentence. Every description highlights something. Present complementary frames, preserve the same denominator and horizon, and ask which trade-off each wording makes easier to see. Equivalent facts can become different decisions because people process meaning, not equivalence alone.
 
+A message can also change the goal it emphasizes. **Goal framing** presents the benefits of acting or the costs of failing to act. Before treating these as two versions of the same fact, check whether acting and doing nothing have actually been compared on the same outcome. For example, a health message might say, “If you exercise regularly, you improve your heart health,” or “If you do not exercise regularly, you increase your risk of heart disease.” Rothman and Salovey (1997) argued that gain-framed messages may be more effective for prevention behaviors, while loss-framed messages may be more effective for detection behaviors, though later research shows that effects depend on behavior type, audience, and context. Meta-analyses suggest that framing can influence health behavior, but effects are often modest and variable (Gallagher & Updegraff, 2012; O’Keefe & Jensen, 2007).
+
 ## Questions that contain an answer
 
-A question appears to invite a choice, but it can quietly treat an earlier choice as settled. Answering cooperatively may then commit us to something we never considered. To preserve the real decision, inspect what the question assumes as well as the answers it offers.
+A gain or loss message highlights a consequence of acting. A question can go further and treat the decision to act as already settled. It helps to listen for the choice you are being offered and the choice the question has passed over.
 
 A restaurant server can ask, “Do you want an egg with your ramen?” Or the server can ask, “Would you like one egg or two?” The second question assumes the decision to add eggs and shifts attention to quantity. It therefore does more than describe equivalent facts differently: it also foregrounds a constrained menu. [Choice Architecture](40-choice-architecture.qmd#choice-architecture-the-environment-gets-a-vote) returns to this overlap and asks whether “no” remains a genuine, easy response.
 
@@ -133,8 +131,6 @@ Survey questions can also direct attention to different consequences of a policy
 Schuman and Presser (1981) showed that survey responses can be sensitive to question wording, order, and context. Even small wording differences can change what respondents consider relevant. In political psychology and communication research, framing is central because public opinion often depends on which considerations are made salient (Chong & Druckman, 2007; Druckman, 2001).
 
 For a company facing declining sales, “Why are salespeople not working hard enough?” embeds a causal claim in the question. “What explains the fall in sales?” leaves room to compare effort, product quality, price, and changing demand. The broader question is useful only if the team then gathers evidence capable of distinguishing those accounts.
-
-The sales team can check its frame by stating which observation would support each explanation.
 
 ## Framing memory and causality
 

@@ -4,7 +4,7 @@ comments: false
 
 # Part III Review {.unnumbered #part-3-review}
 
-These ten questions connect ideas from Chapters 16–22. Use the assumptions given in each question and choose the one best answer. Work through the complete set before checking the explanations.
+An eight-year run of on-time deliveries is evidence a buyer can use. It also leaves open how rare a disruption might be and how costly it would be to go without a backup. Chapters 16–22 ask how to choose among consequences that differ in probability, timing, and importance to the people living with them.
 
 ## Transfer exercise
 

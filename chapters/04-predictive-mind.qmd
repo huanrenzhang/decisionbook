@@ -16,7 +16,7 @@ aliases:
 :::
 
 ::: {#patches-become-a-scene}
-Look at @fig-recognition-two-tone for a few seconds. What, if anything, do the patches represent? Write down your first interpretation, or note that you cannot yet find one. The grayscale version appears after the core examples, where you can compare what you saw before and after the reveal.
+Look at @fig-recognition-two-tone for a few seconds. What, if anything, do the patches represent? Write down your first interpretation, or note that you cannot yet find one. Keep your answer for the [grayscale reveal](#recognition-reveal) after the examples of visual context.
 
 ![What do these patches represent? Record your first impression before continuing.](../figures/recognition-two-tone.png){#fig-recognition-two-tone fig-alt="Irregular black patches on a white field. Some form small isolated clusters, while others join into larger dark regions. The image's subject is deliberately left unnamed for this recognition exercise." width=100% .phone-fit}
 
@@ -67,37 +67,7 @@ Laboratory studies capture a related influence of familiar colors. When observer
 
 The blue-green scene also supplies information about illumination. **Color constancy** helps an object's perceived color remain relatively stable as illumination changes: a white shirt can still look white in warm indoor light or cool daylight (Foster, 2011). Interpreting a scene can change that judgment. In a laboratory demonstration, changing the perceived folding direction of a card changed its apparent color in a way consistent with altered interpretation of light reflected between its surfaces (Bloj et al., 1999). The familiar object and the light falling on it jointly inform the interpretation.
 
-## Two meanings of prediction
-
-To explain how learned expectations work, we first need to clarify a term that can otherwise cause confusion.
-
-Recognizing a chair and forecasting the result of taking a job both draw on prior information. Yet a model that explains the first has not thereby supplied a reliable forecast of the second. To connect perception with decision-making, we need to specify what **prediction** is about in each case.
-
-| Use of prediction | Meaning in this book |
-| --- | --- |
-| **Prediction in predictive processing** | An internal model anticipates sensory signals or infers their hidden causes. A mismatch between expected and incoming signals can alter perception or update the model. |
-| **Prediction in judgment and decision-making** | A person or model forecasts a state or consequence that may occur, often under a specified option and time horizon. The forecast becomes one input into valuation and choice. |
-: Predictive processing and predictive judgment ask different questions {#tbl-two-meanings-prediction}
-
-The first row of @tbl-two-meanings-prediction asks, in effect, **“What is producing the signals I am receiving?”** The second asks **“What is likely to happen if this option is chosen?”** Both use prior information and uncertainty, but they predict different objects and are evaluated against different evidence. In a hiring interview, interpreting a quiet answer as thoughtfulness is an inference about what just happened; predicting reliable future work is a further claim.
-
-This chapter concentrates on interpreting sensory and bodily signals. It also considers how the nervous system anticipates the bodily effects of actions such as drinking. Such anticipation need not involve a conscious forecast. The next chapter asks how expectations about an outcome can themselves help change that outcome.
-
-## Prediction, error, and precision
-
-Suppose the chair in the dim kitchen has been moved. Your first interpretation places it where it usually stands, but approaching it reveals a mismatch. A **prediction error** is a discrepancy between an expected signal and an incoming one. In predictive-processing models, such discrepancies can change the interpretation or update what is expected next time (Clark, 2013; Friston, 2010; Hohwy, 2013; Rao & Ballard, 1999).
-
-How much should a discrepancy matter? In dim light, one uncertain outline may deserve little weight; after the light is switched on, the same location provides clearer evidence. **Precision** means estimated reliability, often formalized as inverse variance. A signal treated as more reliable has greater influence on the relevant update. Precision does not simply mean importance, emotional force, or confidence stated aloud.
-
-Ernst and Banks (2002) made that weighting observable. Participants estimated the height of a virtual bar by seeing it, feeling it through a force-feedback device, or combining both senses. The researchers added visual noise and introduced small disagreements between the seen and felt heights. When vision was reliable, estimates gave it more weight; as the image became noisier, touch gained influence. The combined judgments closely followed predictions based on the reliability of each sense measured separately. The study supports reliability-weighted integration in this task.
-
-The **generative process** is the world and body producing the observations; the **generative model** is the system's account of how those observations could arise. A model of a chair anticipates what its shape would look like from a particular angle and in particular lighting. Perceptual inference uses incoming signals to work back toward the likely object and setting. The actual chair belongs to the process, while these learned relationships belong to the model. Keeping them separate matters because a familiar model can be wrong.
-
-![A simplified predictive-processing account. Expectations and incoming signals both contribute to perception; action changes subsequent sampling, while mismatches can update the model. Estimated reliability affects the weight given to the signals.](../figures/judgment-and-decision-making-according-to-predictive-processing.svg){#fig-predictive-processing-decision fig-alt="Expectations and incoming signals converge on perception. Perception informs action and sampling, which changes the next evidence. A feedback arrow shows that mismatch can update the internal model."}
-
-Predictive-processing models differ in their scope and implementation. Some model aspects of attention through precision assignment (Feldman & Friston, 2010), but precision and attention are not interchangeable. The return path through action and sampling in @fig-predictive-processing-decision also explains why a smaller prediction error need not mean a better account of the world: the system may have sampled only evidence its model already explains.
-
-## Return to the opening image {#recognition-reveal}
+### Return to the opening image {#recognition-reveal}
 
 Before looking below, recall your first interpretation of @fig-recognition-two-tone. Now examine the grayscale image in @fig-recognition-grayscale, then cover it or turn back to the opening image. Does the same arrangement of black and white look different?
 
@@ -193,6 +163,34 @@ Systematic research offers a complementary test. Newly sighted participants init
 
 We need learned structure to interpret incomplete signals, and reliable new observations to correct an interpretation when that structure misleads us.
 ::::::::
+
+## Two meanings of prediction
+
+Once you recognize the dog, it can be hard to imagine how you first saw the patches. What did your prior knowledge help you predict? Here the question concerns the cause of the marks already in front of you. Predicting how a job will turn out asks about consequences still to come. Both draw on prior information.
+
+| Use of prediction | Meaning in this book |
+| --- | --- |
+| **Prediction in predictive processing** | An internal model anticipates sensory signals or infers their hidden causes. A mismatch between expected and incoming signals can alter perception or update the model. |
+| **Prediction in judgment and decision-making** | A person or model forecasts a state or consequence that may occur, often under a specified option and time horizon. The forecast becomes one input into valuation and choice. |
+: Predictive processing and predictive judgment ask different questions {#tbl-two-meanings-prediction}
+
+The first row of @tbl-two-meanings-prediction asks, in effect, **“What is producing the signals I am receiving?”** The second asks **“What is likely to happen if this option is chosen?”** Both use prior information and uncertainty, but they predict different objects and are evaluated against different evidence. In a hiring interview, interpreting a quiet answer as thoughtfulness is an inference about what just happened; predicting reliable future work is a further claim.
+
+This chapter concentrates on interpreting sensory and bodily signals. It also considers how the nervous system anticipates the bodily effects of actions such as drinking. Such anticipation need not involve a conscious forecast. The next chapter asks how expectations about an outcome can themselves help change that outcome.
+
+## Prediction, error, and precision
+
+Suppose the chair in the dim kitchen has been moved. Your first interpretation places it where it usually stands, but approaching it reveals a mismatch. A **prediction error** is a discrepancy between an expected signal and an incoming one. In predictive-processing models, such discrepancies can change the interpretation or update what is expected next time (Clark, 2013; Friston, 2010; Hohwy, 2013; Rao & Ballard, 1999).
+
+How much should a discrepancy matter? In dim light, one uncertain outline may deserve little weight; after the light is switched on, the same location provides clearer evidence. **Precision** means estimated reliability, often formalized as inverse variance. A signal treated as more reliable has greater influence on the relevant update. Precision does not simply mean importance, emotional force, or confidence stated aloud.
+
+Ernst and Banks (2002) made that weighting observable. Participants estimated the height of a virtual bar by seeing it, feeling it through a force-feedback device, or combining both senses. The researchers added visual noise and introduced small disagreements between the seen and felt heights. When vision was reliable, estimates gave it more weight; as the image became noisier, touch gained influence. The combined judgments closely followed predictions based on the reliability of each sense measured separately. The study supports reliability-weighted integration in this task.
+
+The **generative process** is the world and body producing the observations; the **generative model** is the system's account of how those observations could arise. A model of a chair anticipates what its shape would look like from a particular angle and in particular lighting. Perceptual inference uses incoming signals to work back toward the likely object and setting. The actual chair belongs to the process, while these learned relationships belong to the model. Keeping them separate matters because a familiar model can be wrong.
+
+![A simplified predictive-processing account. Expectations and incoming signals both contribute to perception; action changes subsequent sampling, while mismatches can update the model. Estimated reliability affects the weight given to the signals.](../figures/judgment-and-decision-making-according-to-predictive-processing.svg){#fig-predictive-processing-decision fig-alt="Expectations and incoming signals converge on perception. Perception informs action and sampling, which changes the next evidence. A feedback arrow shows that mismatch can update the internal model."}
+
+Predictive-processing models differ in their scope and implementation. Some model aspects of attention through precision assignment (Feldman & Friston, 2010), but precision and attention are not interchangeable. The return path through action and sampling in @fig-predictive-processing-decision also explains why a smaller prediction error need not mean a better account of the world: the system may have sampled only evidence its model already explains.
 
 []{#learning-a-sound-that-is-not-there}
 

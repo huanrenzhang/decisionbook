@@ -10,7 +10,18 @@ You can recognize a bias after a decision and still repeat it next time. When th
 
 The worksheets are teaching adaptations of the evidence and decision principles developed in the chapters. Their particular layouts and combinations are not independently validated interventions. Follow the chapter links for the underlying studies, and evaluate a proposed change by what it helps you notice or accomplish.
 
-For a reusable record, start with the [twelve core tools](#twelve-canonical-tools). [Chapter 39](../chapters/39-behavior-design.qmd#tbl-writing-routine-test) shows a filled test. [Chapter 41](../chapters/41-decision-hygiene.qmd#tbl-hiring-committee-record) shows how to return to an earlier judgment after the outcome.
+The [writing routine in Chapter 39](../chapters/39-behavior-design.qmd#tbl-writing-routine-test) shows what a completed test of a change looks like. The [bike company’s production record in Chapter 41](../chapters/41-decision-hygiene.qmd#production-decision-record) shows what to preserve so a forecast can be checked later.
+
+## Choose a tool {#choose-a-tool-in-thirty-seconds}
+
+What do you need to do next? If a decision is still open, start a [Decision Journal](#tool-one-page-decision-journal) while you can still record your reasons. If you already know the outcome, use the [Decision Audit Studio](#tool-decision-audit-studio) to review the choice. If you have identified a particular difficulty, go to the corresponding task in the [tool directory](#twelve-canonical-tools). The labels in @tbl-tool-levels indicate how much work each tool involves and what you should have when you finish.
+
+| Level | Use it for | Expected output |
+| --- | --- | --- |
+| **Quick check** | A low-stakes, reversible decision with one visible weakness | A five-minute diagnosis and one next action |
+| **Core tool** | A consequential or repeated task that needs a reusable record | One completed page or map |
+| **Specialized extension** | A specific question left unresolved by a core tool | An additional check or exercise |
+: Scale the tool to the decision rather than the number of available frameworks {#tbl-tool-levels}
 
 ## Twelve core tools {#twelve-canonical-tools}
 
@@ -32,17 +43,6 @@ In @tbl-canonical-tools, start with the task in the first column, follow the too
 | Redesign an organizational decision | [Structured Judgment Pipeline](#tool-structured-judgment-pipeline) | Decomposed judgments, independent estimates, challenge, record, and review |
 
 : Twelve tools matched to the task and the output. {#tbl-canonical-tools}
-
-## Choose a tool {#choose-a-tool-in-thirty-seconds}
-
-If the outcome is still unknown, the **One-Page Decision Journal** helps preserve your reasoning. If you are reviewing a completed decision, the **Decision Audit Studio** helps separate the process from the result. Use @tbl-tool-levels to match the depth of the tool to the stakes and the record you need. Add another tool only when the first reveals a question it cannot answer. Each box is labelled by its role below; a quick check can start a discussion, but consequential decisions may require a fuller record.
-
-| Level | Use it for | Expected output |
-| --- | --- | --- |
-| **Quick check** | A low-stakes, reversible decision with one visible weakness | A five-minute diagnosis and one next action |
-| **Core tool** | A consequential or repeated task that needs a reusable record | One completed page or map |
-| **Specialized extension** | A specific question left unresolved by a core tool | An additional check or exercise |
-: Scale the tool to the decision rather than the number of available frameworks {#tbl-tool-levels}
 
 ## Individual judgment and decision process
 
@@ -99,7 +99,7 @@ Use the difference between your two ratings to identify what the outcome alone w
 
 [Core tool]{.tool-level}
 
-Write down what received attention and what was overlooked. Identify a feature of the situation that could explain the difference—for example, a vivid story, the order of information, or time pressure. Propose one change that would make the missing evidence easier to notice.
+Name one piece of evidence the decision required. Could the observer have found it in the available record? If it was absent, specify who could collect it. If it was present, record what the observer was looking for and what else competed for attention. Choose one change and say how you would check whether the evidence reached the decision. [Chapter 3](../chapters/03-limited-attention.qmd#designing-better-attention) applies this distinction to a hiring review.
 :::
 
 []{#tool-prediction-valuation-split}

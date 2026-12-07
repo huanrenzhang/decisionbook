@@ -45,9 +45,64 @@ Suppose the screen passes 80% of applicants who would meet the standard and 30% 
 
 In the broad pool, 1,600 of 4,000 applicants with positive screens would meet the standard, or **40%**. In the preselected pool, 4,000 of 5,500 would meet it, or about **72.7%**. Interpreting a positive result requires the starting population and evidence that the sensitivity and false-positive rate carry across pools.
 
+## Conditional direction matters
+
+A **conditional probability** concerns a specified group of cases. In the hiring example, asking what share of strong performers pass starts with the strong performers. The committee instead needs the share of those who pass who are strong performers. Changing the starting group changes the question.
+
+The same reversal appears in court. A one-in-a-million probability of a DNA profile among unrelated people is not a one-in-a-million probability that a matched defendant is innocent. The latter depends on how the suspect was selected, how many people were compared, laboratory error, relatedness, the prior probability of different sources, and the rest of the case (Thompson & Schumann, 1987).
+
+## Bayes' rule restores the alternatives
+
+A positive result supports an explanation when it is more expected under that explanation than under its alternatives. Counting only the cases where the explanation is true leaves out the competing route to the same evidence. Bayes’ rule brings both routes into the comparison.
+
+The **prior** gives the starting probability, which is the prevalence of strong performance in this screening example. The **likelihood** asks how probable the evidence would be if the explanation held. The competing likelihood asks how often the same evidence appears without that explanation. The **posterior** is the probability after incorporating the evidence (Bayes, 1763).
+
+To update, count the cases where the explanation produces the evidence, then compare them with *all* cases that could produce it. For the hiring screen, both strong and weaker performers can pass.
+
+:::: {#math-bayes-rule}
+::: {.callout-note .research-lens .mathematical-analysis icon=false collapse=true}
+## Mathematical analysis: Bayes' rule
+
+If $A$ and $A^c$ partition the cases, total probability rebuilds the denominator:
+
+$$
+P(B)=P(B\mid A)P(A)+P(B\mid A^c)P(A^c).
+$$
+
+Bayes' rule then reverses the conditioning without reversing the evidence:
+
+$$
+P(A\mid B)=
+\frac{P(B\mid A)P(A)}
+{P(B\mid A)P(A)+P(B\mid A^c)P(A^c)}.
+$$
+
+Here $P(A)$ is the prior, $P(B\mid A)$ is the likelihood under the explanation, and $P(B\mid A^c)$ is the likelihood under its alternative. The posterior is $P(A\mid B)$. In the hiring example, this gives $1{,}600/4{,}000=0.40$.
+:::
+::::
+
+For the committee, the update is useful only if these inputs describe the applicants and performance standard it actually faces. Selection into the pool, changes in working conditions, and uncertainty about the test’s error rates all affect that judgment.
+
+
+## Natural frequencies make Bayes visible
+
+Hoffrage and Gigerenzer (1998) gave 48 physicians information about diagnostic tests and asked them to estimate the probability of disease after a positive result. Each physician received some problems as probabilities and others as natural frequencies. Across the problems, the proportion of solutions classified as Bayesian rose from 10% with probabilities to 46% with frequencies. No extra medical finding had been supplied; the representation made the relevant groups easier to compare. Frequencies did not eliminate error, but they helped many more respondents reconstruct the right denominator.
+
+The following hypothetical example shows how that representation works. Suppose 1 percent of a population has a disease. A test is positive for 90 percent of people who have it and for 9 percent of people who do not. A person tests positive. The tempting answer is 90 percent, but that describes how often people with the disease test positive. We need to know how often people with a positive test have the disease.
+
+Imagine 10,000 people:
+
+- 100 have the disease; 90 test positive.
+- 9,900 do not; 891 test positive.
+- Of 981 positive tests, 90 are true positives.
+
+That gives a probability of about 9.17% for a person who tests positive.
+
+As in the hiring comparison, the denominator includes everyone with a positive result. Natural frequencies make both routes visible (Gigerenzer & Hoffrage, 1995).
+
 ## Probability begins with a model
 
-The hiring calculation became useful only after the applicants and possible results were organized into a common population. Without that structure, a percentage can answer a different question from the one the decision requires.
+Counting routes to a positive test was manageable because the two groups covered everyone and never overlapped. A project can be delayed by a supplier, by software, or by both. How do we count routes when the same case can occur in more than one group?
 
 A **sample space** lists the elementary outcomes allowed by a model. An **event** collects the outcomes of interest, such as finishing a project by Friday. Probabilities range from zero to one, and the probability of some outcome in the complete sample space is one. Probabilities add when events are mutually exclusive. Calling a coin fair, successive observations independent, or an applicant pool comparable to the validation sample are substantive assumptions.
 
@@ -70,12 +125,6 @@ A project can be delayed by a supplier problem, a software problem, or both. Add
 []{#compound-events-in-a-project}
 
 For a numerical check, suppose a launch requires five stages, each with a 90% chance of finishing on time, and assume the stage outcomes are independent. The chance that **all five** finish on time is $0.9^5 = 0.59049$, about 59%. The chance that **at least one** misses its deadline is the complement, about 41%. Each component can look reliable while the complete chain is much less so. If a shared supplier or team links the stages, the independence assumption fails and the multiplication must use conditional probabilities. Listing dependencies is part of the forecast, not a detail to add after calculating it.
-
-## Conditional direction matters
-
-A **conditional probability** concerns a specified group of cases. In the hiring example, asking what share of strong performers pass starts with the strong performers. The committee instead needs the share of those who pass who are strong performers. Changing the starting group changes the question.
-
-The same reversal appears in court. A one-in-a-million probability of a DNA profile among unrelated people is not a one-in-a-million probability that a matched defendant is innocent. The latter depends on how the suspect was selected, how many people were compared, laboratory error, relatedness, the prior probability of different sources, and the rest of the case (Thompson & Schumann, 1987).
 
 Conditional probability also makes independence explicit. Events are independent when learning one does not change the probability of the other. Zero correlation is not generally equivalent to independence: it rules out one linear relationship, not every probabilistic dependence.
 
@@ -130,57 +179,6 @@ Your initial selection has a one-third chance of containing the car. If it was c
 Change the procedure and the inference changes. Suppose an uninformed host opens one of the unchosen doors at random, and we consider only games where it reveals a goat. Among those retained games, the initial choice contains the car half the time. A goat is certain when the initial choice was right, but only half as likely when it was wrong: the retained weights are $1/3$ and $(2/3)(1/2)=1/3$. Switching now wins half the time.
 
 This comparison is why the sampling rule belongs in a probability model (Gill, 2011). When someone shows you a favorable case, ask how they selected it from the cases they could have shown.
-
-## Bayes' rule restores the alternatives
-
-A positive result supports an explanation when it is more expected under that explanation than under its alternatives. Counting only the cases where the explanation is true leaves out the competing route to the same evidence. Bayes’ rule brings both routes into the comparison.
-
-The **prior** gives the starting probability, which is the prevalence of strong performance in this screening example. The **likelihood** asks how probable the evidence would be if the explanation held. The competing likelihood asks how often the same evidence appears without that explanation. The **posterior** is the probability after incorporating the evidence (Bayes, 1763).
-
-To update, count the cases where the explanation produces the evidence, then compare them with *all* cases that could produce it. For the hiring screen, both strong and weaker performers can pass.
-
-:::: {#math-bayes-rule}
-::: {.callout-note .research-lens .mathematical-analysis icon=false collapse=true}
-## Mathematical analysis: Bayes' rule
-
-If $A$ and $A^c$ partition the cases, total probability rebuilds the denominator:
-
-$$
-P(B)=P(B\mid A)P(A)+P(B\mid A^c)P(A^c).
-$$
-
-Bayes' rule then reverses the conditioning without reversing the evidence:
-
-$$
-P(A\mid B)=
-\frac{P(B\mid A)P(A)}
-{P(B\mid A)P(A)+P(B\mid A^c)P(A^c)}.
-$$
-
-Here $P(A)$ is the prior, $P(B\mid A)$ is the likelihood under the explanation, and $P(B\mid A^c)$ is the likelihood under its alternative. The posterior is $P(A\mid B)$. In the hiring example, this gives $1{,}600/4{,}000=0.40$.
-:::
-::::
-
-For the committee, the update is useful only if these inputs describe the applicants and performance standard it actually faces. Selection into the pool, changes in working conditions, and uncertainty about the test’s error rates all affect that judgment.
-
-
-## Natural frequencies make Bayes visible
-
-Hoffrage and Gigerenzer (1998) gave 48 physicians information about diagnostic tests and asked them to estimate the probability of disease after a positive result. Each physician received some problems as probabilities and others as natural frequencies. Across the problems, the proportion of solutions classified as Bayesian rose from 10% with probabilities to 46% with frequencies. No extra medical finding had been supplied; the representation made the relevant groups easier to compare. Frequencies did not eliminate error, but they helped many more respondents reconstruct the right denominator.
-
-The following hypothetical example shows how that representation works. Suppose 1 percent of a population has a disease. A test is positive for 90 percent of people who have it and for 9 percent of people who do not. A person tests positive. The tempting answer is 90 percent, but that describes how often people with the disease test positive. We need to know how often people with a positive test have the disease.
-
-Imagine 10,000 people:
-
-- 100 have the disease; 90 test positive.
-- 9,900 do not; 891 test positive.
-- Of 981 positive tests, 90 are true positives.
-
-Of the 981 people who test positive, 90 have the disease: about 9.17%.
-
-
-
-The clinical calculation uses the same denominator as the hiring comparison. Natural frequencies group true and false positives so we can count both routes to the same result (Gigerenzer & Hoffrage, 1995).
 
 ## Reference classes are judgment calls
 

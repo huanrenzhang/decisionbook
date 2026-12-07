@@ -15,19 +15,17 @@ aliases:
 > — René Descartes, [*Discourse on the Method*](https://www.gutenberg.org/cache/epub/59/pg59-images.html), 1637, Part I, translated by John Veitch
 :::
 
-[]{#one-decision-two-questions}Return to the hiring committee in the preface, just before the chair asks for a vote. Two candidates remain, and the committee wants the person who will contribute most to the organization. Its choice will affect both the work the team can do and the opportunities each candidate receives. Before counting the hands, ask:
+[]{#one-decision-two-questions}Your friend has made two purchases. She bought a folding bike that fits under her desk, and she bought shares in the company that makes it. You can try the bike this afternoon and find out whether you like it. What would let you judge the second purchase?
 
-> **How should the committee decide?**
+> **How should you decide whether to buy shares?**
 
-A defensible process would identify the feasible candidates and any other feasible course of action, such as extending the search, collecting a work sample, redesigning the role, or making a conditional offer. It would predict the consequences of each alternative using job-relevant evidence. It would clarify what the organization values: immediate performance, learning, leadership, reliability, diversity of expertise, retention, or some combination. It would then choose the feasible alternative expected to produce the most valued consequences.
+Start with what the money is for and what else you could do with it. You might buy shares at today’s price, put the same amount into another investment, or keep the money available. For the shares, you would want to know whether the company can earn a profit on the bikes and how much success investors already expect at this price. How attractive each alternative looks depends both on what you expect and on what the possible gains and losses would mean for you.
 
-Now ask a different question:
+> **How are you actually arriving at a choice?**
 
-> **How will the committee actually decide?**
+Think about the six months on the share-price chart. Why look at that stretch of time? It may happen to be the period the screen displays when you open it. The rising line also fits a story you already know, about a stock this friend mentioned and the money you could have made. You might have spent those same minutes looking up how the company earns its money had someone introduced it to you another way.
 
-One candidate may have become the early favorite. A vivid story may receive more attention than a reliable but unremarkable indicator. The word *fit* may mean one thing to the chair and another to the future supervisor. A prestigious employer may be treated as evidence without anyone stating what it predicts. A confident senior colleague may speak first, causing junior members to revise or conceal their judgments. The option of extending the search may never enter the discussion. By the time the vote is called, much of the decision may already have been made.
-
-The committee can agree that it should hire the strongest candidate while allowing prestige, speaking order, or an unexamined idea of fit to determine who looks strongest. A shared intention to decide well has not supplied a reliable process. The first question asks for a standard; the second asks for a causal explanation. The practical challenge is to bring the actual process closer to the standard.
+The first question asks what would justify a choice. The second asks how this particular stock came to look worth buying. Answering both helps identify what to do next. Missing information about the business is one problem. Feeling an urgency to make up for a missed opportunity is another.
 
 ::: {.callout-note .core-idea icon=false}
 ## Core Idea
@@ -48,7 +46,7 @@ After reading this chapter, you should be able to:
 
 ## Three questions of decision science
 
-The committee needs to improve its hiring process, but it cannot diagnose a failure merely by restating what a good decision would look like. It must identify how the actual judgment departed from that standard and what could change it. The normative, descriptive, and prescriptive perspectives in @tbl-three-questions separate these tasks and set different standards of success.
+Suppose you decide to wait a day before acting on a tip. What would make that a sensible change? It depends on what the delay gives you time to do and whether that addresses a difficulty in your decision. The normative, descriptive, and prescriptive perspectives in @tbl-three-questions separate those questions and give each a standard of success.
 
 | Perspective | Central question | Standard of success |
 |---|---|---|
@@ -61,13 +59,11 @@ Here, **descriptive** has a broader meaning than descriptive statistics: it incl
 
 That explanation can inform a prescription. Recommending an enrollment procedure also requires deciding what counts as improvement and assessing the procedure's benefits and costs. A causal finding that a higher default increases contributions does not by itself establish which default best serves employees with different needs.
 
-For the hiring committee, these questions lead to different work. It must agree on relevant evidence and legitimate objectives, investigate how prestige or hierarchy influences the discussion, and design a procedure that makes those influences open to examination. Recording judgments before discussion, for example, could reveal disagreements that an immediate public vote would conceal.
-
-More agreement or faster voting would not by themselves establish a better hiring decision.
+For the bike investment, a delay could give you a chance to look for evidence that would change your mind. It could also give you another evening to read enthusiastic reviews. To assess the procedure, ask what you examined during that time and whether it answered the question that made you hesitate.
 
 ## How a decision should be made {#a-rational-benchmark}
 
-If everyone recommends the “best” candidate, apparent agreement can hide disagreement about performance, priorities, or even which options remain open. A rational-choice model makes those ingredients explicit and offers a deliberately thin answer to the normative question. In its most basic form, the decision-maker faces a set of feasible alternatives, ranks them, and chooses a highest-ranked alternative. For decisions whose consequences are uncertain, it is useful to unpack that ranking into three substantive inputs (von Neumann & Morgenstern, 1944; Edwards, 1954).
+Calling the bike company a “good investment” leaves several things unclear. Good at what price? Compared with which other use of your money? Over what period? A rational-choice model makes those ingredients explicit. In its most basic form, the decision-maker faces a set of feasible alternatives, ranks them, and chooses a highest-ranked alternative. For decisions whose consequences are uncertain, it is useful to unpack that ranking into three substantive inputs (von Neumann & Morgenstern, 1944; Edwards, 1954).
 
 1. **Feasible alternatives:** What courses of action can actually be taken?
 
@@ -75,7 +71,7 @@ If everyone recommends the “best” candidate, apparent agreement can hide dis
 
 3. **Values or preferences over consequences:** How desirable, undesirable, important, fair, meaningful, or unacceptable would those consequences be?
 
-A forecast concerns what may follow from each alternative. Valuation concerns how much those consequences matter. Together they support a ranking among feasible alternatives. The committee can then record why it chose as it did and compare its forecasts with later experience.
+A forecast concerns what may follow from each alternative. Valuation concerns how much those consequences matter. Together they support a ranking among feasible alternatives. Recording both lets you revisit an earlier choice and locate what changed.
 
 []{#fig-normative-decision-loop}
 
@@ -83,7 +79,7 @@ A forecast concerns what may follow from each alternative. Valuation concerns ho
 
 **Judgment** includes assessing what may happen (**prediction**) and how desirable it would be (**valuation**). **Choice** selects an alternative, while implementation turns that commitment into action. Implementation connects choice to outcome; review and interpretation turn feedback into learning.
 
-Information also differs from feasibility. The committee may never hear about a candidate it could hire, or may consider someone who cannot accept. Constraints such as budget, law, and time determine what can actually be done; they are already reflected in the feasible set. Chapter 2 shows how to distinguish these limits from assumptions that can be challenged.
+Information also differs from feasibility. You might never hear about an investment that you could afford. You might spend an afternoon researching another and discover that its minimum purchase exceeds your budget. The first option was feasible even though it escaped your attention. You noticed the second even though you could not take it. Chapter 2 shows how to distinguish real limits from assumptions that can be challenged.
 
 The formal conditions for coherent rankings, including transitivity, belong in [Appendix A](../appendices/appendix-a-rational-choice-and-decision-analysis.qmd#rational-choice-and-decision-analysis). [Risky Decision-Making](16-risk-and-uncertainty.qmd#risky-decision-making-a-probability-is-not-yet-a-feeling) develops expected utility, one representation of consequence-based choice under risk.
 
@@ -91,9 +87,9 @@ The benchmark is powerful because it separates disagreements that ordinary langu
 
 Values may include family welfare, dignity, fairness, environmental consequences, loyalty, moral duties, future generations, or the interests of other affected people. Emotion can provide information about what matters. A choice may consistently advance one person's objectives while violating another person's rights. Legitimate objectives, affected parties, and procedural justice therefore cannot simply be hidden inside an unexplained score.
 
-The model is a **benchmark**, not yet a psychological portrait. It tells us how the ingredients of a coherent consequence-based choice should relate once the alternatives, beliefs, and values have been specified. It does not tell us how alternatives become visible, which evidence receives attention, how that evidence is interpreted, or why beliefs and values change with context. The six examples that follow test those descriptive assumptions.
+The model is a **benchmark**, not yet a psychological portrait. It tells us how the ingredients of a coherent consequence-based choice should relate once the alternatives, beliefs, and values have been specified. It does not tell us how alternatives become visible, which evidence receives attention, how that evidence is interpreted, or why beliefs and values change with context. The distinction can be tested. If the alternatives, beliefs, and values stay fixed, what should happen when only their presentation changes?
 
-## From a normative benchmark to descriptive predictions
+### From a normative benchmark to descriptive predictions
 
 A normative model generates descriptive predictions only after we add assumptions about stability. Suppose that two presentations leave the feasible alternatives, predicted consequences, values, and action costs unchanged. A thin rational-choice account then predicts that the choice should also remain unchanged.
 
@@ -112,7 +108,7 @@ McNeil, Pauker, Sox, and Tversky (1982) presented a hypothetical choice between 
 
 A thin rational model treats the descriptions as different ways of presenting the same consequences. If the event, denominator, horizon, and implications are understood as equivalent, preference should not change merely because one description foregrounds living and another foregrounds dying. The observed shift is therefore a comparatively direct challenge to **description invariance**.
 
-Complementary descriptions can produce different representations of the same outcome data, and those representations can alter treatment preference. [*Framing*](12-framing.qmd#equivalent-facts-different-meanings) develops the mechanism and the ethical response.
+The description changed which aspect of the outcome patients, students, and physicians were asked to consider. [*Framing*](12-framing.qmd#equivalent-facts-different-meanings) develops the mechanism and the ethical response.
 
 There are other ways a choice can change. In [Chapter 11](11-anchors-halos-and-decoys.qmd#the-decoy-changes-the-comparison), the subscription itself stays the same while another offer changes what people compare it with. In [Chapter 40](40-choice-architecture.qmd#set-the-starting-point-defaults-and-active-choice), a default changes what happens when someone takes no action. A behavioral account earns its place when it predicts which change will matter and under what conditions (Simon, 1955).
 
@@ -125,60 +121,6 @@ There are other ways a choice can change. In [Chapter 11](11-anchors-halos-and-d
 []{#social-meaning-accessibility-and-active-motive}
 []{#the-same-museum-a-different-active-motive}
 []{#what-the-seven-examples-establish-and-what-they-do-not}
-
-## How decisions are actually made {#a-functional-decision-loop}
-
-When people explain a decision, they usually begin near the end: “I chose the consulting job because it had better prospects”; “We hired her because she was the strongest candidate”; “I bought the product because it offered the best value.” These explanations may contain genuine reasons. They are rarely the whole causal story.
-
-Long before the committee votes, members have selected evidence, interpreted it, considered some candidates more seriously than others, and formed expectations about working together. Discussion can change both those expectations and the importance attached to them. Even after a choice, an unavailable candidate or an unclear offer can prevent the intended action.
-
-Return to the hiring vote. A member may rank reliability first throughout, yet revise her forecast of who would deliver reliably after hearing an interview answer. Another member may hold the same forecast and change what weight he gives to developing new work. The two changes can produce the same vote and call for different responses.
-
-[]{#fig-behavioral-decision-loop}
-
-Evidence selection, interpretation, prediction, and valuation can overlap or recur as people talk. The account of how the actual vote formed must allow for the effects of attention, order, and context.
-
-The committee also constructs options and turns choice into action. Reopening the search may change the comparison. Before an offer can become a hire, somebody needs authority to make it and the candidate needs to accept it.
-
-[*Structuring a Decision*](02-structuring-a-decision.qmd#chapter-02-start) develops these ingredients through a choice between job offers: which alternatives are feasible, what each commitment gives up, and which information could change the choice. Making those elements explicit provides a foundation for improving decisions (Milkman et al., 2009).
-
-### A decision has a history {#a-decision-has-a-history}
-
-The committee's immediate discussion is only one timescale of explanation. A member's response to a confident candidate may depend on today's workload, years of experience with colleagues, and an organization that has repeatedly rewarded a particular style. These are hypotheses to investigate, not causes established merely by telling a plausible story. They also suggest different interventions: reducing distraction, improving feedback, and changing promotion criteria address different parts of the process.
-
-In *Behave*, Sapolsky (2017) follows behavior backward from the moments before an action through bodily states, development, and evolutionary history. The useful question is how these influences meet in this particular situation. Naming a brain region does not explain why it responded as it did; naming a childhood experience does not establish that it caused today's choice. [Appendix B](../appendices/appendix-b-evolutionary-explanations-of-value-choice-and-rationality.qmd#sapolsky-turtles) develops this demand for causal depth. It complements the functional map: the map identifies what the decision process does, while a historical explanation asks how that process acquired its present tendencies.
-
-## Evaluate decision quality separately from outcomes {#outcome-is-not-process}
-
-Once an outcome arrives, judging the decision seems easier: success appears to vindicate the choice and failure to condemn it. But a good decision can produce a bad outcome, and a poor decision can produce a favorable one. Rewarding luck or punishing a defensible risk can teach the wrong lesson. A useful review must separate process quality from result quality.
-
-Baron and Hershey (1988) tested whether people could keep that distinction in view. Participants evaluated hypothetical medical decisions and gambles whose risks were described before the outcome. A favorable result made the decision-maker's thinking seem better than an unfavorable result did, even when the information available at the time of choice was the same. Participants were allowing information the decision-maker could not have known to change their assessment of the earlier reasoning.
-
-This is **outcome bias**: judging a decision by how it turned out rather than by the information and reasoning available when it was made. **Hindsight bias** adds a related distortion, making the result seem more predictable after it occurs (Fischhoff, 1975). An unexpected market shock can turn a defensible investment into a loss; a lucky gain cannot establish that an impulsive purchase was well judged.
-
-Feedback therefore does not automatically create learning. A useful review reconstructs what was known, which alternatives were considered, what was predicted, what mattered, and what could have changed the decision. A dated record protects the earlier judgment from a narrator who already knows the ending. [*Rationalization*](07-rationalization.qmd#the-narrator-after-choice-why-reasons-are-not-always-causes) develops that problem; [*Decision Hygiene*](41-decision-hygiene.qmd#decision-hygiene-build-a-process-that-can-learn) turns it into organizational practice.
-
-The [preface’s map](../index.qmd#fig-master-loop) sends feedback to five decision functions because a review can change more than a forecast. It may reveal a missed signal, suggest another option, alter the importance attached to a consequence, or change how a choice is carried out. Reconsidering what matters also requires judgment about whose interests count, rather than simply copying whichever action was rewarded.
-
-Learning changes future information as well. An option avoided after a disappointing experience is less likely to be tried again, leaving fewer opportunities to discover that the first result was misleading. Denrell and March (2001) show how adaptive sampling can sustain this kind of error. **Current context and information** therefore describe the starting point for a particular decision, not conditions that remain fixed across decisions.
-
-## Use the decision map across settings {#one-architecture-across-the-book}
-
-The same questions extend beyond individual choice. Persuasion changes what another person notices or believes; communication makes interpretations open to checking; negotiation lets people construct a path they could not take alone. Throughout, we will ask whose decision is being changed, toward whose objective, and with what opportunity to question or revise it.
-
-The final chapter, [*Deciding With Data and AI*](42-deciding-with-data-and-ai.qmd#separate-prediction-and-valuation), returns to forecast and valuation. A tool can help anticipate consequences. The people responsible for the decision still need to decide what matters, which actions are feasible, and how they will review the result.
-
-[]{#the-hiring-decision-mapped-once}
-
-The distinction between a standard and an explanation now gives the committee a practical task. Use @tbl-hiring-loop to identify where its process is vulnerable, then select a response aimed at that difficulty. Adding another interview will not settle a disagreement about priorities, just as agreeing on priorities will not repair unreliable evidence.
-
-| Question | What the committee could record before the vote | What may have shaped the actual vote |
-| --- | --- | --- |
-| What is feasible? | Offer either candidate the job, obtain a comparable work sample, or reopen the search. | The agenda may have reduced the options to the two names on the ballot. |
-| What do we expect? | State what each candidate is likely to deliver and which evidence supports that forecast. | An interview order or a first speaker could change which evidence receives attention. |
-| What matters most? | Explain how reliable coverage and time for developing new ideas will be weighed. | Members can agree on a forecast and vote differently because they give the consequences different weights. |
-| What would we learn? | Preserve the forecast and agree when to see whether it held. | After a success or failure, knowing the outcome may change how members remember the reasons for the vote. |
-: Two accounts of the hiring decision {#tbl-hiring-loop}
 
 []{#context-examples-extension}
 
@@ -208,6 +150,57 @@ The venue did not change, but students' persuasion and product-desirability rati
 The experiment illustrates how an option's appeal can depend on the concerns brought to it. The same venue can promise safety, belonging, novelty, or distinction. A thin model can represent this by changing values, but it does not predict when and how those values will change. [*Valuation*](06-valuation.qmd#motives-change-the-decision-landscape) develops state-dependent value.
 :::::
 
+## How decisions are actually made {#a-functional-decision-loop}
+
+Ask someone why they invested and they may begin near the end. “I think people will want this bike” could be a genuine reason. It leaves open how this company became the one they considered, what they took the sellout to mean, and what other uses of the money came to mind.
+
+Imagine the conversation taking two different turns. Your friend tells you she bought the bike at a discount available only on launch day. You begin to wonder how many people would pay full price. Or she reminds you what it felt like last year to watch someone else make money. You might now feel more eager to buy without revising your estimate of what buyers will pay for a bike. In one conversation you have learned something that bears on a forecast. In the other you have given more weight to a consequence you would rather avoid.
+
+[]{#fig-behavioral-decision-loop}
+
+The conversation can even change the options you see. If the only possibilities that occur to you are buying today and missing out, waiting for the next sales report may never get a hearing. Implementation raises a further question. You can decide you are willing to pay a certain price and still make no purchase if nobody will sell at that price.
+
+[*Structuring a Decision*](02-structuring-a-decision.qmd#chapter-02-start) develops these ingredients through a choice between job offers: which alternatives are feasible, what each commitment gives up, and which information could change the choice. Making those elements explicit provides a foundation for improving decisions (Milkman et al., 2009).
+
+### A decision has a history {#a-decision-has-a-history}
+
+Some influences on the lunch decision are only minutes old. You have a short break, your friend is excited, and the chart is in front of you. Others reach further back. Perhaps you learned to trust this friend through years of sound advice. Perhaps one missed gain stands out because you still talk about it. Telling either story is easy. Checking the history of the advice, including the suggestions you both forgot, could help distinguish them.
+
+In *Behave*, Sapolsky (2017) follows behavior backward from the moments before an action through bodily states, development, and evolutionary history. The useful question is how these influences meet in this particular situation. Naming a brain region does not explain why it responded as it did; naming a childhood experience does not establish that it caused today's choice. [Appendix B](../appendices/appendix-b-evolutionary-explanations-of-value-choice-and-rationality.qmd#sapolsky-turtles) develops this demand for causal depth. It complements the functional map: the map identifies what the decision process does, while a historical explanation asks how that process acquired its present tendencies.
+
+## Evaluate decision quality separately from outcomes {#outcome-is-not-process}
+
+Once an outcome arrives, judging the decision seems easier: success appears to vindicate the choice and failure to condemn it. But a good decision can produce a bad outcome, and a poor decision can produce a favorable one. Rewarding luck or punishing a defensible risk can teach the wrong lesson. A useful review must separate process quality from result quality.
+
+Baron and Hershey (1988) tested whether people could keep that distinction in view. Participants evaluated hypothetical medical decisions and gambles whose risks were described before the outcome. A favorable result made the decision-maker's thinking seem better than an unfavorable result did, even when the information available at the time of choice was the same. Participants were allowing information the decision-maker could not have known to change their assessment of the earlier reasoning.
+
+This is **outcome bias**: judging a decision by how it turned out rather than by the information and reasoning available when it was made. **Hindsight bias** adds a related distortion, making the result seem more predictable after it occurs (Fischhoff, 1975). An unexpected market shock can turn a defensible investment into a loss; a lucky gain cannot establish that an impulsive purchase was well judged.
+
+Feedback therefore does not automatically create learning. A useful review reconstructs what was known, which alternatives were considered, what was predicted, what mattered, and what could have changed the decision. A dated record protects the earlier judgment from a narrator who already knows the ending. [*Rationalization*](07-rationalization.qmd#the-narrator-after-choice-why-reasons-are-not-always-causes) develops that problem; [*Decision Hygiene*](41-decision-hygiene.qmd#decision-hygiene-build-a-process-that-can-learn) turns it into organizational practice.
+
+The [preface’s map](../index.qmd#fig-master-loop) sends feedback to five decision functions because a review can change more than a forecast. It may reveal a missed signal, suggest another option, alter the importance attached to a consequence, or change how a choice is carried out. Reconsidering what matters also requires judgment about whose interests count, rather than simply copying whichever action was rewarded.
+
+Learning changes future information as well. An option avoided after a disappointing experience is less likely to be tried again, leaving fewer opportunities to discover that the first result was misleading. Denrell and March (2001) show how adaptive sampling can sustain this kind of error. **Current context and information** therefore describe the starting point for a particular decision, not conditions that remain fixed across decisions.
+
+## Use the decision map across settings {#one-architecture-across-the-book}
+
+The same questions extend beyond individual choice. Persuasion changes what another person notices or believes; communication makes interpretations open to checking; negotiation lets people construct a path they could not take alone. Throughout, we will ask whose decision is being changed, toward whose objective, and with what opportunity to question or revise it.
+
+The final chapter, [*Deciding With Data and AI*](42-deciding-with-data-and-ai.qmd#separate-prediction-and-valuation), returns to forecast and valuation. A tool can help anticipate consequences. The people responsible for the decision still need to decide what matters, which actions are feasible, and how they will review the result.
+
+[]{#the-hiring-decision-mapped-once}
+[]{#investment-decision-mapped}
+
+Before you close the chart, try the two accounts side by side in @tbl-hiring-loop. Find the row where you know least about your own decision. If it is the forecast, there may be a fact worth looking up. If it is the use you had in mind for the money, the person with the most relevant information might be you.
+
+| Question | What you could record before deciding | What may already have shaped the choice |
+| --- | --- | --- |
+| What is feasible? | List what buying, waiting, and keeping the money for another purpose would each allow. | With the chart open, buying can feel like the only action to take. |
+| What do you expect? | Write down what sales you expect from the next batch and what that would imply at today’s share price. | A sellout is easier to recall than the size of the first batch. |
+| What matters most? | Describe what you could do with a gain and what a loss would put out of reach. | Remembering the last missed gain may make another feel particularly costly. |
+| What would you learn? | Save your reasons and name a future observation that would put one of them in doubt. | Once the price moves, you may remember being more certain than you were. |
+: Two accounts of the investment decision {#tbl-hiring-loop}
+
 ## Practice Lab
 
 Choose one consequential decision that has not yet been finalized.
@@ -220,7 +213,7 @@ Choose one consequential decision that has not yet been finalized.
 
 ## Take it forward
 
-Before calling the vote, the chair could ask: “What are we predicting about each candidate, and where do our judgments differ?” The answer would reveal more than a show of hands. It would expose the assumptions that need attention while there is still time to change the decision.
+Before you know what the shares do next, name one thing you could learn that would change your mind. If your answer concerns demand for the bike, you have a question about the business. If it concerns something you may need the money for, you have a question about your own situation. Each gives you somewhere different to look.
 
 [^ch01-ad-redesign]: The corporate report did not report an effect size, profit result, or informed-user welfare measure (Land & Yuan, 2012).
 [^ch01-mars-sales]: Mars reported that sales had been rising for about a year. The news account supplies neither a usable time series nor a comparison group, leaving the cause of the 1997 sales pattern unresolved (Grant, 1997).

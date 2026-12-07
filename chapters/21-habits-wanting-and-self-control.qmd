@@ -50,7 +50,7 @@ Repetition can teach a familiar situation to trigger a response with little deli
 - Design a specific replacement response to a familiar cue and explain how repetition can make it more automatic.
 - Explain how suppression and self-blame can interfere with change, practice observing an urge, and respond to a lapse with a concrete adjustment.
 
-Before reading on, recall one ordinary action you sometimes find yourself doing before you meant to. Keep that episode in mind as we continue our discussion.
+Recall one ordinary action you sometimes start before you mean to. Where are you when it begins? What, if anything, keeps you doing it? The answers may point to different ways to change it.
 
 ## What is a habit?
 
@@ -124,9 +124,7 @@ Wanting also differs from habit. Feeling drawn to see another post describes a m
 
 Berridge and Robinson (1998) reported that severe dopamine depletion disrupted rats' spontaneous feeding, yet positive reactions to sucrose delivered into the mouth remained. Their **taste-reactivity** measure recorded characteristic facial and mouth movements. These findings separate the motivation to obtain a reward from its hedonic impact. Mesolimbic dopamine pathways, which connect the midbrain with regions including the nucleus accumbens, contribute to reward pursuit.
 
-Rat studies have also identified **hedonic hotspots**: small brain regions where particular forms of stimulation amplify positive reactions to a pleasant stimulus. Hotspots in the nucleus accumbens shell and posterior ventral pallidum interact in the enhancement of sweet liking through mu-opioid signaling (Smith & Berridge, 2007). Anandamide, an endocannabinoid made by the body, can enhance positive taste reactions in an accumbens hotspot (Mahler et al., 2007).
-
-The location of the signal matters. Peciña and Berridge (2005) found that mu-opioid stimulation increased eating across the accumbens shell, but enhanced positive reactions to sweetness only within a small hotspot. Wanting and liking therefore involve overlapping chemical systems with different functional effects. @tbl-wanting-liking summarizes the comparison.
+For the bedtime case, the distinction suggests two observations: how readily the student reaches for the next post and how enjoyable that post turns out to be. In @tbl-wanting-liking, compare the measures on those two sides. Effort spent obtaining a reward and pleasure when it arrives can give different answers.
 
 []{#fig-wanting-liking}
 
@@ -142,7 +140,7 @@ The location of the signal matters. Peciña and Berridge (2005) found that mu-op
 
 ### Learning from reward prediction errors {#dopamine-anticipation-and-effort}
 
-The attraction can begin before anything rewarding happens. In classic monkey experiments, an unexpected juice reward briefly increased the firing of many dopamine neurons. After a visual cue reliably predicted the juice, the brief response appeared at the cue, with little additional response when the expected juice arrived. If the juice was omitted, firing fell below its usual level at the expected time. This **reward prediction error** signals a difference between expectation and outcome; it is not a reading of how pleasurable the juice tastes (Schultz et al., 1997; Schultz, 2016).
+How can a phone draw the student’s attention before a single post appears? An experiment with a cue and a juice reward shows how learning can move the response to an earlier moment. In classic monkey experiments, an unexpected juice reward briefly increased the firing of many dopamine neurons. After a visual cue reliably predicted the juice, the brief response appeared at the cue, with little additional response when the expected juice arrived. If the juice was omitted, firing fell below its usual level at the expected time. This **reward prediction error** signals a difference between expectation and outcome; it is not a reading of how pleasurable the juice tastes (Schultz et al., 1997; Schultz, 2016).
 
 **Learning can bring reward pursuit forward in time.** Initially, the reward itself supplies the surprising news. With experience, its predictive cue supplies that news earlier, changing what the learner expects before the reward arrives. A cue can then draw attention to an approaching opportunity and motivate a learned response. For our student, the sight of the phone can make entertaining posts seem worth pursuing before the feed is opened. Where action matters, anticipating a reward allows preparation and timely effort; a cue that merely predicts an outcome provides no guarantee that the learner can control it.
 
@@ -150,11 +148,7 @@ Panels A–C of @fig-reward-prediction-error-shift show these three patterns. Pa
 
 ![Reward prediction error: schematic changes in dopamine-neuron firing. Zero represents baseline dopamine-neuron firing (Schultz et al., 1997; Hollerman & Schultz, 1998).](../figures/reward-prediction-error-abcd.svg){#fig-reward-prediction-error-shift fig-alt="Four panels show schematic changes in dopamine-neuron firing over time. A stays at baseline after a cue that does not yet predict reward, then rises at the unexpected reward. B rises at the learned cue and shows little additional response at reward. C rises at the cue and falls below baseline when reward is omitted. D rises at the cue, dips when reward was due, and rises again when the delayed reward arrives. Baseline does not mean no dopamine." .phone-fit width=98%}
 
-To make the principle concrete, imagine a monkey that expects one raisin after pressing a lever but suddenly receives two. The extra raisin is better than expected, producing a positive prediction error. If two raisins become the regular reward, the brief dopamine-neuron response at delivery diminishes as the new amount becomes expected. Returning to one raisin now produces a negative prediction error: the outcome is worse than the updated expectation. The same amount of food can therefore signal different news as expectations change. This updating of expectations differs from habituation to a repeated stimulus.
-
 A brief dip can help revise a learned prediction. Chang and colleagues (2016) briefly inhibited dopamine neurons in rats when a reward arrived; the animals subsequently responded less to the cue predicting it. This supports a learning role for decreases in dopamine-neuron activity: they can help weaken an expectation and influence later behavior, without necessarily motivating a harder search for the missing reward or specifying which alternative action to take.
-
-The scale of the signal can adjust too. Tobler, Fiorillo, and Schultz (2005) found that dopamine-neuron responses adapted to both the expected reward and the variability of possible rewards. Neural sensitivity to a reward difference was greater within a narrow range than within a wide one. This **adaptive coding** helps preserve sensitivity across different reward ranges.
 
 []{#learning-actions-that-earn-rewards}
 
@@ -238,8 +232,6 @@ Access makes a difference. At home, when cola is not readily available, the urge
 I could also use drowsiness as a prompt to begin a small exercise habit: “When I feel drowsy at home, I will do one push-up.” But the setting matters. One push-up is a small physical task, yet doing it in a restaurant would feel awkward. There, ordering sparkling water is a much easier response. A replacement needs to fit the place in which the cue occurs, as well as the behavior I want to change.
 :::
 
-The cola example brings together two changes: increasing friction for the old response and preparing an accessible alternative. It also shows why a tiny action can still be difficult: effort includes social awkwardness and the suitability of the setting. Choosing a response for a specific context makes it easier to rehearse and repeat.
-
 An episode already underway needs a different plan. The student might decide: **“If I notice ‘one more’ after my planned stopping point, I close the feed and put the phone at its charging place.”** This interrupts scrolling once it has started. The bedtime plan rehearses a new beginning. In either case, the replacement action can be carried out while the wish to see another post is still present; the BRAIN practice below can help create that pause.
 
 The same approach applies to interaction. A manager whose defensive replies follow a colleague's questioning tone might rehearse asking for one concrete example before explaining. The cue becomes an opportunity to practice curiosity. [Chapter 39](39-behavior-design.qmd#implementation-intentions) develops these plans into a broader method for testing and maintaining behavior change.
@@ -309,8 +301,6 @@ One lapse also need not erase earlier learning. Lally and colleagues (2010) foun
 Past learning can make a familiar setting retrieve an action with little fresh comparison of its consequences. The decision map helps us ask how that learned response interacts with what we predict, value, and choose. Changing the setting, rehearsing a response, and observing its consequences can help build a different pattern for the next encounter.
 :::
 
-If the bedtime cue still brings the feed to mind, record the point where the alternative became difficult. That observation gives [Chapter 39](39-behavior-design.qmd#one-primary-workflow) a starting condition to change and a response to measure.
-
 ## Practice Lab
 
 Return to the mild, everyday behavior you recalled at the beginning. Build an observation record for two or three episodes; alternatively, compare opening a feed to find a specific update with opening it on getting into bed and then continuing to scroll.
@@ -323,15 +313,11 @@ Return to the mild, everyday behavior you recalled at the beginning. Build an ob
 6. **Practice at the next opportunity.** Carry out the replacement when the cue occurs. If a mild urge intervenes, use BRAIN briefly, then choose your response. Record what you did and whether it served your goal, even if some wanting remained.
 7. **Recover after a lapse.** Describe the action and its consequence without judging your character. Identify the cue or need involved, make one concrete adjustment, and resume at the next workable opportunity.
 
-Conclude with one explanation the observations support and one alternative they cannot yet exclude. This record supplies the diagnosis from which Chapter 39’s behavior-design studio builds a change plan.
+Conclude with one explanation the observations support and one alternative they cannot yet exclude. Bring the cue and response you observed to [the change plan in Chapter 39](39-behavior-design.qmd#one-primary-workflow).
 
 ## Take it forward
 
 Picture the next evening, with the phone charging away from the bed and a book within reach. On another evening the student may already be scrolling when the thought “one more” appears. In either case, the aim is to support a chosen stopping point through the setting and the next response. Wanting another post need not vanish before the phone is put down. If a lapse has already occurred, the student can still protect the time that remains and prepare a different response for tomorrow.
-
-- **Use this when** an ordinary repeated action starts with little deliberation or continues despite disappointing consequences.
-- **Do not infer** habit, weak character, or addiction from frequency alone.
-- **Try this next** by identifying one reliable cue, preparing a specific replacement response, and recording what happens when the cue returns.
 
 Making an action reliable leaves another question: is it helping to build the life the person wants? [Deciding for a Better Life](22-deciding-for-a-better-life.qmd#deciding-for-a-better-life-satisfaction-connection-and-meaning) takes up that question. [Behavior Design](39-behavior-design.qmd#behavior-design-make-the-better-action-easier) later develops the practical tools for changing a routine.
 
@@ -347,6 +333,22 @@ Faure and colleagues (2005) made the last distinction concrete. Rats learned cue
 Computational models add a different distinction. **Model-based** algorithms use a representation of transitions to evaluate how actions lead to outcomes. **Model-free** algorithms learn values or policies from experience without using that transition model for planning (Sutton & Barto, 2018). These approaches help formalize control, but a model-free fit is not a diagnosis of an everyday habit. Increased automaticity alone does not demonstrate insensitivity to outcome value.
 
 Optional viewing: [B. F. Skinner Foundation operant-conditioning clip](https://www.youtube.com/watch?v=TtfQlkGwE2U).
+:::
+
+::: {.callout-note .research-lens icon=false collapse=true}
+## Research Lens: when the same reward delivers different news
+
+To make the principle concrete, imagine a monkey that expects one raisin after pressing a lever but suddenly receives two. The extra raisin is better than expected, producing a positive prediction error. If two raisins become the regular reward, the brief dopamine-neuron response at delivery diminishes as the new amount becomes expected. Returning to one raisin now produces a negative prediction error: the outcome is worse than the updated expectation. The same amount of food can therefore signal different news as expectations change. This updating of expectations differs from habituation to a repeated stimulus.
+
+The scale of the signal can adjust too. Tobler, Fiorillo, and Schultz (2005) found that dopamine-neuron responses adapted to both the expected reward and the variability of possible rewards. Neural sensitivity to a reward difference was greater within a narrow range than within a wide one. This **adaptive coding** helps preserve sensitivity across different reward ranges.
+:::
+
+::: {.callout-note .research-lens icon=false collapse=true}
+## Research Lens: where stimulation increases eating or pleasure
+
+Rat studies have also identified **hedonic hotspots**: small brain regions where particular forms of stimulation amplify positive reactions to a pleasant stimulus. Hotspots in the nucleus accumbens shell and posterior ventral pallidum interact in the enhancement of sweet liking through mu-opioid signaling (Smith & Berridge, 2007). Anandamide, an endocannabinoid made by the body, can enhance positive taste reactions in an accumbens hotspot (Mahler et al., 2007).
+
+The location of the signal matters. Peciña and Berridge (2005) found that mu-opioid stimulation increased eating across the accumbens shell, but enhanced positive reactions to sweetness only within a small hotspot. Wanting and liking therefore involve overlapping chemical systems with different functional effects.
 :::
 
 :::: {#research-delay-progress-effort}

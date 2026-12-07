@@ -51,8 +51,6 @@ This is the **Prisoner's Dilemma**: individually attractive departures undermine
 
 Watch the [ferry dilemma from *The Dark Knight*](https://youtu.be/Yqvbv-SB4bg) and reconstruct each group's options and payoff ranking. Does defection dominate, who can communicate, and can the threat be trusted? The fictional scene tests the model's assumptions.
 
-The opening matrix also leaves out future encounters and concerns beyond the stated rewards. Adding either can change the choice. Repeated interaction and reputation attach later consequences to today's act, rules alter the conditions of the interaction, and social preferences change what a player values. The optional evolutionary lens examines how the structure of a population can support cooperation over time.
-
 ### A shared fund: the public-goods game {#public-goods-and-conditional-cooperation}
 
 The same conflict scales beyond two colleagues. In a standard **public-goods game**, four people each receive 20 tokens and decide how many to put into a shared fund. Every token contributed returns 0.4 tokens to each group member, including its contributor. A token kept privately earns its owner 1; a token contributed earns the group 1.6. Thus contributing creates value collectively while costing the contributor 0.6.
@@ -67,9 +65,11 @@ Conditional cooperation helps explain why a promising start can deteriorate. Som
 
 ## How relationships and rules support cooperation {#movement-1-why-cooperation-persists}
 
+The shared fund leaves a puzzle for anyone organizing a team. Some people willingly contribute if others do, even though anyone in the one-round game can earn more tokens by holding back. The colleagues writing their report have something the one-round game leaves out. They may need each other again.
+
 ### The future can outweigh today's temptation {#repetition-gives-current-behavior-a-future}
 
-Suppose the colleagues will work together again. Withholding notes may save effort today but cost access to useful notes later. Cooperation can now serve each person's own interests, provided the future relationship is valuable enough and the response to defection is credible.
+Withholding notes may save effort today but cost access to useful notes later. Cooperation can now serve each person's own interests, provided the future relationship is valuable enough and the response to defection is credible.
 
 Consider an indefinitely repeated version of the opening game. Under a **grim-trigger strategy**, each player cooperates until someone defects, then defects forever. Defecting brings a larger reward today but replaces future mutual cooperation with mutual defection.
 
@@ -143,7 +143,7 @@ Ostrom and her colleagues also brought the problem into the laboratory. Eight pa
 
 An organization need not wait for colleagues to punish one another. It can recognize useful contributions, make responsibility visible, or require a shared handover before a project is accepted. Contracts and enforcement can similarly change the expected return from keeping an agreement. A penalty for withholding notes, however, needs a clear definition of the required contribution, a proportionate response, and a way to correct a mistaken record. Otherwise the rule can punish a technical failure or a justified refusal to disclose sensitive information.
 
-Rules also communicate what the relationship means. Paying people for helping, fining them for withholding, and recognizing a shared obligation can produce different responses even when the monetary changes seem small. We will return to this issue after considering what people value beyond their own rewards.
+## What people value beyond their own payoff {#movement-2-what-people-value-socially}
 
 []{#applied-case-large-stakes-do-not-remove-context}
 
@@ -151,11 +151,9 @@ A televised choice brings reputation, prior interaction, and immediate incentive
 
 Van den Assem, van Dolder, and Thaler (2012) report stakes averaging more than $20,000. Many contestants chose Split even though Steal weakly dominated it in immediate monetary payoffs: Steal did better against Split and equally well against Steal. The authors find evidence consistent with reciprocal preferences from earlier interaction, little support in their sample for conditional cooperation based on an opponent's expected action, and an age-dependent gender pattern.
 
-The choices show cooperation at high stakes in a setting where contestants interacted before choosing and faced a television audience.[^ch25-golden-balls]
+A contestant choosing Split gave the partner a chance to share a substantial prize. The same choice was visible to a television audience and came after earlier interaction.[^ch25-golden-balls]
 
-## What people value beyond their own payoff {#movement-2-what-people-value-socially}
-
-Future consequences explain why helping can serve a player's own material interests. They do not exhaust the possibilities: a person may share even when doing so brings no later return. A **social preference** means that utility depends on more than one's own material payoff. People may care about another person's welfare, inequality, total surplus, the worst-off person's outcome, intentions, or obligations to a group.
+Suppose we want to know whether a contestant values the partner’s share for its own sake. The television game gives us too many reasons someone might split. What happens when we change the rules so that another person can no longer reward or punish a generous choice? This change gives a **social preference** a chance to show itself. A person with such a preference cares about more than their own material payoff. People may care about another person's welfare, inequality, total surplus, the worst-off person's outcome, intentions, or obligations to a group.
 
 Two important forms can predict different choices. **Altruism**, in an outcome-based preference model, gives positive weight to another person's welfare. **Inequity aversion** places a cost on unequal outcomes, often distinguishing being behind from being ahead. Helping someone already better off can improve their welfare while widening the gap. Allocation experiments vary such trade-offs to distinguish motives; the optional research track develops the models (Andreoni & Miller, 2002; Fehr & Schmidt, 1999).
 

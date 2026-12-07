@@ -7,11 +7,9 @@ numbered: false
 
 A supplier wants a higher price, while the buyer insists on a lower one. Both want a workable deal, but bargaining over that single number can leave them deadlocked even when delivery timing, payment terms, volume, or reliability would permit a useful trade. They risk losing an agreement each would prefer to walking away. What do they need to learn about one another's priorities to find it?
 
-Part VI follows negotiation from preparation to implementation. We begin by asking what each side can do without an agreement, what an acceptable agreement must provide, and what remains uncertain. Job offers, a house purchase, and a used-car sale make those comparisons concrete. Offers and concessions determine how value is divided. Discovering differences in priorities can also create value: a change that costs one side little may matter greatly to the other. The chapters develop both tasks and show how listening and preparation help keep them connected.
+Try stripping the supplier problem down to one number. In Chapter 36’s used-car sale, every extra euro the seller receives comes from the buyer. An outside offer tells the seller when to stop. Now put a second issue back on the table. In Chapter 37 a supplier turns down a large order even after the buyer offers more money. What does the supplier need that a higher price would still leave unresolved?
 
-The search also depends on who can speak, what each negotiator owes to others, and who has authority to commit. Cultural expectations and organizational roles can change the meaning of a refusal, a concession, or a handshake. Learning how the counterpart's decision works helps the parties exchange useful information and develop packages they can actually approve.
-
-Finally, we ask what happens after agreement. A promise needs clear terms, a way to check performance, and a response to foreseeable disagreement. A patent-sale case shows why an attractive contingent payment can weaken the incentive to deliver the very outcome it rewards. Mediation, arbitration, and a protected search for later improvements provide different ways to handle what remains unresolved. Reaching a deal is useful only when the deal is worth making and can be carried out.
+An offer both sides like can still fail after they sign. The urgent delivery and the patent sale in Chapter 38 let you test an agreement by asking what each party has promised, who can check it, and what each will have reason to do tomorrow.
 
 []{#fig-part-6-route}
 
