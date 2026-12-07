@@ -68,11 +68,13 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-asymmetric-information-management}**Asymmetric Information Management (AIM).** An interview approach that encourages detailed accounts; evidence and limits in [Ch. 33](chapters/33-communication.qmd#lie-detection).
 
-[]{#concept-attention-architecture}**Attention architecture.** Main treatment: [Ch. 3](chapters/03-limited-attention.qmd#chapter-03-start). Organizational application: [Ch. 41](chapters/41-decision-hygiene.qmd#chapter-41-start). *See also:* [Choice architecture](#concept-choice-architecture); [Salience](#concept-salience).
+[]{#concept-attention-architecture}**Attention architecture.** Main treatment: [Ch. 3](chapters/03-limited-attention.qmd#designing-better-attention). Organizational application: [Ch. 41](chapters/41-decision-hygiene.qmd#chapter-41-start). *See also:* [Choice architecture](#concept-choice-architecture); [Salience](#concept-salience).
 
 []{#concept-attention-networks}**Attention networks.** Default, control, salience, and attention networks; boundaries of brain-to-function inference. [Ch. 3](chapters/03-limited-attention.qmd#attention-brain-networks).
 
-[]{#concept-attention}**Attention.** Main treatment: [Ch. 3](chapters/03-limited-attention.qmd#chapter-03-start). Valuation link: [Ch. 6](chapters/06-valuation.qmd#chapter-06-start). Design applications: [Chs. 39](chapters/39-behavior-design.qmd#chapter-39-start) and [40](chapters/40-choice-architecture.qmd#chapter-40-start). *See also:* [Accessibility](#concept-accessibility); [Bottom-up capture](#concept-bottom-up-capture); [Top-down attention](#concept-top-down-attention).
+[]{#concept-attention-residue}**Attention residue.** Continued thinking about a previous task after starting another. Experiments and a plan for handling interruptions in [Ch. 3](chapters/03-limited-attention.qmd#attention-residue).
+
+[]{#concept-attention}**Attention.** Main treatment: [Ch. 3](chapters/03-limited-attention.qmd#chapter-03-start). Valuation link: [Ch. 6](chapters/06-valuation.qmd#chapter-06-start). Design applications: [Chs. 39](chapters/39-behavior-design.qmd#chapter-39-start) and [40](chapters/40-choice-architecture.qmd#chapter-40-start). *See also:* [Accessibility](#concept-accessibility); [Attention residue](#concept-attention-residue); [Bottom-up capture](#concept-bottom-up-capture); [Top-down attention](#concept-top-down-attention).
 
 []{#concept-attentional-tunneling}**Attentional tunneling.** Attending to a display can leave an unexpected event unnoticed: [Ch. 3, Head-up displays](chapters/03-limited-attention.qmd#head-up-displays-and-attentional-tunneling).
 
@@ -124,7 +126,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-boost}**Boost.** Taxonomy and contrast with nudges: [Ch. 40](chapters/40-choice-architecture.qmd#chapter-40-start). *See also:* [Choice architecture](#concept-choice-architecture); [Nudge](#concept-nudge).
 
-[]{#concept-bottom-up-capture}**Bottom-up capture.** Main treatment: [Ch. 3](chapters/03-limited-attention.qmd#chapter-03-start). *See also:* [Attention](#concept-attention); [Salience](#concept-salience); [Top-down attention](#concept-top-down-attention).
+[]{#concept-bottom-up-capture}**Bottom-up capture.** Main treatment: [Ch. 3](chapters/03-limited-attention.qmd#top-down-goals-and-bottom-up-capture). *See also:* [Attention](#concept-attention); [Salience](#concept-salience); [Top-down attention](#concept-top-down-attention).
 
 []{#concept-boundary-objects}**Boundary objects.** Shared records and models that connect groups with different purposes: [Ch. 37](chapters/37-integrative-negotiation.qmd#build-the-supplier-package).
 
@@ -160,7 +162,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-certainty-equivalent}**Certainty equivalent.** Main treatment: [Ch. 16](chapters/16-risk-and-uncertainty.qmd#chapter-16-start). *See also:* [Expected utility](#concept-expected-utility); [Risk premium](#concept-risk-premium).
 
-[]{#concept-change-blindness}**Change blindness.** Main treatment: [Ch. 3](chapters/03-limited-attention.qmd#chapter-03-start). *See also:* [Attention](#concept-attention); [Inattentional blindness](#concept-inattentional-blindness).
+[]{#concept-change-blindness}**Change blindness.** Main treatment: [Ch. 3](chapters/03-limited-attention.qmd#change-blindness). *See also:* [Attention](#concept-attention); [Inattentional blindness](#concept-inattentional-blindness).
 
 []{#concept-childhood-conditions}**Childhood conditions.** Income associations, deprivation, and randomized changes in care: [Ch. 20](chapters/20-intertemporal-decision-making.qmd#childhood-conditions-and-development).
 
@@ -566,7 +568,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-implicit-knowledge}**Implicit knowledge.** Knowledge expressed in recognition or performance without a fully articulated rule; Sejnowski's fly anecdote and learning from sound patterns: [Ch. 8](chapters/08-intuition-and-deliberation.qmd#implicit-knowledge-and-learned-intuition). *See also:* [Intuition](#concept-intuition); [Predictive processing](#concept-predictive-processing); [System 1](#concept-system-1).
 
-[]{#concept-inattentional-blindness}**Inattentional blindness.** Main treatment: [Ch. 3](chapters/03-limited-attention.qmd#chapter-03-start). *See also:* [Attention](#concept-attention); [Change blindness](#concept-change-blindness).
+[]{#concept-inattentional-blindness}**Inattentional blindness.** Main treatment: [Ch. 3](chapters/03-limited-attention.qmd#inattentional-blindness-what-attention-leaves-out). *See also:* [Attention](#concept-attention); [Change blindness](#concept-change-blindness).
 
 []{#concept-incentive-compatibility}**Incentive compatibility.** A property of a mechanism under stated assumptions, not a synonym for paying participants: [Appendix D](appendices/appendix-e-how-behavioral-evidence-is-built.qmd#eliciting-choices-in-the-laboratory).
 
@@ -1138,7 +1140,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-target-variable-problem}**Target-variable problem.** A technically useful prediction can target a proxy that misrepresents the intended goal: [Ch. 41](chapters/41-decision-hygiene.qmd#ai-accountable-judgment) and [Ch. 42](chapters/42-deciding-with-data-and-ai.qmd#ai-target-variable-problem). *See also:* [Construct validity](#concept-construct-validity); [Valuation](#concept-valuation).
 
-[]{#concept-task-switching}**Task switching.** Switch costs, preparation, and the limits of multitasking. [Ch. 3](chapters/03-limited-attention.qmd#attention-under-divided-demand).
+[]{#concept-task-switching}**Task switching.** Switch costs, preparation, and the limits of multitasking. [Ch. 3](chapters/03-limited-attention.qmd#attention-residue).
 
 []{#concept-temptation-bundling}**Temptation bundling.** Pairing an effortful activity with an immediate pleasure; distinct from a reward afterward. [Ch. 39](chapters/39-behavior-design.qmd#temptation-bundling).
 
@@ -1150,7 +1152,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-tit-for-tat}**Tit-for-tat.** Main treatment and noise qualification: [Ch. 25](chapters/25-cooperation-and-social-preferences.qmd#chapter-25-start). *See also:* [Cooperation](#concept-cooperation); [Repeated interaction](#concept-repeated-interaction).
 
-[]{#concept-top-down-attention}**Top-down attention.** Main treatment: [Ch. 3](chapters/03-limited-attention.qmd#chapter-03-start). *See also:* [Attention](#concept-attention); [Bottom-up capture](#concept-bottom-up-capture).
+[]{#concept-top-down-attention}**Top-down attention.** Main treatment: [Ch. 3](chapters/03-limited-attention.qmd#top-down-goals-and-bottom-up-capture). *See also:* [Attention](#concept-attention); [Bottom-up capture](#concept-bottom-up-capture).
 
 []{#concept-traction-and-distraction}**Traction and distraction.** Actions classified by whether they serve the activity a person intends: [Ch. 39](chapters/39-behavior-design.qmd#design-an-attention-boundary).
 

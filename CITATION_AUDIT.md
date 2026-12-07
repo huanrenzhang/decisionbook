@@ -2,9 +2,9 @@
 
 Canonical chapters: **42**
 
-Unique references in the master union: **1294**
+Unique references in the master union: **1303**
 
-Chapter reference blocks: **1304**
+Chapter reference blocks: **1313**
 
 Unresolved author–year citations: **0**
 
@@ -14,7 +14,7 @@ Unresolved author–year citations: **0**
 | --- | ---: | ---: |
 | Understanding Decision Making {#normative-descriptive-and-prescriptive} | 19 | 0 |
 | Structuring a Decision {#building-a-better-decision} | 11 | 0 |
-| Limited Attention {#attention-what-becomes-evidence} | 44 | 0 |
+| Limited Attention {#attention-what-becomes-evidence} | 54 | 0 |
 | Predictive Mind {#the-predictive-mind-perception-is-inference} | 53 | 0 |
 | Expectations {#expectations-when-predictions-become-causes} | 39 | 0 |
 | Valuation {#valuation-how-options-become-worth-choosing} | 85 | 0 |
@@ -50,7 +50,7 @@ Unresolved author–year citations: **0**
 | Distributive Negotiation {#preparing-and-claiming-value} | 16 | 0 |
 | Integrative Negotiation {#creating-value-across-differences} | 13 | 0 |
 | Designing Better Agreements | 17 | 0 |
-| Behavior Design | 45 | 0 |
+| Behavior Design | 44 | 0 |
 | Choice Architecture | 37 | 0 |
 | Decision Hygiene | 39 | 0 |
 | Deciding With Data and AI {#data-driven-decision-making} | 33 | 0 |

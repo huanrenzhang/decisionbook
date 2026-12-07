@@ -1,11 +1,11 @@
 {
   "summary": {
     "canonical_chapters": 42,
-    "chapter_body_words": 218193,
+    "chapter_body_words": 218642,
     "shortest_chapter_words": 1308,
     "longest_chapter_words": 11074,
-    "chapter_reference_blocks": 1304,
-    "master_unique_references": 1294,
+    "chapter_reference_blocks": 1313,
+    "master_unique_references": 1303,
     "chapter_figures": 61,
     "book_figures": 66,
     "chapter_tables": 144,
@@ -19,7 +19,7 @@
     "body_words_by_chapter": {
       "chapters/01-understanding-decision-making.qmd": 3484,
       "chapters/02-structuring-a-decision.qmd": 3836,
-      "chapters/03-limited-attention.qmd": 3911,
+      "chapters/03-limited-attention.qmd": 4361,
       "chapters/04-predictive-mind.qmd": 7002,
       "chapters/05-expectations.qmd": 4216,
       "chapters/06-valuation.qmd": 8255,
@@ -55,7 +55,7 @@
       "chapters/36-distributive-negotiation.qmd": 5119,
       "chapters/37-integrative-negotiation.qmd": 4884,
       "chapters/38-designing-better-agreements.qmd": 5472,
-      "chapters/39-behavior-design.qmd": 9760,
+      "chapters/39-behavior-design.qmd": 9759,
       "chapters/40-choice-architecture.qmd": 5946,
       "chapters/41-decision-hygiene.qmd": 7546,
       "chapters/42-deciding-with-data-and-ai.qmd": 9121

@@ -23,53 +23,68 @@ Careful attention should help us make better use of the evidence in front of us.
 ::: {.callout-note .core-idea icon=false}
 ## Core Idea
 
-Information can be visible without becoming available for deliberate judgment. A task helps us select what matters, but it can also make an unexpected event easy to miss. Better attention begins by examining what we are searching for and how the setting directs that search.
+The evidence we use depends on what was available to observe, what the task gave us reason to notice, and what else needed our attention. To make a better decision, find where relevant information dropped out and change that part of the process.
 
 :::
 
 ## Learning goals
 
-- Explain inattentional blindness and change blindness.
-- Distinguish top-down selection from bottom-up capture.
-- Explain how an unresolved concern can compete with the task at hand.
-- Redesign an information environment so that neglected evidence can enter judgment.
+- Distinguish inattentional blindness, change blindness, and information missing from the record.
+- Explain how goals and salient cues direct attention.
+- Explain how overlapping tasks, unfinished work, and unresolved concerns compete for attention.
+- Design and test a change that brings consequential evidence into judgment.
 
-
-## Inattentional blindness: what attention leaves out
+## What gets missed? {#inattentional-blindness-what-attention-leaves-out}
 
 Simons and Chabris (1999) varied the counting task, the team observers followed, and the unexpected event: a person with an umbrella or a person in a gorilla suit. Across the 192 observers retained in sixteen conditions of their main experiment, **46% failed to notice the unexpected event**. The event was available to vision while attention was occupied elsewhere. This is **inattentional blindness**: failing to notice an unexpected object or event while engaged in another task (Mack & Rock, 1998).
 
 Expertise does not remove this limit. Drew, Võ, and Wolfe (2013) inserted a large gorilla image into lung scans that 24 radiologists inspected for nodules. Eighty-three percent did not report it during the search, although all 24 reported seeing it when shown the gorilla-containing image afterward. Most of those who missed it during the search had looked at its location. The study shows that trained search can coexist with failure to report a conspicuous, unexpected item.
 
-The radiologists were carrying out a trained search, just as the basketball observers were following instructions. Their misses direct attention to the design of the task: what does it help the observer find, and what does it leave the observer unlikely to report?
+### A change in the scene {#change-blindness}
 
-## Top-down goals and bottom-up capture
+After a break in viewing, noticing a change can depend on retaining enough of the earlier scene to make a comparison. Rensink, O’Regan, and Clark (1997) demonstrated that large changes can go unnoticed when attention is directed away from the changing feature. Simons and Levin (1998) found that people giving directions to a stranger often failed to notice when a different person took the stranger’s place during a brief interruption. This failure to notice a change is **change blindness**.
 
-Focus is useful because it gives some information priority. The difficulty is that the priority we set and the signals that seize our attention can pull in different directions. To design a better search, we need to understand both influences.
+::: {.callout-note .watch-and-test .predict-first icon=false}
+## Watch and test: what did your model preserve?
 
-Attention selects and prioritizes information rather than illuminating everything equally. Goals, expectations, and the properties of incoming signals all influence this selection (Broadbent, 1958; Desimone & Duncan, 1995; Kahneman, 1973; Treisman, 1964).
+[Predict first]{.reading-label}
 
-Some selection is **top-down**: guided by goals, plans, and expectations. If you are searching for your friend in a crowd, your mind is tuned to face shape, height, clothing, or gait. If a radiologist is searching for nodules, the visual system is tuned to nodules. If a negotiator is searching for price concessions, price becomes more visible than timing, warranty, risk-sharing, or relationship value.
+[Open the change-blindness demonstration](https://www.youtube.com/watch?v=GOF-saZ1XSQ). Before replaying it, write down which details you think stayed the same. On the second viewing, track one category such as people, objects, colour, or position. Compare what the specific target helped you check with what you still could not verify.
+:::
 
-Other shifts are **bottom-up**: striking changes in the environment, such as sudden movement or a loud sound, draw attention. Capture also depends on the task and the observer. A phone notification, a flashing advertisement, a crying baby, a sharp tone, or an angry face can capture attention before conscious choice. Corbetta and Shulman (2002) distinguish between networks involved in goal-directed attention and those involved in stimulus-driven reorienting. In real life, attention reflects the interaction between what we are trying to do and what the world pulls from us.
+### A signal outside the record {#available-information-is-not-complete-information}
+
+[]{#fig-attention-filter}
+
+The gorilla and the replacement stranger appeared in the scene. A search can also fail because the relevant signal never reaches the observer. A microphone records sound only within its usable range. Sensory systems also differ in what they detect. Jakob von Uexküll called an organism's species-specific perceptual world its *Umwelt* (von Uexküll, 1934/2010).
+
+The scenes in @fig-sensory-windows show what different sensory systems make available. A pit viper can detect infrared radiation from a warm animal through heating of a sensitive membrane in its facial pit (Gracheva et al., 2010). A bee can detect ultraviolet contrasts on petals that look uniformly coloured to us; the flower pair uses false colour to reveal such a pattern (Chittka & Menzel, 1992; Koski & Ashman, 2014). Some elephant calls include frequencies below 20 Hz, the conventional lower boundary of human hearing (Payne et al., 1986). European robins can use the inclination of Earth's magnetic field to orient their migratory headings (Wiltschko & Wiltschko, 1972, 2005).
+
+![Four sensory worlds: infrared, ultraviolet, infrasound, and geomagnetic cues.](../figures/sensory-worlds-illustrated.png){#fig-sensory-windows fig-alt="Four pencil-style scenes show a pit viper sensing infrared radiation from a warm mouse with its facial pit; a bee beside matched flowers in visible light and false-colour ultraviolet, revealing a dark petal-base pattern; Asian elephants with low-frequency sound waves; and a European robin beside schematic geomagnetic field lines." .wide-illustration}
+
+The same distinction applies to a hiring record. An interview lets the committee observe how a candidate answers questions on the day. Assessing reliability across months requires a different sample of work. Before asking someone to look more carefully, check whether the record could contain the evidence you need.
+
+::: {.callout-note icon=false collapse=true}
+## Research note: two very different information rates
+
+[]{#fig-attention-bottleneck}
+
+Our senses take in far more information than we can express through deliberate responses. Zheng and Meister (2025) illustrate this contrast by comparing estimates of sensory acquisition near one billion bits per second with behavioral throughput near 10 bits per second in selected tasks, including typing and puzzle solving.[^ch03-information-rates] Their comparison highlights a question central to attention: how does the brain select the information needed for the task at hand from such rich input?
+:::
+
+## What directs attention? {#top-down-goals-and-bottom-up-capture}
+
+The basketball observers were looking for the passes they had been asked to count. This is **top-down selection**. Goals and expectations give some cues priority (Broadbent, 1958; Desimone & Duncan, 1995; Kahneman, 1973; Treisman, 1964). A radiologist searching for nodules gives their features close attention. A negotiator searching for a price concession may give less attention to timing, warranty, or how the parties share risk.
+
+Sudden movement or a sharp sound can redirect attention through **bottom-up capture**. Which signals break through also depends on the observer's task and learned priorities. Some information outside deliberate attention can still influence how people respond.
 
 []{#own-name-and-newly-relevant-cues}
 
 Relevance can come from learning rather than a deliberate search. At a noisy gathering, your name may interrupt attention to another conversation. In a preregistered selective-listening experiment, participants repeated a message in one ear while ignoring another. Twenty-nine percent reported noticing their own name in the ignored message; those who noticed also made more errors around its presentation (Röer & Cowan, 2021). Personally meaningful information sometimes breaks through, at a cost to the selected task.
 
-The same distinction helps interpret an everyday experience: after considering a red Audi, you suddenly notice red Audis everywhere. The cars may have become easier to select and remember without becoming more common. Before treating increased noticing as evidence of a market trend, compare observations collected under the same search rule.
+After considering a red Audi, you suddenly notice red Audis everywhere. Becoming interested in the model can make it easier to pick out and remember. Before treating increased noticing as evidence of a market trend, compare observations collected under the same search rule.
 
-For the hiring committee, searching for an impressive interview can similarly leave quieter evidence of reliability outside the discussion. Before comparing candidates, specify which observations would count for each job requirement; [Chapter 11](11-anchors-halos-and-decoys.qmd#halo-and-horn-effects) examines how an overall impression can otherwise fill those gaps.
-
-[]{#designed-attention}
-
-Digital services can use both goal-directed selection and attention capture to keep someone engaged. A notification appears while a student is writing. She opens the message, follows a suggested video, and reaches a feed that loads another screenful whenever she scrolls. Each step is easy; none asks whether she has finished what she came to do. The interruption and the prolonged visit involve different design choices.
-
-The **attention economy** concerns this competition for limited attention. Where a service earns revenue from advertising or repeated engagement, keeping a person present can serve the provider even when the person would prefer to return to another task. Notifications invite reorientation; autoplay and infinite scroll reduce the pauses at which continuing would require a fresh action. These features can also be convenient. Their value depends on whose purpose they help fulfill.
-
-The notification itself can carry a cost. Stothart and colleagues (2015) found poorer performance on an attention-demanding task when participants received phone notifications, even without directly using the phone.
-
-A useful redesign therefore protects both entry and exit: reserve essential alerts, choose when to check, and restore a stopping point such as a finite queue or an explicit decision to play the next item. [Chapter 21](21-habits-wanting-and-self-control.qmd#how-habits-form) explains how repeated checking can become easier to trigger; [Chapter 40](40-choice-architecture.qmd#digital-architecture-operates-at-full-path-scale) evaluates the whole route from invitation to departure. Judge a redesign by whether it supports the user's intended activity, not just by whether time on the service falls.
+An alert can affect the task under way even when the recipient leaves the phone untouched. Stothart and colleagues (2015) found poorer performance on an attention-demanding task when participants received notifications.
 
 ::: {#attention-brain-networks .callout-note .research-lens icon=false collapse=true}
 ## Research Lens: attention depends on cooperating networks
@@ -81,21 +96,11 @@ These networks operate within an already active brain with substantial resting e
 Network names and boundaries vary across research methods. They do not map one-to-one onto the book's decision functions. The useful lesson is that focusing, remembering, monitoring the body, and planning require coordination. [Chapter 6](06-valuation.qmd#interoception-and-allostasis) connects bodily signals to valuation.
 :::
 
-## Attention under divided demand
+## What competes for attention? {#attention-under-divided-demand}
 
-Answering a message during a class can feel like using an idle moment. When you look up again, however, the lecturer may be developing an argument whose first step you missed. Some apparent multitasking is **task switching**: moving between activities that require different rules, goals, or responses. Laboratory tasks typically show slower, and often less accurate, responses immediately after a switch. Preparation reduces this switch cost without necessarily eliminating it (Monsell, 2003).
+### When tasks overlap {#competing-demands-during-a-task}
 
-Returning to the class or a difficult paragraph involves more than moving your eyes back; the previous goal and unfinished reasoning must become usable again. Protecting a stretch of work can reduce these transitions.
-
-Holding one task in mind leaves less capacity for some competing tasks. Attention, working memory, and control constrain how much information people can use at once (Baddeley, 1992; Cowan, 2001; Marois & Ivanoff, 2005). These limits are most directly demonstrated by comparing performance under single and divided demands.
-
-::: {.callout-note icon=false collapse=true}
-## Research note: two very different information rates
-
-[]{#fig-attention-bottleneck}
-
-Our senses take in far more information than we can express through deliberate responses. Zheng and Meister (2025) illustrate this contrast by comparing estimates of sensory acquisition near one billion bits per second with behavioral throughput near 10 bits per second in selected tasks, including typing and puzzle solving.[^ch03-information-rates] Their comparison highlights a question central to attention: how does the brain select the information needed for the task at hand from such rich input?
-:::
+The lecturer keeps going while a student answers a message. When the student looks up, part of the argument may already have gone by. Attention, working memory, and cognitive control constrain how much a person can use at once (Baddeley, 1992; Cowan, 2001; Marois & Ivanoff, 2005). The cost of competing demands can be tested by comparing people given the same task with and without a second demand.
 
 Sana, Weston, and Cepeda (2013) brought this problem into a 45-minute meteorology lecture. Students took notes on laptops; random assignment determined whether they also completed unrelated online tasks. Those given the extra tasks scored lower on the subsequent comprehension test.
 
@@ -107,69 +112,82 @@ Related evidence includes poorer comprehension under experimentally imposed text
 
 Drivers using phones suffer similar limits. Strayer and Johnston (2001) showed that cell phone conversations can impair driving performance, and Strayer, Drews, and Johnston (2003) found that hands-free conversation does not eliminate the attentional cost. The problem is not merely holding a device. It is the diversion of attention from the driving environment.
 
-At the team level, another attention problem appears when the discussion has a narrow target. A meeting devoted to quarterly revenue may leave burnout or customer confusion unexamined even when the relevant reports are available.
+### Eye contact while thinking {#eye-contact-and-cognitive-demand}
 
-[]{#head-up-displays-and-attentional-tunneling}
+In an interview, a question can require careful thought at the same time that the interviewer expects eye contact. Looking away can seem like disengagement when the candidate is still working out an answer.
 
-Keeping two sources in the same field of view does not remove the competition. In a NASA simulator study, eight airline pilots flew approaches with conventional instruments and with a **head-up display**, which superimposed flight information on the forward view. Tracking performance improved with the display, but responses to an unexpected runway obstacle were slower; two pilots missed it altogether in the display condition (Fischer et al., 1980). The useful instrument information could hold attention while the visible outside event escaped it.
+Kajimura and Nomura (2016) tested this possibility with a verb-generation task. Participants heard a noun and produced a related verb while viewing a video of a face with direct or averted gaze. The researchers varied how difficult it was to retrieve a suitable verb and to select among competing responses. Direct gaze slowed answers relative to averted gaze **when both retrieval and selection demands were high**. The effect on response time is consistent with competition between processing the social cue and choosing a verbal response.
 
-A dashboard has the same design problem. Placing an alert beside a performance graph ensures proximity, but it does not ensure that someone absorbed in the graph will interpret the alert. Evaluate both routine performance and detection of an unexpected event.
+Gaze can also matter for someone receiving information. Fullwood and Doherty-Sneddon (2006) showed viewers prerecorded sales presentations and then tested their recall. Viewers recalled more when the presenter looked toward the camera at selected moments. A separate audio-only experiment did not detect a recall difference between the recordings.
 
-## Financial scarcity and attention {#financial-scarcity-and-attention}
+::: {.callout-note .research-lens icon=false collapse=true}
+## Gaze, task difficulty, and looking away
 
-Competing demands do not always arrive as a sound or a message. Imagine trying to fill out a form while working out how to pay for a car repair you need to get to work. The repair deserves attention, but keeping it in mind may make it harder to follow the form's instructions. Mullainathan and Shafir (2013) use *bandwidth* as a metaphor for the mental capacity available to handle such demands.
+Looking away can also help performance. Across five experiments, Glenberg, Schroeder, and Robertson (1998) linked gaze aversion to processing difficulty and showed benefits from averting the gaze. Phelps, Doherty-Sneddon, and Warnock (2006) brought the question into early education: ten 5-year-olds taught to look away while thinking performed better on challenging questions than ten children given no such training. A request to “look at me while you think” can therefore add a demand precisely when a learner needs room to work out an answer.
 
-Mani and colleagues (2013) randomly assigned New Jersey mall shoppers to consider hypothetical financial problems with smaller or larger costs, such as a car repair costing $150 or $1,500. While considering how they would respond, shoppers completed pattern puzzles and a task that required overriding a natural response. In the first experiment, the larger costs lowered scores among shoppers with lower household incomes; the researchers did not detect a corresponding drop among shoppers with higher incomes. The experiment varied the problem people were asked to consider, so it tested the effect of a financial cue rather than the effect of changing anyone's income.
+In a different word-recognition experiment with 41 adults, Feng and colleagues (2025) found that direct gaze improved accuracy on harder material and reduced it on easier material, with the pattern concentrated among women. Task difficulty alone does not determine whether eye contact helps.
+:::
 
-The same researchers also followed 464 sugarcane farmers in Tamil Nadu, India, across their harvest cycle. When the farmers were tested after harvest income arrived, they solved more pattern puzzles and responded faster and with fewer errors on a number-counting task than when money was tighter. Comparing each farmer with themselves holds stable differences between people constant, and staggered harvest dates allowed the researchers to account for calendar month. The timing was not randomized. The results concern performance on particular tasks under different conditions; the paper's comparison with IQ points was a rescaling of an effect size, not a measured change in IQ.
+For teaching and interviews, allow a pause and a temporary shift of gaze, then use the answer and follow-up questions to assess understanding. In video meetings, seeing someone look straight at you, looking into a lens yourself, and having your own camera on place different demands on you.[^ch03-camera-and-gaze]
 
-Later studies show why the setting matters. Carvalho, Meier, and Wang (2016) randomly assigned survey timing around payday in a lower-income US sample. Money on hand differed, but cognitive test performance and measures of decision quality did not reliably differ. In an Indian field experiment, Kaur and colleagues (2025) found that workers randomly assigned to receive part of their wages early produced more. The estimates also pointed to fewer production errors, especially among workers with tighter financial constraints. Those errors are an indirect measure of attention. A synthesis of experimental and quasi-experimental studies found the overall evidence for a cognitive benefit of additional financial resources inconclusive; its estimated average benefit was small (Szecsi et al., 2025). Financial concerns can compete for attention, but these studies do not give us a general rule for how much a tighter budget will change performance.
+### Switching tasks and attention residue {#attention-residue}
+
+Answering the message during class requires shifting from following an argument to composing a reply. That is **task switching**. In experiments with simple rules, people typically respond more slowly and often make more errors when the rule changes. Preparation can reduce this **switch cost** (Monsell, 2003).
+
+Imagine opening the next résumé while you are still deciding whether the previous applicant meets an experience requirement. You read the new name and find yourself returning to the earlier question. Sophie Leroy (2009) called this continued thinking about one task after starting another **attention residue**.
+
+In Leroy’s first experiment, everyone had five minutes to solve the same 17 clues. She randomly assigned a limit of either 13 distinct words or five. Participants solved the clues using 11 to 13 words, so only those with the higher limit met the assigned goal. Afterward, participants judged whether strings of letters were real words. The speed advantage for words related to the puzzle over matched neutral words was greater in the unfinished condition. Leroy used that difference as an indirect measure of how readily the earlier task came to mind.
+
+In a second experiment, 78 undergraduates switched from the puzzle to reading four résumés. Everyone had five minutes to read, then wrote down what they remembered. On average, participants in the unfinished condition recalled fewer details correctly. The group that finished the puzzle under higher time pressure had the highest average recall. The two unfinished groups scored similarly, with or without the countdown. For a committee that compares candidates from memory, a qualification overlooked during review may never enter the discussion.
+
+When an unfinished task must wait, the pressure can come from the time you expect to have when you return. In follow-up work, Leroy and Glomb (2018) found that people stayed more preoccupied with interrupted work when they expected to have little time to finish it on return. A brief **ready-to-resume plan**, in which participants worked out how to pick up the first task again, reduced this carryover and helped them perform the task that interrupted it. In a field experiment with diary data from 50 employees, those assigned to write such plans reported less carryover. The study’s model also estimated higher exhaustion for the planning group after accounting for attention residue (van Zoonen & Scharp, 2025). For frequent interruptions, even a short plan adds to the work.
+
+Use a short note when a switch would otherwise leave you mentally working on the previous task. If a call interrupts a résumé review, record where you stopped and the next check to make when you return. “Check the work sample against the reliability criterion” gives you somewhere concrete to start.
+
+### Financial concerns during a task {#financial-scarcity-and-attention}
+
+A concern can occupy attention even when you stay with the same task. Imagine filling out a form while working out how to pay for a car repair you need to get to work. Mullainathan and Shafir (2013) use *bandwidth* as a metaphor for the mental capacity available to handle such demands.
+
+Mani and colleagues (2013) randomly assigned New Jersey mall shoppers to consider hypothetical financial problems with smaller or larger costs, such as a car repair costing $150 or $1,500. While considering how they would respond, shoppers completed pattern puzzles and a task that required overriding a natural response. In the first experiment, the larger costs lowered scores among shoppers with lower household incomes; the researchers did not detect a corresponding drop among shoppers with higher incomes. By varying the cost in the scenario, the experiment tested what happened when people considered a more expensive problem.
+
+Studies of actual changes in money on hand have found different results across settings. A synthesis of experimental and quasi-experimental studies estimated a small average cognitive benefit of additional resources and found the overall evidence inconclusive (Szecsi et al., 2025).
+
+::: {.callout-note .research-lens icon=false collapse=true}
+## Comparing the harvest, payday, and early-payment studies
+
+In their field study, Mani and colleagues (2013) followed 464 sugarcane farmers in Tamil Nadu, India, across their harvest cycle. When the farmers were tested after harvest income arrived, they solved more pattern puzzles and responded faster and with fewer errors on a number-counting task than when money was tighter. Comparing each farmer with themselves holds stable differences between people constant, and staggered harvest dates allowed the researchers to account for calendar month. The timing was not randomized. The results concern performance on particular tasks under different conditions; the paper's comparison with IQ points was a rescaling of an effect size, not a measured change in IQ.
+
+Later studies show why the setting matters. Carvalho, Meier, and Wang (2016) randomly assigned survey timing around payday in a lower-income US sample. Money on hand differed, but cognitive test performance and measures of decision quality did not reliably differ. In an Indian field experiment, Kaur and colleagues (2025) found that workers randomly assigned to receive part of their wages early produced more. The estimates also pointed to fewer production errors, especially among workers with tighter financial constraints. Those errors are an indirect measure of attention.
+:::
 
 For someone applying for emergency assistance, a clear deadline, a short list of required documents, and a form that can be saved and resumed reduce what must be held in mind while dealing with the emergency itself. [Chapter 20](20-intertemporal-decision-making.qmd#scarcity-and-trust-when-now-is-rational) takes up a separate consequence of having little cash on hand: waiting can be costly even when attention is intact.
 
-## Change blindness
+## How can we improve the search? {#designing-better-attention}
 
-When an important feature of a scene changes while we are watching, we expect to notice. Yet noticing requires us to retain and compare the relevant feature, rather than simply keep looking at the scene.
+Return to the hiring committee. Asking “Who impressed us?” invites people to recall memorable answers. If reliable follow-through matters, agree in advance on which examples or work samples could show it. Use comparable tasks to collect that evidence and give someone responsibility for checking what drops out of the discussion. A second pass before the vote can examine a concern the first review missed (Gawande, 2009; Klein, 2007). [Chapter 11](11-anchors-halos-and-decoys.qmd#halo-and-horn-effects) examines how an overall impression can otherwise fill gaps in a judgment.
 
-People often fail to notice changes in a scene when the change occurs during a brief interruption, eye movement, or visual disruption. This is **change blindness**. Rensink, O’Regan, and Clark (1997) demonstrated that large changes can go unnoticed when attention is not directed to the changing feature. Simons and Levin (1998) famously showed that people giving directions to a stranger often failed to notice when the stranger was replaced by a different person during a brief interruption.
+In @tbl-05-1, start with the evidence you needed. The question in the middle column helps identify which change is worth trying.
 
-::: {.callout-note .watch-and-test .predict-first icon=false}
-## Watch and test: what did your model preserve?
+| What went wrong | Question to check | Change to try |
+| --- | --- | --- |
+| The record lacks evidence on a requirement. | What was actually observed or measured? | Collect comparable evidence on the missing requirement. |
+| An unexpected event was missed. | What was the observer looking for? | Assign a second search for anomalies. |
+| A change escaped notice. | Which earlier state could the observer compare? | Preserve the earlier record and specify which feature to compare. |
+| The review was repeatedly interrupted. | What competed with the review at the time? | Protect review time and remove avoidable alerts. |
+| Earlier work kept coming to mind. | Which unfinished step remained unresolved? | Leave a brief [plan for resuming](#attention-residue) when the interruption allows. |
+| A concern never reached the discussion. | Which question did the agenda, metric, or roles make salient? | Give the concern a place on the agenda and assign someone to bring evidence. |
+| The team settled on an explanation too early. | Which alternative still fits the observations? | Take a short pause or ask for an independent review. |
+: Attention failures and design responses {#tbl-05-1}
 
-[Predict first]{.reading-label}
+### Check for new blind spots {#head-up-displays-and-attentional-tunneling}
 
-[Open the change-blindness demonstration](https://www.youtube.com/watch?v=GOF-saZ1XSQ). Before replaying it, write down the details you believe remained stable. On the second viewing, track one category only—people, objects, colour, or position. The contrast between the two viewings shows why “look more carefully” is weaker advice than assigning a search target.
-:::
+In a NASA simulator study, eight airline pilots flew approaches with conventional instruments and with a **head-up display**, which superimposed flight information on the forward view. Tracking performance improved with the display. Responses to an unexpected runway obstacle were slower, and two pilots missed it altogether in the display condition (Fischer et al., 1980). The result illustrates **attentional tunneling**. The instrument cues supported the assigned task and could hold attention even with the obstacle in view.
 
-A change therefore has to be detected against what the observer encoded and retained. “Look carefully” gives less guidance than a specific search target, but every target also has a cost: it can draw attention away from something else. A second pass or an independent observer may help when the missed category matters.
+A team evaluating a dashboard can make the same two comparisons. Check how well users track the usual indicators and whether they notice an unexpected alert. For the hiring committee, check whether a revised evidence form helps members bring forward information about reliability and still gives them room to flag an unforeseen concern.
 
-## How sensory and measurement limits shape the evidence {#available-information-is-not-complete-information}
+### How a setting directs the search {#attention-architecture-the-organization-chooses-what-can-be-seen}
 
-[]{#fig-attention-filter}
-
-A task and salient cues give some signals priority for conscious report and deliberate use. An unattended signal can still influence processing or action. Another limit comes earlier. A sound outside an instrument’s range cannot enter the record even when the person looking at it is fully attentive.
-
-Attention filters information that a sensory or measurement system first makes available. That initial sample is already partial because sensory systems differ in the physical signals they can detect. Jakob von Uexküll called an organism's species-specific perceptual world its *Umwelt* (von Uexküll, 1934/2010).
-
-The scenes in @fig-sensory-windows show what different sensory systems make available. A pit viper can detect infrared radiation from a warm animal through heating of a sensitive membrane in its facial pit (Gracheva et al., 2010). A bee can detect ultraviolet contrasts on petals that look uniformly coloured to us; the flower pair uses false colour to reveal such a pattern (Chittka & Menzel, 1992; Koski & Ashman, 2014). Some elephant calls include frequencies below 20 Hz, the conventional lower boundary of human hearing (Payne et al., 1986). European robins can use the inclination of Earth's magnetic field to orient their migratory headings (Wiltschko & Wiltschko, 1972, 2005).
-
-![Four sensory worlds: infrared, ultraviolet, infrasound, and geomagnetic cues.](../figures/sensory-worlds-illustrated.png){#fig-sensory-windows fig-alt="Four pencil-style scenes show a pit viper sensing infrared radiation from a warm mouse with its facial pit; a bee beside matched flowers in visible light and false-colour ultraviolet, revealing a dark petal-base pattern; Asian elephants with low-frequency sound waves; and a European robin beside schematic geomagnetic field lines." .wide-illustration}
-
-The practical lesson extends to what our records let us know. A confident presentation is immediately visible; long-run reliability requires observations across time. Attendance can be counted without establishing attention, and prevention costs can be recorded without revealing the harm prevented. Instruments, records, and models extend what we can observe, but their coverage remains partial and their results still need interpretation. Ask: **What consequential information is absent from the current sensory, metric, or reporting system?**
-
-## Designing better attention
-
-After discovering a missed risk, a team may promise to pay more attention next time. But making every item more prominent leaves the competition for attention unresolved. A team needs to choose what should receive attention and test whether the design improves detection. Four practical moves follow from that reasoning:
-
-1. **Protect focus.** Remove avoidable capture and reserve focused intervals for high-stakes encoding or comparison.
-2. **Assign the search.** Give people distinct roles for evidence, anomalies, risks, stakeholders, assumptions, and implementation rather than expecting everyone to notice everything.
-3. **Change the question and representation.** A hiring question about who impressed the committee highlights charisma; a criterion-specific evidence table highlights job-relevant performance. Dashboards and decision aids should place delayed effects, base rates, and opportunity costs beside vivid immediate outcomes.
-4. **Create a second pass.** Use a diagnostic timeout, premortem, or independent review before closure, then connect feedback to the original observation or forecast (Gawande, 2009; Klein, 2007).
-
-
-[]{#attention-architecture-the-organization-chooses-what-can-be-seen}
-
-At the organizational level, meetings and dashboards put these design choices into practice by allocating attention before any participant begins to reason. @tbl-attention-architecture traces five design choices from what they make visible to what can be missed:
+Agendas, roles, and displays create an **attention architecture** by giving some observations a route into the decision. A meeting that starts with “How do we cut costs?” gives people reasons to bring prices, headcount, and time estimates. To examine what a cut could put at risk, give the agenda a question about service, safety, or learning and ask someone to bring evidence. In @tbl-attention-architecture, consider what each design choice makes easy to notice before any vote.
 
 | Design choice | What it makes visible | Failure when unmanaged |
 | --- | --- | --- |
@@ -180,38 +198,43 @@ At the organizational level, meetings and dashboards put these design choices in
 | Representation | Which trade-offs are easy to inspect together | Delayed, probabilistic, or cross-functional effects remain abstract. |
 : Attention architecture before deliberation {#tbl-attention-architecture}
 
-
 []{#agenda-setting-and-judgment}
 
+::: {.callout-note .research-lens icon=false collapse=true}
+## How news emphasis changes what people consider
+
 News can allocate public attention in a similar way. During the 1968 US presidential campaign, McCombs and Shaw (1972) interviewed 100 voters in Chapel Hill who had not firmly decided whom to support. The issues these voters considered important closely matched the issues emphasized in the news available to them. That correspondence left open whether news was directing concern or responding to the same events and interests. Iyengar, Peters, and Kinder (1982) investigated the influence experimentally: changing the emphasis of television news changed which national problems viewers considered important and which issues carried weight in their evaluations of presidential performance. **Agenda-setting** concerns which problems become prominent; this can shape judgment before anyone argues for a particular solution.
+:::
 
-Suppose a project meeting begins with one question: “How do we cut costs?” The team notices supplier prices, headcount, and time spent. Customer trust, safety margin, learning value, and implementation risk become the meeting’s invisible gorilla. Adding another speaker will not necessarily broaden that discussion if everyone answers the same narrow question. A redesigned agenda might ask first, “Which value must this project preserve?” and then examine cost reductions alongside service, risk, learning, and implementation consequences.
+[]{#designed-attention}
 
-::: {.callout-note .watch-and-test icon=false}
+::: {.callout-note .research-lens icon=false collapse=true}
+## How digital services capture and hold attention
+
+Digital services can use both goal-directed selection and attention capture to keep someone engaged. A notification appears while a student is writing. She opens the message, follows a suggested video, and reaches a feed that loads another screenful whenever she scrolls. Each step is easy; none asks whether she has finished what she came to do. The interruption and the prolonged visit involve different design choices.
+
+The **attention economy** concerns this competition for limited attention. Where a service earns revenue from advertising or repeated engagement, keeping a person present can serve the provider even when the person would prefer to return to another task. Notifications invite reorientation; autoplay and infinite scroll reduce the pauses at which continuing would require a fresh action. These features can also be convenient. Their value depends on whose purpose they help fulfill.
+
+A useful redesign therefore protects both entry and exit: reserve essential alerts, choose when to check, and restore a stopping point such as a finite queue or an explicit decision to play the next item. [Chapter 21](21-habits-wanting-and-self-control.qmd#how-habits-form) explains how repeated checking can become easier to trigger; [Chapter 40](40-choice-architecture.qmd#digital-architecture-operates-at-full-path-scale) evaluates the whole route from invitation to departure. Judge the redesign by whether the user can follow through on the activity they intended.
+:::
+
+::: {.callout-note .watch-and-test icon=false collapse=true}
 ## Watch and test: directed attention in a story
 
 In this [short scene from *Focus*](https://youtu.be/E26V363_k8o), track how one person deliberately constructs the other person’s field of attention. After viewing, list the cues that were present, the cues that became psychologically prominent, and the decision that prominence supported.
 :::
 
-Use @tbl-05-1 to match the redesign to the failure: protecting focus addresses distraction, whereas an issue excluded from the agenda needs a route into discussion.
-
-| Failure | Mechanism | Design response |
-| --- | --- | --- |
-| Unexpected event is missed | Search is tuned to another target. | Assign an anomaly role or run a deliberate second scan. |
-| Important information never enters discussion | Agenda, metric, or hierarchy filters attention. | Change the question, representation, or speaking order. |
-| Divided attention weakens encoding | Competing tasks interrupt encoding and compete for limited capacity. | Protect focused intervals and remove avoidable digital capture. |
-| Team closes too early | A coherent interpretation suppresses alternatives. | Use a diagnostic timeout, premortem, or independent review. |
-: Attention failures and design responses {#tbl-05-1}
-
 ## Practice Lab
 
-Audit one consequential meeting, class, dashboard, or screening process. Produce a one-page **attention map** with four columns: the decision task, what reliably captured attention, what important evidence was easy to miss, and one redesign that would make the neglected signal visible without making everything equally salient. State how you would test whether the redesign improved detection rather than merely shifting the blind spot.
+Audit one consequential meeting, class, dashboard, or screening process. Record the decision task, the information available to the observer, the cues and demands that drew attention, and one consequential detail that was left out. Use the design questions above to identify where the problem arose. Choose one change and state how you would test whether it recovered the detail and whether anything else became harder to notice.
 
 ## Take it forward
 
-At your next meeting, write down the question everyone seems to be answering. Then name one consequential issue that the question leaves out. Giving that issue a defined place in the agenda is a more testable improvement than asking everyone to concentrate harder.
+At your next meeting, write down the question everyone seems to be answering. Name a consequential issue that question leaves out and give someone the job of bringing evidence on it. Once the evidence enters the discussion, people still have to make sense of it. [Chapter 4](04-predictive-mind.qmd#patches-become-a-scene) takes up how context and expectations shape what the same cue appears to mean.
 
 [^ch03-information-rates]: The estimates concern different stages, tasks, and definitions of information. They cannot be subtracted to calculate lost information or used to measure the total content of consciousness (Zheng & Meister, 2025).
+
+[^ch03-camera-and-gaze]: Camera use has been studied separately from gaze direction. In a four-week field experiment with 103 employees, Shockley and colleagues (2021) manipulated camera use and found greater daily fatigue with cameras on. Masjutin and colleagues (2024), however, found no reliable camera effect on fatigue in a preregistered experiment with 64 participants discussing personnel selection; their survey of 287 workers likewise found no association. Camera-on conditions combine several features, including being visible to others, seeing others, and possibly seeing oneself. These studies neither isolate looking into the lens nor measure the share of attention it consumes. Their differing results also limit a general recommendation to turn cameras off.
 
 ## Chapter practice {#practice-c03}
 
@@ -256,7 +279,15 @@ Drew, T., Võ, M. L.-H., & Wolfe, J. M. (2013). The invisible gorilla strikes ag
 :::
 
 ::: {.reference}
+Feng, X., Hu, Q., Ye, C., & Hu, Z. (2025). Task difficulty modulates the effect of eye contact on word memory in females. *BMC Psychology, 13*, Article 12. https://doi.org/10.1186/s40359-024-02301-8
+:::
+
+::: {.reference}
 Fischer, E., Haines, R. F., & Price, T. A. (1980). *Cognitive issues in head-up displays* (NASA Technical Paper 1711). NASA. https://ntrs.nasa.gov/citations/19810005125
+:::
+
+::: {.reference}
+Fullwood, C., & Doherty-Sneddon, G. (2006). Effect of gazing at the camera during a video link on recall. *Applied Ergonomics, 37*(2), 167–175. https://doi.org/10.1016/j.apergo.2005.05.003
 :::
 
 ::: {.reference}
@@ -265,6 +296,10 @@ Gawande, A. (2009). The checklist manifesto: How to get things right. Metropolit
 
 ::: {.reference}
 Gingerich, A. C., & Lineweaver, T. T. (2014). OMG! Texting in class = U fail :( Empirical evidence that text messaging during class disrupts comprehension. Teaching of Psychology, 41(1), 44–51.
+:::
+
+::: {.reference}
+Glenberg, A. M., Schroeder, J. L., & Robertson, D. A. (1998). Averting the gaze disengages the environment and facilitates remembering. *Memory & Cognition, 26*(4), 651–658. https://doi.org/10.3758/BF03211385
 :::
 
 ::: {.reference}
@@ -288,6 +323,10 @@ Kahneman, D. (1973). Attention and effort. Prentice-Hall.
 :::
 
 ::: {.reference}
+Kajimura, S., & Nomura, M. (2016). When we cannot speak: Eye contact disrupts resources available to cognitive control processes during verb generation. *Cognition, 157*, 352–357. https://doi.org/10.1016/j.cognition.2016.10.002
+:::
+
+::: {.reference}
 Kaur, S., Mullainathan, S., Oh, S., & Schilbach, F. (2025). Do financial concerns make workers less productive? *The Quarterly Journal of Economics, 140*(1), 635–689. https://doi.org/10.1093/qje/qjae038
 :::
 
@@ -300,6 +339,14 @@ Koski, M. H., & Ashman, T.-L. (2014). Dissecting pollinator responses to a ubiqu
 :::
 
 ::: {.reference}
+Leroy, S. (2009). Why is it so hard to do my work? The challenge of attention residue when switching between work tasks. *Organizational Behavior and Human Decision Processes, 109*(2), 168–181. https://doi.org/10.1016/j.obhdp.2009.04.002
+:::
+
+::: {.reference}
+Leroy, S., & Glomb, T. M. (2018). Tasks interrupted: How anticipating time pressure on resumption of an interrupted task causes attention residue and low performance on interrupting tasks and how a “ready-to-resume” plan mitigates the effects. *Organization Science, 29*(3), 380–397. https://doi.org/10.1287/orsc.2017.1184
+:::
+
+::: {.reference}
 Mack, A., & Rock, I. (1998). Inattentional blindness. MIT Press.
 :::
 
@@ -309,6 +356,10 @@ Mani, A., Mullainathan, S., Shafir, E., & Zhao, J. (2013). Poverty impedes cogni
 
 ::: {.reference}
 Marois, R., & Ivanoff, J. (2005). Capacity limits of information processing in the brain. Trends in Cognitive Sciences, 9(6), 296–305.
+:::
+
+::: {.reference}
+Masjutin, L., Bangemann, A., Reimann, L., & Maier, G. W. (2024). Fatigued individuals show increased conformity in virtual meetings. *Scientific Reports, 14*, Article 18807. https://doi.org/10.1038/s41598-024-69786-6
 :::
 
 ::: {.reference}
@@ -332,6 +383,10 @@ Payne, K. B., Langbauer, W. R., Jr., & Thomas, E. M. (1986). Infrasonic calls of
 :::
 
 ::: {.reference}
+Phelps, F. G., Doherty-Sneddon, G., & Warnock, H. (2006). Helping children think: Gaze aversion and teaching. *British Journal of Developmental Psychology, 24*(3), 577–588. https://doi.org/10.1348/026151005X49872
+:::
+
+::: {.reference}
 Raichle, M. E., & Gusnard, D. A. (2002). Appraising the brain’s energy budget. Proceedings of the National Academy of Sciences, 99(16), 10237–10239.
 :::
 
@@ -345,6 +400,10 @@ Röer, J. P., & Cowan, N. (2021). A preregistered replication and extension of t
 
 ::: {.reference}
 Sana, F., Weston, T., & Cepeda, N. J. (2013). Laptop multitasking hinders classroom learning for both users and nearby peers. Computers & Education, 62, 24–31.
+:::
+
+::: {.reference}
+Shockley, K. M., Gabriel, A. S., Robertson, D., Rosen, C. C., Chawla, N., Ganster, M. L., & Ezerins, M. E. (2021). The fatiguing effects of camera use in virtual meetings: A within-person field experiment. *Journal of Applied Psychology, 106*(8), 1137–1155. https://doi.org/10.1037/apl0000948
 :::
 
 ::: {.reference}
@@ -377,6 +436,10 @@ Szecsi, P., Kolumban, P., Taka, A., & Szaszi, B. (2025). The impact of financial
 
 ::: {.reference}
 Treisman, A. M. (1964). Monitoring and storage of irrelevant messages in selective attention. Journal of Verbal Learning and Verbal Behavior, 3(6), 449–459.
+:::
+
+::: {.reference}
+van Zoonen, W., & Scharp, Y. S. (2025). Managing daily work intrusions: An intervention to reduce attention residue and exhaustion. *International Journal of Stress Management, 32*(4), 395–407. https://doi.org/10.1037/str0000362
 :::
 
 ::: {.reference}

@@ -135,27 +135,13 @@
     },
     {
       "file": "chapters/03-limited-attention.qmd",
-      "id": "fig-laptop-distraction",
-      "type": "fig",
-      "line": 104,
-      "body_references": [
-        {
-          "id": "fig-laptop-distraction",
-          "line": 102,
-          "text": "A second experiment asked whether distraction could spread. Different students took paper notes, seated either with or without a view of multitasking laptops used by researchers posing as students. Seeing those screens also reduced comprehension. @fig-laptop-distraction shows the two comparisons: competing activity can affect both its user and nearby learners."
-        }
-      ],
-      "status": "PASS"
-    },
-    {
-      "file": "chapters/03-limited-attention.qmd",
       "id": "fig-sensory-windows",
       "type": "fig",
-      "line": 156,
+      "line": 63,
       "body_references": [
         {
           "id": "fig-sensory-windows",
-          "line": 154,
+          "line": 61,
           "text": "The scenes in @fig-sensory-windows show what different sensory systems make available. A pit viper can detect infrared radiation from a warm animal through heating of a sensitive membrane in its facial pit (Gracheva et al., 2010). A bee can detect ultraviolet contrasts on petals that look uniformly coloured to us; the flower pair uses false colour to reveal such a pattern (Chittka & Menzel, 1992; Koski & Ashman, 2014). Some elephant calls include frequencies below 20 Hz, the conventional lower boundary of human hearing (Payne et al., 1986). European robins can use the inclination of Earth's magnetic field to orient their migratory headings (Wiltschko & Wiltschko, 1972, 2005)."
         }
       ],
@@ -163,14 +149,14 @@
     },
     {
       "file": "chapters/03-limited-attention.qmd",
-      "id": "tbl-attention-architecture",
-      "type": "tbl",
-      "line": 181,
+      "id": "fig-laptop-distraction",
+      "type": "fig",
+      "line": 109,
       "body_references": [
         {
-          "id": "tbl-attention-architecture",
-          "line": 172,
-          "text": "At the organizational level, meetings and dashboards put these design choices into practice by allocating attention before any participant begins to reason. @tbl-attention-architecture traces five design choices from what they make visible to what can be missed:"
+          "id": "fig-laptop-distraction",
+          "line": 107,
+          "text": "A second experiment asked whether distraction could spread. Different students took paper notes, seated either with or without a view of multitasking laptops used by researchers posing as students. Seeing those screens also reduced comprehension. @fig-laptop-distraction shows the two comparisons: competing activity can affect both its user and nearby learners."
         }
       ],
       "status": "PASS"
@@ -179,12 +165,26 @@
       "file": "chapters/03-limited-attention.qmd",
       "id": "tbl-05-1",
       "type": "tbl",
-      "line": 204,
+      "line": 180,
       "body_references": [
         {
           "id": "tbl-05-1",
-          "line": 196,
-          "text": "Use @tbl-05-1 to match the redesign to the failure: protecting focus addresses distraction, whereas an issue excluded from the agenda needs a route into discussion."
+          "line": 169,
+          "text": "In @tbl-05-1, start with the evidence you needed. The question in the middle column helps identify which change is worth trying."
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "file": "chapters/03-limited-attention.qmd",
+      "id": "tbl-attention-architecture",
+      "type": "tbl",
+      "line": 199,
+      "body_references": [
+        {
+          "id": "tbl-attention-architecture",
+          "line": 190,
+          "text": "Agendas, roles, and displays create an **attention architecture** by giving some observations a route into the decision. A meeting that starts with \u201cHow do we cut costs?\u201d gives people reasons to bring prices, headcount, and time estimates. To examine what a cut could put at risk, give the agenda a question about service, safety, or learning and ask someone to bring evidence. In @tbl-attention-architecture, consider what each design choice makes easy to notice before any vote."
         }
       ],
       "status": "PASS"
@@ -3671,13 +3671,13 @@
     },
     {
       "file": "chapters/03-limited-attention.qmd",
-      "id": "fig-attention-bottleneck",
-      "line": 95
+      "id": "fig-attention-filter",
+      "line": 57
     },
     {
       "file": "chapters/03-limited-attention.qmd",
-      "id": "fig-attention-filter",
-      "line": 148
+      "id": "fig-attention-bottleneck",
+      "line": 70
     },
     {
       "file": "chapters/05-expectations.qmd",

@@ -1495,6 +1495,10 @@ Feldman, H., & Friston, K. J. (2010). Attention, uncertainty, and free-energy. F
 :::
 
 ::: {.reference}
+Feng, X., Hu, Q., Ye, C., & Hu, Z. (2025). Task difficulty modulates the effect of eye contact on word memory in females. *BMC Psychology, 13*, Article 12. https://doi.org/10.1186/s40359-024-02301-8
+:::
+
+::: {.reference}
 Festinger, L., & Carlsmith, J. M. (1959). Cognitive consequences of forced compliance. Journal of Abnormal and Social Psychology, 58(2), 203-210.
 :::
 
@@ -1655,6 +1659,10 @@ Friston, K. J., FitzGerald, T., Rigoli, F., Schwartenbeck, P., & Pezzulo, G. (20
 :::
 
 ::: {.reference}
+Fullwood, C., & Doherty-Sneddon, G. (2006). Effect of gazing at the camera during a video link on recall. *Applied Ergonomics, 37*(2), 167–175. https://doi.org/10.1016/j.apergo.2005.05.003
+:::
+
+::: {.reference}
 Gaertner, S. L., Mann, J. A., Dovidio, J. F., Murrell, A. J., & Pomare, M. (1990). How does cooperation reduce intergroup bias? *Journal of Personality and Social Psychology, 59*(4), 692–704. https://doi.org/10.1037/0022-3514.59.4.692
 :::
 
@@ -1788,6 +1796,10 @@ Gingerich, A. C., & Lineweaver, T. T. (2014). OMG! Texting in class = U fail :( 
 
 ::: {.reference}
 Ginges, J., Atran, S., Medin, D., & Shikaki, K. (2007). Sacred bounds on rational resolution of violent political conflict. *Proceedings of the National Academy of Sciences, 104*(18), 7357–7360. https://doi.org/10.1073/pnas.0701768104
+:::
+
+::: {.reference}
+Glenberg, A. M., Schroeder, J. L., & Robertson, D. A. (1998). Averting the gaze disengages the environment and facilitates remembering. *Memory & Cognition, 26*(4), 651–658. https://doi.org/10.3758/BF03211385
 :::
 
 ::: {.reference}
@@ -2467,6 +2479,10 @@ Kahneman, D., Wakker, P. P., & Sarin, R. (1997). Back to Bentham? Explorations o
 :::
 
 ::: {.reference}
+Kajimura, S., & Nomura, M. (2016). When we cannot speak: Eye contact disrupts resources available to cognitive control processes during verb generation. *Cognition, 157*, 352–357. https://doi.org/10.1016/j.cognition.2016.10.002
+:::
+
+::: {.reference}
 Kappes, H. B., & Oettingen, G. (2011). Positive fantasies about idealized futures sap energy. *Journal of Experimental Social Psychology, 47*(4), 719–729. https://doi.org/10.1016/j.jesp.2011.02.003
 :::
 
@@ -2803,7 +2819,11 @@ Lerner, J. S., & Tetlock, P. E. (1999). Accounting for the effects of accountabi
 :::
 
 ::: {.reference}
-Leroy, S. (2009). Why is it so hard to do my work? The challenge of attention residue when switching between work tasks. Organizational Behavior and Human Decision Processes, 109(2), 168-181.
+Leroy, S. (2009). Why is it so hard to do my work? The challenge of attention residue when switching between work tasks. *Organizational Behavior and Human Decision Processes, 109*(2), 168–181. https://doi.org/10.1016/j.obhdp.2009.04.002
+:::
+
+::: {.reference}
+Leroy, S., & Glomb, T. M. (2018). Tasks interrupted: How anticipating time pressure on resumption of an interrupted task causes attention residue and low performance on interrupting tasks and how a “ready-to-resume” plan mitigates the effects. *Organization Science, 29*(3), 380–397. https://doi.org/10.1287/orsc.2017.1184
 :::
 
 ::: {.reference}
@@ -3096,6 +3116,10 @@ Martignon, L., Katsikopoulos, K. V., & Woike, J. K. (2008). Categorization with 
 
 ::: {.reference}
 Martin, C. F., Bhui, R., Bossaerts, P., Matsuzawa, T., & Camerer, C. (2014). Chimpanzee choice rates in competitive games match equilibrium game theory predictions. Scientific Reports, 4, 5182.
+:::
+
+::: {.reference}
+Masjutin, L., Bangemann, A., Reimann, L., & Maier, G. W. (2024). Fatigued individuals show increased conformity in virtual meetings. *Scientific Reports, 14*, Article 18807. https://doi.org/10.1038/s41598-024-69786-6
 :::
 
 ::: {.reference}
@@ -3707,6 +3731,10 @@ Phelps, E. A., Delgado, M. R., Nearing, K. I., & LeDoux, J. E. (2004). Extinctio
 :::
 
 ::: {.reference}
+Phelps, F. G., Doherty-Sneddon, G., & Warnock, H. (2006). Helping children think: Gaze aversion and teaching. *British Journal of Developmental Psychology, 24*(3), 577–588. https://doi.org/10.1348/026151005X49872
+:::
+
+::: {.reference}
 Phillips, D. P., Ruth, T. E., & Wagner, L. M. (1993). Psychology and survival. *The Lancet, 342*(8880), 1142–1145. https://doi.org/10.1016/0140-6736(93)92124-C
 :::
 
@@ -4268,6 +4296,10 @@ Shiv, B., Carmon, Z., & Ariely, D. (2005). Placebo effects of marketing actions:
 
 ::: {.reference}
 Shleifer, A., & Vishny, R. W. (1997). The limits of arbitrage. Journal of Finance, 52(1), 35–55.
+:::
+
+::: {.reference}
+Shockley, K. M., Gabriel, A. S., Robertson, D., Rosen, C. C., Chawla, N., Ganster, M. L., & Ezerins, M. E. (2021). The fatiguing effects of camera use in virtual meetings: A within-person field experiment. *Journal of Applied Psychology, 106*(8), 1137–1155. https://doi.org/10.1037/apl0000948
 :::
 
 ::: {.reference}
@@ -4844,6 +4876,10 @@ van Laer, T., de Ruyter, K., Visconti, L. M., & Wetzels, M. (2014). The extended
 
 ::: {.reference}
 van Vliet, M. H. M., Penfornis, K. M., Gebhardt, W. A., von Haeseler, E. F., Chavannes, N. H., Versluis, A., & Meijer, E. (2026). The effect of identity-related interventions on physical activity- and smoking-related identities and behavior: A mixed-methods systematic review. *Systematic Reviews, 15*, Article 106. https://doi.org/10.1186/s13643-026-03103-2
+:::
+
+::: {.reference}
+van Zoonen, W., & Scharp, Y. S. (2025). Managing daily work intrusions: An intervention to reduce attention residue and exhaustion. *International Journal of Stress Management, 32*(4), 395–407. https://doi.org/10.1037/str0000362
 :::
 
 ::: {.reference}

@@ -204,7 +204,7 @@ For the student, beginning the comparison will accomplish little if every new me
 
 Checking can begin with an **external trigger**, such as an alert, or an **internal trigger**, such as boredom or uncertainty. An **attention boundary** therefore needs more than silenced notifications: notice what prompts the detour, reserve realistic time for the intended activity, and adjust interrupting cues. **Time blocking** reserves a period for a chosen activity; **batching** groups similar tasks into planned periods, such as checking email after the writing session. Leave space for breaks and genuine urgent demands. If uncertainty about a study repeatedly precedes checking, mark the unresolved issue or seek the needed explanation. If a rough sentence feels unacceptable, try drafting it before editing. The precommitment tools above can help protect a feasible plan when temptation is predictable; they cannot teach writing skills or create unavailable time.
 
-These changes should address an observed problem. Ward and colleagues (2017) reported lower cognitive performance when participants’ own phones were nearby, but a later meta-analysis found a narrower pattern: pooled impairment appeared for working memory, while other cognitive outcomes showed no significant effect (Parry, 2024). Phone presence and an actual notification are different conditions; [Limited Attention](03-limited-attention.qmd#designed-attention) discusses interruption. Switching away from an unfinished task also creates a distinct difficulty: part of the previous task can remain mentally active—**attention residue**—and reduce performance on the next task (Leroy, 2009).
+These changes should address an observed problem. Ward and colleagues (2017) reported lower cognitive performance when participants’ own phones were nearby, but a later meta-analysis found a narrower pattern: pooled impairment appeared for working memory, while other cognitive outcomes showed no significant effect (Parry, 2024). Phone presence and an actual notification are different conditions; [Limited Attention](03-limited-attention.qmd#designed-attention) discusses interruption. If you have to leave the draft unfinished, the [resumption plan in Chapter 3](03-limited-attention.qmd#attention-residue) gives you a way to set it aside with a concrete next step.
 
 Digital services can also encourage the repetitions through which habits develop. Eyal's (2014) **Hook Model** describes a product-design sequence: **Trigger → Action → Variable reward → Investment**. The last two elements help explain why someone might return after the first visit.
 
@@ -555,10 +555,6 @@ Heath, C., & Heath, D. (2010). *Switch: How to change things when change is hard
 
 ::: {.reference}
 Kwasnicka, D., Dombrowski, S. U., White, M., & Sniehotta, F. (2016). Theoretical explanations for maintenance of behaviour change: A systematic review of behaviour theories. *Health Psychology Review, 10*(3), 277–296.
-:::
-
-::: {.reference}
-Leroy, S. (2009). Why is it so hard to do my work? The challenge of attention residue when switching between work tasks. Organizational Behavior and Human Decision Processes, 109(2), 168-181.
 :::
 
 ::: {.reference}
