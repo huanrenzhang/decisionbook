@@ -33,13 +33,13 @@ Words give another person evidence about what we mean. Their interpretation also
 
 []{#shared-reality-in-communication}
 
-The manager and employees need to establish what problem they are meeting to solve. The feeling that they have a common understanding of the same event is one example of **shared reality** (Echterhoff et al., 2009). That perceived commonality does not require agreement on every issue, and it does not establish truth. Both sides could agree that someone ignored a deadline when the records show that the new date never reached them. Communication must make interpretations clear enough to examine, while evidence tests whether those interpretations fit what happened.
+The manager and employees need to establish what problem they are meeting to solve. The feeling that they understand an event in much the same way is one example of **shared reality** (Echterhoff et al., 2009). Two people could both feel sure that a colleague ignored a deadline when the record shows the revised date never reached her. How can they check what each understood and whether their account fits the evidence?
 
 ## A message is a projection {#communication-as-projection}
 
 Before the manager writes, several things are relevant at once: what happened, why the deadline slipped, who can fix the process, and how people might take the news. A message puts those dimensions into a sequence of words. Opening with “accountability” directs attention differently from opening with the handoff that failed. Even if the manager eventually covers every point, the listeners encounter them one at a time and may give some more attention than others.
 
-Compare Africa and Greenland in @fig-communication-projections. A globe keeps their curved surfaces in proportion. A flat map has to choose which relationships to preserve. **Mercator** preserves local angles, so small shapes retain their proportions, but it greatly enlarges areas at high latitudes. Greenland can look as large as Africa even though Africa is about fourteen times its area. **Gall–Peters** preserves relative area, so that difference is visible, but it stretches or flattens shapes.
+In @fig-communication-projections, follow the northernmost red circle from the globe to each flat map. How does it change relative to the circle nearest the equator? Now compare Africa and Greenland. A globe keeps their curved surfaces in proportion. A flat map has to choose which relationships to preserve. **Mercator** preserves local angles, so small shapes retain their proportions, but it greatly enlarges areas at high latitudes. Greenland can look as large as Africa even though Africa is about fourteen times its area. **Gall–Peters** preserves relative area, so that difference is visible, but it stretches or flattens shapes.
 
 ![One Earth, two projections. The three red circles have equal area on the globe. Mercator enlarges them toward the poles; Gall–Peters preserves their area while changing their shape. Both maps are cropped at 85° north and south. Map data: [Natural Earth](https://www.naturalearthdata.com/).](../figures/communication-projections.svg){#fig-communication-projections fig-alt="A globe and two world maps highlight Africa in a solid fill and Greenland with hatching. Three circles of equal size on the globe appear larger toward the poles on Mercator. On Gall–Peters they change shape but retain equal area. Greenland appears about as large as Africa on Mercator. On Gall–Peters, Africa is about fourteen times the area of Greenland." .phone-fit width=100%}
 
@@ -59,7 +59,7 @@ Imagine this follow-up to the accountability email. Before reading the reply, as
 >
 > **Employee.** I will mark where I thought it passed to the other team. We can check that together.
 
-The reply supplies information the initial message left open. The employee’s paraphrase gives both people a way to check whether they can act on the same understanding.
+Write down what the employee now expects to bring to the meeting. What will the manager do with it? If your answer includes the name of the person responsible for the next handoff, check the exchange again. They have agreed on how to investigate the delay. They have yet to assign responsibility for the next one.
 
 A useful design goal is **recoverability**: give the listener enough information to reconstruct the intended meaning and a way to correct an error. For example, a terse “Fine. Let’s discuss this tomorrow” leaves its tone and purpose uncertain. A fuller message explains the delay and invites a response: “I am too tired to give this a fair hearing tonight. I am not dismissing the concern. Could we discuss it at 09:00 tomorrow? If I have misunderstood what is urgent, tell me now.” The message cannot eliminate ambiguity, but it gives the other person a path to repair it.
 
@@ -75,7 +75,7 @@ Nothing went wrong with the delivery of the original email. What the reply adds 
 
 The transmission model associated with Shannon and Weaver’s mathematical theory of communication (Shannon & Weaver, 1949) explains how a sender transmits a signal through a channel to a receiver and how noise can interfere. Human coordination adds a further task: checking what the receiver understood the signal to mean.
 
-Herbert Clark’s work emphasizes common ground: the shared knowledge, assumptions, and context that speakers use to understand one another (Clark, 1996). Communication requires people to coordinate on what they both know, what they assume, and what has already been established. Clark and Brennan (1991) describe grounding as the process of establishing that people have understood each other well enough for the current purpose.
+Herbert Clark (1996) calls the shared knowledge, assumptions, and context people draw on in conversation **common ground**. **Grounding** is the work of establishing that they have understood one another well enough for the current purpose (Clark & Brennan, 1991). A manager and employee who both feel understood can still leave with different plans. Asking each what happens next gives them a way to check. For this task they can stop once they agree on the handoff, long before they have settled every question about what each knows the other knows, as in [Chapter 24’s account of common knowledge](24-coordination-and-focal-points.qmd#private-mutual-common-knowledge).
 
 Grounding is why conversation includes signals such as “yes,” “I see,” “wait,” “what do you mean?,” “so you are saying…,” nods, pauses, repetition, examples, and repair. These are not meaningless fillers. They are coordination devices. They help participants check whether meaning is shared.
 
@@ -87,32 +87,29 @@ Such **pragmatic inference** goes beyond the literal sentence to infer what a sp
 
 This is especially clear in email and text communication. Kruger and colleagues (2005) found that people overestimate how well they can communicate tone over email. In Study 2, participants sent statements intended to be either sarcastic or serious. For email, senders expected about 78% correct interpretation and receivers judged themselves about 89% accurate, while actual accuracy was about 56%—not statistically distinguishable from the 50% chance benchmark. Voice raised accuracy to about 73%. The striking result is the gap: both sides can feel confident while reconstructing different tones. The sender thinks, “How could they not understand?” The receiver thinks, “How could they write such a thing?”
 
-![Sender forecasts, receiver confidence and observed tone-decoding accuracy. Percentage values are approximate. Kruger et al. (2005), Study 2, 29 dyads.](../figures/tone-decoding-estimates.svg){#fig-communication-calibration-evidence fig-alt="For email, senders forecast about 78 percent, receivers estimate about 89 percent, and observed accuracy is about 56 percent. For voice the corresponding values are 78, 91 and 73 percent. A 50 percent line marks chance accuracy." .phone-fit}
+![Expected and observed accuracy in judging tone in 29 pairs of senders and receivers. Values are approximate. Chance accuracy was 50% in this two-choice task (Kruger et al., 2005, Study 2).](../figures/tone-decoding-estimates-reading.svg){#fig-communication-calibration-evidence fig-alt="For email, senders forecast about 78 percent accuracy, receivers estimated 89 percent, and observed accuracy was 56 percent. For voice the respective values were about 78, 91 and 73 percent." .phone-fit .reading-chart}
 
 In @fig-communication-calibration-evidence, compare each estimate with observed accuracy in the same medium. Voice conveyed tone more accurately in the task, while participants still expected more accuracy than they achieved. A sender who expects that level of accuracy has little reason to rewrite an ambiguous sentence. For the manager, one way to spot the problem is to ask what, exactly, people expect to do at the meeting.
 
-| If a message is easy to misread, add... | Example |
+[]{#tbl-28-recoverability}
+
+Read the manager’s revised email. Mark the words that establish what changed, why the manager called the meeting and what each person should bring.
+
+> We missed the revised deadline. Tomorrow I’d like us to work out how to get a date change to everyone who needs it. Please bring the last date you had and tell us how you learned of it. We’ll compare notes and agree on who will confirm future changes.
+
+If you received this, would you still expect a performance review? Add a sentence that invites a correction. The manager might write, “If this sounds like a performance review, please tell me so I can clear that up before we meet.”
+
+At the meeting, “Which handoff did you think you owned?” gives each person something specific to check. Use @tbl-28-1 to choose a follow-up that could expose the misunderstanding.
+
+| Possible misunderstanding | A question that could reveal it |
 | --- | --- |
-| Context | “I am writing after today’s deadline changed.” |
-| Intent | “My aim is to clarify ownership, not assign blame.” |
-| Relational stance | “I value the work and want us to solve this together.” |
-| Next action | “Please mark the two dates you can meet.” |
-| Repair invitation | “If this lands differently from how I intend, call me.” |
-: Designing a message for recoverability {#tbl-28-recoverability}
+| Two meanings for one term | “Could you show me what you count as a confirmed delivery?” |
+| Tone lost in the email | “I meant to ask about the process. How did it sound to you?” |
+| Projecting my reaction onto you | “I took your short reply as a sign you were upset. What was happening on your side?” |
+| Assuming silence means agreement | “Would you tell me privately which part of this plan, if any, still worries you?” |
+: Repairing misunderstandings about the handoff {#tbl-28-1}
 
-The manager can use the context, intent, and repair prompts in @tbl-28-recoverability to rewrite the email: “Yesterday's delay exposed two handoffs without clear owners. My aim is to repair the workflow, not assign blame. Before tomorrow's meeting, please mark where you believed ownership changed and one constraint I may not see. We will compare the maps, agree on the next handoff, and record unresolved concerns. If you read this as a performance warning, please tell me; that is not the purpose of this meeting.” The revision makes the intended model, evidence request, next action, and correction path visible.
-
-At the meeting, “Which handoff did you think you owned?” will reveal more than “Everyone understands now?” A concrete example lets each person check whether the same words imply the same action. The repairs in @tbl-28-1 address different sources of misunderstanding: a misunderstood term needs an example, while an untested inference about intent needs a question.
-
-
-| Failure | Hidden source | Repair move |
-| --- | --- | --- |
-| Same word, different meaning | Different assumptions or professional models. | Ask for an example and define the term in use. |
-| Tone is misread | Text removes vocal and contextual cues. | State intent explicitly and check interpretation. |
-| Mind-reading hardens | An inference is treated as fact. | Name it as a hypothesis and ask the person. |
-| Agreement is assumed | Silence is interpreted as consent; [local conventions](29-culture-personality-and-identity.qmd#chapter-29-start) are overlooked. | Invite a summary, private response, or explicit concern. |
-| Perspective-taking projects the self | We imagine what we would feel. | Use perspective-getting: ask, listen, and verify. |
-: Grounding failures and repair moves {#tbl-28-1}
+[Local conventions](29-culture-personality-and-identity.qmd#chapter-29-start) can affect which questions people are willing to answer in public.
 
 ## Mind-reading is a hypothesis
 
@@ -158,9 +155,11 @@ At the deadline meeting, the employee hesitates before saying, “I did not know
 
 A meta-analysis of 206 documents involving 24,483 judges found average unaided truth–lie classification of 54 percent, compared with a 50 percent chance benchmark: 47 percent of lies were identified as deceptive and 61 percent of truths as truthful (Bond & DePaulo, 2006). Reviews conclude that nonverbal cues to deception are faint and unreliable (DePaulo et al., 2003; Vrij et al., 2019). A pause, gaze shift, nervous movement, polished delivery, or confident tone does not reliably diagnose deceit. Such behavior can also reflect stress, memory search, language, status, culture, or fear of being disbelieved.
 
-![Beliefs about behavioral “tells” exceed the observed associations for several behaviors. Positive values indicate more of a behavior during deception, observed or believed according to the series. Across nine observed correlations, the largest absolute value is .19; several estimates are heterogeneous. Seven pairs of belief estimates are available, with none reported for nodding or hand movements. Sporer and Schwandt (2007, Figure 1) report the observed associations; their belief estimates came from Zuckerman et al. (1981) and Köhnken (1988).](../figures/lie-cues-belief-gap.svg){#fig-lie-cues-belief-gap fig-alt="A dot plot reproduces nine observed meta-analytic correlations for nonverbal behaviors and, where the source reports them, belief effect sizes for students and professionals. Observed correlations range from minus point one nine to point zero six. Beliefs are often much larger, especially for adaptor, foot and leg, gaze-aversion, blinking, and illustrator cues. The source comparison reports no belief estimates for nodding or hand movements, which are explicitly marked as unavailable." width="96%"}
+In @fig-lie-cues-belief-gap, compare the judgments of students and professionals about foot and leg movements with the observed association. Both groups expected more movement during deception. What did researchers observe?
 
-In @fig-lie-cues-belief-gap, the observed associations are much smaller than many of the belief estimates: expecting a behavior to reveal deception does not make it diagnostic.
+![Observed correlations and beliefs about nine nonverbal cues. Positive values indicate more of a behavior during deception. Sporer and Schwandt (2007, Figure 1) report the observed correlations alongside belief estimates from Zuckerman et al. (1981) and Köhnken (1988). Belief estimates for nodding and hand movements were unavailable.](../figures/lie-cues-belief-gap-reading.svg){#fig-lie-cues-belief-gap fig-alt="Observed correlations range from minus 0.19 to 0.06. Students and professionals both have a belief estimate of 0.56 for foot and leg movements, compared with an observed correlation of minus 0.07. Beliefs also exceed observed associations for blinking, gaze aversion, head movements, smiling, adaptor movements and illustrator gestures. Only observed correlations are available for nodding and hand movements." .phone-fit .reading-chart}
+
+For foot and leg movements, both belief estimates were 0.56. The observed correlation was −0.07. Across all nine cues, the largest absolute observed correlation was 0.19, and several estimates varied across studies. These comparisons draw on different sources. An expectation that a behavior will reveal deception gives the manager little reason to rely on it.
 
 Interview instructions can nevertheless change what people disclose. In a study of 104 participants completing simulated missions, **Asymmetric Information Management (AIM)** instructions explained that detailed accounts made honesty or deception easier to assess. Compared with ordinary instructions, truth tellers supplied more information and liars withheld more, improving statistical classification within the study (Porter et al., 2020). A later online study of simulated insurance claims found more detail from truth tellers but little change from liars (Porter et al., 2022). These results concern information elicitation under particular research conditions, not a reliable test of an individual's honesty. A quiet or sparse account may have many causes. Ask for relevant details, then check them against independent evidence.
 
@@ -184,7 +183,7 @@ Across 25 experiments, Eyal, Steffel, and Epley (2018) found no overall accuracy
 
 Familiarity does not remove the need to ask. The experiments included judgments about a spouse's preferences and attitudes, not just guesses about strangers (Eyal et al., 2018). A partner's past choices provide useful evidence, but “I know you” can become a reason to ignore a changed preference. Check the current answer: “Would you enjoy this, or am I remembering what you used to like?”
 
-For the manager, a useful question is: “When did you learn that the deadline had changed?” That may uncover a missing message rather than reluctance to accept responsibility. Follow with a paraphrase the colleague can correct: “So you were still working toward Friday because the new date was only discussed with the client team?”
+For the manager, a useful question is “When did you learn that the deadline had changed?” Suppose the colleague answers that she saw the new date after finishing her section. Try a paraphrase she can correct. “So you were still working toward Friday because the change to Wednesday was only discussed with the client team?”
 
 Use **ask–listen–reflect–verify** as a practical routine: ask a specific question, listen without completing the answer, reflect what you understood, and invite correction or check the consequential fact. This mnemonic brings together grounding and perspective-getting.
 
@@ -209,9 +208,19 @@ The manager's first email treated understanding as private: the sender knew the 
 
 **Utterance → interpretation → test → correction → shared-enough meaning.**
 
-At the meeting, each person first maps where they believed ownership changed. The manager asks for examples rather than motives. Participants reflect what they heard before defending a view. Differences become visible: one handoff was never defined, one deadline changed without reaching operations, and one employee interpreted an ambiguous sentence through a previous experience of blame. Those differences explain why the same instruction produced different responses. With the missing deadline message and unclear handoff identified, the group can assign the next action while keeping unresolved questions visible.
+At the meeting, each person maps where they believed ownership changed. Comparing the maps exposes two gaps. The client had moved the deadline from Friday to Wednesday. Everyone on the client team knew, but no one had passed the change to operations. Nobody knew who should have sent the new date. An employee had also heard the word “accountability” as a warning because an earlier meeting had ended in blame.
 
-The manager could ask everyone to accept her preferred explanation for the delay. That would be a task for [persuasion](30-persuasion.qmd#chapter-30-start). Here the meeting has achieved something important even if members still disagree about the cause. They know where their accounts differ and who owns the next handoff.
+> **Manager.** I’ll put any new date in the shared calendar.
+>
+> **Colleague.** I thought you would also send it to operations. We only check that calendar when we get a notice.
+
+Before reading on, write the handoff each person now expects. What could you observe the next time a date changes?
+
+> **Manager.** I’ll send the change to the operations lead as soon as the client confirms it. Can you reply with the date your team can deliver?
+>
+> **Colleague.** Yes. If we can’t meet it, I’ll flag that in the reply.
+
+Both people can now say who sends the date and how the other responds. They may still disagree about why the first handoff failed. The manager can check the next exchange against their plan. Whether the colleague feels heard is a separate question, especially if someone has already questioned her reliability.
 
 ## Practice Lab
 
@@ -305,10 +314,6 @@ Kruger, J., & Gilovich, T. (1999). “Naïve cynicism” in everyday theories of
 :::
 
 ::: {.reference}
-Locke, J. (1690). *An essay concerning human understanding*. https://www.gutenberg.org/cache/epub/10616/pg10616.html
-:::
-
-::: {.reference}
 Newton, E. L. (1990). *The rocky road from actions to intentions* [Doctoral dissertation, Stanford University]. https://gwern.net/doc/psychology/cognitive-bias/illusion-of-depth/1990-newton.pdf
 :::
 
@@ -343,3 +348,7 @@ Vrij, A., Hartwig, M., & Granhag, P. A. (2019). Reading lies: Nonverbal communic
 ::: {.reference}
 Zuckerman, M., Koestner, R., & Driver, R. (1981). Beliefs about cues associated with deception. Journal of Nonverbal Behavior, 6, 105–114.
 :::
+
+## Further reading {#further-reading-33}
+
+Locke, J. (1690). *[An essay concerning human understanding](https://www.gutenberg.org/cache/epub/10616/pg10616.html)*.

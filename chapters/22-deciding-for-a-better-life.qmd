@@ -16,7 +16,7 @@ aliases:
 > — Mary Oliver, [“The Summer Day”](https://poets.org/poem/summer-day), 1990
 :::
 
-[]{#opening-question-which-job-produces-the-better-life}Imagine two jobs. Job A pays substantially more, carries status, and requires a long commute with unpredictable evening work. Job B pays less, leaves time for sleep and relationships, and offers work you find more meaningful.
+[]{#opening-question-which-job-produces-the-better-life}Think back to the student weighing two offers in [Chapter 2](02-structuring-a-decision.qmd#chapter-02-start). Suppose she has now spoken to people who work at each firm. Imagine the consulting job, Job A, pays substantially more, carries status, and requires a long commute with unpredictable evening work. The sustainability start-up, Job B, pays less, leaves time for sleep and relationships, and offers work she finds more meaningful. Put yourself in her place.
 
 Suppose you would choose Job A, expect ordinary Tuesdays to be more pleasant in Job B, and look back on taking Job A with pride. Are those answers inconsistent? Before reading on, name one thing you would be willing to give up for the higher salary and one thing you would want to protect.
 
@@ -49,7 +49,7 @@ How life feels while we live it can differ from how we remember and evaluate it.
 
 ## Predicting well-being and choosing a life {#one-word-several-targets}
 
-To compare the jobs, we need to distinguish how an ordinary day feels from how a person evaluates the life it belongs to. **Subjective well-being** includes both: the OECD distinguishes life evaluation, affect, and eudaimonia, or meaning and purpose. Life satisfaction is therefore a measure of subjective well-being, as are reports of daily feelings; they capture different aspects of it (OECD, 2025).
+To compare the jobs, we need to distinguish how an ordinary day feels from how a person evaluates the life it belongs to. **Subjective well-being** includes both. The Organisation for Economic Co-operation and Development (OECD) distinguishes life evaluation, affect, and eudaimonia, or meaning and purpose. Life satisfaction is therefore a measure of subjective well-being, as are reports of daily feelings; they capture different aspects of it (OECD, 2025).
 
 Work on experienced utility adds a distinction across time: what a person predicts, chooses, experiences, and later remembers (Kahneman et al., 1997). Job A could satisfy a valued ambition while reducing sleep and companionship. Following the choice through these stages helps explain why the life we want, the days we live, and the story we later tell need not receive the same verdict.
 
@@ -85,7 +85,7 @@ Kahneman calls these two perspectives the **experiencing self** and the **rememb
 
 **Experienced utility** refers here to the pleasure or discomfort felt as life unfolds. **Affect** describes the feelings involved, such as enjoyment, stress, calm, affection, or boredom. Reports of affect help researchers study experienced utility, while the utility framework asks how good or bad an experience feels and how that changes over its duration. A day can contain both positive and negative affect: engagement at work can coexist with exhaustion, and a loving conversation can include worry.
 
-Experience sampling asks about feelings at selected moments. The Day Reconstruction Method asks people to reconstruct yesterday’s episodes and the feelings associated with them (Kahneman et al., 2004). Both capture aspects of daily experience, and reconstruction draws on memory.[^ch22-affect-measurement] @tbl-well-being-targets shows which question each measure can answer.
+Experience sampling asks about feelings at selected moments. The Day Reconstruction Method asks people to reconstruct yesterday’s episodes and the feelings associated with them (Kahneman et al., 2004). Both capture aspects of daily experience, and reconstruction draws on memory.[^ch22-affect-measurement]
 
 []{#after-the-outcome-memory-edits-experience}
 
@@ -93,9 +93,11 @@ Memory compresses that sequence. In a study of colonoscopy and lithotripsy patie
 
 A later randomized trial tested whether changing the ending could change the memory. Some colonoscopy patients received a brief additional interval during which the instrument remained stationary, producing an ending that was less painful than the preceding part of the procedure. They subsequently remembered the procedure as less unpleasant than patients receiving the usual ending (Redelmeier et al., 2003). The added interval still involved discomfort: the remembered improvement and the additional time spent undergoing the procedure pointed in different directions.
 
-What people remember can also influence what they choose to repeat. In a cold-water experiment, participants experienced a painful 60-second immersion and a longer immersion with the same first minute followed by 30 seconds in gradually warming, still unpleasant water. As @fig-cold-water-better-ending shows, the longer trial added discomfort but improved the ending. Twenty-two of the 32 men in the analyzed student sample chose to repeat it (Kahneman et al., 1993). Peaks and endings can thus shape a later choice even when they give an incomplete account of the time lived through.
+What people remember can also influence what they choose to repeat. In a cold-water experiment, participants experienced two painful immersions. Compare the first 60 seconds of each trial in @fig-cold-water-better-ending, then look at what happens during the extra 30 seconds. Which trial would you choose to repeat?
 
-![Two cold-water protocols; 22 of 32 analyzed participants chose to repeat the longer trial (Kahneman et al., 1993). Temperatures are nominal; the added interval remained painful. The strips show timing, not pain ratings.](../figures/cold-water-better-ending.svg){#fig-cold-water-better-ending fig-alt="The short trial lasts 60 seconds at 14 degrees Celsius. The long trial has the same first minute, followed by 30 seconds during which the water gradually warms toward 15 degrees Celsius." .phone-fit}
+![Two cold-water trials with the same first minute. The strips show time in water at nominal temperatures (Kahneman et al., 1993).](../figures/cold-water-better-ending.svg){#fig-cold-water-better-ending fig-alt="Both trials begin with 60 seconds at 14 degrees Celsius. The short trial ends there. In the long trial, the water gradually warms to 15 degrees Celsius over a further 30 seconds." .phone-fit}
+
+**Twenty-two of the 32 men** in the analyzed student sample chose to repeat the longer trial (Kahneman et al., 1993). The water remained painful during those extra seconds, but the ending was less unpleasant. Peaks and endings can shape a later choice even when they give an incomplete account of the time lived through.
 
 The same tension can arise with pleasant experiences. Imagine a second holiday week that is as enjoyable as the first but adds few distinctive events. It adds pleasant time, yet may add little to the story later told. Planning a family holiday can make this distinction especially visible, because the person choosing and the people having the experience may value its different parts.
 
@@ -146,15 +148,15 @@ Having followed the job through prediction, choice, experience, and reflection, 
 ::: {.callout-note icon=false}
 ## Compare the six questions
 
-| Target | Question it answers | Typical measurement | What it can miss |
-| --- | --- | --- | --- |
-| Predicted utility | How do I expect the outcome to feel? | Forecast before an event | Adaptation, competing events, changing tastes |
-| Decision utility | What value does my choice reveal? | Actual or hypothetical choice | Experience, coercion, mistakes, values not represented in the menu |
-| Experienced utility | How pleasant or unpleasant is the experience? | Experience sampling, affect yesterday, day reconstruction | Long-run meaning, remembered narrative, rare but consequential episodes |
-| Remembered utility | How does the remembering self evaluate this episode? | Retrospective rating | Duration and moment-to-moment variation |
-| Life evaluation | How do I judge my life as a whole? | Life satisfaction or a life ladder | Daily emotional texture and domain-specific hardship |
-| Eudaimonia or meaning | Does life feel worthwhile, purposeful, and coherent? | Meaning, purpose, or worthwhile-activity items | Pleasure, pain, and material constraint |
-: Six targets that should not be collapsed into one happiness score {#tbl-well-being-targets}
+| Target | What to record | What it can miss |
+| --- | --- | --- |
+| Predicted utility | Before dinner, how enjoyable do I expect it to be? | Competing events and changing tastes |
+| Decision utility | When work calls, do I choose to stay at dinner or leave? | Constraints, mistakes and options left out |
+| Experienced utility | During dinner, how pleasant is this moment? | Longer-term meaning and rare events |
+| Remembered utility | Next week, how do I remember the evening? | Duration and changes in feeling |
+| Life evaluation | How satisfied am I with my life overall? | Everyday feelings and specific hardships |
+| Eudaimonia or meaning | How worthwhile does this use of my time feel? | Pleasure, pain and material constraints |
+: Six ways to assess well-being and choice {#tbl-well-being-targets}
 :::
 
 ## The focusing illusion: judging a whole life through one feature {#focusing-illusion}
@@ -183,17 +185,14 @@ Broadening the picture can strengthen the case for the higher-paying job. If the
 
 ## Time, relationships, and social support {#connection-is-part-of-the-outcome}
 
-Fill in one of those evenings. A late request from work might mean missing dinner with a friend who helps you through a difficult week. An extra hour with colleagues could leave your total hours of social contact unchanged. Would it replace the part of the evening that mattered?
+[]{#tbl-relational-well-being}
 
-The contrasts in @tbl-relational-well-being prevent the amount of contact from standing in for its quality or the support it provides:
+A late request at work means missing dinner with a close friend who helps you through a difficult week. Suppose you spend that hour with colleagues instead. Total time with other people stays the same. Which of your answers to these questions might change?
 
-| Construct | What it asks | What it does not establish |
-| --- | --- | --- |
-| Social integration | How many roles, groups, contacts, and forms of participation connect the person to others? | That the ties are supportive, voluntary, or emotionally close. |
-| Perceived support | Does the person believe that practical help, understanding, or care would be available when needed? | That help will arrive, or that a large network exists. |
-| Loneliness | Is there a painful gap between the connection a person wants and the connection they experience? | Social isolation: a person can feel lonely in company or content while alone. |
-| Relationship quality | Do important relationships contain responsiveness, trust, affection, conflict, strain, safety, or repair? | That more contact is better regardless of how the relationship functions. |
-: Four relational measures that should not be used as synonyms {#tbl-relational-well-being}
+- **Social integration.** How many people and groups do you regularly spend time with, and in what roles?
+- **Perceived support.** Who do you believe would listen or offer practical help if you needed it?
+- **Loneliness.** Is there a painful gap between the connection you want and the connection you feel, even in company?
+- **Relationship quality.** Which relationships give you trust and understanding, and which leave you feeling strained or unsafe?
 
 Survey evidence reviewed by Helliwell and Putnam (2004) links family, friendship, community participation, trust, and related social conditions with self-reported well-being. Health, personality, income, neighborhood conditions, and prior well-being can affect both social participation and reported well-being, with influence running both ways.[^ch22-relationships]
 
@@ -270,17 +269,21 @@ A policy evaluation must show who improved, who worsened or left the sample, and
 
 ## A well-being decision audit
 
-The jobs can rank differently on pay, daily experience, purpose, and relationships. A single overall impression can hide which sacrifice produces the apparent advantage. Compare the options across the four fields in @tbl-well-being-decision-audit so that gains in one area can be weighed against sacrifices in another and checked at the later review. Complete one line in each cell; add detail only where it could change the decision.
+The jobs can rank differently on pay, daily experience, purpose and relationships. Suppose the student accepts Job A. In @tbl-well-being-decision-audit, read her first entry, then fill in one line of your own for each remaining field. At the review, put your observations beside the original predictions.
 
-| Core field | Before choosing | At the review |
+[]{#ordinary-tuesday}
+
+| Field | Before choosing | At the four-week review |
 | --- | --- | --- |
-| Ordinary-day experience | What would a representative Tuesday contain—affect, activity, time pressure, pain, rest, and attention? | What did representative days actually contain? |
-| Life evaluation and meaning | How might I evaluate this life or domain, and what would feel worthwhile, purposeful, or coherent? | Did evaluation and meaning move together or diverge? |
-| Material conditions and agency | What happens to income, health, time, safety, rights, reversibility, and future options? | Which constraints improved, persisted, or appeared later? |
-| Relationships | Who gains or loses time, support, autonomy, trust, or relationship quality? | Who was affected, including people omitted from the original forecast? |
-: Four core fields for a usable well-being decision audit {#tbl-well-being-decision-audit}
+| An ordinary day | I expect to keep three of my next four Tuesday dinners with friends and relax once I get there. | I made it to three. A client called during two, and I spent the rest of both evenings checking my phone. Only the third felt restful. |
+| Life evaluation and meaning | What would make this worthwhile? | Did satisfaction and meaning move together? |
+| Material conditions and agency | What will I be able to afford or do? | Which constraints changed? |
+| Relationships | Who will gain or lose time or support? | Whose experience did I overlook? |
+: A job decision before and after the first month {#tbl-well-being-decision-audit}
 
-Below the table, state the most important trade-off, the person with authority to make it, one condition that must not be sacrificed, and a review date. This makes the sacrifice and the decision authority visible.
+The student got the number of dinners exactly right. What did that count miss about the experience? What might she remember about those dinners six months later? Her notes tell her how Job A compared with her forecast. They leave open how those Tuesdays would have felt in Job B.
+
+Now suppose the higher salary lets her pay the rent without borrowing for the first time. What would you enter under material conditions? Would it change what you would give up to protect those evenings? Name the most important trade-off, who can make it, one condition to protect and a review date.
 
 []{#what-appears-to-helpand-what-the-evidence-can-support}
 
@@ -300,7 +303,7 @@ Use the Job A–Job B case or a live reversible decision. Complete the four-fiel
 
 ## Take it forward
 
-The job decision may remain a trade-off: Job A could provide needed security, while Job B could protect time and purpose. Ask both what life would feel like while you live it and what would make you satisfied when you reflect on it. The four-field audit makes that comparison explicit, and the review date gives you a chance to discover whether the ordinary Tuesdays match the ones you imagined.
+The student may still prefer Job A. If what spoils her evening is the possibility of a call at any time, she could ask whether colleagues can take turns covering the evening calls. How much would she give up for a schedule she could count on? [Chapter 36](36-distributive-negotiation.qmd#student-evening-rotation) asks how a change in the terms can affect what she is willing to accept.
 
 []{#bridge-a-better-life-is-not-made-alone}
 

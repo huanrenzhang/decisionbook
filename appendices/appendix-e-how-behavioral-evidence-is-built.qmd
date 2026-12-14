@@ -22,14 +22,14 @@ If the clinic can assign different reminders before appointments take place, it 
 
 The five phases in @tbl-experimental-workflow turn the clinic's question into a study whose decisions and results can be examined. Each leaves a record needed to interpret the next: the question determines the comparison, the design determines what must be recorded, and those records determine which conclusion the analysis can support.
 
-| Phase | What you do | What you preserve |
+| Phase | Key action | Record to carry forward |
 | --- | --- | --- |
-| [**1. Define**](#define-the-question) | Turn the topic into a testable question; define the construct, outcome, comparison, population, and estimand | Research question, theory, hypotheses, construct definitions |
-| [**2. Design**](#design-the-comparison) | Choose the experimental design; create treatments and measures; plan assignment, power, exclusions, and analysis | Protocol, materials, code, design calculation, preregistration, ethics approval |
-| [**3. Implement**](#run-the-study) | Recruit, assign, deliver, measure, and monitor without steering the study toward a preferred result | Recruitment and assignment logs, timestamps, deviations, attrition, treatment fidelity |
-| [**4. Analyze**](#analyze-the-planned-comparison) | Freeze the data, execute the planned analysis, check robustness, and label exploration | Immutable raw data, cleaning scripts, analysis code, output log, deviation record |
-| [**5. Report and preserve**](#report-reproduce-and-extend) | Report estimates and uncertainty, match the claim to the design, share what can be shared, and archive what must be protected | Manuscript, tables and figures, reproducibility package, access conditions, correction path |
-: Running an experimental study from definition to preservation {#tbl-experimental-workflow}
+| [**1. Define**](#define-the-question) | Specify the question and the quantity to estimate. | Hypotheses, constructs, population and outcome |
+| [**2. Design**](#design-the-comparison) | Plan the comparison and analysis. | Protocol, materials, power calculation, preregistration and ethics approval |
+| [**3. Implement**](#run-the-study) | Track assignment, delivery and follow-up. | Recruitment logs, timestamps, deviations and attrition |
+| [**4. Analyze**](#analyze-the-planned-comparison) | Run the planned analysis and flag exploration. | Preserved raw data, code, output and deviations |
+| [**5. Report and preserve**](#report-reproduce-and-extend) | Report estimates and uncertainty within the design’s limits. | Report, reproducibility package, access rules and correction procedure |
+: From an experimental question to a reusable record {#tbl-experimental-workflow}
 
 The [design card](#the-one-page-evidence-design-card) collects the decisions to make before data collection. In the sections below, return to the clinic whenever a technical distinction becomes difficult to follow: what would it change about the reminder comparison?
 
@@ -99,16 +99,16 @@ These measurement decisions determine what the data can tell us about the theory
 
 ### 3. Separate description, prediction, causation, and mechanism
 
-With the outcome defined, return to the question the study is meant to answer. @tbl-claim-families connects each kind of claim to the comparison or check it requires, preventing an accurate prediction from being mistaken for evidence about an intervention.
+With the outcome defined, ask what you want to say about it. In @tbl-claim-families, compare the evidence needed to predict attendance with the evidence needed to change it. You will [test the wording of those claims](#reporting-claim-exercise) when you report the study.
 
-| Claim family | Target question | Design requirement | Common overreach |
-| --- | --- | --- | --- |
-| Description | What happened, to whom, and how variable was it? | Defined population, measure, sampling, missingness | Generalizing beyond the observed population |
-| Association | How do measured variables co-vary? | Transparent adjustment and measurement | Calling an adjusted coefficient an effect |
-| Prediction | How well does a model forecast new observations? | Honest out-of-sample evaluation and distribution-shift checks | Treating predictive importance as a causal lever |
-| Causal effect | What would change under an intervention? | Credible counterfactual and identification assumptions | Treating before–after change as treatment effect |
-| Causal mechanism | Through which pathway did the effect arise? | Variation or evidence that separates pathways | Relabeling a mediator correlation as a process |
-: Claim families require different evidence {#tbl-claim-families}
+| Claim | Question about attendance | Evidence needed |
+| --- | --- | --- |
+| Description | Who attended, and how often? | Defined population, sampling, measure and missing records |
+| Association | How does attendance vary with distance? | Comparable measures and transparent adjustments |
+| Prediction | Who will attend next month? | Tests on new cases and checks for changes in the population |
+| Causal effect | Does sending a different reminder change attendance? | Credible comparison with what would otherwise happen |
+| Causal mechanism | Does the message work through better comprehension? | Evidence that separates comprehension from other pathways |
+: Five questions a clinic might ask of its attendance data {#tbl-claim-families}
 
 Prediction and causation can point in different directions. An excellent predictor may be impossible or unethical to intervene on. A weak predictor can still be a useful treatment if its manipulated change affects the outcome. “The model predicts who defaults” does not answer “What policy reduces default?”
 
@@ -162,7 +162,7 @@ Ask of every causal claim:
 
 Laboratory and field settings are a separate design choice. A randomized **laboratory experiment** uses a controlled task to examine mechanisms or comparative statics, with conclusions bounded by the task, stakes, participants, and institution. A randomized **field experiment** tests effects in a natural setting, often with less control over treatment delivery and spillovers. Both are randomized experiments in the table above; the setting does not itself establish how treatment was assigned.
 
-A regression discontinuity design needs continuity near the threshold and limited manipulation. Difference-in-differences needs a credible counterfactual trend and attention to timing and heterogeneous treatment effects. An instrumental-variable design needs instrument relevance plus independence, exclusion, and—for the usual LATE interpretation—monotonicity. A natural event is useful only if the process generating exposure supports the comparison.
+A regression discontinuity design needs continuity near the threshold and limited manipulation. Difference-in-differences needs a credible counterfactual trend and attention to timing and heterogeneous treatment effects. An instrumental-variable design requires relevance, independence and exclusion. The usual interpretation as a local average treatment effect (LATE) also requires monotonicity. A natural event is useful only if the process generating exposure supports the comparison.
 
 No design dominates on every dimension. Control can improve internal validity and narrow realism. Field context can increase realism and add uncontrolled pathways. Build a body of evidence whose weaknesses do not all point in the same direction.
 
@@ -212,11 +212,19 @@ That support has a boundary. A patient list excludes people who never reached th
 
 **Random assignment** allocates study participants to treatment conditions by chance. It supports internal validity by separating treatment allocation from pre-existing causes of the outcome. The assigned groups are comparable in expectation, allowing their outcomes to estimate the effect of assignment when implementation and analysis preserve the comparison.
 
-For example, the clinic could recruit volunteers and randomly assign them to the standard or shorter reminder. That design can support a causal conclusion about the volunteers even though their response may differ from other patients'. Conversely, drawing a random sample of patients and then letting staff choose which reminder each receives would leave the treatment comparison open to confounding. Random sampling and random assignment can be used together, but neither substitutes for the other (Stuart et al., 2011).
+[]{#fig-random-sampling-vs-assignment}
 
-![Random sampling supports generalization to the target population; random assignment supports a causal comparison within the evaluation sample.](../figures/random-sampling-vs-assignment.svg){#fig-random-sampling-vs-assignment fig-alt="Target population branches through random sampling into an evaluation sample and people not in the evaluation. Only the evaluation sample proceeds through random assignment to treatment and control groups. External validity and internal validity appear as unboxed side labels beside the corresponding procedures." .phone-fit}
+[]{#two-reminder-designs}
 
-Follow the two forks in @fig-random-sampling-vs-assignment. The first determines who enters the evaluation; the second determines which condition those participants are assigned to. The control group is part of the evaluation sample and must be followed for outcomes. People outside the evaluation are not that control group. The figure shows one possible design: a trial can use random assignment without random sampling, as in the volunteer example above, while requiring a separate argument about generalization.
+Consider two ways the clinic could compare reminders. For each, ask who enters the evaluation, who decides which reminder each patient gets and who stays outside.
+
+**Design A.** The clinic recruits volunteers. A computer randomly assigns each volunteer to the standard reminder or the shorter one. Would a difference in attendance support a causal conclusion about these volunteers? How much would it tell us about patients who declined?
+
+**Design B.** The clinic draws a random sample from its patient list. Staff choose a reminder for each sampled patient based on how likely they think that patient is to miss the appointment. What could explain a difference in attendance even if the reminders worked equally well?
+
+In A, random assignment supports a causal comparison among volunteers. Generalizing to other patients takes a separate argument. In B, random sampling helps describe the listed population, but staff may direct one reminder to patients who were already more likely to miss appointments. The clinic could use both random sampling and random assignment in one study (Stuart et al., 2011).
+
+Consider two patients in A who both get the standard reminder. One volunteered and was assigned to the **control group**. The clinic must follow that patient’s attendance. The other declined to enter the trial and received routine care. That patient stays outside the evaluation. The message alone cannot tell you who belongs in the comparison.
 
 #### Balance groups at the right level {#unit-of-randomization}
 
@@ -373,7 +381,7 @@ To separate these effects, **treatment saturation** designs vary the proportion 
 
 Crépon and colleagues (2013) used this approach to evaluate job-placement assistance across 235 French labor markets. They randomized the proportion of eligible young, educated job seekers offered assistance to 0%, 25%, 50%, 75%, or 100%, then randomized individual offers within the relevant markets. Gains in stable employment visible after eight months were transitory and appeared partly to come at other eligible workers' expense. The study found little net benefit.
 
-The markets receiving no offers were deliberately included and measured as **pure controls**. They are different from the people outside the evaluation in @fig-random-sampling-vs-assignment. Higher-level assignment, buffer areas, or network measurement may also help, but none should be treated as proof that interference has disappeared. State whose outcome depends on whose treatment and whether the study estimates an individual gain, an effect on others, or a broader policy effect.
+The markets receiving no offers were deliberately included and measured as **pure controls**. Like the volunteer assigned to the standard reminder in [clinic design A](#two-reminder-designs), they belonged to the evaluation. Receiving no offers alone would tell us nothing about whether a market belonged to the study. Higher-level assignment, buffer areas, or network measurement may also help, but none should be treated as proof that interference has disappeared. State whose outcome depends on whose treatment and whether the study estimates an individual gain, an effect on others, or a broader policy effect.
 
 #### Evaluation can change behavior {#research-reactivity}
 
@@ -381,15 +389,15 @@ Imagine that clinic staff tell the comparison group it has received the “ordin
 
 **Research reactivity** is the broader problem of participation or measurement changing what is being measured. The following distinctions help identify possible pathways, rather than label every unexpected result after the fact (Shadish et al., 2002).
 
-| Pathway | What might change? | A useful design check |
+| Pathway | Possible change | Design check |
 | --- | --- | --- |
-| Demand characteristics | Participants infer the hypothesis and cooperate with it, resist it, or manage their image. | Use neutral instructions and assess what participants believed the study was testing. |
-| Hawthorne effect | Awareness of study participation or observation changes behavior. | Standardize contact and, where feasible, vary observation separately from treatment. |
-| Compensatory rivalry, or John Henry effect | A comparison group exerts extra effort to compete with a favored treatment group. | Avoid status-laden group labels and record changes in effort or competing assistance. |
-| Resentful demoralization | A comparison group reduces effort because its treatment seems inferior or unfair. | Check perceived fairness and distinguish disappointment from the intended contrast. |
-| Anticipation | People change behavior before treatment because they expect it. | Define the announcement and exposure dates and inspect earlier outcomes. |
-| Survey reactivity | Asking about a choice changes its salience or subsequent enactment. | Consider randomizing survey exposure or using consented administrative outcomes. |
-: Participation can alter the comparison through different pathways {#tbl-research-reactivity}
+| Compensatory rivalry (John Henry effect) | The comparison group tries harder to compete. | Use neutral labels and track extra effort or help. |
+| Resentful demoralization | Perceived unfairness reduces effort. | Ask about fairness and disappointment. |
+| Demand characteristics | Participants try to confirm or resist the presumed hypothesis. | Use neutral instructions and ask what they thought was being tested. |
+| Hawthorne effect | Awareness of observation changes behavior. | Match contact and, where feasible, vary observation separately. |
+| Anticipation | Behavior changes before treatment begins. | Date the announcement and inspect earlier outcomes. |
+| Survey reactivity | A question draws attention to a choice and changes action. | Randomize survey exposure or use consented administrative outcomes. |
+: How participation can alter a comparison {#tbl-research-reactivity}
 
 Use @tbl-research-reactivity to identify which pathways your design needs to address. A systematic review found highly varied evidence under the Hawthorne label, with substantial uncertainty about mechanisms and magnitudes (McCambridge et al., 2014). More specifically, Zwane and colleagues (2011) randomly varied survey exposure across five field studies: surveys increased use of health products in three studies, but the two microlending studies did not detect changes in borrowing. Measurement can matter without having one predictable effect everywhere.
 
@@ -465,7 +473,7 @@ Preregistration, open materials, open code, and registered reports change differ
 
 ### 12. Transport the result only as far as the evidence travels
 
-Suppose the clinic establishes that its new reminder improves attendance. A neighboring clinic wants to adopt it, but serves patients with different needs and uses a different booking system. The original comparison cannot by itself tell that clinic what to expect. The sampling step in @fig-random-sampling-vs-assignment supports inference to a defined population; extending the result to a different setting requires examining what else has changed.
+Suppose the clinic establishes that its new reminder improves attendance. A neighboring clinic wants to adopt it, but serves patients with different needs and uses a different booking system. The original comparison cannot by itself tell that clinic what to expect. Even the random sample in [clinic design B](#two-reminder-designs) represents a particular patient list. Extending a credible effect estimate to a different setting requires examining what else has changed.
 
 “The laboratory is artificial” is not a complete criticism. Every design abstracts. A lab can identify a mechanism that is hidden in the field. A field experiment can be realistic and highly local. A representative sample can improve population description but not guarantee that an intervention effect transports across institutions.
 
@@ -481,18 +489,33 @@ External validity is not a yes/no property of a study. It is an argument support
 
 ### 13. Match the final sentence to the design
 
-@tbl-claim-design-matching shows how wording can preserve or exceed what a design establishes. In particular, an effect of assignment should not become a claim about everyone who receives treatment, and a modeled pattern should not become proof of a human mechanism.
+[]{#reporting-claim-exercise}
 
-| Evidence obtained | Defensible sentence | Sentence to avoid |
-| --- | --- | --- |
-| Cross-sectional association | “X and Y were associated in this sample.” | “X changed Y.” |
-| Out-of-sample predictive accuracy | “The model predicted Y in the held-out sample under this data environment.” | “The important predictors are causal levers.” |
-| Randomized ITT estimate | “Assignment to the offer changed Y by … in the study sample.” | “Receiving treatment has this effect for everyone.” |
-| Valid IV estimate | “For compliers induced by this instrument, treatment changed Y under the stated assumptions.” | “This is the universal treatment effect.” |
-| Laboratory treatment effect | “Under this task, institution, stakes, and sample, treatment changed behavior.” | “Humans always behave this way.” |
-| Simulation result | “Under these model rules and parameters, the mechanism can produce the pattern.” | “The simulation proves the human mechanism.” |
-| Mediator correlation | “The pattern is consistent with the proposed pathway.” | “The mediator caused the effect.” |
-: Examples of matching claims to the evidence and assumptions that support them {#tbl-claim-design-matching}
+[]{#tbl-claim-design-matching}
+
+Imagine that a colleague has drafted the following conclusions. For each, underline the words that go beyond the evidence and write a version you could defend. Use the two teaching examples for items 4 and 5.
+
+1. **Description.** The attendance rate among patients with complete records tells us the rate for all eligible patients.
+2. **Association.** The adjusted association between distance and attendance proves that moving closer would improve attendance.
+3. **Prediction.** The model predicts well on held-out cases, so changing its strongest predictor will change the outcome.
+4. **Assignment.** The [clinic’s randomized comparison](#worked-study-from-question-to-report) tells us how much receiving the reminder helps every patient.
+5. **Participation.** The [school-meal calculation](#school-meals-noncompliance-calculation) shows that meals improve every pupil’s reading score by 5.67 points.
+6. **Laboratory evidence.** The treatment changed behavior in the laboratory, so people always respond this way.
+7. **Simulation.** The model generated the pattern, proving that people use this mechanism.
+8. **Mechanism.** The mediator and the outcome moved together, proving that the mediator caused the effect.
+
+::: {.callout-tip icon=false collapse=true}
+## Compare your revisions
+
+1. We can describe attendance among patients with recorded outcomes. Estimating the overall rate requires assumptions about missing records.
+2. Distance and attendance were associated in this sample after the stated adjustments.
+3. The model predicted attendance in the held-out sample under these conditions. Which intervention would help remains open.
+4. In the simulated clinic study, the estimated difference in attendance compares assignment to the new reminder with assignment to the standard one.
+5. The illustrative ratio is about 5.67 points. A causal interpretation concerns pupils whose receipt changes with the school’s assignment and requires the stated instrumental-variable assumptions, including exclusion and monotonicity. Two schools give little basis for precision.
+6. The laboratory comparison estimates the effect for this sample, task, institution and set of stakes.
+7. Under these rules and parameter values the model can generate the observed pattern.
+8. The association is consistent with the proposed pathway. Other explanations could also account for it.
+:::
 
 For the clinic, the first sentence should identify which reminder groups were compared, how attendance differed, and how uncertain the estimate is. The explanation of why the reminder helped must stay within what that comparison can establish.
 
@@ -524,21 +547,22 @@ The imagined clinic began with an attendance increase that could have had severa
 
 **Question.** Among patients already eligible for a routine appointment, what is the intention-to-treat effect of assignment to a shorter, plain-language reminder, relative to the standard reminder, on attending within thirty days?
 
-**Design specified for this teaching example.** Randomly assign 1,200 eligible patients in equal numbers after eligibility is fixed. The primary outcome is an administrative indicator for attendance within thirty days. The primary estimator is the difference in mean attendance by assignment, with an unpooled standard error and 95% confidence interval. Analyze every assigned patient in the assigned arm; report missing administrative outcomes rather than excluding them silently. Secondary outcomes, subgroup comparisons, and mechanism measures are exploratory unless separately declared.
+Use the selected fields from the design card in @tbl-worked-reminder-design to check who enters the comparison and how the analysis will handle departures from the plan.
 
 | Design-card field | Declared choice |
 | --- | --- |
-| Population | Patients eligible for the appointment under the clinic's existing rule |
-| Treatment and comparison | Plain-language reminder versus standard reminder |
-| Unit and assignment | Individual patient; exactly 600 assignments per arm |
-| Primary outcome | Attendance recorded within thirty days |
-| Estimand | ITT risk difference: assignment to new reminder minus assignment to standard reminder |
-| Main threats | Delivery failure, wrong contact information, spillovers within households, missing administrative records, and outcome-definition errors |
-| Mechanism boundary | The contrast tests the reminder package; it does not separately identify comprehension, fear reduction, salience, or lower friction |
-| Decision rule | Report estimate and interval; the clinic evaluates operational cost, distribution across patient groups, and implementation errors before scaling |
-: Planned design for the simulated reminder study {#tbl-worked-reminder-design}
+| Question | Compare shorter plain-language and standard reminders for patients eligible under the clinic’s existing rule. |
+| Claim family | Causal effect of assignment. |
+| Measure | Administrative record of attendance within thirty days, the primary outcome. |
+| Assignment/comparison | After eligibility is fixed, randomly assign 1,200 patients, exactly 600 per arm. |
+| Estimand | Intention-to-treat difference in attendance probability, new reminder minus standard. |
+| Threats | Failed delivery, incorrect contact details, household spillovers, missing records and outcome errors. |
+| Analysis | Compare mean attendance by original assignment with an unpooled standard error and a 95% confidence interval. Retain every assigned patient in their arm and report missing outcomes explicitly. |
+| Exploratory analyses | Treat secondary outcomes, subgroups and mechanisms as exploratory unless separately declared. The comparison cannot isolate comprehension, fear, salience or friction. |
+| Decision rule | Report the estimate and interval. Before expanding, consider costs, distribution across patient groups and implementation errors. |
+: Selected design commitments for the simulated reminder study {#tbl-worked-reminder-design}
 
-@tbl-worked-reminder-design fixes the reminder comparison, attendance outcome, and analysis before the result is known. The data below are generated with a declared seed and fixed probabilities solely to make that workflow reproducible:
+Here we simulate a **new dataset with complete outcomes** for all 600 patients in each group. The earlier example in @tbl-clinic-assignment-flow illustrated missing records, with outcomes for 594 and 596 patients. Those ten missing outcomes remain unknown. The simulation starts afresh with fixed probabilities and a declared seed so that anyone can reproduce the calculation.
 
 :::: {#math-reminder-simulation}
 ::: {.callout-note .research-lens .mathematical-analysis icon=false collapse=true}
@@ -581,7 +605,7 @@ The generated data contain 380 attendances among 600 control assignments and 417
 ## Study and practice
 
 1. Design a comparison for the clinic that would separate the reminder package's effect from a seasonal change.
-2. Trace a patient through @fig-random-sampling-vs-assignment. Explain how being outside the evaluation differs from assignment to its control group, and when household assignment might be preferable.
+2. In [the two clinic designs](#two-reminder-designs), who enters the study and who assigns the reminder? Explain why two patients who receive the standard reminder in design A can have different roles in the evaluation. When might household assignment work better?
 3. Explain what you would record if some messages were not delivered or some attendance outcomes were missing. Identify which problem changes receipt and which changes observation.
 4. Propose a further comparison that could distinguish comprehension from attention as a mechanism, or an individual benefit from a spillover onto others.
 

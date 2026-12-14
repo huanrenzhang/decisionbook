@@ -647,10 +647,6 @@ Bruner, J. (1990). Acts of meaning. Harvard University Press.
 :::
 
 ::: {.reference}
-Bruner, J. (1991). The narrative construction of reality. *Critical Inquiry, 18*(1), 1–21. https://doi.org/10.1086/448619
-:::
-
-::: {.reference}
 Brunnermeier, M. K., & Oehmke, M. (2013). Bubbles, financial crises, and systemic risk. In G. M. Constantinides, M. Harris, & R. Stulz (Eds.), Handbook of the economics of finance (Vol. 2B, pp. 1221–1288). Elsevier.
 :::
 
@@ -1591,10 +1587,6 @@ Fogg, B. J. (2020). Tiny habits: The small changes that change everything. Hough
 :::
 
 ::: {.reference}
-Follett, M. P. (1940). Constructive conflict. In H. C. Metcalf & L. Urwick (Eds.), *Dynamic administration: The collected papers of Mary Parker Follett* (pp. 30–49). Harper & Brothers. (Address delivered 1925; first published 1926.) https://archive.org/details/dli.ernet.18299
-:::
-
-::: {.reference}
 Food and Agriculture Organization of the United Nations. (2019, September 30). *Chinese sturgeon and caviar industry*. GLOBEFISH. https://www.fao.org/in-action/globefish/news-events/news/news-detail/Chinese-sturgeon-and-caviar-industry/en
 :::
 
@@ -2411,7 +2403,7 @@ Jung, C. G. (1969). *Psychology and religion: West and East* (R. F. C. Hull, Tra
 :::
 
 ::: {.reference}
-Jussim, L., & Harber, K. D. (2005). Teacher expectations and self-fulfilling prophecies: Knowns and unknowns, resolved and unresolved controversies. Personality and Social Psychology Review, 9(2), 131–155.
+Jussim, L., & Harber, K. D. (2005). Teacher expectations and self-fulfilling prophecies: Knowns and unknowns, resolved and unresolved controversies. *Personality and Social Psychology Review, 9*(2), 131–155. https://doi.org/10.1207/s15327957pspr0902_3
 :::
 
 ::: {.reference}
@@ -2955,10 +2947,6 @@ Locke, E. A., & Latham, G. P. (2002). Building a practically useful theory of go
 :::
 
 ::: {.reference}
-Locke, J. (1690). *An essay concerning human understanding*. https://www.gutenberg.org/cache/epub/10616/pg10616.html
-:::
-
-::: {.reference}
 Lodder, P., Ong, H. H., Grasman, R. P. P. P., & Wicherts, J. M. (2019). A comprehensive meta-analysis of money priming. *Journal of Experimental Psychology: General, 148*(4), 688–712. https://doi.org/10.1037/xge0000570
 :::
 
@@ -3235,7 +3223,7 @@ Melby-Lervåg, M., Redick, T. S., & Hulme, C. (2016). Working memory training do
 :::
 
 ::: {.reference}
-Mellers, B., Stone, E., Atanasov, P., Rohrbaugh, N., Metz, S. E., Ungar, L., Bishop, M. M., Horowitz, M., Merkle, E., & Tetlock, P. E. (2014). The psychology of intelligence analysis: Drivers of prediction accuracy in world politics. *Journal of Experimental Psychology: Applied, 20*(1), 1–14.
+Mellers, B., Stone, E., Atanasov, P., Rohrbaugh, N., Metz, S. E., Ungar, L., Bishop, M. M., Horowitz, M., Merkle, E., & Tetlock, P. E. (2015). The psychology of intelligence analysis: Drivers of prediction accuracy in world politics. *Journal of Experimental Psychology: Applied, 21*(1), 1–14. https://doi.org/10.1037/xap0000040
 :::
 
 ::: {.reference}
@@ -3503,11 +3491,11 @@ Nisbett, R. E., Peng, K., Choi, I., & Norenzayan, A. (2001). Culture and systems
 :::
 
 ::: {.reference}
-Nisbett, R. E., & Wilson, T. D. (1977). Telling more than we can know: Verbal reports on mental processes. *Psychological Review, 84*(3), 231–259.
+Nisbett, R. E., & Wilson, T. D. (1977a). The halo effect: Evidence for unconscious alteration of judgments. Journal of Personality and Social Psychology, 35(4), 250–256.
 :::
 
 ::: {.reference}
-Nisbett, R. E., & Wilson, T. D. (1977a). The halo effect: Evidence for unconscious alteration of judgments. Journal of Personality and Social Psychology, 35(4), 250–256.
+Nisbett, R. E., & Wilson, T. D. (1977b). Telling more than we can know: Verbal reports on mental processes. *Psychological Review, 84*(3), 231–259.
 :::
 
 ::: {.reference}
@@ -3976,10 +3964,6 @@ Roediger, H. L., III, & McDermott, K. B. (1995). Creating false memories: Rememb
 
 ::: {.reference}
 Röer, J. P., & Cowan, N. (2021). A preregistered replication and extension of the cocktail party phenomenon: One’s name captures attention, unexpected words do not. *Journal of Experimental Psychology: Learning, Memory, and Cognition, 47*(2), 234–242. https://doi.org/10.1037/xlm0000874
-:::
-
-::: {.reference}
-Rogers, C. R., & Roethlisberger, F. J. (1952). Barriers and gateways to communication. *Harvard Business Review, 30*(4), 46–52. https://digicoll.lib.berkeley.edu/record/70979/files/irla0191.pdf
 :::
 
 ::: {.reference}

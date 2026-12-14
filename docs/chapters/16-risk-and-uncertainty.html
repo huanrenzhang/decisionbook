@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-40922f3b5b0b78c61d0289916be30c13.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2f0b64520798c070da39532f3aaa21d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -720,7 +720,7 @@ window.Quarto = {
 </div>
 <div id="callout-2" class="callout-2-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>For outcomes <span class="math inline">\(x_1,\ldots,x_n\)</span> with probabilities <span class="math inline">\(p_1,\ldots,p_n\)</span>, expected monetary value is</p>
+<p>For outcomes <span class="math inline">\(x_1,\ldots,x_n\)</span> with probabilities <span class="math inline">\(p_1,\ldots,p_n\)</span>, expected monetary value (EV) is</p>
 <p><span class="math display">\[
 EV(X)=\sum_{i=1}^{n}p_i x_i.
 \]</span></p>
@@ -755,7 +755,7 @@ EV(X)=\sum_{i=1}^{n}p_i x_i.
 </div>
 <div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Expected utility theory evaluates a lottery over final wealth or consequences:</p>
+<p>The expected utility (EU) of a lottery over changes in wealth is</p>
 <p><span class="math display">\[
 EU(X)=\sum_{i=1}^{n}p_i u(W+x_i),
 \]</span></p>
@@ -804,14 +804,14 @@ EU=0.5\sqrt{0}+0.5\sqrt{100}=5.
 </div>
 </div>
 </div>
-<p>Start on the chord at average wealth 50 in <a href="#fig-risky-decision-map" class="quarto-xref">Figure&nbsp;<span>16.1</span></a>. The expected utility there is 5. Moving horizontally to the utility curve reaches the sure wealth that gives the same utility. That comparison distinguishes expected utility from utility evaluated at average wealth.</p>
-<div id="fig-risky-decision-map" class="phone-fit quarto-float quarto-figure quarto-figure-center" alt="For the square-root utility example, the midpoint of the chord gives expected utility 5 at mean wealth 50. Utility 5 meets the utility curve at wealth 25, the certainty equivalent. The risk premium is the distance from 25 to 50.">
+<p>In <a href="#fig-risky-decision-map" class="quarto-xref">Figure&nbsp;<span>16.1</span></a>, start at the midpoint of the straight line joining the two lottery outcomes. The lottery’s average wealth is 50 and its average utility is 5. Move horizontally from that point to the curve. Which sure amount gives utility 5? The bracket shows how much expected wealth the decision-maker would give up for that certainty.</p>
+<div id="fig-risky-decision-map" class="phone-fit reading-chart quarto-float quarto-figure quarto-figure-center" alt="With square-root utility, the midpoint of the chord gives expected utility 5 at mean wealth 50. At the same height the curve gives sure wealth 25. The gap between 25 and 50 is a risk premium of 25.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-risky-decision-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="../figures/expected-utility-wealth.svg" class="phone-fit img-fluid figure-img" alt="For the square-root utility example, the midpoint of the chord gives expected utility 5 at mean wealth 50. Utility 5 meets the utility curve at wealth 25, the certainty equivalent. The risk premium is the distance from 25 to 50.">
+<img src="../figures/expected-utility-wealth-reading.svg" class="phone-fit reading-chart img-fluid figure-img" alt="With square-root utility, the midpoint of the chord gives expected utility 5 at mean wealth 50. At the same height the curve gives sure wealth 25. The gap between 25 and 50 is a risk premium of 25.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-risky-decision-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;16.1: Expected utility and the certainty equivalent for a 50–50 lottery over illustrative final wealth of 0 or 100.
+Figure&nbsp;16.1: Expected utility and the certainty equivalent for a 50–50 lottery over final wealth of 0 or 100.
 </figcaption>
 </figure>
 </div>
@@ -871,7 +871,7 @@ Figure&nbsp;16.1: Expected utility and the certainty equivalent for a 50–50 lo
 </div>
 <div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Knowing that a gamble pays half the time differs from having too little information to assess its chances. Hsu and colleagues (2005) found that greater ambiguity was associated with stronger fMRI responses in the amygdala and orbitofrontal cortex and weaker responses in the striatum. This shows that missing probability information can change how a choice is processed; it does not directly measure dopamine or establish that ambiguity “switches off” reward signaling.</p>
+<p>Knowing that a gamble pays half the time differs from having too little information to assess its chances. Hsu and colleagues (2005) found that greater ambiguity was associated with stronger responses measured by functional magnetic resonance imaging (fMRI) in the amygdala and orbitofrontal cortex and weaker responses in the striatum. This shows that missing probability information can change how a choice is processed; it does not directly measure dopamine or establish that ambiguity “switches off” reward signaling.</p>
 <p>The <a href="../chapters/21-habits-wanting-and-self-control.html#uncertain-rewards-and-near-misses">uncertain-reward discussion in Chapter 21</a> concerns a different question: how anticipation and apparent progress can sustain pursuit even when many attempts bring no reward.</p>
 </div>
 </div>
@@ -908,7 +908,10 @@ Figure&nbsp;16.1: Expected utility and the certainty equivalent for a 50–50 lo
 </section>
 <section id="worked-application-should-we-insure-this-exposure" class="level2">
 <h2 data-anchor-id="worked-application-should-we-insure-this-exposure">Match risk exposure to the capacity to bear it</h2>
-<p>Return to the insurance quote. Declining it saves money the team can use elsewhere, but accepting an unaffordable loss could interrupt the very service that money supports. The team needs to identify which exposure it can carry and which protection the contract actually buys. Four questions organize that comparison:</p>
+<p>Return to the insurance quote. Suppose, for illustration, that the organization starts with 100 units of resources and faces a 10% chance of losing all 100. For a premium of 12, the insurer would reimburse the full loss immediately. Would you pay 12 to cover an expected loss of 10?</p>
+<p>Without cover, the organization ends with 100 units nine times in ten and zero the rest of the time. Its expected resources are <strong>90</strong>. With cover it ends with <strong>88</strong> in either case. If the team values each additional unit equally, which option would it choose?</p>
+<p>Now try the square-root utility function from the lottery. Without cover, utility is 10 when nothing happens and zero after a loss, so expected utility is <strong>9</strong>. With cover, utility is the square root of 88, about <strong>9.38</strong>, for certain. Paying the premium lowers expected resources but raises expected utility under this assumption.</p>
+<p>With linear utility the team would decline the policy. How well does either utility function capture the priorities of this organization? The finance team can give a more concrete account by asking what happens to payroll and client services if resources run out. Four questions help it judge the actual quote.</p>
 <ol type="1">
 <li><strong>Exposure:</strong> list final consequences—restoration cost, interrupted service, legal liability, reputation, and possible ruin—not only the insurer’s payout.</li>
 <li><strong>Probability:</strong> use base rates for comparable organizations, internal controls, and uncertainty ranges. Separate known event frequency from model uncertainty.</li>
@@ -1054,54 +1057,47 @@ EV=\sum_{n=1}^{\infty}2^{-n}2^n
 <div id="tbl-risk-elicitation" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-risk-elicitation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;16.1: Common risk-elicitation methods and what travels with them
+Table&nbsp;16.1: What five risk tasks measure
 </figcaption>
 <div aria-describedby="tbl-risk-elicitation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
 </colgroup>
 <thead>
 <tr class="header">
-<th>Method</th>
-<th>What the participant does</th>
+<th>Method and choice</th>
 <th>What it can reveal</th>
-<th>Main identification limits</th>
+<th>What complicates the inference</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Certainty-equivalent elicitation</td>
-<td>States or selects a sure amount equally attractive to a lottery</td>
-<td>A point or interval of indifference</td>
-<td>Open responses invite rounding, anchoring, strategic answers, and misunderstanding</td>
+<td><strong>Certainty equivalent</strong><br>Match a sure amount to a lottery.</td>
+<td>Point or range of indifference</td>
+<td>Rounding, anchors, misunderstanding or strategic answers</td>
 </tr>
 <tr class="even">
-<td>Multiple price list</td>
-<td>Chooses between safer and riskier lotteries as probabilities or payoffs change</td>
-<td>A switching interval for curvature under a model</td>
-<td>Multiple switching, row-order effects, compound lotteries, and assumed functional form</td>
+<td><strong>Multiple price list</strong><br>Choose between lotteries as payoffs or probabilities vary.</td>
+<td>Switching interval for utility curvature under the assumed model</td>
+<td>Repeated switches, row order, compound lotteries and model assumptions</td>
 </tr>
 <tr class="odd">
-<td>Ordered lotteries</td>
-<td>Chooses one lottery from a menu with changing mean and variance</td>
+<td><strong>Ordered lotteries</strong><br>Pick from a menu of gambles.</td>
 <td>Coarse ranking of risk taking</td>
-<td>Mean and variance change together; few categories; loss and probability weighting remain confounded</td>
+<td>Mean and variance change together. Loss and probability weights can matter.</td>
 </tr>
 <tr class="even">
-<td>Investment task</td>
-<td>Allocates an endowment between a safe and risky asset</td>
-<td>Continuous risky share</td>
-<td>Portfolio framing, endowment, beliefs, and scale affect the share</td>
+<td><strong>Investment task</strong><br>Divide an endowment between safe and risky assets.</td>
+<td>Share invested in risk</td>
+<td>Framing, scale, endowment and beliefs</td>
 </tr>
 <tr class="odd">
-<td>Bomb risk elicitation task</td>
-<td>Chooses how many reward-bearing boxes to collect while one hidden box destroys earnings</td>
-<td>A discrete risk-taking threshold: the number of boxes selected</td>
-<td>Interface, loss salience, probability knowledge, and task-specific emotion</td>
+<td><strong>Bomb risk elicitation task</strong><br>Choose how many paying boxes to collect. One hidden bomb wipes out earnings.</td>
+<td>Number of boxes chosen</td>
+<td>Interface, loss salience, knowledge of the odds and emotion</td>
 </tr>
 </tbody>
 </table>

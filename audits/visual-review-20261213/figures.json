@@ -1,0 +1,332 @@
+{
+  "fig-master-loop": [
+    "Drop",
+    "The decision map",
+    "The seven verbs and five return arrows fill a page without showing which question changed. End lunch with two possible discoveries about the sellout and the money needed for a move. Keep the five ways a review can change the next choice in Chapter 1 and redirect the four incoming links."
+  ],
+  "fig-sensory-windows": [
+    "Recast",
+    "Four sensory worlds",
+    "Keep the animal illustrations, especially the two views of the flower. Let each pair fit a reading column and move the labels into live text. The 800-pixel mosaic makes the second view easy to miss."
+  ],
+  "fig-laptop-distraction": [
+    "Keep",
+    "Laptop distraction",
+    "The two panels show a cost to the person using the laptop and a cost to a neighbor. Keep the separate samples, group sizes, uncertainty definitions and warning against comparing the sizes of effects across experiments."
+  ],
+  "fig-recognition-two-tone": [
+    "Keep",
+    "First impression",
+    "The patches create an experience the explanation cannot supply. Protect the distance to the grayscale reveal, including in the reader’s table of contents and accessible description."
+  ],
+  "fig-context-b13-demonstration": [
+    "Tighten",
+    "One mark, two readings",
+    "Show each entire row together. Lose the panel headings that tell readers which interpretation to adopt. Ask for the two readings before naming the mark. A narrow drawing can keep the identical middle glyph in both rows."
+  ],
+  "fig-traffic-light-color-context": [
+    "Keep",
+    "The traffic light",
+    "The comparison lets readers inspect the very same patch in two settings. Preserve the shared lens pixels and invite an answer of no perceived change. Move the word “gray” after the first color judgment."
+  ],
+  "fig-recognition-grayscale": [
+    "Keep",
+    "The reveal",
+    "Return to the first image immediately after the reveal. Preserve framing, size and the link back so the reader can try to recover the earlier impression."
+  ],
+  "fig-duck-rabbit-context": [
+    "Tighten",
+    "Duck or rabbit",
+    "Keep this optional test of reversible interpretation. The caption currently identifies both animals on the same screen. Delay their names and directions until after the second attempt."
+  ],
+  "fig-perception-context-lab": [
+    "Recast",
+    "Three perceptual comparisons",
+    "Stack three short demonstrations on phones. Ask for one judgment before revealing equality in each pair. The text currently gives away all three equalities before the image. Keep the geometries exact when splitting the panels."
+  ],
+  "fig-hollow-face-illusion": [
+    "Keep",
+    "The hollow mask",
+    "Motion and the comparison surface carry the demonstration. Keep the descriptive alternative and the linked version for EPUB readers. Add a pause control in the web edition if the loop is retained."
+  ],
+  "fig-predictive-processing-decision": [
+    "Drop",
+    "Predictive processing",
+    "The arrows compress inference, learning and a change in what gets sampled into a single path. Extend the dim-kitchen example. Have the reader switch on the light or avoid the corner. Both can end the surprise. Only one checks where the chair is. Retain the qualifications about precision."
+  ],
+  "fig-choice-blindness-swap": [
+    "Recast",
+    "Choice blindness",
+    "The middle panel puts both faces in their original positions and draws a two-way arrow. Show just the chosen face A beside the face B returned for explanation, with the original alternative smaller if needed. Keep the covert switch explicit and identify the portraits as illustrative."
+  ],
+  "fig-stroop-interference-lab": [
+    "Recast",
+    "Stroop task",
+    "On a phone only the first item in each row is initially visible. Preserve both four-item sequences at a glance and remove the large header bands. Give the instruction above the stimulus and keep an alternative for readers who cannot discriminate the ink colors."
+  ],
+  "fig-daughter-finger-counting": [
+    "Tighten",
+    "Counting on fingers",
+    "Keep the personal observation beside the change from counting to retrieval. Use a smaller inset on desktop and a legible view of the hands on phones. One photograph shows a strategy in use. The change with practice belongs in the text."
+  ],
+  "fig-affect-panda-sea-star": [
+    "Keep",
+    "Panda and sea stars",
+    "Ask for a first allocation before supplying ecological information. Readers need to see both species together. Preserve the distinction between an emotional response and evidence about conservation benefits."
+  ],
+  "fig-subscription-decoy": [
+    "Recast",
+    "Subscription menus",
+    "The bars, prices, choice counts and label “dominated decoy” reveal too much at once. Show one menu for a choice, then align the two groups’ results in a narrow table with the same option on each row. Distinguish zero selections from an unavailable option. Preserve the separate classroom groups and attribution."
+  ],
+  "fig-framing-three-windows": [
+    "Tighten",
+    "Three views of a neighborhood",
+    "Let readers commit to a judgment about the neighborhood before seeing the full street. The lower panorama is visible at once and undermines the reveal. Use a second step or an optional reveal with a clear print break."
+  ],
+  "fig-assumed-choice-eggs": [
+    "Drop",
+    "One egg or two",
+    "Read both questions aloud. Ask which answer becomes awkward in the second version and let the reader restore it. The delivery question then tests whether the reader can spot the same assumption in a purchase."
+  ],
+  "fig-wording-memory-study-redraw": [
+    "Recast",
+    "Wording and later reports",
+    "Stack the two experiments. Give each its own question, outcome, units and sample. Keep the five verbs in the speed panel. Use a distinct neutral mark for the no-question control so it cannot be confused with “contacted.” Keep the absence of broken glass explicit."
+  ],
+  "fig-probability-judgment-map": [
+    "Tighten",
+    "The pool of positive screens",
+    "Keep the common count scale. Make the denominator visible with a total of 4,000 or 5,500 at each bar end and use “meets standard” and “doesn’t” instead of isolated “true” and “false.” Ask for the share among passes before showing the division."
+  ],
+  "fig-monty-hall-two-hosts": [
+    "Recast",
+    "Monty Hall under two rules",
+    "The three-panel cartoon shows only the informed host. Hold the initial pick fixed and compare which games survive a goat reveal under both rules. Keep the fair tie-break and specify the conditioning event. Let the reader compute the two switch rates."
+  ],
+  "fig-regression-conditional-shrinkage": [
+    "Tighten",
+    "Regression toward the mean",
+    "Mark the expected second measurement at −0.8 for an initial −2 to match the branch manager’s bad quarter, or explicitly ask readers to mirror the current +2 example. Keep the scatter so a conditional mean cannot pass for an individual prediction."
+  ],
+  "fig-confidence-accuracy": [
+    "Keep",
+    "Confidence and accuracy",
+    "The increasing gap across four information stages is the finding. Retain the common percentage axis, differentiated point shapes and the reminder that the same judges answered the same questions about one case."
+  ],
+  "fig-risky-decision-map": [
+    "Tighten",
+    "Certainty equivalent",
+    "The horizontal trip from the chord to the curve explains the premium. Put “sure 25” beside its point and “average utility 5” in the adjacent instruction. Make the 25-unit bracket and labels readable at column width."
+  ],
+  "fig-prospect-theory-map": [
+    "Tighten",
+    "Value and probability weights",
+    "Keep the two functions separate. Move the lower panel alongside the explanation of weighting if the reader otherwise has to scroll back. Identify the lower plot as the gains example and compare it with the diagonal at a specified probability."
+  ],
+  "fig-experience-rare-event-sampling": [
+    "Recast",
+    "When a rare loss goes unseen",
+    "The shaded 11–19 interval has no clear job in the revised example. Mark 7 and 15 actual chances of seeing the event on the curves. A point at seven should show about 70% unseen for a 5% loss. Use evenly spaced main ticks and distinguish risky draws from total draws."
+  ],
+  "fig-mental-accounting-evidence-redraw": [
+    "Drop",
+    "Return horizons",
+    "Ask which display readers expect to elicit more investment and reveal the two medians in one sentence. Retain the hypothetical nature of the allocations, 40% versus 90%, 25 per group and the Study 3 citation. Two oversized bars add no information to this contrast."
+  ],
+  "fig-discount-model-crossover": [
+    "Recast",
+    "Two dates for one decision",
+    "This image is already a table. Set it in Quarto with real column headers for the two decision dates. Specify the fixed €100 at month 12 and €120 at month 13. Only the quasi-hyperbolic row reverses under these parameters. Let readers try that row first."
+  ],
+  "fig-discount-factor-functions": [
+    "Tighten",
+    "Discount functions",
+    "Keep the three curves in the optional analysis. Move the two worked boxes to live equations immediately below. Distinguish the value of 1 at zero from the lower limit for a positive delay. The vertical gap contains no intermediate discount factors. Extend the horizontal scale to cover the month-13 calculation."
+  ],
+  "fig-habit-formation-curve": [
+    "Keep",
+    "Time to a plateau",
+    "Retain the criterion line and crossing. The unspecified horizontal units keep the illustrated curve from becoming a universal 66-day schedule. Move the long in-plot label to the caption and retain the restriction to well-fitted cases."
+  ],
+  "fig-reward-prediction-error-shift": [
+    "Tighten",
+    "When the reward arrives late",
+    "Align the expected time in D with the expected time in A–C. Move the omission dip with its cue for the due time, keeping the later reward and burst paired. Retain the shared baseline and explicit schematic status."
+  ],
+  "fig-reward-uncertainty-comparison": [
+    "Keep",
+    "Anticipation under uncertainty",
+    "The ramp during the wait adds a different comparison from the omission trace. Retain the shared timing and identify the dashed condition directly as a 50% chance of the same reward. Keep the two possible endings labeled."
+  ],
+  "fig-cold-water-better-ending": [
+    "Tighten",
+    "The longer cold-water trial",
+    "Preserve the common first 60 seconds and the extra 30. Put the result after the reader chooses which trial to repeat. Keep “warms to” so a gradual change cannot be mistaken for 30 seconds at a fixed 15°C."
+  ],
+  "fig-stag-hunt-belief-payoffs": [
+    "Keep",
+    "Stag Hunt threshold",
+    "The matrix supplies the payoffs and the crossing supplies the belief at which the choice changes. Keep both. Ask for the best response at one probability on each side and allow indifference at 8/13."
+  ],
+  "fig-fairness-entitlements-redraw": [
+    "Recast",
+    "Price changes and fairness",
+    "Use a compact comparison of paired car descriptions first, with sample sizes and the share judging each unfair. Separate the shovel and lettuce scenarios. They change the product and circumstances as well as the reason for the price change. Avoid red and green verdicts."
+  ],
+  "fig-asch-line-comparison": [
+    "Recast",
+    "Line comparison",
+    "The initial phone view shows only the target. Fit all four lines in one view, preserve their relative lengths and positions, and introduce the group answer after the reader chooses. Provide an accessible account of the lengths and a separate explanation of the social task."
+  ],
+  "fig-cultural-market-study-redraw": [
+    "Keep",
+    "Music Lab menus",
+    "These boxes recreate what a participant could see. In the first pair only the counts become visible. In the second the ordering changes as well. Keep one matched pair per view, invented counts labeled and the two contrasts distinct."
+  ],
+  "fig-mimicry-study-redraw": [
+    "Tighten",
+    "Matching movements",
+    "Keep the crossover. Directly label each partner condition, with the two bars for each participant action visible together. Move the isolated p-value into the paragraph discussing both tests. The means alone cannot rank the reliability of the two differences."
+  ],
+  "fig-personal-mimicry-crossed-arms": [
+    "Tighten",
+    "Matching postures",
+    "The strongest use of this personal photo is to ask what readers cannot infer about who moved first. Preserve that question. At 98 pixels wide the distant figure is hard to inspect, so give the photo enough room or allow enlargement."
+  ],
+  "fig-finance-fed-announcement": [
+    "Tighten",
+    "The Fed announcement",
+    "Check the horizontal scale before using this as a clock. The 14:00 label is 65.82% along a 09:30–16:00 span. A linear time axis puts it at 69.23%. Preserve the inherited path. Use event labels and disclose the spacing unless verified timestamps support a reconstruction."
+  ],
+  "fig-finance-challenger": [
+    "Keep",
+    "Challenger and four firms",
+    "The separate markers and the gap in trading are evidence readers need to see. Preserve the halt, individual points and opening-price denominator. Offer a whole-plot view before enlargement and keep the distinction from the previous close in the text."
+  ],
+  "fig-finance-earnings-evidence": [
+    "Tighten",
+    "Earnings surprises",
+    "Keep the event line, the pre-release paths and all ten end labels. Emphasize two extreme deciles and mute the middle eight so readers can trace drift after day zero. Use regular major ticks and keep day 90 as the plotted endpoint. Preserve the approximate digitization note."
+  ],
+  "fig-asset-bubble-feedback": [
+    "Recast",
+    "Price feedback",
+    "Keep one genuine loop. Use three short labels for a price rise, expected resale gains and additional buying. Leave fundamentals, credit and constraints in the surrounding case. Ask which link breaks when buyers expect prices to fall. A price rise alone cannot establish this mechanism."
+  ],
+  "fig-bubble-trader-strategies-redraw": [
+    "Drop",
+    "Trading-rule classifications",
+    "The paragraph already gives all four shares. Keep the two close leaders together and give the resale and unclassified shares in a second clause. Preserve the source, 162 classifications across 18 sessions, fractional ties and consistency criterion. Describe the observed behavior without assigning a permanent type to the trader."
+  ],
+  "fig-finance-september11-futures": [
+    "Keep",
+    "Two news events",
+    "The recovery after the first event gives the second decline meaning. Keep this optional example and the two event markers. Label the price path as an approximate trace, preserving its resolution and the distinction between event time and reception of the news."
+  ],
+  "fig-hotel-elevator-numbering": [
+    "Tighten",
+    "The hotel elevator",
+    "Ask readers which numbers are absent before naming them. Allow a larger inspection of the small reflective panel. The photo documents the numbering. A reason for the omission needs separate evidence."
+  ],
+  "fig-culture-triad-monkey-panda-banana": [
+    "Keep",
+    "Monkey, panda and banana",
+    "Let readers make their pair before hearing the two possible organizing principles. Retain all three objects in one view. A single answer cannot diagnose a person’s culture."
+  ],
+  "fig-culture-honor-study-redraw": [
+    "Tighten",
+    "Regional background and insult",
+    "Keep the four means and show the two within-region contrasts. Use one treatment color consistently for insult in both regions. Keep the assignment, measured upbringing, pooled conditions and sample restrictions explicit. Avoid implying that regions were assigned."
+  ],
+  "fig-elaboration-quadrant": [
+    "Recast",
+    "Motivation and ability",
+    "The two axes earn their place only if readers use them. Put the busy, interested specialist and a well-informed colleague with little reason to care in opposite parts of the plot. Have readers place a third colleague and change the message. Cut the four generic quadrant summaries and keep the dimensions continuous."
+  ],
+  "fig-model-underdetermination": [
+    "Keep",
+    "Three stories for the same points",
+    "The identical cloud under three fits is a visual argument. Show the data alone before revealing the alternatives. Keep common scales, identify time and outcome once, and retain the distinction between synthetic observations and fitted curves."
+  ],
+  "fig-donation-information": [
+    "Keep",
+    "Three donation appeals",
+    "The combined appeal is the revealing third comparison. Ask readers to predict its position before showing it. Keep the $5 endowment, sample, and qualification about the comparison between the two lower means."
+  ],
+  "fig-communication-projections": [
+    "Keep",
+    "Projection and distortion",
+    "Ask the reader to follow a single equal-area reference circle across views and compare Africa with Greenland. Keep the projection names, crop and map credit. Removing the graticules or stretching the panels independently would undermine the comparison."
+  ],
+  "fig-communication-calibration-evidence": [
+    "Tighten",
+    "Email and voice",
+    "Keep sender, receiver and actual performance aligned on a common scale. Label 50% as chance once beside its guide. Increase the type for the three measures at phone width and preserve the approximate values and dyad count."
+  ],
+  "fig-lie-cues-belief-gap": [
+    "Recast",
+    "Beliefs about deception",
+    "Use one clearly readable row per cue with a common horizontal scale. The student and professional symbols obscure one another on the foot and leg row. Offset them vertically without changing their horizontal positions. Keep the two rows with missing beliefs and the qualification about different sources."
+  ],
+  "fig-zopa": [
+    "Keep",
+    "Where agreement is possible",
+    "The length of the interval shows what the negotiators can divide. Keep the €8,000 and €10,000 limits fixed and ask readers how the split changes at two offered prices. Move the no-overlap case into a follow-up question."
+  ],
+  "fig-pareto": [
+    "Keep",
+    "Four feasible packages",
+    "The graphic adds two outside options to the preceding score table. Let readers identify which dot clears both thresholds before reading the answer. Preserve the +40 comparison and clarify that only four packages are available. Shading alone does not make every point feasible."
+  ],
+  "fig-contract-state-payoffs": [
+    "Keep",
+    "Payoffs with and without approval",
+    "The adjacent table answers a question about expected value. This figure isolates the change in payoff at approval under D and E. Retain both comparisons, common scale, units and exclusion of effort costs. Ask for the two increments first."
+  ],
+  "fig-vaccination-plans": [
+    "Drop",
+    "Reminder and planning prompt",
+    "The central distinction is between a raw 4.0-point difference and an adjusted estimate of 4.2 points. Give both in the passage with the two group rates, denominators, adjusted interval and citation. The bars display only the raw comparison."
+  ],
+  "fig-mpg-fuel-use": [
+    "Keep",
+    "MPG and fuel consumed",
+    "The curve makes the unequal savings for the same ten-MPG improvement visible. Keep 100 miles fixed and both pairs labeled. Ask which vehicle to replace before revealing gallons saved."
+  ],
+  "fig-choice-architecture-simplified-remote": [
+    "Tighten",
+    "Masked controls",
+    "Keep the side-by-side comparison. Ask the reader to name one task that becomes easier and one task the masking prevents. Make the controls large enough to inspect on a phone. Keep this as an illustration of a design choice."
+  ],
+  "fig-bias-and-noise": [
+    "Tighten",
+    "Bias and noise",
+    "Let position and dispersion do the work. Use shared row and column labels and enlarge the four targets. Keep the benchmark definition here and explain level, pattern and occasion noise beside the audit. The targets cannot distinguish those sources."
+  ],
+  "fig-ai-same-forecast-different-values": [
+    "Recast",
+    "The same rain forecast",
+    "Put both cutoffs on one probability scale and let the reader vary the forecast. At 30% only A moves indoors. At 20% or 60% one organizer is indifferent. Leave the loss calculations in the paired table and remove the repeated explanations from the graphic."
+  ],
+  "fig-ai-risk-is-not-benefit": [
+    "Keep",
+    "Dropout risk and outreach",
+    "The horizontal gaps reverse the ranking by untreated risk. Ask readers to rank the groups twice. Keep both pairs of hypothetical rates and distinguish percentage points from percentage change. Explain that these are assumed group effects."
+  ],
+  "fig-schelling-emergence": [
+    "Tighten",
+    "A sequence of neighborhoods",
+    "Keep the actual three grids, seed, counts and definitions. At phone width stack the grids in the same orientation with shared labels. Numbering establishes the order without the tiny linking arrows. This is one run."
+  ],
+  "fig-random-sampling-vs-assignment": [
+    "Recast",
+    "Sampling and assignment",
+    "The branching chart makes a randomized experiment look dependent on drawing a random sample. Use the clinic’s two contrasting designs. Ask who enters, who gets which reminder, and who stays outside. Preserve the contrast with a control patient, including the later references in the spillover example and exercise."
+  ],
+  "fig-selected-literature-simulation": [
+    "Tighten",
+    "Which results become visible",
+    "Keep both histograms with identical bins and scales and one shared line for the true effect. Emphasize the two denominators. Label the four selected negative estimates so the small left tail remains visible. Retain the seed, selection rule and simulated status in the text."
+  ]
+}

@@ -5,7 +5,7 @@ comments: false
 
 This book grew from courses in *Behavioral Economics* and *Decision, Persuasion, and Negotiation* taught and refined over several years. Its central question is practical: how can people make better decisions when attention is limited, the future is uncertain, and other people have goals of their own? The chapters follow that question from individual judgment to conversations, agreements, and institutions.
 
-The book applies a recurring ethical test to messages, choice environments, conversations, agreements, and decision systems. Could we justify the arrangement to the people affected by explaining how it works, whose objective it serves, and what evidence supports it? That justification must also address their ability to refuse, correct, or revise it.
+The book applies a recurring ethical test to messages, choice environments, conversations, agreements, and decision systems. Could we justify the arrangement to the people affected by explaining how it works, whose objective it serves, and what evidence supports it? A customer who wants to cancel should be able to stop the next payment. A resident whose property record is wrong needs a way to challenge it and someone who can make the correction. Whether people can exercise those choices is part of judging how well a design works.
 
 ## About the Author
 

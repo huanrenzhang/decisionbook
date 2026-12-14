@@ -18,6 +18,8 @@ The following questions help turn a memorable result into a claim we can evaluat
 
 Begin by asking what the training claim promises. Reporting that participants improved is **descriptive**; using their earlier results to forecast later performance is **predictive**. Saying that the programme produced the improvement is **causal**, while explaining how it did so is **mechanistic**. Extending the conclusion to other people or workplaces adds a claim of **generality**. These claims require different kinds of evidence.
 
+The question also changes when you move from studying a result to making a decision. [Chapter 1](chapters/01-understanding-decision-making.qmd#chapter-01-start) asks how a manager actually chooses a course and what would justify the purchase. [Chapter 42](chapters/42-deciding-with-data-and-ai.qmd#chapter-42-start) asks what an analysis could contribute. Diagnosing where performance falters might locate the problem in one task. Showing that training will help with that task requires a further comparison.
+
 The training participants might improve because of the programme, because unusually motivated people enrolled, or because a temporary slump ended. An association between attendance and improvement would not separate those explanations. Even a credible causal effect would leave questions about why the programme worked and whether it would work elsewhere.
 
 ## Examine the comparison, measure, and estimate {#read-each-boundary-in-four-moves}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="696" viewBox="0 0 360 348" data-layout="compact" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Fairness judgments in separate samples</title><desc id="desc">A car surcharge was rated unfair by 71% versus 42% for ending a discount. Responses in two other settings were 82% for a snow shovel and 21% for lettuce.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="12" y="23" font-size="17" fill="#17324d" text-anchor="start" font-weight="700">Judged unfair or very unfair</text>
+<text x="12" y="56" font-size="16" fill="#17324d" text-anchor="start" font-weight="700">Same $200 increase on a scarce car</text>
+<text x="12" y="220" font-size="16" fill="#17324d" text-anchor="start" font-weight="700">Other transactions</text>
+<line x1="12" y1="194" x2="348" y2="194" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="12" y="82" font-size="15" fill="#17324d" text-anchor="start" font-weight="400">List price to $200 above list  (n = 130)</text>
+<rect x="12" y="91" width="280" height="14" fill="#e7edf1"/>
+<rect x="12" y="91" width="198.8" height="14" fill="#176889"/>
+<text x="347" y="104" font-size="16" fill="#17324d" text-anchor="end" font-weight="700">71%</text>
+<text x="12" y="141" font-size="15" fill="#17324d" text-anchor="start" font-weight="400">$200 below list to list price  (n = 123)</text>
+<rect x="12" y="150" width="280" height="14" fill="#e7edf1"/>
+<rect x="12" y="150" width="117.6" height="14" fill="#176889"/>
+<text x="347" y="163" font-size="16" fill="#17324d" text-anchor="end" font-weight="700">42%</text>
+<text x="12" y="246" font-size="15" fill="#17324d" text-anchor="start" font-weight="400">Shovel after a storm, $15 to $20  (n = 107)</text>
+<rect x="12" y="255" width="280" height="14" fill="#e7edf1"/>
+<rect x="12" y="255" width="229.6" height="14" fill="#176889"/>
+<text x="347" y="268" font-size="16" fill="#17324d" text-anchor="end" font-weight="700">82%</text>
+<text x="12" y="305" font-size="15" fill="#17324d" text-anchor="start" font-weight="400">Lettuce, cost and price up $0.30  (n = 101)</text>
+<rect x="12" y="314" width="280" height="14" fill="#e7edf1"/>
+<rect x="12" y="314" width="58.8" height="14" fill="#176889"/>
+<text x="347" y="327" font-size="16" fill="#17324d" text-anchor="end" font-weight="700">21%</text>
+</svg>

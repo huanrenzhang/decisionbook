@@ -16,13 +16,11 @@ aliases:
 > — Michel de Montaigne, [“Of Cannibals,” *Essays*](https://www.gutenberg.org/cache/epub/3600/pg3600-images.html), 1580, Book I, ch. XXX; Charles Cotton translation revised by W. Carew Hazlitt, 1877
 :::
 
-[]{#opening-puzzle-what-did-the-silence-mean}A senior manager presents a proposal to an international project team and asks, “Does everyone agree?” Nobody speaks, so the manager moves to the next item.
+[]{#opening-puzzle-what-did-the-silence-mean}When a new engineer joined an international project team, she was often the first to question a proposal. Six months later, the senior manager presents a plan and asks, “Does everyone agree?” Nobody speaks. After the meeting, the engineer tells a colleague that the plan leaves too little time for testing.
 
-Afterward, a colleague mentions a serious problem that nobody raised in the meeting. The manager is puzzled: why did the team agree to something it thought would fail?
+What happened to the person who used to speak up? Perhaps she still raises concerns in smaller meetings. Perhaps she has learned that objections here should reach the manager privately. Or she may have needed more time to put a technical concern into words in a second language.
 
-Perhaps it never agreed. Junior members may have been waiting for the person with formal responsibility, expecting concerns to be raised privately, or still finding words in a second language. Silence could also have meant agreement.
-
-A decision about the proposal has become a decision about what other people meant. Before adding more facts or blaming the team's attitude, the manager needs to discover how disagreement works here. That is the practical question of this chapter: **what does an action mean to this person, in this relationship and setting?**
+Before deciding how to bring that concern into the discussion, compare the engineer’s behavior in other settings with what happens to other newcomers on this team. Which explanation would each comparison help you check?
 
 ::: {.callout-note .core-idea icon=false}
 ## Core Idea
@@ -37,13 +35,13 @@ Personality describes recurring tendencies; culture and identity help people int
 - Explain how norms, hierarchy, and an organization’s hiring and socialization practices shape what people learn to do.
 - Redesign a meeting so participants can raise concerns and correct a mistaken interpretation of their silence.
 
-The [previous chapter](28-social-influence.qmd#chapter-28-start) asked how people come to agree in public. Here even the meaning of the silence is in dispute. Start with the individual. Does this colleague usually wait in meetings, or is there something about this room, this proposal, or this manager that makes speaking unusual?
+The [previous chapter](28-social-influence.qmd#chapter-28-start) showed how much a manager can miss by taking silence for agreement. Here the engineer has already expressed her concern in private. We need to find out what speaking in the meeting would mean to her.
 
 []{#fig-culture-meaning-map}
 
 ## Personality: recurring patterns across situations {#big-five-personality}
 
-Two colleagues can share a national background and professional identity while differing in sociability, organization, or sensitivity to stress. **Personality traits** describe relatively enduring patterns of thought, feeling, and behavior. Culture concerns shared meanings and practices; identity concerns who someone understands themselves to be. A trait describes a recurring pattern across observations. These distinctions matter when interpreting the opening meeting: a person's usual comfort with speaking, the meaning of public disagreement, and the identity they want to uphold can all influence the same response.
+Two colleagues can share a national background and professional identity while differing in sociability, organization, or sensitivity to stress. **Personality traits** describe relatively enduring patterns of thought, feeling, and behavior. **Culture** concerns shared meanings and practices. **Identity** concerns who someone understands themselves to be. A willingness to challenge the manager may depend on all three.
 
 The **Big Five** summarize broad dimensions of personality, often remembered as *OCEAN*. They describe degrees of a tendency rather than mutually exclusive types. The Big Five Inventory–2 (BFI-2), developed and tested by Soto and John (2017), also distinguishes three narrower facets within each domain. Its labels *open-mindedness* and *negative emotionality* correspond to openness and neuroticism. @tbl-big-five-decisions connects these dimensions to questions a decision maker might investigate; the questions are applications, not a scoring instrument.
 
@@ -62,9 +60,9 @@ The table gives dimensions, not five standards everyone should maximize. A job m
 
 Fleeson (2001) asked people repeatedly to describe their behavior in everyday life. Across three experience-sampling studies lasting two to three weeks, individuals showed substantial variation in how extraverted, agreeable, conscientious, emotionally stable, or open they were from one occasion to another. At the same time, their average patterns were stable across the sampled weeks. Someone can therefore be quieter than colleagues on average while being talkative in many situations. Personality describes the distribution of responses a person tends to show; one moment does not reveal the whole distribution.
 
-For the manager, this changes the evidence to collect. Observe the colleague in smaller meetings, written exchanges, and situations with different authority relationships. If advance questions elicit useful objections, the team has learned how to obtain the needed information. Calling the colleague an introvert would add little unless it improves such predictions. [Chapter 10's Barnum-effect example](10-confirmation-bias-and-motivated-reasoning.qmd#barnum-effect) explains why a description that merely feels recognizable is a weak test of an assessment.
+Suppose the engineer still challenges proposed schedules in design reviews. Is the difference the size of the meeting, who is present, or whether she has seen the plan in advance? Compare occasions when just one of these changes. Calling her an introvert would tell us little about where to look for her next objection. [Chapter 10’s Barnum-effect example](10-confirmation-bias-and-motivated-reasoning.qmd#barnum-effect) illustrates how readily we recognize ourselves in a description that predicts little.
 
-The distinction also matters if the colleague wants to change. Preparing one question for a meeting can help a particular concern get heard. A lasting change in assertiveness would show up across occasions. The research note below considers what inherited differences, personal goals, and interventions can tell us about that longer process.
+If she wants to become more assertive, preparing one question for the next meeting is a place to start. Lasting change would show up across occasions and responsibilities. A single well-timed question might be enough to save the project even if her usual behavior never changes.
 
 Personality's relevance nevertheless extends beyond a single meeting. Soto (2019) attempted to replicate 78 previously reported associations between traits and consequential outcomes. Eighty-seven percent were statistically significant in the expected direction, although replication effects were typically smaller. The replication used cross-sectional self-reports from U.S. online samples. It supports the usefulness of measured traits for describing associations with life outcomes; it cannot establish that changing a trait would cause an outcome to improve. That further question requires evidence about change.
 
@@ -100,7 +98,7 @@ An experiment makes the benefits and costs concrete. Jacques-Hamilton, Sun, and 
 Hardy emphasizes the direction of development; Little helps explain purposeful flexibility along the way. In the opening meeting, a quiet colleague might want to become more assertive, or might simply want this particular risk heard. Preparing one question in advance could serve either aim. Agree on the aim, try the behavior, and examine both its usefulness and its cost. A successful contribution need not require adopting a permanently outgoing identity. A comparison across settings helps establish how much this particular meeting contributed to the response.
 ::::::::
 
-Now ask what silence usually means in this group. Find out when objections are expected, who raises them, and what follows when they do.
+Now consider the second comparison. Do other newcomers also begin by asking questions in public and then take them to colleagues in private? If so, find out what response they saw the first time someone challenged a plan.
 
 ## Culture is a meaning environment
 
@@ -115,12 +113,26 @@ People learn these meanings in language and stories, but also in everyday arrang
 ::: {.callout-note .personal-example icon=false}
 ## From my experience: the numbers hotels leave out
 
-During my travels, I have noticed that some hotels skip 4 or 13 in their room and floor numbering because these numbers are considered unlucky in some cultures. The elevator panel in @fig-hotel-elevator-numbering shows that this hotel has no floors labeled 4 or 13.
+During my travels, I have noticed that some hotels skip numbers when labeling rooms and floors. Look at the elevator panel in @fig-hotel-elevator-numbering. Which numbers are missing?
 
-![Floor numbering in a hotel elevator.](../figures/hotel-elevator-numbering-photo.png){#fig-hotel-elevator-numbering fig-alt="Photograph of a mirrored hotel elevator control panel with floor numbering that skips 4 and 13." width="193" style="width: 193px; max-width: 100%; height: auto;"}
+![Floor numbering in a hotel elevator.](../figures/hotel-elevator-numbering-photo.png){#fig-hotel-elevator-numbering fig-alt="The numbered buttons on the mirrored panel run from 1 to 3, then 5 through 12, then 14 through 18." width="280" style="width: 280px; max-width: 100%; height: auto;"}
+
+The panel skips 4 and 13. Both numbers have unlucky associations in some cultures. That gives me a possible explanation. To find out why this hotel chose the numbering, I would need to ask the people who made the decision.
 :::
 
-These learned meanings shape a choice before anyone compares its material consequences. A request may be heard as an invitation, a duty, or a test of loyalty, changing whether refusal even feels possible. Asking for help may signal competence in one setting and inadequacy in another. Public praise can likewise be rewarding or embarrassing. In the opening meeting, the manager needs to know what team members expect disagreement to bring: useful discussion, rejection, or damage to their standing.
+A convention is sometimes visible on a wall. Often we discover it only when somebody reacts to a gesture we thought unremarkable.
+
+[]{#personal-story-toasting}
+
+::: {.callout-note .personal-example icon=false}
+## From my experience: saying “cheers” too often
+
+On the drinking occasions I knew in China, we repeatedly toasted one another to express mutual respect and connection. When I went out for beers with colleagues, I carried that habit with me. A German colleague told me: “You cheer too much.”
+
+What felt like a natural expression of respect to me seemed excessive to him. We had brought different expectations about how to be sociable to the same occasion.
+:::
+
+In the project meeting, the manager’s invitation to speak might sound like a request for help, a formality, or a test of loyalty. Each interpretation gives the engineer a different reason to raise her concern now or wait.
 
 Can a familiar cultural cue change how someone interprets a scene? Hong and colleagues (2000) report an experiment in which 303 Hong Kong undergraduates were randomly shown American cultural icons, Chinese cultural icons, or neutral geometric images. They then interpreted a picture of one fish swimming ahead of a group. Was it leading the others or being chased? Chinese-icon exposure shifted judgments toward the group's influence relative to American-icon exposure.
 
@@ -147,9 +159,12 @@ Use cultural knowledge as a **hypothesis generator**: “Silence may protect fac
 
 []{#cultural-dimensions-do-not-diagnose-a-person}
 
-### Comparing cultural patterns
+[]{#comparing-cultural-patterns}
 
-How can we compare cultures without reducing them to national stereotypes? Hofstede's framework began with IBM employee surveys in 1967–1973; later research expanded it to six dimensions. @tbl-culture-national-dimensions summarizes the distinctions (Hofstede, 2011).
+::: {.callout-note .research-lens icon=false collapse=true}
+## Comparing cultural patterns
+
+How can we compare cultures without reducing them to national stereotypes? Hofstede's framework began with surveys of employees at International Business Machines (IBM) in 1967–1973; later research expanded it to six dimensions. @tbl-culture-national-dimensions summarizes the distinctions (Hofstede, 2011).
 
 | Dimension | Cultural emphasis it compares |
 | --- | --- |
@@ -162,6 +177,7 @@ How can we compare cultures without reducing them to national stereotypes? Hofst
 : Six dimensions of national cultural values {#tbl-culture-national-dimensions}
 
 These dimensions describe aggregated values, rather than individual personalities or prescriptions for a firm's structure. Uncertainty avoidance concerns ambiguity, not a known probability of loss; masculinity–femininity concerns values, not a person's sex or gender. For the manager, the dimensions suggest questions about who decides and how much ambiguity a proposal can leave unresolved.
+:::
 
 ## What do people learn to notice?
 
@@ -195,7 +211,7 @@ Culture can develop through **shared learning and adaptation to an environment**
 
 There is no universally best culture. A norm that supports reliable execution may obstruct a task requiring departures from established methods. Its usefulness depends on the current environment, the goal, and whose interests count. Explaining how a practice arose also leaves its ethical justification open: a practice can maintain a hierarchy while harming people within it. The later discussion of participation asks how people can question those arrangements.
 
-Return to the colleague who saw a problem and stayed silent. Perhaps the invitation to speak also raised a question about loyalty. Was this a moment to protect a senior colleague’s standing or to act as the person responsible for a project risk?
+For the engineer, reporting a testing risk might express loyalty to her profession while looking disloyal to the manager who presented the plan. Which commitment is she being asked to honor?
 
 ## Which identities enter a decision? {#lens-1-which-self-or-identity-enters-the-decision}
 
@@ -205,41 +221,13 @@ An **independent self-construal** emphasizes autonomy, bounded individuality, in
 
 The related terms **individualism** and **collectivism** concern cultural emphases on personal autonomy and individual goals, or on group obligations and shared goals (Hofstede, 1980). A cultural pattern and a person's self-construal are different levels of description. A country average does not tell us which commitment this person will prioritize in this decision.
 
-Return to the job offer. An independent framing foregrounds:
-
-- What work expresses my interests?
-- Where will I grow?
-- Which option fits my strengths and ambitions?
-
-An interdependent framing also foregrounds:
-
-- What will this choice require from my family?
-- Which obligations and relationships would it strengthen or strain?
-- What role am I expected to fulfill?
-- Whose opportunity or security depends on my choice?
-
-Each frame brings values and opportunity costs into view. Trouble begins when an adviser treats one self-model as natural and the other as interference.
+Ask the [student comparing two job offers](02-structuring-a-decision.qmd#chapter-02-start) which work best fits her interests and where she expects to grow. Now ask what the working hours would require of her family and whose opportunities would change if she took the job. The first questions bring her individual ambitions into view. The others reveal obligations and opportunities she may value just as much. An adviser who dismisses either set of answers can miss an important cost.
 
 ### Identity changes which goals feel relevant {#identity-turns-what-do-i-want-into-who-are-we}
 
 People define themselves partly through group membership: profession, family, organization, religion, nationality, political community, university, team, or moral group. Social identity theory and self-categorization theory explain how different group identities become salient and reorganize perception and conduct (Tajfel & Turner, 1979; Turner et al., 1987).
 
-One person may evaluate the same proposal as a researcher, teacher, department member, parent, taxpayer, or citizen. Each identity supplies different standards of value and obligation.
-
-Identity can improve decisions:
-
-- “We protect patients.”
-- “People like us report errors early.”
-- “We are scientists; we change our minds when evidence changes.”
-- “A good negotiator prepares questions before claims.”
-
-Identity can also protect a bad model:
-
-- Criticism of **our** strategy becomes disloyalty.
-- Evidence against a political belief becomes an attack on belonging.
-- A profession treats outside knowledge as low status.
-- An “innovative” organization ignores reliability.
-- A “practical” organization dismisses imagination.
+One person may evaluate the same proposal as a researcher, teacher, department member, parent, taxpayer, or citizen. A team that takes pride in reporting errors early gives the engineer a reason to challenge the schedule. A team that treats criticism of *our* plan as disloyalty makes the same action costly. A profession can encourage members to change their minds when evidence changes while discouraging them from listening to outsiders who bring some of that evidence.
 
 Akerlof and Kranton (2000) incorporated identity into economic analysis by showing that acting consistently with an identity can itself carry utility. Oyserman's (2009) identity-based motivation account adds that identity changes how difficulty is interpreted. Difficulty can mean “this is important work people like us persist in” or “this shows that people like me do not belong.”
 
@@ -251,7 +239,10 @@ Can an intervention turn that insight into useful change? Oyserman, Bybee, and T
 
 Behavior can also provide evidence for a revised identity. In a longitudinal study of 1,036 smokers and ex-smokers, identification with quitting predicted later quitting success, while quitting success predicted subsequent identity change (Meijer et al., 2018a). The observational design does not establish either causal direction, but the pattern is consistent with identity developing through practice as well as guiding it. Someone need not first acquire a completely new sense of self before beginning a different routine. [Chapter 39](39-behavior-design.qmd#identity-and-behavior-change) develops this connection between a meaningful identity and a feasible system for action, including the example “I am a nonsmoker.”
 
-Questions about competence and identity arise even in the preschool years, as children begin to evaluate their own abilities and how others see them.
+A correction can also seem to challenge a valued part of who we are. If the engineer hears a question about her test plan as a suggestion that she has no place on the team, she faces an **identity threat**. People can feel a similar threat when an error seems to reveal a lack of ability.
+
+:::::::: {.callout-note .research-lens icon=false collapse=true}
+## Research Lens: what children learn from being right
 
 []{#personal-story-preschool-being-right}
 
@@ -276,6 +267,7 @@ A practical implication is to make room for competence without requiring superio
 At school, a belief such as “I am good at mathematics” can also grow from a local comparison. The same test score can place one student near the top of a class and another near the middle. Using English school records, Murphy and Weinhardt (2020) examined naturally occurring variation in primary-school rank among students with similar measured achievement, accounting for school and subject differences. Higher earlier rank predicted better later achievement and greater confidence in the subject, including after students had moved to secondary school. Rank also predicted subsequent subject choices. Local standing can leave a mark on how people understand their capabilities even after the original comparison group has changed.
 
 This gives feedback two different jobs: locating performance against a substantive standard and explaining progress relative to other people. A teacher can identify which mathematical ideas a pupil understands and which need work without turning a position in this particular class into a permanent identity. In a workplace, likewise, being the least experienced person on an excellent team does not establish a lack of potential. The comparison group helps create the meaning of the result.
+::::::::
 
 Identity is therefore not another preference sitting beside salary, time, and risk. It can change what counts as a cost, which evidence receives trust, and which actions enter the option set.
 
@@ -299,19 +291,18 @@ How acceptable is laughing in a public park, a library, or a job interview? Gelf
 
 The study moves the question beyond whether a country “values conformity”: it asks what people expect others to tolerate in particular settings. Tighter norms were also associated with ecological and historical threats. The samples were not nationally representative, and norm strength was measured rather than randomly changed. These comparisons therefore do not establish that tightening a team's rules will improve its performance.
 
-@tbl-culture-tight-loose translates the distinction into questions for a local setting. The potential trade-offs need evidence from that setting; they are not outcomes guaranteed by the country comparison.
+[]{#tbl-culture-tight-loose}
 
-| Norm environment | What to examine | What else to check |
-| --- | --- | --- |
-| Tighter | Does consistent rule-following prevent consequential errors? | Can people question an obsolete or harmful rule? |
-| Looser | Does tolerance allow useful variation and experimentation? | Can people still rely on essential shared procedures? |
-: Questions to investigate when norms are tighter or looser {#tbl-culture-tight-loose}
-
-A hospital can require strict medication checks while allowing staff to question how work is organized. The practical issue is which departures create danger and which reveal a better procedure.
+A hospital can require strict medication checks while allowing staff to challenge the way work is organized. Which rules need dependable compliance to prevent serious errors? Where might a departure reveal a better procedure? How can staff question a rule that has become dangerous?
 
 Tightness describes the **strength and enforcement of norms**, not their content. A team can be strict about letting junior members speak or strict about preventing them from challenging authority. The same degree of enforcement can sustain very different practices. To understand its decision consequences, identify both the rule and the response to breaking it.
 
-### Culture, creativity, and implementation {#culture-creativity-and-implementation}
+Consider two versions of the project team. In one, failing to disclose a known testing risk calls for an explanation. In the other, questioning a schedule in public calls for an explanation. Both teams enforce a rule. Which one would learn about the problem before committing?
+
+[]{#culture-creativity-and-implementation}
+
+:::::::: {.callout-note .research-lens icon=false collapse=true}
+## Culture, creativity, and implementation
 
 Can the same norms support both discovering an unfamiliar idea and making it work reliably? Chua, Huang, and Jin (2019) surveyed 11,662 respondents across 31 Chinese provinces and analyzed about 3.85 million granted patents from 1990–2013. Tighter provinces had more utility-model patents and fewer invention patents per scientist and engineer, after statistical controls. The authors treated these categories as proxies for incremental and more substantive innovation. Patent categories are imperfect measures of novelty and do not capture every form of innovation. Tightness was measured in 2014–2017, after the patent period, so the comparison cannot establish that tighter norms caused the earlier pattern.
 
@@ -330,6 +321,7 @@ Vohs, Redden, and Rahinel (2013) randomly assigned participants to an orderly or
 
 A later conceptual replication changed the workspace and tasks. Manzi and colleagues (2019) analyzed 100 participants randomly assigned to a tidy or cluttered desk, using alternative-use and standardized creativity measures. They found no significant creativity advantage for disorder. The evidence gives little basis for prescribing messy desks. It also shows why physical order, norm enforcement, and willingness to challenge an idea need separate measures even when everyday language calls all three settings “loose.”
 :::
+::::::::
 
 ## Hierarchy, face, and honor {#lens-3-how-do-hierarchy-and-face-filter-information}
 
@@ -349,11 +341,15 @@ If the senior person speaks first, others do not reveal independent evidence und
 
 Accountable authority needs ways to hear concerns before deciding. Independent judgments before discussion and a private channel for concerns give members alternatives to publicly contradicting the leader. Explicit invitations to junior expertise can help too, provided the response shows that disagreement will be examined on its merits. These procedures reduce how much personal courage it takes to supply information the decision needs.
 
-### Rank, control, and the cost of hierarchy {#rank-control-and-stress}
+[]{#rank-control-and-stress}
+
+::: {.callout-note .research-lens icon=false collapse=true}
+## Rank, control, and the cost of hierarchy
 
 Hierarchy also changes what a person must monitor. A subordinate may anticipate arbitrary demands; a leader may anticipate challenges to their position. Neither burden can be read directly from a job title. Gesquiere and colleagues (2011) examined rank and hormone measures over time in wild male baboons. Higher-ranking males generally had lower glucocorticoid levels, but the highest-ranking males were an exception: their levels were substantially higher than those of second-ranking males. Both access to resources and the costs of maintaining a position can matter. This observational result concerns a particular primate population; it does not establish a universal ladder from low rank to poor health in humans, or make a hormone concentration a complete measure of stress.
 
 Human evidence gives a reason to examine control over demands. Sherman and colleagues (2012) studied samples including government officials and military officers. Leaders reported less anxiety and had lower salivary cortisol than nonleaders; among leaders, greater authority and more total subordinates were associated with a stronger sense of control and lower stress measures. These were observational comparisons, so selection into leadership and other differences remain possible explanations. They do not show that promoting someone will improve their health or that autonomy can cancel material deprivation. They suggest a more useful organizational question than “Who is highest?”: who can influence their workload, obtain support, and respond when demands conflict?
+:::
 
 The source of deference matters too. **Dominance** secures influence through threats or intimidation; **prestige** involves respect for valued skill or knowledge. In newly formed groups completing a task, Cheng and colleagues (2013) found that both were associated with influence, although prestigious participants were better liked. These routes can coexist in one person, and neither a title nor popularity establishes decision competence. In the opening meeting, silence could reflect fear of sanctions or confidence in the manager's expertise. Finding out which is operating changes how to invite useful disagreement.
 
@@ -368,20 +364,23 @@ A public correction can improve a proposal while humiliating the person who pres
 ::: {.callout-note .research-lens icon=false}
 ## Research Lens: testing an honor mechanism {#research-lens-one-bounded-test-of-an-honor-mechanism}
 
-Cohen, Nisbett, Bowdle, and Schwarz (1996) tested an honor mechanism in a 1990s University of Michigan sample of White male students. In @fig-culture-honor-study-redraw, randomly assigned insult and control conditions produced a larger difference in mean cortisol change among students raised in the U.S. South than among those raised in the North. The experiment recruited 173 participants, with 169 included in the cortisol analysis.[^ch29-honor-design]
+Cohen, Nisbett, Bowdle, and Schwarz (1996) studied White male students at the University of Michigan in the 1990s. They randomly assigned students to an insult or control condition and recorded the region where each grew up. Of 173 recruits, 169 entered the cortisol analysis.[^ch29-honor-design] In @fig-culture-honor-study-redraw, compare insult with control within each region before comparing the two differences.
 
-![Between-subject mean cortisol change by randomly assigned insult condition and measured regional upbringing in Cohen et al. (1996, Experiment 2). Insult combines public and private conditions. The White male student sample at one U.S. university included 169 cortisol observations from 173 recruits; exact cell sizes were not reported.](../figures/culture-honor-study-redraw.svg){#fig-culture-honor-study-redraw fig-alt="Grouped bars show mean cortisol change of 42 percent in the southern control group and 79 percent in the southern insult group, compared with 39 percent in the northern control group and 33 percent in the northern insult group." .phone-fit}
+![Mean percentage change in cortisol by assigned condition and region of upbringing in Cohen et al. (1996, Experiment 2). The insult group pools public and private insults. The authors did not report exact cell sizes.](../figures/culture-honor-study-redraw-reading.svg){#fig-culture-honor-study-redraw fig-alt="For students raised in the U.S. South, mean cortisol change was 42 percent in the control group and 79 percent in the insult group. For those raised in the North, the means were 39 and 33 percent, respectively." .phone-fit .reading-chart}
+
+Among students raised in the U.S. South, mean cortisol change was 37 percentage points higher in the insult group. Among those raised in the North, it was 6 points lower. Because upbringing was measured, the experiment leaves open what accounts for this regional difference in responses.
 :::
 
-| Event | Face logic may foreground | Honor logic may foreground | Dignity logic may foreground |
-| --- | --- | --- | --- |
-| Public criticism | Relational standing and mutual face | Whether respect or strength is challenged | Whether the claim is fair to an equal person |
-| Apology | Repair and restoration of interaction | Possible responsibility, strength, or status loss | Ownership without loss of inherent worth |
-| Concession | Harmony and relationship | Reputation and vulnerability to exploitation | Pragmatic trade consistent with equal standing |
-| Insult | Disruption of social order | Threat to reputation requiring response | Offense that need not determine worth |
-: Different cultural logics can assign different stakes to the same exchange {#tbl-culture-face-honor-dignity}
+Suppose the engineer challenges the schedule in front of the team and the manager cuts her off. What might the manager believe is at stake? For each possibility in @tbl-culture-face-honor-dignity, imagine an answer that would lead you to reconsider it.
 
-The different readings of criticism, apology, concession, and insult in @tbl-culture-face-honor-dignity suggest a practical question: **What social value is at stake besides the material outcome—face, honor, dignity, respect, belonging, legitimacy, or status?**
+| Possible concern | What the public challenge might mean | A question to ask the manager |
+| --- | --- | --- |
+| Face | One of us could lose standing in front of the team. | “How would you have felt about raising the same concern in private?” |
+| Honor | Others may think I let a challenge to my authority go unanswered. | “What would the team have made of it if you had let the objection stand?” |
+| Dignity | Everyone deserves a fair hearing, including the person whose plan is questioned. | “Whose account, if anyone’s, did you feel was missing?” |
+: Three possible readings of a public challenge in the project meeting {#tbl-culture-face-honor-dignity}
+
+The manager might have had no concern about standing at all. A pressing deadline could have cut the discussion short. Ask the engineer what she made of the interruption, too.
 
 []{#lens-4-what-does-the-action-mean-in-this-relationship-or-institution}
 
@@ -406,29 +405,11 @@ The same issue arises when organizations use payments to change behavior. The re
 
 Titmuss (1970) argued that paying for blood could alter the meaning of donation. Experimental and meta-analytic evidence indicates that external rewards can sometimes reduce intrinsic motivation, particularly when experienced as controlling, although effects depend on task and reward conditions (Deci et al., 1999). In day-care centers, introducing a fine for late pickup increased lateness; a plausible interpretation is that the sanction converted a social obligation into a priced service (Gneezy & Rustichini, 2000). Bowles (2008) reviews how policies built for purely self-interested agents can crowd out civic or moral motives.
 
-The examples in @tbl-culture-incentive-meaning separate a design’s intended purpose from the meaning it may acquire.
+[]{#tbl-culture-incentive-meaning}
 
-| Design action | Intended purpose | Possible meaning introduced |
-| --- | --- | --- |
-| Bonus for helping colleagues | Increase helping | “Helping is paid extra” or “help is valued” |
-| Monitoring software | Increase compliance | “We do not trust you” |
-| Public ranking | Increase effort | “Colleagues are competitors” |
-| Small gift | Express appreciation | Gratitude, obligation, or attempted influence |
-| Fine | Deter conduct | Moral sanction or purchasable permission |
-: Incentives enter both the payoff and the relationship {#tbl-culture-incentive-meaning}
+Suppose a company pays a bonus for helping a colleague. One employee hears “We value the help you give.” Another hears “Helping is extra work that deserves extra pay.” What would each expect to happen when the bonus ends? Compare subsequent helping with the pattern before the bonus and ask what the change meant to those involved. As with the day-care fine, behavior alone leaves room for more than one interpretation.
 
 The same caution applies to words and gestures. A direct refusal may be received as honesty or disrespect; an apology may acknowledge responsibility or be interpreted as weakness. Ask what the act accomplishes in this relationship, especially when its effect surprises the person who performed it.
-
-
-[]{#personal-story-toasting}
-
-::: {.callout-note .personal-example icon=false}
-## From my experience: saying “cheers” too often
-
-On the drinking occasions I knew in China, we repeatedly toasted one another to express mutual respect and connection. When I went out for beers with colleagues, I carried that habit with me. A German colleague told me: “You cheer too much.”
-
-What felt like a natural expression of respect to me seemed excessive to him. We had brought different expectations about how to be sociable to the same occasion.
-:::
 
 ::::::::
 
@@ -451,18 +432,20 @@ Founders influence these expectations through early decisions about hiring, prio
 
 People also learn after joining. Chatman (1991) followed 171 entry-level auditors in eight large U.S. public accounting firms. Closer value fit was associated with greater later satisfaction and longer tenure in survival analyses. Time with mentors and participation in company social events were associated with stronger alignment after a year and with changes in alignment. Formal training showed no significant association with fit in this sample; much of it concerned standardized auditing skills. These observational findings support examining both selection and socialization, but do not establish that mentoring caused alignment or that formal training is generally ineffective.
 
+These processes suggest two ways the manager could end up with a quiet team. If people who question decisions leave, the team changes even if nobody learns to stay quiet. If newcomers who stay begin raising objections only in private, look at what happens when someone speaks up. To distinguish these accounts, follow the same people over time and find out who left. A survey of today’s team alone misses part of the evidence.
+
 ::: {.callout-note .research-lens icon=false collapse=true}
 ## Research Lens: do founders’ decisions outlast them?
 
-Early choices can also become embedded in structure. Baron and Hannan (2002) followed nearly 200 Silicon Valley technology start-ups from the mid-1990s. Their **employment blueprints** were founders' organizing models, which could be implicit rather than written plans. In @tbl-culture-employment-blueprints, the middle column lists the hiring emphasis followed by the basis of employee attachment; the final column shows how work is coordinated and controlled.
+Early choices can also become embedded in structure. Baron and Hannan (2002) followed nearly 200 Silicon Valley technology start-ups from the mid-1990s. Their **employment blueprints** were founders’ organizing models, sometimes implicit. In @tbl-culture-employment-blueprints, Engineering and Commitment both rely on peer norms. How do they differ in whom they hire and what keeps people attached to the firm?
 
-| Blueprint | Hiring / attachment | Work control |
-| --- | --- | --- |
-| Star | Exceptional potential; challenging work | Professional autonomy |
-| Engineering | Technical skills; challenging work | Peer norms |
-| Commitment | Cultural fit; belonging | Peer norms |
-| Bureaucracy | Role qualifications; work and development | Formal procedures |
-| Autocracy | Task skills; pay | Direct supervision |
+| Blueprint | Hiring criterion | Source of attachment | Work control |
+| --- | --- | --- | --- |
+| Star | Exceptional potential | Challenging work | Professional autonomy |
+| Engineering | Technical skills | Challenging work | Peer norms |
+| Commitment | Cultural fit | Belonging | Peer norms |
+| Bureaucracy | Role qualifications | Work and development | Formal procedures |
+| Autocracy | Task skills | Pay | Direct supervision |
 : Five founding employment blueprints {#tbl-culture-employment-blueprints}
 
 Commitment blueprints were associated with lower failure risk and faster initial public offerings; Star blueprints showed stronger growth in market value after going public. Founding models predicted administrative structures five to ten years later despite leadership changes. These were observational comparisons. Different outcomes favored different models, and an enduring imprint does not establish that preserving it is always best.
@@ -509,37 +492,39 @@ When agreeing on that procedure, ask whose way of speaking is treated as normal 
 Respect for cultural meaning does not require accepting discrimination, coercion, violence, exclusion, or an unsafe hierarchy as “just cultural.” Teams still need explicit standards for safety, truthfulness, consent, non-discrimination, and accountability. Explain their purpose and provide fair ways to challenge their implementation, rather than treating a powerful institution’s preferred standard as culturally neutral.
 
 
-Cross-cultural experience can broaden cognition when people engage and adapt rather than merely travel; living abroad has been associated with creativity under such conditions (Maddux & Galinsky, 2009). If differences remain silent or unsafe, the information never reaches the decision.
+In a study of creativity, the association with living abroad depended in part on adapting to the new environment (Maddux & Galinsky, 2009). Working across backgrounds likewise gives a manager a chance to discover another way of raising concerns, provided someone can explain how it works.
 
 []{#worked-application-redesign-the-silent-meeting}
 
-Return to the opening meeting. Nobody answered a public question after the senior person spoke; that observation leaves agreement, uncertainty, deference, and fear unresolved. Ask privately how concerns are normally raised, then try a process that gives people time and a usable route to respond—for example, collecting independent comments before discussion. Examine whether new concerns emerge and whose concerns still remain unheard. Changing several features together will not reveal their separate effects, but it can expose an interpretation that was previously mistaken for a fact.
+The manager suspects that the engineer fears a public disagreement. Here is one possible private exchange.
 
-Before trying to change another person's response, establish what the situation means to them.
+> **Manager.** I heard you had a concern about the testing schedule. I wondered whether it was difficult to question the plan after I had presented it. How did you see it?
+>
+> **Engineer.** I was still checking the dates. We used to get the schedule the day before. Today was the first time I saw it.
+
+The manager can check when the schedules circulated. Suppose the change coincided with the decline in public questions. Try sharing the next draft a day ahead and see whether concerns arrive before the decision. Retain a private route for concerns. If the engineer questions the plan in writing but still holds back in the meeting, ask how public objections have been received. Earlier access and a safer way to disagree could both matter.
 
 []{#the-culture-and-identity-meaning-audit}
 
-The questions in @tbl-culture-meaning-audit extend that meeting redesign to other consequential decisions:
+The exchange started with a guess about hierarchy and uncovered a possible change in access to information. For another decision, select the question in @tbl-culture-meaning-audit most likely to expose a mistake in your own explanation.
 
-| Audit question | Decision risk it exposes |
+::: {.callout-tip icon=false collapse=true}
+## Four checks on an interpretation
+
+| Check | Question |
 | --- | --- |
-| Which identities are active? | Treating a person as an abstract chooser |
-| What does each option symbolize? | Missing status, loyalty, care, or belonging |
-| What norms determine what can be said? | Mistaking silence for preference |
-| Who can disagree with whom? | Information filtered by hierarchy |
-| What do acceptance and refusal communicate? | Material offer interpreted as social act |
-| Whose script is treated as normal? | Dominant-culture design hidden as neutrality |
-| Could an incentive change the meaning of the action? | Crowding out or distrust |
-| What local evidence could correct our interpretation? | Stereotype replacing inquiry |
-| Who bears the cost of adaptation? | Power and unequal cultural labor |
-| Would affected people endorse the design and its identity message? | Efficient influence that reduces dignity or agency |
-: A culture-and-identity meaning audit {#tbl-culture-meaning-audit}
+| Authority | Who can challenge whom, and where? |
+| Meaning | What would acceptance or refusal signal about loyalty, status or care? |
+| Local evidence | Which observation would make you change your account? |
+| Burden | Whose way of working is taken for granted, and who pays to adapt? |
+: Testing an interpretation against local experience {#tbl-culture-meaning-audit}
+:::
 
 ## Practice Lab
 
-Choose one ambiguous action: silence, a direct refusal, a gift, an apology, public praise, a concession, or asking for help. Produce a Meaning Audit with four rows: salient self or identity; sanction strength; hierarchy and face; local relational or institutional meaning. For each row, state a rival interpretation, evidence that would distinguish it, and one perspective-getting question. Finish with a process redesign that prevents interpretation from silently becoming judgment.
+Start with the engineer. Suppose the schedule has always circulated a day ahead. She still challenges the manager in small meetings. Several other newcomers have also stopped questioning plans at the full team meeting. Which explanation would you reconsider? What would you ask before changing how the meeting works?
 
-For the meeting case, imagine that a usually outspoken new hire has become quiet over six months. What would you want to observe about this person in other settings, and about other newcomers in the same team? Say which pattern would lead you to investigate the meeting, and which would lead you to ask about a broader change in the person’s behavior.
+Now choose another ambiguous action, such as a direct refusal, a gift, an apology, public praise, a concession, or asking for help. Use the [four checks](#the-culture-and-identity-meaning-audit) to consider the person’s identity, how strongly the group enforces its rules, whose standing is at stake, and what the act usually means in this relationship. Choose two interpretations that suggest different responses. Write a question the person could answer by correcting your account. Say what you would change for each answer and how you would know whether it helped.
 
 ## Take it forward
 

@@ -321,8 +321,8 @@ A coach predicts an athlete will excel and gives that athlete extra practice. La
 - A correct forecast rules out effects of the coach's actions. | Predictive success and causal influence can coexist.
 
 ## P01.06 | price-and-inference | medium | analyze | 4,6
-Customers give higher ratings to coffee sold at higher prices, but both the coffees and customers differ. Which follow-up best separates a price-induced expectation effect from a physical coffee difference?
-+ Randomly assign price labels to tasters served the same coffee. | Identical coffee and random labels isolate the label manipulation.
+Customers give higher ratings to coffee sold at higher prices, but both the coffees and customers differ. Which follow-up best isolates the effect of the displayed price on ratings?
++ Randomly assign price labels to tasters served the same coffee. | Random assignment estimates the effect of the label for the same coffee. The label could change expectations, attention or what tasters think they should report.
 - Compare premium beans with cheaper beans at their usual prices. | Physical quality and price then vary together.
 - Ask only participants who already prefer expensive coffee. | Selection limits the comparison and does not isolate the manipulation.
 - Change both the price and serving temperature. | Temperature becomes an additional explanation.

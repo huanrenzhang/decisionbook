@@ -48,15 +48,13 @@ Many decisions combine a statistical description and personal experience. A phys
 
 []{#four-epistemic-states}
 
-Hertwig and Wulff (2022) organize risk situations by asking whether description and experience are present or absent. The responses in @tbl-experience-states follow from what is missing: a selective history calls for broader evidence, while a described distribution may need a clearer, more usable presentation.
+Hertwig and Wulff (2022) organize risk situations by asking whether description and experience are present or absent. Start with what the chooser has in @tbl-experience-states. What could go wrong, and what would help?
 
-| Information state | What the chooser has | Central danger | Useful response |
-| --- | --- | --- | --- |
-| Neither | No credible description and little relevant personal experience | Missing information can be mistaken for zero risk | Seek information, use scenarios, preserve reversibility, and state what is unknown |
-| Description only | Outcomes and probabilities, but no lived feedback | Rare outcomes can be unusually salient, misunderstood, or detached from action | Use natural frequencies, absolute risks, denominators, and comparisons |
-| Experience only | A sequence of observed outcomes, but no explicit distribution | Small or selective samples can miss rare events and conceal the generating process | Enlarge the sample, examine selection, and add base rates |
-| Both | Statistical description and personal or simulated experience | Vivid experience can contradict representative evidence, or abstract numbers can fail to become usable | Reconcile the sources; explain why they differ and what each can identify |
-: Four information states require different diagnoses {#tbl-experience-states}
+| Information | No experience | Some experience |
+| --- | --- | --- |
+| **No description** | Ignorance can feel like safety. Explore scenarios and keep choices reversible. | A short or selective history can hide rare events. Seek a broader sample and base rates. |
+| **Description available** | A small probability can be hard to interpret. Compare event counts with the same denominator. | A vivid episode can outweigh the full record. Check which cases each source covers. |
+: Four combinations of description and experience {#tbl-experience-states}
 
 Having neither source leaves the chooser **information-poor**. This becomes **deep uncertainty** when no credible model can yet specify the relevant outcomes and probabilities. With a new technology or an unprecedented disruption, scenarios and reversible trials may be more useful than an unjustifiably precise estimate (Hertwig & Wulff, 2022).
 
@@ -64,7 +62,7 @@ Having neither source leaves the chooser **information-poor**. This becomes **de
 
 Early experiments found that choices based on sampled outcomes often differ from choices based on explicitly described lotteries (Barron & Erev, 2003; Hertwig et al., 2004). In many description tasks, small-probability outcomes receive more decision weight than their objective probability. An unlikely gain can make a lottery attractive; an unlikely loss can make insurance attractive. This is one part of the [fourfold pattern in Prospect Theory](17-prospect-theory.qmd#the-fourfold-pattern-of-risk-attitudes).
 
-In many experience tasks, rare outcomes have less impact. If the rare outcome is not sampled—or appears less often than its population probability—it cannot strongly affect choice. A person may therefore select the option with an unlikely severe loss more often after sampling than after reading the same loss probability.
+In many experience tasks, rare outcomes have less impact. People who never encounter a severe loss in their sample may choose the risky option more often than people who read about the chance of losing. Yet even one loss can have a lasting effect if it persuades the learner to stop trying that option.
 
 Hertwig and Erev (2009) call this contrast the **description–experience gap**.
 
@@ -82,11 +80,11 @@ That distinction prevents a common conceptual mistake. Underweighting a rare eve
 
 ### Small samples can erase rare events
 
-In Hertwig and colleagues’ (2004) experiment, participants made a median of only fifteen draws per problem across the two options before choosing. A sample of that size can easily omit a 1% or 5% event. It can also overrepresent it. Sampling error therefore creates heterogeneity across learners before psychological weighting begins.
+In Hertwig and colleagues’ (2004) experiment, the median number of draws before choosing was fifteen per problem **across the two options**. Suppose only one option carries a 5% chance of a loss. If you draw from that option seven times and the other eight times, how many chances have you had to see the loss?
 
-![An independently occurring rare event can remain absent from a small experience sample. With 15 observations, a 1% event remains unseen about 86% of the time and a 5% event about 46% of the time.](../figures/experience-rare-event-sampling.svg){#fig-experience-rare-event-sampling fig-alt="Line chart showing the probability that a rare event has not appeared after up to one hundred independent observations. The one-percent-event curve falls slowly and the five-percent-event curve falls more quickly. A band marks sample sizes eleven to nineteen. At fifteen observations, the curves imply absence probabilities of about eighty-six percent for a one-percent event and forty-six percent for a five-percent event." width=100%}
+![The chance of missing a rare event in independent draws from the risky option.](../figures/experience-rare-event-sampling-reading.svg){#fig-experience-rare-event-sampling fig-alt="Two curves show the probability of seeing no event as the number of independent draws increases. For a 5% event it is about 70% after seven draws and 46% after fifteen. For a 1% event it is about 86% after fifteen draws." .phone-fit .reading-chart}
 
-The slowly falling one-percent curve in @fig-experience-rare-event-sampling shows why an uneventful sample can coexist with a real rare-event risk.
+Only **seven** draws gave you a chance to see the loss. Find seven on the 5% curve in @fig-experience-rare-event-sampling. The chance of missing the loss is about **70%**. Move to fifteen draws **from the risky option itself**. Even then, a 5% event stays hidden about 46% of the time and a 1% event about 86% of the time. Two people sampling the same option can learn quite different things about it.
 
 Larger forced samples reduce this source of the gap, but do not always eliminate the gap (Hau et al., 2008, 2010; Wulff et al., 2018). That residual matters. If exposure were the entire explanation, choices should converge once experienced frequencies are controlled. Remaining differences direct attention to memory, recency, learning, format, and choice rules.
 
@@ -100,7 +98,7 @@ $$
 P(\text{unseen in }n\text{ observations})=(1-p)^n.
 $$
 
-With fifteen observations, $(1-0.01)^{15}\approx0.86$ for a 1% event and $(1-0.05)^{15}\approx0.46$ for a 5% event.
+With fifteen independent opportunities to observe the event, $(1-0.01)^{15}\approx0.86$ for a 1% event and $(1-0.05)^{15}\approx0.46$ for a 5% event.
 :::
 ::::
 
@@ -135,7 +133,7 @@ Similarity needs an explicit test. Which features made the prior case comparable
 
 After one painful encounter with a hot stove, avoiding it is sensible. The same learning rule can mislead a team that abandons a promising but variable strategy after one unlucky trial. Denrell and March (2001) show why adaptive sampling can create this pattern: actions with uncertain outcomes are sampled less after bad experiences, so the learner receives fewer opportunities to discover their higher mean.
 
-This is “as-if” overweighting of a rare adverse outcome. It does not require a stable probability-weighting preference. Because the bad outcome reduces future exposure, the learner may never encounter the evidence that would correct the initial impression.
+**Who gets another observation?** The team that sees a good early result may keep trying the strategy. The team that sees a bad one may never give the strategy another chance. The loss can then look as if it received extra weight in the decision, even if both teams use probabilities in exactly the same way.
 
 Exploration therefore has value. But exploration is not automatically wise. A hospital should not repeatedly sample a treatment suspected of severe harm merely to learn its distribution. The value of information must be weighed against the cost and reversibility of experimentation.
 
@@ -162,15 +160,11 @@ A warning may also be unclear, distrusted, or impossible to act on. Diagnose tho
 
 ## Learning from outcomes without being fooled by luck
 
-An outcome teaches us something, but it does not reveal all the paths a choice could have taken. The [process–outcome distinction](01-understanding-decision-making.qmd#outcome-is-not-process) therefore matters especially when learning from a selective record: a lucky success can reinforce an unreliable rule, while a rare harm remains unseen.
+[]{#tbl-process-outcome}
 
-|  | Good outcome | Bad outcome |
-| --- | --- | --- |
-| **Good process** | Preserve the process; do not assume success proves every assumption | Preserve what was sound; identify which uncertainty realized |
-| **Bad process** | Treat success as a warning: luck can reinforce a fragile rule | Diagnose the process without pretending the bad outcome was inevitable |
-: Process quality and outcome quality must be reviewed separately {#tbl-process-outcome}
+Recall the [four combinations of process and outcome in Chapter 7](07-rationalization.qmd#tbl-process-outcome-review). What do eight years of reliable deliveries tell the team if the supplier never faced the disruption that worries them? A good result can reinforce a fragile rule when the conditions that would expose its weaknesses never arise.
 
-Reviewing the four cells in @tbl-process-outcome prevents a successful result from excusing a poor process or a bad result from condemning a sound one. Hindsight, self-serving attribution, and rationalization make this separation difficult. People can sincerely explain choices whose causes they did not notice (Nisbett & Wilson, 1977; Johansson et al., 2005), so a retrospective account needs something firmer than memory to compare with.
+Hindsight, self-serving attribution and rationalization make the review harder. People can sincerely explain choices whose causes they did not notice (Nisbett & Wilson, 1977b; Johansson et al., 2005), so a retrospective account needs something firmer than memory to compare with.
 
 []{#a-decision-record-for-experiential-learning}
 
@@ -196,7 +190,7 @@ Whether exploration produces useful learning depends on the feedback available:
 
 Platforms often optimize feedback for engagement rather than calibration. A trading app can make each gain vivid while keeping portfolio risk and forgone alternatives obscure. A workplace dashboard can display easily measured short-run output while concealing quality and learning. Ethical feedback makes outcome variability, denominators, counterfactuals, and time horizons recoverable.
 
-## Communicating risk: combine numbers and experience
+## Communicating risk with numbers and experience {#communicating-risk-combine-numbers-and-experience}
 
 A clear risk table can state every outcome while leaving a reader unable to imagine the variability. A simulation makes a sequence tangible, but the particular draws may leave a rare loss unseen. Risk communication needs to make the distribution both understandable and available for judgment. Which parts of each presentation help readers use the risk information?
 
@@ -210,10 +204,10 @@ Kaufmann, Weber, and Haisley (2013) compared investment-risk presentations, incl
 
 Wegwarth and colleagues (2022) randomly assigned 300 German patients with chronic noncancer pain to a descriptive fact box or an interactive simulated-experience format about long-term strong-opioid use. Both formats improved objective risk perception. The fact box produced more accurate estimates for some outcomes, while the simulation group showed a larger reduction or termination of opioid use and greater uptake of alternative therapies.[^ch18-simulated-risk]
 
-A strong risk display therefore combines:
+The patients saw one format or the other. Would adding a simulation to a clear fact box help them make a more informed choice? To find out, compare the fact box alone with a version that adds the simulation. Check what people understand about benefits and harms and whether their choices reflect what they value. I would build the comparison around five features.
 
 1. **Calibrated description:** absolute risks and benefits, common denominators, time horizon, reference class, and uncertainty.
-2. **Representative experience:** enough simulated draws to reveal ordinary variability and rare tails without allowing selective stopping to manufacture a story.
+2. **Simulated experience:** show how draws vary, keep the full distribution visible, and flag rare outcomes that the sample missed.
 3. **Comparison:** the same scale for every option, including no action.
 4. **Reflection:** a prompt to state what was learned and which outcomes were not encountered.
 5. **Agency:** time to decide, access to advice, and freedom to refuse.
@@ -234,15 +228,15 @@ A team rejects dual sourcing because its supplier has delivered reliably for eig
 
 **Description audit.** What do base rates, financial indicators, network dependencies, and scenario models imply? Are reported probabilities traceable, or are they precise-looking guesses?
 
-**Choice audit.** Dual sourcing has a visible current cost; disruption has an uncertain tail cost. What resilience threshold would justify a pilot rather than a full switch?
+**Choice audit.** What would it cost to keep an alternative genuinely available? A second supplier might require regular orders to maintain capacity or a fee to reserve it. Would it still be able to deliver during a disruption that also affects the first supplier?
 
-**Learning design.** Run a limited second-source qualification, stress-test a delay, record predicted recovery times, and review near misses. The pilot generates information while preserving production.
+**Learning design.** A limited trial order can test whether the second supplier meets the quality standard. A simulated delay can help the team estimate how quickly it could switch. Record the team’s predictions before each test and compare them with the results.
 
-The pilot and stress test address a gap the eight-year record cannot fill. They let the team investigate resilience without assuming that failure is imminent.
+A successful trial tells the team something about a supplier’s ability to deliver today. Whether the supplier will have capacity when the next disruption hits is a separate question.
 
 ## Practice Lab
 
-Audit a supplier judged “reliable because it has never failed us.” Produce a sampling map with the observation window, number of exposures, near misses, avoided situations, unreported failures, relevant base rate, and stopping rule. Add one controlled stress test or simulation, then state what finding would change the sourcing decision. Show which conditions the record covers and which remain untested, then explain how that gap affects your recommendation.
+Audit a supplier judged “reliable because it has never failed us.” Map the observation window, exposures, near misses, avoided situations, unreported failures, relevant base rate, and stopping rule. Propose a stress test and state what result would change your recommendation. If you would qualify a second supplier, say what you would pay to keep it available and why. If you would stay with one, what would prompt you to reopen the decision?
 
 ## Take it forward
 
@@ -353,7 +347,7 @@ Mileti, D. S., & O'Brien, P. W. (1992). Warnings during disaster: Normalizing co
 :::
 
 ::: {.reference}
-Nisbett, R. E., & Wilson, T. D. (1977). Telling more than we can know: Verbal reports on mental processes. *Psychological Review, 84*(3), 231–259.
+Nisbett, R. E., & Wilson, T. D. (1977b). Telling more than we can know: Verbal reports on mental processes. *Psychological Review, 84*(3), 231–259.
 :::
 
 ::: {.reference}

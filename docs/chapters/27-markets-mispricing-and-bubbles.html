@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-40922f3b5b0b78c61d0289916be30c13.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2f0b64520798c070da39532f3aaa21d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -710,14 +710,14 @@ window.Quarto = {
 <section id="a-scheduled-announcement-unchanged-policy-can-be-surprising" class="level3">
 <h3 data-anchor-id="a-scheduled-announcement-unchanged-policy-can-be-surprising">A scheduled announcement: unchanged policy can be surprising</h3>
 <p>At 14:00 US Eastern time on September 18, 2013, the Federal Reserve announced that it would continue buying $40 billion of mortgage-backed securities and $45 billion of longer-term Treasury securities each month. Markets had expected a reduction. Maintaining the $85 billion total therefore changed expectations even though the policy itself was unchanged (<a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20130918a.htm">Federal Open Market Committee, 2013</a>).</p>
-<p>In <a href="#fig-finance-fed-announcement" class="quarto-xref">Figure&nbsp;<span>27.1</span></a>, the S&amp;P 500 moves sharply at the announcement. The relevant comparison for a trader is the price available after learning the news, not the earlier price visible on the chart. An order submitted after reading and interpreting the announcement cannot retrospectively capture that initial jump.</p>
-<div id="fig-finance-fed-announcement" class="quarto-float quarto-figure quarto-figure-center" alt="The S&amp;P 500 fluctuates before 14:00, rises sharply at the Fed announcement, and remains higher afterward. Opening and closing values are 1,705.48 and 1,725.52.">
+<p>In <a href="#fig-finance-fed-announcement" class="quarto-xref">Figure&nbsp;<span>27.1</span></a>, the Standard &amp; Poor’s 500 stock index (S&amp;P 500) moves sharply at the announcement. For a trader, the relevant price is the one available after learning the news. An order submitted after reading and interpreting the announcement cannot capture that initial jump.</p>
+<div id="fig-finance-fed-announcement" class="quarto-float quarto-figure quarto-figure-center" alt="The S&amp;P 500 opens at 1,705.48, fluctuates before the 14:00 ET announcement, rises sharply around the announcement and closes at 1,725.52. The horizontal scale is uneven.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-finance-fed-announcement-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="../figures/finance-fed-announcement.svg" class="img-fluid figure-img" style="width:100.0%" alt="The S&amp;P 500 fluctuates before 14:00, rises sharply at the Fed announcement, and remains higher afterward. Opening and closing values are 1,705.48 and 1,725.52.">
+<img src="../figures/finance-fed-announcement-reading.svg" class="img-fluid figure-img" style="width:100.0%" alt="The S&amp;P 500 opens at 1,705.48, fluctuates before the 14:00 ET announcement, rises sharply around the announcement and closes at 1,725.52. The horizontal scale is uneven.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-finance-fed-announcement-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;27.1: S&amp;P 500 around the 14:00 Federal Reserve announcement on September 18, 2013. The published minute-by-minute chart shows a sharp increase around the announcement at the chart’s minute resolution. Source: McKinsey Global Institute (2013), Exhibit 12, p.&nbsp;25; underlying attribution: Bloomberg and Wall Street Journal.
+Figure&nbsp;27.1: S&amp;P 500 around the Federal Reserve announcement on September 18, 2013. The horizontal spacing follows the published minute-by-minute chart and is uneven. Use the markers for the open, 14:00 Eastern time and the close. Distances between them cannot be used to measure elapsed time. McKinsey Global Institute (2013, Exhibit 12, p.&nbsp;25) credits Bloomberg and the Wall Street Journal.
 </figcaption>
 </figure>
 </div>
@@ -765,17 +765,18 @@ Figure&nbsp;27.2: Intraday prices of the four principal shuttle contractors afte
 <p>Rapid adjustment around some events can coexist with slower adjustment elsewhere. An <strong>event study</strong> compares returns around an identifiable event with returns predicted by a stated benchmark, then combines the differences across time or securities (MacKinlay, 1997). These differences are called abnormal returns; their cumulative sum shows whether the response is concentrated near the event or continues afterward.</p>
 <section id="earnings-surprises-can-be-followed-by-drift" class="level3">
 <h3 data-anchor-id="earnings-surprises-can-be-followed-by-drift">Earnings surprises can be followed by drift</h3>
-<p>Rendleman, Jones, and Latané (1982) grouped companies by standardized unexpected quarterly earnings. In <a href="#fig-finance-earnings-evidence" class="quarto-xref">Figure&nbsp;<span>27.3</span></a>, the more favorable surprises are associated with higher cumulative abnormal returns. Crucially, the groups continue separating after the announcement rather than becoming flat once the initial response has occurred. The authors estimated that roughly half of the adjustment to unexpected earnings in their 1970s sample occurred during the following 90 days.</p>
-<div id="fig-finance-earnings-evidence" class="wide-illustration quarto-float quarto-figure quarto-figure-center" alt="Ten earnings-surprise groups diverge around announcement day zero and continue separating over the following 90 days. The most favorable-surprise group rises to about 8 percent and the least favorable falls to about minus 9 percent. Curves are traced approximately from the source figure.">
+<p>Rendleman, Jones, and Latané (1982) grouped companies by standardized unexpected quarterly earnings. In <a href="#fig-finance-earnings-evidence" class="quarto-xref">Figure&nbsp;<span>27.3</span></a>, follow the two extreme groups from before the release through day 90. Does the distance between them stop growing on announcement day?</p>
+<div id="fig-finance-earnings-evidence" class="wide-illustration quarto-float quarto-figure quarto-figure-center" alt="Ten groups begin to separate before announcement day zero and continue to diverge through day 90. The most favorable group rises to about 8 percent and the least favorable falls to about minus 9 percent. Curves are approximate traces.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-finance-earnings-evidence-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="../figures/finance-earnings-drift-redraw.svg" class="wide-illustration img-fluid figure-img" style="width:100.0%" alt="Ten earnings-surprise groups diverge around announcement day zero and continue separating over the following 90 days. The most favorable-surprise group rises to about 8 percent and the least favorable falls to about minus 9 percent. Curves are traced approximately from the source figure.">
+<img src="../figures/finance-earnings-drift-redraw-reading.svg" class="wide-illustration img-fluid figure-img" style="width:100.0%" alt="Ten groups begin to separate before announcement day zero and continue to diverge through day 90. The most favorable group rises to about 8 percent and the least favorable falls to about minus 9 percent. Curves are approximate traces.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-finance-earnings-evidence-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;27.3: Cumulative average excess returns around earnings announcements. Stocks are grouped into ten deciles by standardized unexpected earnings: decile 10 has the most favorable surprises and decile 1 the least favorable. Continued separation after day zero illustrates post-earnings-announcement drift. Approximately digitized from a reproduction of the figure in Rendleman, Jones, and Latané (1982).
+Figure&nbsp;27.3: Cumulative average excess returns for ten earnings-surprise groups around announcement day zero. Decile 10 has the most favorable surprises and decile 1 the least favorable. The darker final 30 days of these two paths help locate their endpoints. The shading has no statistical meaning. Approximately digitized from a reproduction of the figure in Rendleman, Jones, and Latané (1982).
 </figcaption>
 </figure>
 </div>
+<p>The groups continue separating after the release. The authors estimated that roughly half of the adjustment to unexpected earnings in their 1970s sample occurred during the following 90 days.</p>
 <p>This <strong>post-earnings-announcement drift</strong> challenges immediate and complete adjustment under the study’s benchmark. Limited attention, conservative updating, or gradual diffusion could contribute. Those explanations must still compete with risk, measurement, and implementation accounts. Knowing the historical average path is different from identifying, in real time, the firms and execution prices needed to earn it.</p>
 <p><span id="size-value-momentum-and-reversal-ask-different-questions"></span></p>
 <div class="research-lens callout callout-style-default callout-note no-icon callout-titled">
@@ -784,7 +785,7 @@ Figure&nbsp;27.3: Cumulative average excess returns around earnings announcement
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Factor patterns and interpretation
+<span class="screen-reader-only">Note</span>Finance extension: interpreting return patterns
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
@@ -794,11 +795,11 @@ Figure&nbsp;27.3: Cumulative average excess returns around earnings announcement
 <p><strong>Dividend yield</strong> divides dividends per share by price. A high yield can reflect generous distributions or a depressed price because investors expect a dividend cut. Sorting jointly by size and valuation asks whether, for example, small value stocks behave differently from small growth stocks.</p>
 <p>A low price-to-earnings ratio is not proof of a bargain, and a successful growth company is not automatically a superior investment. Its success may already be expensive to buy. Comparing IBM and Standard Oil of New Jersey illustrates this distinction: stronger operating growth and greater price appreciation did not translate into the higher total shareholder return once dividends and purchase valuations were considered (Siegel, 2014).</p>
 <p>The evidence extends beyond individual examples. Fama and French (1998) found that high book-to-market value portfolios outperformed low book-to-market growth portfolios in 12 of 13 major markets during 1975–1995; the difference for their global portfolios averaged 7.68 percentage points annually. The result is historical and benchmark-dependent. It does not imply that value wins in every country, subperiod, or future market.</p>
-<p><a href="#tbl-finance-anomalies" class="quarto-xref">Table&nbsp;<span>27.1</span></a> brings these findings together. Notice that momentum and reversal use different horizons: continuation over several months can coexist with reversal over several years. A useful explanation states the horizon and mechanism before seeing the price path.</p>
+<p>Compare the first two rows of <a href="#tbl-finance-anomalies" class="quarto-xref">Table&nbsp;<span>27.1</span></a>. Recent winners can keep winning for months even if extreme prior losers outperform prior winners over several years. State the horizon and the proposed explanation before looking at the price path.</p>
 <div id="tbl-finance-anomalies" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-finance-anomalies-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;27.1: Historical return patterns require competing explanations, not a single behavioral label
+Table&nbsp;27.1: Historical return patterns and competing explanations
 </figcaption>
 <div aria-describedby="tbl-finance-anomalies-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -811,47 +812,48 @@ Table&nbsp;27.1: Historical return patterns require competing explanations, not 
 <thead>
 <tr class="header">
 <th>Pattern</th>
-<th>Historical finding</th>
-<th>Behavioral possibility</th>
-<th>Rival account and implementation gate</th>
+<th>Historical comparison</th>
+<th>Possible behavioral explanation</th>
+<th>Rival explanation or test</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
+<td>Momentum over months</td>
+<td>Recent U.S. winners outperformed recent losers (Jegadeesh &amp; Titman, 1993).</td>
+<td>Gradual updating or herding</td>
+<td>Changing risk or exposure to crashes</td>
+</tr>
+<tr class="even">
+<td>Reversal over years</td>
+<td>Extreme prior losers outperformed prior winners (De Bondt &amp; Thaler, 1985).</td>
+<td>Overreaction followed by correction</td>
+<td>Check size, benchmark, survivorship and overlapping periods.</td>
+</tr>
+<tr class="odd">
 <td>Size</td>
-<td>Smaller firms earned higher average returns in an early U.S. sample (Banz, 1981).</td>
-<td>Neglect, limited attention, or segmented demand</td>
-<td>Priced risk, illiquidity, micro-cap trading costs, sample sensitivity, and later attenuation</td>
+<td>Smaller U.S. firms earned higher average returns in an early sample (Banz, 1981).</td>
+<td>Neglect or limited attention</td>
+<td>Priced risk, illiquidity and sensitivity to the sample period</td>
 </tr>
 <tr class="even">
 <td>Value</td>
-<td>Stocks priced low relative to book value, earnings, or cash flow outperformed higher-priced “growth” stocks in influential U.S. and international samples (Fama &amp; French, 1992, 1998).</td>
-<td>Extrapolation of growth stories or overreaction to past performance</td>
-<td>Distress or another priced risk, changing definitions, portfolio construction, and costs</td>
-</tr>
-<tr class="odd">
-<td>Momentum</td>
-<td>Recent winners outperformed recent losers over intermediate horizons in the historical U.S. sample studied by Jegadeesh and Titman (1993).</td>
-<td>Underreaction, gradual information diffusion, or herding</td>
-<td>Time-varying risk, crash exposure, turnover, crowding, and trading costs</td>
-</tr>
-<tr class="even">
-<td>Long-run reversal</td>
-<td>Extreme prior losers outperformed prior winners over longer horizons in an early study (De Bondt &amp; Thaler, 1985).</td>
-<td>Overreaction followed by correction</td>
-<td>Benchmark and size effects, survivorship, overlapping formation periods, and implementability</td>
+<td>Low prices relative to book value, earnings or cash flow predicted higher returns in several markets (Fama &amp; French, 1992, 1998).</td>
+<td>Extrapolating growth too far</td>
+<td>Distress risk or differences in portfolio construction</td>
 </tr>
 <tr class="odd">
 <td>Earnings drift</td>
-<td>Returns continued in the direction of earnings surprises after announcements in the studied samples (Rendleman et al., 1982).</td>
-<td>Conservatism, inattention, or gradual updating</td>
-<td>Expected-return model, confounding news, measurement, tradable timing, liquidity, risk, and costs</td>
+<td>Returns continued in the direction of earnings surprises (Rendleman et al., 1982).</td>
+<td>Slow updating or inattention</td>
+<td>Check the return benchmark, timing and other news.</td>
 </tr>
 </tbody>
 </table>
 </div>
 </figure>
 </div>
+<p>Could anyone have traded on the information at the quoted prices? Frequent trading can eat into momentum returns. Even a small trade can be costly in a thin market for shares of a very small firm. Check trading costs, liquidity and the effect of many traders pursuing the same strategy. A pattern can also weaken in later samples.</p>
 </div>
 </div>
 </div>
@@ -919,7 +921,9 @@ Table&nbsp;27.1: Historical return patterns require competing explanations, not 
 <p>The Palm–3Com comparison uses two related claims to expose a price inconsistency. A broader bubble claim needs a benchmark for the asset itself. What benefits does ownership provide, and what are they worth today?</p>
 <p>An <strong>asset</strong> is a resource or claim expected to provide economic benefits. A share of stock represents fractional ownership of a company; a bond promises payments to a lender, subject to default risk and its contractual terms. These are the equity and debt forms of financial capital. Banks channel deposits and other funding into loans, investment banks help firms issue and underwrite securities, arranging their sale and sometimes bearing the risk of unsold issues, and mutual funds and pension funds pool investments. These institutions matter for bubbles because they influence who can buy, how purchases are financed, and where losses go.</p>
 <p>For a shareholder, profits can support dividends or share repurchases, or remain in the firm to finance investment, acquisitions, and debt repayment. Retained earnings create value when their use improves future benefits to shareholders sufficiently to justify the resources committed. Accounting earnings are therefore informative about value, but they are not identical to cash immediately available to an investor. Buying back shares is a distribution to selling shareholders, not the creation of additional operating profit.</p>
-<p>Consider the folding bike that sold out in a day. Suppose the company could sell twice as many next month by making fewer of its commuter bikes. To estimate what the change would add to profits, you would need to know what the company earns on the additional folding bikes and what it gives up on commuter bikes it could otherwise have sold. As a prospective shareholder, you face a further question. How strong would future profits have to be to justify what you would pay for the shares today?</p>
+<p><span id="bike-share-price"></span></p>
+<p>Return to the <a href="../chapters/01-understanding-decision-making.html#investment-decision-mapped">folding bike that sold out in a day</a>. Suppose the company could sell twice as many next month by making fewer commuter bikes. What would the extra sales add to the value of the company? Start with what the firm earns on the additional folding bikes, subtract what it gives up on commuter bikes it could otherwise have sold, and allow for the cost of switching the line. How long do you expect that change in earnings to last?</p>
+<p>Now take the investor’s seat again. Suppose your estimate of future earnings goes up. What if other investors had already counted on even stronger sales when they bid the price up? You need to ask how much success the price already requires.</p>
 <p>Fundamental value depends on uncertain cash flows, their timing, and their risk. A simplified discounted-cash-flow model adds the present value of the expected payments and the expected sale price at the end of the chosen horizon.</p>
 <p>The adjustment must reflect both timing and risk. Discounting risky expected cash flows at a risk-free rate without a risk adjustment can misstate value; it overstates value when the claim requires a positive risk premium. The assumed terminal price also needs a valuation argument; extrapolating recent price gains simply moves the disputed belief to the end of the calculation. Before calling a price irrational, state the growth, margin, risk-adjustment, discount-rate, and terminal assumptions that would make it reasonable.</p>
 <p>A constant-growth example makes the sensitivity concrete. In a hypothetical model where dividends grow indefinitely, a next-period dividend of €2, a required return of 8%, and growth of 3% imply a value of €40. Raising assumed growth to 4% increases it to €50. The arithmetic is exact within the model; the difficult work is defending the assumptions, especially growth continuing indefinitely. A low safe interest rate may support higher valuations, but risky equity generally requires a risk premium as well.</p>
@@ -961,18 +965,18 @@ V_0=\frac{d_1}{r-g}.
 <p>An asset also offers a possible resale gain. A house-price rise can therefore increase demand if buyers expect further appreciation. At any given current price, higher expected resale proceeds make buying more attractive: the <strong>demand curve shifts outward</strong>, without requiring an upward-sloping demand curve.</p>
 <p>Whether prices stabilize depends on which response dominates. Weak extrapolation can leave corrective forces intact; sufficiently strong extrapolation can amplify the shock. This <strong>positive feedback</strong> can reinforce falling prices too. “Positive” means reinforcing, and “negative” means counteracting—not desirable and undesirable (<a href="https://books.core-econ.org/the-economy/macroeconomics/08-financial-environmental-crises-05-model-house-price-bubble.html">CORE Econ, n.d.</a>).<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
 <p>A hypothetical example separates the two effects. Suppose an asset is expected to pay €2 over the next year and then sell for €40. Buying at €40 gives an expected total return of 5%. If the purchase price rises to €50 while those expectations stay fixed, the expected payoff is still €42: the buyer now anticipates an €8 loss. But if they revise the expected resale price to €55, they anticipate €57 back, a €7 gain or 14% before costs. The new optimism comes from the resale forecast; the payment remains €2.</p>
-<p>A <strong>bubble diagnosis</strong> becomes more plausible when recent gains increase expectations of further gains, attract attention and financing, induce demand or strategic resale, and thereby validate the forecast temporarily (Shiller, 2000; Greenwood &amp; Shleifer, 2014).</p>
-<div id="fig-asset-bubble-feedback" class="quarto-float quarto-figure quarto-figure-center" alt="Three boxes arranged in a loop show rising prices, expecting more gains, and more buying. A separate fundamentals box points to price; a dashed arrow from financing points to buying as an optional amplifier.">
+<p>A genuine innovation can raise expected profits and share prices. A <strong>bubble diagnosis</strong> becomes more plausible if the price rise itself leads buyers to expect further gains and their purchases temporarily fulfill that forecast (Shiller, 2000; Greenwood &amp; Shleifer, 2014). In <a href="#fig-asset-bubble-feedback" class="quarto-xref">Figure&nbsp;<span>27.4</span></a>, which link would break if buyers took the increase as a reason to expect prices to fall?</p>
+<div id="fig-asset-bubble-feedback" class="phone-fit reading-chart quarto-float quarto-figure quarto-figure-center" alt="A price rise raises expected resale gains. These expectations attract additional buying, which can drive prices higher again.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-asset-bubble-feedback-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="../figures/asset-bubble-feedback.svg" class="img-fluid figure-img" alt="Three boxes arranged in a loop show rising prices, expecting more gains, and more buying. A separate fundamentals box points to price; a dashed arrow from financing points to buying as an optional amplifier.">
+<img src="../figures/asset-bubble-feedback-reading.svg" class="phone-fit reading-chart img-fluid figure-img" alt="A price rise raises expected resale gains. These expectations attract additional buying, which can drive prices higher again.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-asset-bubble-feedback-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;27.4: A possible reinforcing loop links rising prices, expectations of further gains, and more buying. Fundamentals affect price separately, and financing can amplify demand without being required for the loop. Supply, short selling, risk limits, and skeptical capital can weaken the process. Correction can be delayed by funding constraints and uncertainty about when others will act.
+Figure&nbsp;27.4: One way a boom could reinforce itself.
 </figcaption>
 </figure>
 </div>
-<p>The separate paths in <a href="#fig-asset-bubble-feedback" class="quarto-xref">Figure&nbsp;<span>27.4</span></a> allow a boom to begin with genuine innovation and later acquire a feedback component. The price is both an outcome of buying and an input into the next buyer’s forecast. Credit can amplify buying, but the loop does not require it. Supply responses and skeptical traders can still restrain it; the relevant question is whether their corrective response outweighs the demand generated by expectations of further gains.</p>
+<p>A rising price alone cannot tell us whether buyers reasoned this way. Credit can amplify buying, though the loop can operate without borrowing. Additional supply and short selling can restrain the rise. Skeptical traders may have to wait for other traders to act, and their own funding or risk limits may bind before prices correct.</p>
 <section id="strategic-resale-and-synchronization-risk" class="level3">
 <h3 data-anchor-id="strategic-resale-and-synchronization-risk">How resale expectations can sustain a boom and crash</h3>
 <p>A buyer can believe that a price exceeds their own estimate of fundamental value and still purchase because they expect to resell to someone else at a higher price. The payoff then depends not only on cash flows but on beliefs about later buyers’ beliefs and on exiting before the correction. This is the recursive prediction problem in <a href="../chapters/23-strategic-interdependence.html#two-beauty-contests">Chapter 23’s beauty contest</a>, now with a financial consequence: accurately forecasting the next buyer can reward a trade the buyer would reject on cash-flow value alone.</p>
@@ -991,7 +995,7 @@ Figure&nbsp;27.4: A possible reinforcing loop links rising prices, expectations 
 <section id="gamestop-and-short-covering" class="level3">
 <h3 data-anchor-id="gamestop-and-short-covering">GameStop: anticipating another trader’s constraints</h3>
 <p>The January 2021 rise in GameStop attracted attention partly because buying could put pressure on traders who had sold the stock short. A short seller borrows shares and sells them, hoping to repurchase them more cheaply. If the price rises, losses and margin requirements can instead force repurchases. Buyers who anticipate that response may buy partly because they expect those future purchases to support the price. This is strategic interdependence through financing constraints, not simply disagreement about the company’s future earnings.</p>
-<p>The mechanism does not, by itself, explain the whole episode. SEC staff’s examination found intervals in which identified short sellers’ purchases coincided with sharp price increases, but those purchases represented a small fraction of overall buying, and prices remained high after their direct effects would have waned. The report attributed the sustained rise to broader positive sentiment rather than short covering alone, while acknowledging that trading records could not determine buyers’ underlying motives (US Securities and Exchange Commission, 2021, pp.&nbsp;25–28).</p>
+<p>The staff of the US Securities and Exchange Commission (2021, pp.&nbsp;25–28) found intervals in which identified short sellers’ purchases coincided with sharp price increases. Those purchases represented a small fraction of overall buying, and prices remained high after their direct effects would have waned. The report attributed the sustained rise to broader positive sentiment while acknowledging that trading records could not determine buyers’ underlying motives.</p>
 <p>The case separates a plausible feedback story from evidence about its contribution. To assess it, ask which participants were buying, what constraints changed, and whether the timing and volume support the proposed mechanism. A price chart or a memorable label such as “short squeeze” cannot answer all three.</p>
 <p><span id="historical-bubbles-recurring-feedback-different-institutions"></span></p>
 <div class="research-lens callout callout-style-default callout-note no-icon callout-titled">
@@ -1000,17 +1004,17 @@ Figure&nbsp;27.4: A possible reinforcing loop links rising prices, expectations 
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Historical cases of booms and reversals
+<span class="screen-reader-only">Note</span>Finance extension: historical booms and reversals
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><a href="#tbl-historical-bubbles" class="quarto-xref">Table&nbsp;<span>27.2</span></a> compares episodes across several centuries, distinguishing speculative asset-price booms from broader credit booms and crises. The dates identify broad episodes, not identical national turning points. The central comparison is what investors were buying, what financed the expansion, and how a reversal could spread losses.</p>
+<p>Choose two episodes in <a href="#tbl-historical-bubbles" class="quarto-xref">Table&nbsp;<span>27.2</span></a>. In one, trace a fall in the value of an asset to its owner. In the other, ask who else might lose if the owner borrowed to buy it. The dates mark broad episodes. Where the accounts below leave the financing or scale of losses open, treat that gap as a question for investigation.</p>
 <div id="tbl-historical-bubbles" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-historical-bubbles-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;27.2: Historical episodes, with distinctions between asset-price and credit booms. Overview: Kindleberger and Aliber (2011); the detailed cases below supply additional evidence and qualifications.
+Table&nbsp;27.2: Asset booms, credit booms and routes through which losses could spread. See Kindleberger and Aliber (2011) and the cases below.
 </figcaption>
 <div aria-describedby="tbl-historical-bubbles-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -1021,61 +1025,66 @@ Table&nbsp;27.2: Historical episodes, with distinctions between asset-price and 
 </colgroup>
 <thead>
 <tr class="header">
-<th>Episode</th>
-<th>What expanded</th>
-<th>What the comparison teaches</th>
+<th>Episode and asset</th>
+<th>Financing or obligation</th>
+<th>How a reversal could spread</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Dutch tulipmania, 1636–1637</td>
-<td>Trading in rare bulbs and contracts for future delivery</td>
-<td>Resale expectations can develop around a collectible; later stories can exaggerate participation and economic damage.</td>
+<td>Dutch tulips, 1636–1637</td>
+<td>Contracts for future delivery. Funding of individual purchases is unclear.</td>
+<td>Disputes over payment within a limited trading network</td>
 </tr>
 <tr class="even">
-<td>South Sea Company, Britain, 1720</td>
-<td>Company shares linked to government-debt conversion and overseas-trade expectations</td>
-<td>Public backing and sophisticated investors do not prevent a speculative price rise.</td>
+<td>British South Sea shares, 1720</td>
+<td>Conversion of government debt into shares</td>
+<td>Losses for shareholders, including those who bought back in at high prices</td>
 </tr>
 <tr class="odd">
-<td>Mississippi scheme, France, 1719–1720</td>
-<td>Company shares, public-debt conversion, and banknote issuance under John Law</td>
-<td>Supporting asset prices through money creation can connect speculative demand to the monetary system.</td>
+<td>French Mississippi shares, 1719–1720</td>
+<td>Public debt conversion and banknote issuance</td>
+<td>Support for share prices put confidence in money at risk.</td>
 </tr>
 <tr class="even">
 <td>U.S. equities, 1927–1929</td>
-<td>Shares during an economic and technological expansion, including purchases on margin</td>
-<td>Genuine prosperity can coexist with fragile financing; a crash and a depression require separate explanations.</td>
+<td>Some buyers borrowed on margin.</td>
+<td>Falling prices could trigger demands for funds. The wider depression needs a separate explanation.</td>
 </tr>
 <tr class="odd">
-<td>Lending to Mexico and other developing economies, 1970s</td>
-<td>International bank lending, followed by the debt crisis beginning in 1982</td>
-<td>Optimism about repayment and continued refinancing can create vulnerability without a stock-market bubble.</td>
+<td>Loans to Mexico and other developing economies, 1970s</td>
+<td>International bank lending</td>
+<td>Higher rates and refinancing difficulties threatened debt service by 1982.</td>
 </tr>
 <tr class="even">
-<td>Japanese property and equities, late 1980s</td>
-<td>Land and share valuations supported by credit</td>
-<td>Collateral values and lending can reinforce one another and leave prolonged balance-sheet problems.</td>
+<td>Japanese land and shares, late 1980s</td>
+<td>Credit backed by rising collateral values</td>
+<td>Falling collateral values could weaken borrowers and lenders.</td>
 </tr>
 <tr class="odd">
-<td>Finland, Norway, and Sweden, late 1980s into early 1990s</td>
-<td>Credit, property, and equity booms followed by banking crises, with different national timing</td>
-<td>Liberalized credit markets can expand faster than the capacity to assess and absorb risk.</td>
+<td>Property and equities in Finland, Norway and Sweden, late 1980s to early 1990s</td>
+<td>Rapid credit expansion</td>
+<td>Banking crises followed at different times in each country.</td>
 </tr>
 <tr class="even">
-<td>Mexico, early 1990s, and several Asian economies, 1992–1997</td>
-<td>Capital inflows; property, equity, and credit expansion in Thailand, Malaysia, Indonesia, and other Asian economies</td>
-<td>Reversals of foreign financing add currency and refinancing risks. Mexico’s 1994–1995 crisis is distinct from the Asian crisis beginning in 1997.</td>
+<td>Mexican assets, early 1990s</td>
+<td>Foreign capital inflows</td>
+<td>A reversal exposed currency and refinancing risks in 1994–1995.</td>
 </tr>
 <tr class="odd">
-<td>U.S. internet and technology shares, 1995–2000</td>
-<td>Valuations and issuance around the commercialization of the internet</td>
-<td>A transformative technology can succeed while prices paid for claims on its profits prove excessive.</td>
+<td>Property and equities in Thailand, Malaysia, Indonesia and elsewhere in Asia, 1992–1997</td>
+<td>Credit expansion and foreign inflows</td>
+<td>Withdrawals of foreign funding threatened refinancing as the crisis began in 1997.</td>
 </tr>
 <tr class="even">
-<td>Housing and credit, 2000s</td>
-<td>Property and lending booms in the United States, Britain, Spain, Ireland, and Iceland, among others</td>
-<td>Debt and interconnected intermediaries can turn a property correction into a wider financial crisis; exposures differed across countries.</td>
+<td>U.S. technology shares, 1995–2000</td>
+<td>New share issues. Buyers’ borrowing is unclear.</td>
+<td>Shareholders could lose even as the technology succeeded.</td>
+</tr>
+<tr class="odd">
+<td>Housing in the United States, Britain, Spain, Ireland and Iceland, 2000s</td>
+<td>Mortgage lending, with securitization and short-term funding in the U.S. case</td>
+<td>Losses could reach institutions holding mortgages or securities and disrupt their funding.</td>
 </tr>
 </tbody>
 </table>
@@ -1263,18 +1272,9 @@ Table&nbsp;27.3: Experimental conditions that alter price formation. Results are
 </div>
 <div id="callout-10" class="callout-10-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Haruvy and Noussair (2006) classified behavior when a trader’s highest consistency score reached at least 8 of 15 periods, with fractional weights for ties. The rule was applied to nine inexperienced participants in each of 18 sessions.</p>
-<div id="fig-bubble-trader-strategies-redraw" class="quarto-float quarto-figure quarto-figure-center" alt="Horizontal bars show feedback or momentum-consistent behavior at thirty-six point five percent, passive or fundamental-value-consistent behavior at thirty-three point one percent, speculator or next-price-consistent behavior at twenty-five point four percent, and other or unclassified behavior at four point nine percent.">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-bubble-trader-strategies-redraw-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="../figures/bubble-trader-strategies-redraw.svg" class="img-fluid figure-img" style="width:100.0%" alt="Horizontal bars show feedback or momentum-consistent behavior at thirty-six point five percent, passive or fundamental-value-consistent behavior at thirty-three point one percent, speculator or next-price-consistent behavior at twenty-five point four percent, and other or unclassified behavior at four point nine percent.">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-bubble-trader-strategies-redraw-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;27.5: Trading-rule classifications in Haruvy and Noussair (2006): 162 classifications in 18 sessions, with fractional allocation of ties and a highest consistency score of at least 8 of 15 periods.
-</figcaption>
-</figure>
-</div>
-<p>In <a href="#fig-bubble-trader-strategies-redraw" class="quarto-xref">Figure&nbsp;<span>27.5</span></a>, 36.5% of the classifications are feedback-consistent, 33.1% are fundamental-value-consistent, 25.4% are consistent with speculative resale and 4.9% are other or unclassified. Several motives can produce trades that fit any one of these patterns.</p>
+<p><span id="fig-bubble-trader-strategies-redraw"></span></p>
+<p>Haruvy and Noussair (2006) made 162 classifications across 18 sessions, with nine inexperienced participants per session. A trader’s behavior was assigned to a rule if the highest consistency score reached at least 8 of 15 periods. Ties received fractional weights.</p>
+<p>The two most common patterns were close. Feedback trading accounted for 36.5% of the classifications and trading consistent with fundamental value for 33.1%. Speculative resale accounted for 25.4%, with 4.9% other or unclassified. These rounded shares describe trades under the study’s rules. Several motives could produce the same pattern, and a trader could behave differently in another market.</p>
 </div>
 </div>
 </div>
@@ -1396,9 +1396,9 @@ Table&nbsp;27.4: A two-direction bubble diagnostic
 <p>A long horizon gives returns time to compound; it does not make losses impossible or a poor valuation harmless. Compare total returns, including reinvested dividends, over the same dates, and distinguish nominal from inflation-adjusted outcomes. Evidence that stocks outperformed bonds over many historical long horizons remains evidence about those samples, not a guarantee for every future investor (Siegel, 2014).</p>
 <p>Preserve the pre-purchase record to apply the <a href="../chapters/01-understanding-decision-making.html#outcome-is-not-process">process–outcome distinction</a>. A later gain should test the recorded thesis rather than erase weaknesses in the reasoning that produced it.</p>
 <p><span id="a-falsifiable-investment-memo"></span></p>
-<p>An investment story can adapt easily to the next price move: a rise appears to vindicate it, while a fall becomes an opportunity to buy more. Then no outcome teaches the investor when the reasoning has failed. Before buying, turn the story into a record that specifies what must happen, what would count against it, and what action follows. Write one page:</p>
+<p>An investment story can adapt easily to the next price move. A rise appears to vindicate it, while a fall becomes an opportunity to buy more. Then no outcome teaches the investor when the reasoning has failed. Write a one-page memo on the bike company or another investment before you know what the price does next. You may decide to wait.</p>
 <ol type="1">
-<li><strong>Decision and noninvestment option.</strong> What exactly will be done, in what size, and why is doing nothing inferior?</li>
+<li><strong>Decision and alternatives.</strong> Would you buy at the available price, put the money elsewhere, or keep it available? If you wait, what might you learn, what could waiting cost, and when will you reconsider?</li>
 <li><strong>Thesis.</strong> State the causal claim in one sentence.</li>
 <li><strong>Embedded expectations.</strong> What does the current price already require the firm or market to achieve?</li>
 <li><strong>Base rate and comparison class.</strong> What happened in similar situations?</li>
@@ -1406,7 +1406,7 @@ Table&nbsp;27.4: A two-direction bubble diagnostic
 <li><strong>Disconfirmation.</strong> What observation would make the thesis materially less plausible?</li>
 <li><strong>Risks and dependence.</strong> Which exposures could fail together?</li>
 <li><strong>Implementation.</strong> Include spreads, liquidity, taxes, financing, capacity, and time horizon.</li>
-<li><strong>Position and exit rules.</strong> Precommit a maximum exposure, review date, and conditions for reducing, adding, or closing.</li>
+<li><strong>Position and exit rules.</strong> How much, if anything, would you commit? Set a review date and conditions for buying, reducing, adding, or selling.</li>
 <li><strong>Evaluation.</strong> Separate frequent risk monitoring from the horizon on which performance will be judged.</li>
 </ol>
 <p>Then red-team the memo. Look for an unfalsifiable escape (“the market will recognize it eventually”), a sunk argument (“we have already lost too much to sell”), a missing denominator, a selected backtest, or a position too large for the uncertainty.</p>
@@ -1415,9 +1415,26 @@ Table&nbsp;27.4: A two-direction bubble diagnostic
 <h2 data-anchor-id="practice-lab">Practice Lab</h2>
 <details class="exercise-disclosure"><summary>Open exercise</summary>
 <div>
-<p><strong>Bubble investigation.</strong> Choose one historical episode from <a href="#tbl-historical-bubbles" class="quarto-xref">Table&nbsp;<span>27.2</span></a>. Write its fundamental-value story and its feedback story separately. Identify the financing arrangement, the evidence available before the reversal, and one observation that would distinguish the two stories. Compare it with one laboratory intervention from <a href="#tbl-bubble-experimental-conditions" class="quarto-xref">Table&nbsp;<span>27.3</span></a> and explain which institutional difference limits that comparison.</p>
-<p><strong>Classroom-market debrief.</strong> If class trading data are available, first reconstruct the dividend distribution, number of periods, redemption rule, interest rate, and borrowing or short-sale constraints. Then calculate the correct benchmark for that session and compare it with actual transactions and recorded forecasts. A six-period exercise has a different horizon from the classic 15-period market. Describe the observed path without assuming in advance that a bubble or a crash occurred.</p>
-<p><strong>News-timing comparison.</strong> Compare the scheduled Fed announcement with the unfolding September 11 attacks. Identify when new information arrived, how its meaning changed, and when a reader could have acted. Explain what each chart reveals about price adjustment and why reading a headline does not give access to the price that preceded it.</p>
+<p>Choose one of the following investigations to test a part of your memo. If none fits the investment you considered, use the investigation to identify a question your memo left open.</p>
+<p><strong>Bubble investigation.</strong> Open the <a href="#historical-bubbles-recurring-feedback-different-institutions">historical cases</a> and choose one episode from <a href="#tbl-historical-bubbles" class="quarto-xref">Table&nbsp;<span>27.2</span></a>. Write its fundamental-value story and its feedback story separately. Identify the financing arrangement, the evidence available before the reversal, and one observation that would distinguish the two stories. Use the <a href="#experience-liquidity-and-trading-rules-change-the-result">trading rules extension</a> to choose one laboratory intervention from <a href="#tbl-bubble-experimental-conditions" class="quarto-xref">Table&nbsp;<span>27.3</span></a>. Which institutional difference limits the comparison?</p>
+<p><strong>Classroom-market debrief.</strong> Use the <a href="#a-finite-lived-asset-and-a-declining-benchmark">15-period dividend example</a> to calculate the risk-neutral benchmark just before the sixth dividend. Count how many payments remain, including the sixth. If class trading data are available, first check your session’s dividend distribution, number of periods, redemption rule, interest rate, and borrowing or short-sale constraints. Calculate the benchmark for that session and compare it with actual transactions and recorded forecasts. Describe the path without assuming in advance that a bubble or a crash occurred.</p>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Check the dividend calculation
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Five payments have passed. In the baseline example, the ten remaining payments have an expected value of 24 cents each. Without interest or a final redemption payment, the benchmark is 240 cents. Would a particularly large fifth dividend change that amount if the draws are independent?</p>
+</div>
+</div>
+</div>
+<p><strong>News-timing comparison.</strong> Compare the <a href="#a-scheduled-announcement-unchanged-policy-can-be-surprising">scheduled Federal Reserve announcement</a> with the <a href="#an-unfolding-shock-september-11">optional note on the September 11 attacks</a>. Identify when new information arrived, how its meaning changed, and when a reader could have acted. Explain what each chart reveals about price adjustment and why reading a headline does not give access to the price that preceded it.</p>
 <p><strong>Event-study audit.</strong> Choose a published event study discussed in this chapter or a course-provided case containing the event time, benchmark, reported abnormal return, uncertainty, and potential confounds. Produce a one-page audit that records: first public time, expected-return model, estimation and event windows, main estimate with uncertainty, overlapping news, tradable timing, and costs. End with two sentences: the strongest warranted conclusion and one stronger claim the evidence does not support.</p>
 <p><strong>Advanced extension:</strong> reproduce the estimate only when the dataset, data definitions, and analysis code or a specified software template are provided. Compare your result with the published estimate and document every discrepancy before interpreting it.</p>
 </div>
@@ -1432,7 +1449,7 @@ Table&nbsp;27.4: A two-direction bubble diagnostic
 <h2 data-anchor-id="optional-research-notes">Optional research notes</h2>
 <p><span id="an-unfolding-shock-september-11"></span></p>
 <div class="research-lens callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1441,19 +1458,19 @@ Table&nbsp;27.4: A two-direction bubble diagnostic
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div id="callout-15" class="callout-15-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><span id="election-night-the-announcement-may-confirm-what-prices-already-reflect"></span></p>
 <p><span id="fig-finance-election-night"></span></p>
 <p>On the morning of September 11, 2001, US stock exchanges had not yet opened, but stock-index futures were trading. A <strong>futures contract</strong> sets a price today for settlement against an asset or index at a future date. Trading outside regular stock-market hours makes futures useful for observing early responses to news.</p>
-<p>The first plane struck the North Tower at 08:46 US Eastern time. In <a href="#fig-finance-september11-futures" class="quarto-xref">Figure&nbsp;<span>27.6</span></a>, futures initially fall and then recover much of that decline. At 09:03, a second plane struck the South Tower, making clear that the events were a coordinated attack. Futures then fell much more sharply, followed by large fluctuations and a partial rebound (National Commission on Terrorist Attacks Upon the United States, 2004; Siegel, 2008).</p>
+<p>The first plane struck the North Tower at 08:46 US Eastern time. In <a href="#fig-finance-september11-futures" class="quarto-xref">Figure&nbsp;<span>27.5</span></a>, futures initially fall and then recover much of that decline. At 09:03, a second plane struck the South Tower, making clear that the events were a coordinated attack. Futures then fell much more sharply, followed by large fluctuations and a partial rebound (National Commission on Terrorist Attacks Upon the United States, 2004; Siegel, 2008).</p>
 <div id="fig-finance-september11-futures" class="quarto-float quarto-figure quarto-figure-center" alt="S&amp;P 500 futures from 08:43 to 09:15 on September 11, 2001. After the first impact at 08:46, prices fall and largely recover. Around the second impact at 09:03, prices fall steeply from roughly 1,095 to below 1,070, fluctuate sharply, and partly recover toward 1,080. The curve is traced approximately from the source figure.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-finance-september11-futures-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="../figures/finance-september11-futures.svg" class="img-fluid figure-img" style="width:100.0%" alt="S&amp;P 500 futures from 08:43 to 09:15 on September 11, 2001. After the first impact at 08:46, prices fall and largely recover. Around the second impact at 09:03, prices fall steeply from roughly 1,095 to below 1,070, fluctuate sharply, and partly recover toward 1,080. The curve is traced approximately from the source figure.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-finance-september11-futures-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;27.6: S&amp;P 500 futures on September 11, 2001. An initial fall and recovery are followed by a much sharper decline around the second impact. Event times follow the 9/11 Commission (2004). Source: Siegel (2008), Figure 13-1.
+Figure&nbsp;27.5: S&amp;P 500 futures on September 11, 2001. The path is an approximate trace of Siegel (2008, Figure 13-1). The markers indicate the times of the impacts reported by the 9/11 Commission (2004). When individual traders first learned the news is unknown.
 </figcaption>
 </figure>
 </div>
@@ -1462,7 +1479,7 @@ Figure&nbsp;27.6: S&amp;P 500 futures on September 11, 2001. An initial fall and
 </div>
 </div>
 <div id="advanced-research-track-auditing-an-event-study" class="research-lens callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1471,7 +1488,7 @@ Figure&nbsp;27.6: S&amp;P 500 futures on September 11, 2001. An initial fall and
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-15" class="callout-15-contents callout-collapse collapse">
+<div id="callout-16" class="callout-16-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>An <strong>event study</strong> estimates security returns around a defined event (MacKinlay, 1997). Audit its inferential chain in this order:</p>
 <ol type="1">

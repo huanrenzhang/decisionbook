@@ -37,11 +37,11 @@
 <label class="practice-option" for="c21-04-e"><input type="radio" id="c21-04-e" name="c21-04" value="4"><span><strong>E.</strong> Become more disciplined about writing in general.</span></label>
 <p class="practice-item-result" id="c21-04-result" hidden></p></fieldset>
 <fieldset class="practice-question" id="c21-05" aria-describedby="quiz-c21-instructions">
-<legend><span class="practice-number">5.</span> A slot-machine player interprets a near miss as evidence of improving skill. Which comparison best tests that interpretation?</legend>
+<legend><span class="practice-number">5.</span> A player thinks a near miss on a slot machine predicts a higher chance of winning on the next spin. A fixed-length record logs every spin under the same game rules. Which comparison best tests that prediction?</legend>
 <label class="practice-option" for="c21-05-a"><input type="radio" id="c21-05-a" name="c21-05" value="0"><span><strong>A.</strong> Compare the visual similarity of near misses and successful spins.</span></label>
 <label class="practice-option" for="c21-05-b"><input type="radio" id="c21-05-b" name="c21-05" value="1"><span><strong>B.</strong> Compare time spent watching near-miss and clear-loss displays.</span></label>
 <label class="practice-option" for="c21-05-c"><input type="radio" id="c21-05-c" name="c21-05" value="2"><span><strong>C.</strong> Compare the reported urge to continue after near misses and clear losses.</span></label>
-<label class="practice-option" for="c21-05-d"><input type="radio" id="c21-05-d" name="c21-05" value="3"><span><strong>D.</strong> Compare subsequent win rates after near misses and clear losses under the same game rules.</span></label>
+<label class="practice-option" for="c21-05-d"><input type="radio" id="c21-05-d" name="c21-05" value="3"><span><strong>D.</strong> Compare win rates on spins following near misses and clear losses.</span></label>
 <label class="practice-option" for="c21-05-e"><input type="radio" id="c21-05-e" name="c21-05" value="4"><span><strong>E.</strong> Compare reported enjoyment after near misses and successful spins.</span></label>
 <p class="practice-item-result" id="c21-05-result" hidden></p></fieldset>
 <div class="practice-controls"><p class="practice-progress" aria-live="polite">0 of 5 answered</p>
@@ -81,7 +81,7 @@
 <dt>A. Compare the visual similarity of near misses and successful spins. <span class="practice-verdict">(Incorrect)</span></dt><dd>Resemblance to success is not evidence of an increased chance of winning.</dd>
 <dt>B. Compare time spent watching near-miss and clear-loss displays. <span class="practice-verdict">(Incorrect)</span></dt><dd>Attention to a display does not establish improved performance.</dd>
 <dt>C. Compare the reported urge to continue after near misses and clear losses. <span class="practice-verdict">(Incorrect)</span></dt><dd>Motivation to continue does not establish greater skill or better odds.</dd>
-<dt>D. Compare subsequent win rates after near misses and clear losses under the same game rules. <span class="practice-verdict">(Correct)</span></dt><dd>The interpretation predicts an improvement in future success, not merely greater motivation.</dd>
+<dt>D. Compare win rates on spins following near misses and clear losses. <span class="practice-verdict">(Correct)</span></dt><dd>Comparing what happens immediately after each kind of loss tests the prediction. Any difference would still need an explanation before attributing it to skill.</dd>
 <dt>E. Compare reported enjoyment after near misses and successful spins. <span class="practice-verdict">(Incorrect)</span></dt><dd>Enjoyment does not test whether a near miss predicts future success.</dd>
 </dl><p class="practice-source">Review: <a href="../chapters/21-habits-wanting-and-self-control.html">Chapter 21</a>. <a href="#c21-05">Back to question 5</a></p></li>
 </ol></details></form>
@@ -137,12 +137,12 @@ E) Become more disciplined about writing in general.
 :::
 
 ::: {#c21-05 .practice-question}
-**Question 5.** A slot-machine player interprets a near miss as evidence of improving skill. Which comparison best tests that interpretation?
+**Question 5.** A player thinks a near miss on a slot machine predicts a higher chance of winning on the next spin. A fixed-length record logs every spin under the same game rules. Which comparison best tests that prediction?
 
 A) Compare the visual similarity of near misses and successful spins.
 B) Compare time spent watching near-miss and clear-loss displays.
 C) Compare the reported urge to continue after near misses and clear losses.
-D) Compare subsequent win rates after near misses and clear losses under the same game rules.
+D) Compare win rates on spins following near misses and clear losses.
 E) Compare reported enjoyment after near misses and successful spins.
 
 :::
@@ -199,7 +199,7 @@ Review: [Chapter 21](../chapters/21-habits-wanting-and-self-control.qmd). [Back 
 - **A. Compare the visual similarity of near misses and successful spins. (Incorrect)** Resemblance to success is not evidence of an increased chance of winning.
 - **B. Compare time spent watching near-miss and clear-loss displays. (Incorrect)** Attention to a display does not establish improved performance.
 - **C. Compare the reported urge to continue after near misses and clear losses. (Incorrect)** Motivation to continue does not establish greater skill or better odds.
-- **D. Compare subsequent win rates after near misses and clear losses under the same game rules. (Correct)** The interpretation predicts an improvement in future success, not merely greater motivation.
+- **D. Compare win rates on spins following near misses and clear losses. (Correct)** Comparing what happens immediately after each kind of loss tests the prediction. Any difference would still need an explanation before attributing it to skill.
 - **E. Compare reported enjoyment after near misses and successful spins. (Incorrect)** Enjoyment does not test whether a near miss predicts future success.
 
 Review: [Chapter 21](../chapters/21-habits-wanting-and-self-control.qmd). [Back to question 5](#c21-05).

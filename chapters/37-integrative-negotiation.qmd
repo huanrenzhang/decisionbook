@@ -48,9 +48,7 @@ Keep the [preparation from Chapter 36](36-distributive-negotiation.qmd#chapter-3
 
 Splitting the difference can be a reasonable way to settle a distributive issue, but it may conceal a better trade. Before choosing a midpoint, check whether the parties need different things from the disputed term.
 
-In the supplier case, offering more money for complete exclusivity is positional compromise: the buyer moves on price and expects the supplier to move on exclusivity. It still treats “exclusive or not” as one line. Interest discovery changes the option. The buyer needs commercial protection for a major investment; the supplier needs to honor a small family commitment. A carve-out for the existing 250-pound sale can protect both. No one split exclusivity in half. The parties changed its scope.
-
-The exception works only if the buyer’s commercial protection is preserved and the family commitment can be defined and verified. Integration changes the option being considered.
+In [Chapter 35](35-negotiation-as-joint-decision-making.qmd#positions-interests-and-issues) it was worth asking how much of the order had to arrive on Friday. Would a split delivery help here? The supplier would still have to break a promise. Ask instead *who* needs to be free to buy the ingredient. A named exception for 250 pounds a year could work if the parties can verify its scope and protect the buyer’s investment.
 
 []{#fig-camp-david-two-issue}
 
@@ -59,7 +57,7 @@ The exception works only if the buyer’s commercial protection is preserved and
 
 In the Egypt–Israel strand of the Camp David process, one issue was sovereignty over the Sinai. Another was the security arrangements under which withdrawal could occur. The talks also addressed settlements, airbases, timing, implementation, and Palestinian questions (Carter, 1978).
 
-The 1978 framework paired a return to full Egyptian sovereignty with security zones, limits on forces and armaments, phased Israeli withdrawal, and transfer of Sinai airfields to Egyptian civilian control (Carter, 1978). A peace treaty followed in 1979. Separating sovereignty from military arrangements allowed a package that a simple division of the land could not express. The design lesson is to specify the different functions of a disputed resource, then ask whether those functions can be governed separately.
+The 1978 framework paired a return to full Egyptian sovereignty with security zones, limits on forces and armaments, phased Israeli withdrawal, and transfer of Sinai airfields to Egyptian civilian control (Carter, 1978). The U.S. Department of State’s [Office of the Historian](https://history.state.gov/milestones/1977-1980/camp-david) describes the peace treaty that followed in 1979. Separating sovereignty from military arrangements allowed a package that a simple division of the land could not express.
 :::::
 
 ::: {.callout-tip .predict-first icon=false}
@@ -89,16 +87,15 @@ A useful trade depends on discovering how the parties differ, yet the conversati
 
 A **fixed-pie belief** treats the available value as fixed, so one side’s gain must be the other’s loss. Thompson and Hastie (1990) examined this belief by measuring negotiators’ judgments about their counterparts’ interests alongside the agreements they reached. Many began by expecting complete opposition. A substantial number failed to discover interests that were actually compatible and accepted agreements that left joint gains unrealized. Much of the improvement in understanding occurred early in the negotiation; greater early accuracy was associated with better outcomes.
 
-The studies make the hidden cost of a plausible assumption visible: negotiators can bargain successfully over the conflict they imagine while missing the agreement their actual preferences allow. The accuracy–payoff association does not show that disclosure always helps; revealing information can also affect how gains are divided. The diagnosis in @tbl-value-creation-barriers separates mistaken beliefs from missing information and an unhelpful bargaining process:
+[]{#tbl-value-creation-barriers}
 
-| Barrier family | Typical failure | Corrective move |
-| --- | --- | --- |
-| Beliefs | Fixed-pie assumptions, illusory conflict, overconfidence, self-serving fairness, or reactive devaluation make compatibility invisible (Ross, 1995; Thompson & Hastie, 1990). | State the competing hypothesis, evaluate proposals independently of their source, and identify what evidence would revise the forecast. |
-| Information | Mistrust, weak listening, and fear of appearing vulnerable prevent priorities and constraints from becoming recoverable. | Ask diagnostic questions, disclose interests progressively, and reciprocate useful information without revealing exact limits automatically. |
-| Process | Positional or single-issue bargaining converts every term into a separate fight. | Expand the issue set, compare packages, and defer final commitment until trade-offs can be evaluated together. |
-: Three families of barriers to value creation {#tbl-value-creation-barriers}
+The link between accuracy and payoff leaves open whether sharing a particular fact would help you. What you reveal can affect how the gains are divided. Before making a concession, try three questions.
 
-Use the diagnosis to decide what to try next. A question can test an assumed conflict; a package comparison can test whether different priorities support a trade. If those tests reveal no acceptable package, insisting that “there must be a win-win” would replace inquiry with pressure to agree.
+1. **Which belief might be wrong?** Test the assumption that your interests conflict (Thompson & Hastie, 1990). Consider whether you are discounting a proposal simply because it came from the other side, a response known as **reactive devaluation** (Ross, 1995).
+2. **What has each side held back?** Ask about a priority and share one of your own. Exact limits may still be worth protecting.
+3. **What changes if you discuss the terms together?** Compare complete packages before agreeing on each issue separately.
+
+If those tests uncover no acceptable package, insisting that “there must be a win-win” puts pressure on both sides to agree.
 
 []{#interests-behind-positions}
 
@@ -111,19 +108,11 @@ The question “What is this term meant to protect?” is a useful opening. Foll
 
 List the negotiable issues and distinguish your priorities from guesses about theirs. The supplier case includes exclusivity, volume, timing, investment, price, and quality. Which of these can move, and what would each movement cost?
 
-Build a two-sided preparation sheet before bargaining. For each issue, write your position, underlying interest, and priority; then record the counterpart's stated position separately from your hypothesis about its interest. A priority rank tells you what matters more, while a threshold tells you what cannot be traded away. Add your BATNA, target, and reservation package beneath the issue list, together with your current estimates for the other side. During the conversation, replace assumptions with what you learn and note which question or proposal justified the update.
+For each issue, write your position, the interest behind it and its priority. Record the other party’s words separately from your interpretation. A rank tells you what matters more. A threshold tells you what cannot be traded away. Add your best alternative to a negotiated agreement (BATNA), your target and the least attractive package you would accept. Do the same for the other side, marking estimates as such.
 
-The hypotheses in @tbl-33-1 identify possible differences that could support a trade. Priorities, costs, risk attitudes, and time horizons are distinct sources of difference; each row names the comparison being proposed. Update the hypotheses as the counterpart explains or chooses between packages.
+[]{#tbl-33-1}
 
-
-| Issue | Possible difference to investigate | Potential trade |
-| --- | --- | --- |
-| Price / salary | Both sides may give the material term high priority. | Use standards; do not expect easy integration. |
-| Timing | One side may value speed strongly while the other has more flexibility. | Trade speed, start date, or staging for value elsewhere. |
-| Risk allocation | The sides may differ in willingness to bear risk or forecasts of the outcome; check which difference is present. | Use warranties, insurance, or contingent terms. |
-| Recognition / title | Recognition may cost one side little while carrying high symbolic value for the other. | Trade status or visibility for a material term. |
-| Future relationship | The sides may value short-term and longer-term outcomes differently. | Use volume, renewal, review, or option clauses. |
-: Illustrative hypotheses about differences to test, not facts about a counterpart {#tbl-33-1}
+If only the price changes, a dollar saved by the buyer costs the supplier a dollar. What else could change? Ask which schedule the supplier would prefer, then test your guess against the packages they actually choose.
 
 []{#discover-priorities-rather-than-guessing-them}
 
@@ -145,55 +134,11 @@ Suppose a supplier wants a longer contract for predictable revenue, while the bu
 
 Test the relative priorities through a conditional package: “If we commit for longer, could you allow more flexible quantities?” This reveals a possible trade without disclosing either reservation value. The counterpart may accept the logic, reject the assumed cost, or propose another exchange. Each response improves the map.
 
-Settling price, delivery, warranty, and timing one at a time can use up those opportunities before their connections become visible. Keep the linked concessions conditional until the whole package can be assessed.
-
-[]{#an-information-strategy-for-creating-and-claiming-value}
-
-Not every piece of information does the same work. Some information mostly affects value claiming; other information is needed to create value. The separate columns in @tbl-33-information-matrix make this trade-off explicit (Fisher et al., 2011; Thompson et al., 2010).
-
-| Information | Effect on claiming value | Effect on creating value | Sensible default |
-| --- | --- | --- | --- |
-| BATNA and reservation value | Exact disclosure often weakens leverage; credible constraint disclosure can prevent impasse. | Usually not needed to discover trades. | Protect exact limits; disclose only for a clear process or agreement benefit. |
-| Position or opening demand | Opacity and an ambitious opening can help claim value. | A position alone reveals little about how to enlarge the pie. | State it with a legitimate reason, then move to interests. |
-| Interests | Disclosure can expose where pressure would hurt. | Essential for inventing alternative ways to solve the problem. | Share progressively and reward reciprocity. |
-| Priorities | May reveal which concessions are cheap or costly. | Essential for logrolling and claiming a share of the enlarged surplus. | Reveal relative priorities through questions, packages, and conditional trades. |
-| Key facts | Information asymmetry can create bargaining power, but concealment may be unlawful or unethical. | Accurate material facts improve agreement quality and implementation. | Verify and disclose facts required for informed consent or performance. |
-| Substantiation | Reasons and evidence strengthen a claim. | Shared standards can reduce conflict and support joint search. | Use real evidence; avoid ploys that damage trust. |
-: What different kinds of information do in negotiation {#tbl-33-information-matrix}
-
-Handle material facts according to disclosure duties, safety, and informed consent.
-
-## Differences are opportunities
-
-Even after priorities are clear, the parties may disagree about what will happen or what it will cost to deliver. Trying to settle those differences by winning the argument can leave a useful trade unexplored. One party may have spare capacity, another may need earlier delivery, or one may bear a particular risk more cheaply. Different forecasts can also motivate a contingent term: payment varies with a later outcome rather than requiring agreement about it now. [Chapter 38](38-designing-better-agreements.qmd#use-contingent-terms-when-forecasts-differ) explains the conditions that make such terms workable.
-
-Treat a difference as a question about the package. “If you value reliable volume more than a fixed monthly schedule, could we combine an annual commitment with flexible call-offs?” This searches for value without requiring either party to adopt the other’s preferences.
-
-The sources of trade in @tbl-negotiation-sources-of-trade call for different terms. A disagreement about how likely a loss is differs from a disagreement about how painful the same loss would be.
-
-| Difference | Why a trade may help | Example to investigate |
-| --- | --- | --- |
-| Valuation | The same item or term matters more to one side | Trade the apples you value less for the oranges you value more |
-| Time preferences or financing costs | Receiving or paying earlier has different value to each side | A discount for early payment, if financing costs support it |
-| Risk-bearing capacity | One side can absorb or pool a risk more cheaply | Insurance, a warranty, or sharing a variable cost |
-| Capabilities | Specialization can lower the cost of meeting both parties' needs | One party supplies design expertise while the other supplies production capacity |
-| Beliefs about future outcomes | The parties value an outcome-dependent payment differently | A sales royalty, milestone bonus, or other contingent payment |
-: Differences that can support value creation {#tbl-negotiation-sources-of-trade}
-
-There is little reason to persuade someone to prefer apples when their preference for oranges supports an exchange. Forecast differences require more care: a bet can make both parties optimistic without increasing the underlying resource. Chapter 38's MPharm case follows that distinction through the numbers and incentives.
-
+Which ranking has the supplier actually given you? So far the supplier in the opening case has told you about a promise to a cousin. The preference for a long contract is our conjecture. Ask the supplier to choose between two offers before relying on it.
 
 ## Pareto efficiency
 
-
-
-Both parties can prefer a deal to walking away and still leave gains undiscovered. Agreement answers whether the package is acceptable; it does not tell them whether another package could improve one side’s outcome without costing the other. To judge how well the negotiation used the available value, they need a second benchmark.
-
-An agreement is Pareto efficient **relative to a specified feasible set** if there is no feasible alternative that at least one specified party prefers while no specified party is worse off. The parties may still argue about distribution, rights, or implementation, but no Pareto improvement remains within the parties, issues, constraints, and value measures included in that comparison.
-
-The Pareto frontier contains the feasible agreements for which no such improvement remains. Both parties gain in some movements toward it. Other improvements help one party while leaving the other’s outcome unchanged. Along the frontier, a change that favors one requires a sacrifice from the other, given the issues and scores included.[^ch37-value-units]
-
-The four hypothetical packages in @tbl-37-package-scores give each party a separate score for contract length and delivery flexibility. Start with the short contract and fixed quantities. Can you find another row the buyer and supplier would *both* prefer? Now start from the buyer’s favorite row and try again.
+The four hypothetical packages in @tbl-37-package-scores show how the buyer and supplier might each score the same combinations of contract length and delivery flexibility. Start with the short contract and fixed quantities. Can you find another row the buyer and supplier would *both* prefer? Now start from the buyer’s favorite row and try again.
 
 | Package | Buyer’s score | Supplier’s score |
 | --- | --- | --- |
@@ -203,13 +148,53 @@ The four hypothetical packages in @tbl-37-package-scores give each party a separ
 | Long contract, flexible quantities | 70 | 70 |
 : A trade across differently valued issues {#tbl-37-package-scores}
 
-In @tbl-37-package-scores, moving from short/fixed to long/flexible raises both scores from 30 to 70. Within this four-package menu, every package except short/fixed is nondominated: improving one party beyond its score in any of them would hurt the other. The scores need not be comparable across parties, so adding the columns would not measure social welfare.
+In @tbl-37-package-scores, moving from short/fixed to long/flexible raises both scores from 30 to 70. Try to make the same move from any of the other three rows. Each time, helping one party would hurt the other. Those three packages are **nondominated** within this menu. The scores need not be comparable across parties, so adding the columns would not measure social welfare.
+
+An agreement is Pareto efficient **relative to a specified feasible set** if there is no feasible alternative that at least one specified party prefers while no specified party is worse off. The parties may still argue about distribution, rights, or implementation, but no Pareto improvement remains within the parties, issues, constraints, and value measures included in that comparison.
+
+The Pareto frontier contains the feasible agreements for which no such improvement remains. Both parties gain in some movements toward it. Other improvements help one party while leaving the other’s outcome unchanged. Along the frontier, a change that favors one requires a sacrifice from the other, given the issues and scores included.[^ch37-value-units]
 
 Pareto efficiency does not mean fairness. One efficient package can favor one party relative to another efficient package. Efficiency asks whether a specified feasible mutual improvement remains; fairness asks whether the rights, process, risks, and division are defensible. A complete negotiation must consider both, and must also ask whether important parties or issues were excluded from the map.
 
-Suppose walking away scores 40 for the buyer and 45 for the supplier. Look at @fig-pareto and identify which package clears both limits. Only the long contract with flexible quantities does so. Three packages are Pareto efficient within this menu. Comparing each one with both outside options answers a separate question about acceptability.
+Suppose walking away scores 40 for the buyer and 45 for the supplier. The four dots in @fig-pareto are the only available packages. Which of them clears both limits?
 
-![Four hypothetical packages. Buyer and supplier outside-option scores are 40 and 45. Each point is one feasible package.](../figures/four-feasible-bargaining-packages.svg){#fig-pareto fig-alt="Supplier scores are on the horizontal axis and buyer scores are on the vertical axis. The long flexible package scores 70 for each party and clears both thresholds. Moving there from short and fixed raises each score by 40. The short flexible and long fixed packages each give one party a score of zero." .phone-fit}
+![Four hypothetical packages and each party’s alternative to agreement.](../figures/four-feasible-bargaining-packages.svg){#fig-pareto fig-alt="Supplier scores run horizontally and buyer scores vertically. The thresholds are 45 for the supplier and 40 for the buyer. In supplier and buyer order, short fixed scores 30 and 30, short flexible 0 and 100, long fixed 100 and 0, and long flexible 70 and 70." .phone-fit}
+
+Only the long contract with flexible quantities clears both limits. Moving there from the short contract with fixed quantities raises each score by 40. Two other packages are also Pareto efficient, but each leaves one party worse off than walking away. A shaded area can help you locate acceptable offers. It adds no packages to the menu.
+
+## What to disclose {#an-information-strategy-for-creating-and-claiming-value}
+
+Start with facts required for informed consent, safe performance or compliance with disclosure duties. Verify and disclose them. For information you can choose to share, @tbl-33-information-matrix compares how disclosure affects the division of gains and the search for better terms (Fisher et al., 2011; Thompson et al., 2010).
+
+| Information | Claiming value | Creating value | A first move |
+| --- | --- | --- | --- |
+| BATNA or limit | Exposure can weaken leverage. | A real constraint may explain an impasse. | Explain the constraint while protecting the exact limit. |
+| Opening demand | A credible anchor can help. | A price reveals little about possible trades. | Give a reason and ask what matters besides price. |
+| Interests | A concern can become a pressure point. | Knowing what needs protection suggests alternatives. | Share one interest and invite a response. |
+| Priorities | Relative costs of concessions become visible. | Differences can support trades. | Offer two packages and compare reactions. |
+| Supporting evidence | A sound reason strengthens a claim. | Shared standards can settle a dispute. | Show a comparison both sides can check. |
+: What sharing information can change in a negotiation {#tbl-33-information-matrix}
+
+## Differences are opportunities
+
+Even after priorities are clear, the parties may disagree about what will happen or what it will cost to deliver. Trying to settle those differences by winning the argument can leave a useful trade unexplored. One party may have spare capacity, another may need earlier delivery, or one may bear a particular risk more cheaply. Different forecasts can also motivate a contingent term: payment varies with a later outcome rather than requiring agreement about it now. [Chapter 38](38-designing-better-agreements.qmd#use-contingent-terms-when-forecasts-differ) explains the conditions that make such terms workable.
+
+Treat a difference as a question about the package. “If you value reliable volume more than a fixed monthly schedule, could we combine an annual commitment with flexible call-offs?” This searches for value without requiring either party to adopt the other’s preferences.
+
+The parties might disagree about how likely a loss is or about how painful it would be. Use @tbl-negotiation-sources-of-trade to ask which difference could justify a proposed term before assuming the other party wants it.
+
+| Possible difference | Question to test it | Term to explore |
+| --- | --- | --- |
+| Valuation | Would public credit matter more to one party than it costs the other? | Recognition in exchange for another concession |
+| Timing | How much is earlier delivery worth to each side? | Staged delivery |
+| Financing cost | Who benefits more from earlier payment? | Early payment discount |
+| Risk-bearing capacity | Which party could absorb or pool a loss more cheaply? | Insurance or a warranty |
+| Capabilities | Who can do each part of the work at lower cost? | Divide design and production |
+| Forecasts | How likely does each party think the milestone is? | Payment conditional on reaching it |
+| Time horizon | How much does each side value a continuing relationship? | Renewal option or volume commitment |
+: Differences that might support a trade {#tbl-negotiation-sources-of-trade}
+
+A contingent payment deserves particular care. Both parties can be optimistic about a bet without increasing the underlying resource. Chapter 38’s MPharm case follows that distinction through the numbers and incentives.
 
 
 ## Build and test complete packages {#build-the-supplier-package}
@@ -220,16 +205,16 @@ Star and Griesemer (1989) examined how amateurs, professional scientists, and ad
 
 A negotiating draft can serve this function. A delivery schedule represents production security to the buyer and a capacity commitment to the supplier. Both can point to the same dates, mark unresolved assumptions, and test revisions. The shared document becomes more useful as it distinguishes agreed terms from proposals and gives consequential words—such as “confirmed” or “exclusive”—an agreed meaning. It provides something to improve together while leaving each party free to evaluate the package from its own interests.
 
-The buyer and supplier can now replace isolated demands with linked terms. The exclusivity exception in @tbl-33-supplier-package follows the reported teaching case; the remaining rows are proposed extensions for exploring a fuller agreement, rather than reported terms from that case:
+Find the term the parties actually negotiated in @tbl-33-supplier-package. For each imagined addition, mark the assumption you would most want to check before proposing it.
 
-| Issue | Buyer values | Supplier values | Package move |
-| --- | --- | --- | --- |
-| Exclusivity | Protection of the product investment | Honoring the existing family commitment | Commercial exclusivity with a named 250-pound legacy exception. |
-| Volume | Reliable capacity | Predictable revenue | Annual minimum volume with quarterly call-off forecasts. |
-| Timing | Delivery before production milestones | Protection from uncontrollable schedule risk | Staged delivery and jointly defined dependency dates. |
-| Price and investment | Competitive unit economics | Recovery of dedicated-capacity cost | Volume tiers plus a contribution to verifiable capacity investment. |
-| Quality | Reliable inputs | Clear acceptance criteria | Shared specifications, inspection, cure periods, and review. |
-: Turning differences into a supplier package {#tbl-33-supplier-package}
+| Status and term | What to check with the buyer | What to check with the supplier |
+| --- | --- | --- |
+| **Reported** commercial exclusivity with a named 250-pound exception | Does the exception preserve the investment? | Does it cover the existing family commitment? |
+| Hypothetical annual minimum and quarterly forecasts | Would the buyer use the minimum? | Would it justify reserving capacity? |
+| Hypothetical staged delivery | Which milestone requires the first batch? | Which deadlines depend on others? |
+| Hypothetical volume pricing and investment contribution | What price would justify buying more? | Which capacity costs can be verified? |
+| Hypothetical inspection and cure periods | Which defects prevent use? | How quickly could they be corrected? |
+: One reported exception and four hypothetical extensions of the supplier agreement {#tbl-33-supplier-package}
 
 The proposed links give the parties something concrete to evaluate. They still need to check whether the trades create gains, decide how to divide any gains, and compare the result with their alternatives. A package worth accepting also needs promises that can be measured and fulfilled, which is the task of the next chapter.
 
@@ -313,10 +298,6 @@ Fisher, R., Ury, W., & Patton, B. (2011). Getting to yes: Negotiating agreement 
 :::
 
 ::: {.reference}
-Follett, M. P. (1940). Constructive conflict. In H. C. Metcalf & L. Urwick (Eds.), *Dynamic administration: The collected papers of Mary Parker Follett* (pp. 30–49). Harper & Brothers. (Address delivered 1925; first published 1926.) https://archive.org/details/dli.ernet.18299
-:::
-
-::: {.reference}
 Galinsky, A. D., Maddux, W. W., Gilin, D., & White, J. B. (2008). Why it pays to get inside the head of your opponent: The differential effects of perspective taking and empathy in negotiations. Psychological Science, 19(4), 378–384. https://doi.org/10.1111/j.1467-9280.2008.02096.x
 :::
 
@@ -347,3 +328,7 @@ Thompson, L. L., Wang, J., & Gunia, B. C. (2010). Negotiation. Annual Review of 
 ::: {.reference}
 U.S. Department of State, Office of the Historian. (n.d.). The Camp David Accords and the Arab-Israeli peace process. https://history.state.gov/milestones/1977-1980/camp-david
 :::
+
+## Further reading {#further-reading-37}
+
+Follett, M. P. (1940). [Constructive conflict](https://archive.org/details/dli.ernet.18299). In H. C. Metcalf & L. Urwick (Eds.), *Dynamic administration: The collected papers of Mary Parker Follett* (pp. 30–49). Harper & Brothers. (Address delivered 1925; first published 1926.)

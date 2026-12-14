@@ -13,9 +13,9 @@ aliases:
 > — Thomas Hobbes, [*Leviathan*](https://www.gutenberg.org/cache/epub/3207/pg3207-images.html), 1651, Part II, ch. XVII
 :::
 
-The buyer and supplier agree on a promising package: a volume commitment, flexible call-offs, shared capacity investment, and a defined exception to exclusivity. Then the buyer asks for an urgent extra batch. The supplier says the forecast came too late; the buyer says flexibility was the point of the agreement.
+Imagine what might happen next in the [supplier negotiation](37-integrative-negotiation.qmd#build-the-supplier-package). The reported case gave us the 250-pound exception. In this hypothetical continuation, the parties also agree to share the cost of expanding capacity. The buyer promises a minimum volume and can request individual deliveries as needed. They call these requests *flexible call-offs*.
 
-Both may remember the deal accurately while assuming different operating rules. The package promises flexibility, yet it leaves the urgent batch uncertain and the parties arguing over who failed. Before signing, they need to decide what counts as an accepted order, who confirms capacity, and what happens when a commitment is missed. This chapter turns a package both sides value into a promise they can carry out and check, adding complexity only when it solves a specific problem.
+The buyer asks for an urgent extra batch. “Your forecast came too late,” says the supplier. “But that was the point of having flexibility,” replies the buyer. If you managed the buyer’s factory, would you schedule production around this delivery? What record would you look for first?
 
 ::: {.callout-note .core-idea icon=false}
 ## Core Idea
@@ -32,37 +32,27 @@ For each material promise, specify who is responsible, what will be observed, ho
 
 ## Start with a minimum viable agreement
 
-A promising package still needs operating terms. Begin with the urgent batch. Someone must be able to tell whether the supplier accepted the order, which date now applies, and what each side should do if capacity is unavailable. The six fields in @tbl-agreement-six-questions are a practical record for answering those questions:
+[]{#tbl-agreement-six-questions}
 
-| Required field | Agreement-design purpose |
+Suppose the parties agree on a range of quantities, or **volume band**, at the regular price. The buyer sends a rolling twelve-week forecast and marks the orders it wants filled in the first four weeks. Find the event in @tbl-agreement-minimum-example that would let the buyer count on the urgent batch.
+
+| Field | Proposed terms for an order within the band |
 | --- | --- |
-| **Owner** | Assign the promise to a named role with authority and resources. |
-| **Measure** | Define the observable event, metric, threshold, and deadline. |
-| **Verification source** | Name the record, data source, inspection right, and challenge process. |
-| **Review date** | State when the responsible parties will examine performance and who may approve a revision. |
-| **Failure rule** | Define cure, escalation, consequence, and treatment of relevant external shocks. |
-| **Exit** | Define termination rights, transition, surviving duties, and any appeal. |
-: Six fields that turn a package into a minimum viable agreement {#tbl-agreement-six-questions}
+| Owner | The buyer’s demand planner logs the request. The supplier’s account lead accepts or declines it. |
+| Measure | The lead must reply to a timely request within two working days. Only a logged acceptance reserves capacity and commits both sides to a quantity and date. |
+| Verification source | Either lead can check the shared log for the forecast, submission time, quantity, date and reply. Raise discrepancies with the other lead. |
+| Review date | The leads review the log monthly. Commercial sponsors approve changes to the band. |
+| Failure rule | With no reply by the deadline, the request lapses. The buyer can order elsewhere. The leads review the missed reply. After acceptance, a delay the supplier controls triggers the agreed remedy and service credit. |
+| Exit | Repeated uncured failure activates the agreed termination and transition process. Specify how to handle dedicated tooling and which duties survive. |
+: Six fields for one hypothetical supplier obligation {#tbl-agreement-minimum-example}
 
-For the supplier's forecast-and-capacity obligation, the minimum record could look like this:
-
-| Field | Illustrative operating term |
-| --- | --- |
-| Owner | The buyer's demand-planning lead submits the rolling forecast; the supplier's account lead confirms available capacity. |
-| Measure | Submission is time-stamped; capacity inside the agreed band is confirmed within two working days. |
-| Verification source | Both parties can inspect the shared forecast, order, and confirmation log. |
-| Review date | Operational leads review the record monthly; designated commercial sponsors approve any change to the band. |
-| Failure rule | A buyer-caused late forecast moves the delivery clock; a supplier-controlled miss after confirmed capacity activates the stated cure and service-credit rule. |
-| Exit | Repeated uncured failure activates the agreed termination and transition process, including treatment of dedicated tooling and surviving duties. |
-: A minimum viable agreement for one supplier obligation {#tbl-agreement-minimum-example}
-
-The named roles, shared log, and response rules in @tbl-agreement-minimum-example make the operational promise testable before complexity accumulates.[^ch38-legal-terms]
+The parties have chosen to guarantee a **reply**. What would have to change in @tbl-agreement-minimum-example if the buyer needed a guarantee of **delivery**?[^ch38-legal-terms]
 
 ## What happens when the urgent order arrives? {#complete-the-minimum-agreement-implementation-and-review}
 
 []{#turn-the-supplier-package-into-operating-rules}
 
-Return to the opening disagreement about the urgent batch. “Flexible call-offs” becomes usable when the agreement specifies the permitted volume band, forecast deadline, confirmation procedure, and surge price. A shared record then shows whether the buyer requested capacity, whether the supplier accepted it, and which clock started.
+The buyer’s planner opens the log. The urgent request arrived on time, and the total falls inside the agreed band. Two working days have passed. The reply field is blank. Who has missed a deadline? Is the batch on its way?
 
 []{#tbl-34-1}
 
@@ -70,7 +60,9 @@ Use the [priority map from Chapter 37](37-integrative-negotiation.qmd#preparing-
 
 
 
-Try the record with two versions of the same call. In the first, the buyer can point to the urgent request in its forecast, but the supplier has yet to confirm capacity. The buyer still needs an answer before counting on delivery. In the second, both parties can see that the supplier confirmed the order. Now the question is what caused the delay and which agreed response applies. One entry in the shared log changes what each side can reasonably claim.
+The supplier’s account lead owes an explanation for missing the reply deadline. While waiting, the buyer could check what a backup supplier could deliver. Now the request has lapsed and the buyer can place a backup order without risking two commitments. Silence reserved no capacity. Had the supplier accepted the request and then missed the delivery date, the parties would check who controlled the delay and whether a service credit was due.
+
+Now put the extra batch **above the band**. The two-day promise does not cover it. Suppose the parties allow the buyer to seek another source immediately and require a separate confirmation at an agreed surge price before either side is bound. If a prompt refusal would itself help the buyer, what reply deadline would you add for these requests?
 
 Operational leads can review forecasts, quality, and delays each month. Designated sponsors can use a quarterly review to revise the volume bands and investment milestones if the arrangement no longer fits.
 
@@ -122,20 +114,20 @@ An author who expects strong sales might accept a smaller advance for a higher r
 
 ### Compare packages under different forecasts {#mpharm-contingent-contract}
 
-Consider a hypothetical patent negotiation. Dr. Chen can sell a patent to iDiet for **$20 million**, his BATNA. MPharm would obtain a patent worth **$20 million without regulatory approval** and **$120 million with approval**. Chen believes approval has a **60%** chance; MPharm assigns **10%**. These are the case's different subjective forecasts. Initially assume risk neutrality, reliable payment, no additional costs, and no change in approval chances caused by the contract.
+Consider a hypothetical patent negotiation. Dr. Chen’s best alternative to a negotiated agreement (BATNA) with MPharm is to sell the patent to iDiet for **$20 million**. MPharm would obtain a patent worth **$20 million without regulatory approval** and **$120 million with approval**. Chen believes approval has a **60%** chance. MPharm assigns **10%**. Initially assume risk neutrality, reliable payment, no additional costs, and no change in approval chances caused by the contract.
 
 MPharm's expected gross value is $30 million. A fixed price of $25 million therefore gives each side a $5 million gain relative to its alternative. A contingent package adds an upfront payment and a further payment only if approval occurs. Because Chen is more optimistic, the approval payment is worth more in his calculation than it costs in MPharm's calculation.
 
-Before reading the explanation, compare packages A–E in @tbl-mpharm-packages. A negative upfront amount means that Chen pays MPharm at signing. All amounts are **millions of dollars**; Chen's gain is measured above his $20 million alternative and MPharm's above its assumed no-purchase payoff of zero.
+Before reading the explanation, compare packages A–E in @tbl-mpharm-packages. A negative upfront amount means that Chen pays MPharm at signing. All amounts are **millions of dollars**. Chen's gain is measured above his $20 million alternative and MPharm's above its assumed no-purchase payoff of zero.
 
-| Package | Upfront payment to Chen | Approval bonus to Chen | Chen's expected gain at 60% | MPharm's expected gain at 10% |
+| ID | Upfront | Bonus | Chen gain | MPharm gain |
 | --- | ---: | ---: | ---: | ---: |
 | A | 25 | 0 | 5 | 5 |
 | B | 20 | 15 | 9 | 8.5 |
 | C | 15 | 20 | 7 | 13 |
 | D | −10 | 100 | 30 | 30 |
 | E | 2 | 80 | 30 | 20 |
-: MPharm packages evaluated using each party's own forecast {#tbl-mpharm-packages}
+: Payments to Chen and expected gains in millions of dollars. Chen assumes 60% approval and compares with a $20 million sale. MPharm assumes 10% and compares with no purchase. A negative upfront payment goes to MPharm. {#tbl-mpharm-packages}
 
 Package B pays Chen $20 million immediately and $15 million upon approval. Chen values that bonus at $9 million, while MPharm expects it to cost $1.5 million. Both therefore expect to gain more than under the fixed-price package A. Package C moves further toward a lower upfront price: it gives MPharm more expected gain than B but Chen less. Package E improves both parties' expected monetary gains relative to A, B, and C under the stated assumptions.
 
@@ -175,13 +167,15 @@ With the same probability $p$ used for both parties, their combined expected gai
 
 ### Check effort, liquidity, and risk {#mpharm-incentives}
 
-Package D appears especially attractive in the table, but now examine what each party would actually do. MPharm keeps **$30 million without approval**: the patent's $20 million value plus Chen's $10 million upfront payment. It also keeps **$30 million with approval**: $120 million plus the upfront payment, less the $100 million bonus. Approval adds nothing to MPharm's own return. If MPharm must spend money or effort pursuing it, the payment design has removed that financial incentive. The fixed approval chances used in the first calculation may no longer be appropriate.
+Package D looks attractive in @tbl-mpharm-packages. Now suppose MPharm must invest effort to secure approval. Compare its two payoffs under D in @fig-contract-state-payoffs. How much does approval add? Repeat the calculation for E.
+
+![MPharm’s net payoffs in millions of dollars before effort costs under two hypothetical contracts.](../figures/contract-state-payoffs.svg){#fig-contract-state-payoffs fig-alt="Under package D, MPharm keeps 30 million dollars without approval and 30 million with approval. Under E, it keeps 18 million without approval and 38 million with approval." .phone-fit}
+
+Under D, MPharm keeps **$30 million without approval**, the patent’s $20 million value plus Chen’s $10 million upfront payment. It also keeps **$30 million with approval**, the $120 million patent value plus the upfront payment, less the $100 million bonus. Approval adds nothing to MPharm’s own return. If approval depends on costly effort, the payment rule removes MPharm’s financial incentive to make that effort. The approval chances used in the first calculation may change as a result.
 
 Chen must also be able to pay $10 million at signing. His receipts net of that payment are −$10 million without approval or $90 million with it, whereas selling to iDiet provides $20 million for sure. Credit constraints, risk aversion, or a need for dependable funds can make this exposure unacceptable even when his expected monetary gain is high.
 
-Package E avoids the initial payment by Chen and leaves MPharm **$18 million without approval** or **$38 million with approval**. The $20 million difference preserves a financial stake in approval. Whether that stake motivates enough effort depends on the cost of effort and how much it changes the approval chance. The comparison in @fig-contract-state-payoffs shows why the expected gains in @tbl-mpharm-packages need to be checked against the incentive to secure approval.
-
-![MPharm's net payoffs under two hypothetical contracts, before effort costs. Approval adds no payoff under package D but $20 million under package E.](../figures/contract-state-payoffs.svg){#fig-contract-state-payoffs fig-alt="Four bars compare MPharm's net payoff before effort costs: package D gives 30 million dollars without approval and 30 million with approval; package E gives 18 million without approval and 38 million with approval." .phone-fit}
+Package E avoids the initial payment by Chen. MPharm keeps **$18 million without approval** or **$38 million with approval**. The $20 million difference preserves a financial stake in approval. Whether that stake motivates enough effort depends on the cost of effort and how much it changes the chance of approval.
 
 The incentives of an agent deserve the same examination. Chen's lawyer may receive most compensation upfront while Chen depends on a later bonus. Where professional rules permit an outcome component, fee design can give the agent a stake in the client's result. Yet simply increasing the performance bonus can create a different problem: the rewarded measure may capture only part of the desired work.
 
@@ -199,11 +193,11 @@ Holmström and Milgrom's (1991) multitask model develops the broader problem of 
 
 The buyer expects monthly demand to remain within a narrow band. The supplier expects volatile peaks that would require overtime and displaced orders. Arguing about whose forecast is right will not create capacity. A contingent term can allocate the consequence:
 
-- The buyer supplies a rolling twelve-week forecast and commits only to the first four weeks.
-- Volume inside the agreed band receives the base price.
-- Volume above the band is accepted only when capacity is confirmed and carries a predeclared surge price.
-- If the buyer's committed forecast arrives late, the delivery clock moves by the same number of days.
-- If the supplier confirms capacity and then misses a dependency it controls, service credits apply; repeated failure activates cure and exit rights.
+- The buyer supplies a rolling twelve-week forecast. Only confirmed orders in the first four weeks bind both parties.
+- For timely requests within the band, the supplier must reply within two working days. Accepted orders receive the base price.
+- The supplier can accept a request above the band separately at a predeclared surge price. The buyer withdraws any outstanding request before ordering that volume elsewhere.
+- If the buyer submits a late forecast, the earliest delivery date moves by the same number of days. Both sides must confirm the revised date.
+- If a delay after acceptance is within the supplier’s control, service credits apply. Repeated failures trigger the agreed correction and exit procedures.
 
 This term turns forecast disagreement into a measurable allocation of responsibility. It still needs definitions: what counts as a forecast, confirmation, surge volume, supplier-controlled delay, external shock, and cure? The agreement should avoid cliffs that reward strategic reporting just above or below a threshold. When parties disagree about the future, let future evidence affect terms only when measurement, control, incentives, and enforcement are credible (Bazerman & Gillespie, 1999).
 
@@ -275,16 +269,14 @@ Record how an impasse will be handled as well. A pause for data, an internal app
 ::: {.callout-note .research-lens icon=false}
 ## Research Lens: when direct negotiation needs a third party
 
-When direct bargaining stalls, bringing in a third party can seem like the obvious next step. Yet the parties may want help finding their own agreement or need a final decision they cannot reach together. Choosing a process without resolving that difference can surrender control when assistance was intended, or prolong the dispute when finality was needed. A third party can repair a process or replace it. The mediation–arbitration distinction in @tbl-34-third-party-processes follows the allocation of authority used in the UNCITRAL frameworks (UNCITRAL, 2022).
+When direct bargaining stalls, do the parties want help finding their own agreement, or do they want someone else to decide? The distinction in @tbl-34-third-party-processes turns on who has that authority. For the mediation framework, see the United Nations Commission on International Trade Law (UNCITRAL, 2022).
 
-| Process | Third party's primary role | Who controls the outcome? | Best fit | Central risk |
-| --- | --- | --- | --- | --- |
-| **Mediation** | Structure communication, clarify issues, test assumptions, and help the parties search for settlement | The parties: the mediator does not ordinarily impose a settlement | The parties still need a negotiated solution, especially when communication, trust, emotion, or option search has stalled | Power imbalance, strategic delay, pressure to settle, or no agreement |
-| **Arbitration** | Hear the parties' submissions and decide the dispute under agreed rules | The arbitrator or tribunal, to the extent specified by the agreement, rules, and governing law | The parties need finality, authoritative interpretation, or a decision after bargaining has failed | Loss of outcome control, cost, adversarial escalation, and a result neither party would have designed |
-| **Final-offer arbitration** | Select between the parties' final proposals under the agreed selection rules | The arbitrator chooses within the options the parties submitted | The unresolved issue can be expressed through comparable final proposals | An unacceptable offer may be selected; the neutral cannot simply invent a better compromise |
-: Mediation assists party choice; arbitration transfers decision authority {#tbl-34-third-party-processes}
-
-Mediation is therefore not “soft arbitration,” and arbitration is not “strong mediation.” A mediator can reframe, carry proposals, surface interests, manage difficult interaction, and reality-test a package while leaving acceptance to the parties. An arbitrator receives authority to decide.
+| Process | Who can decide? | Risk the parties accept |
+| --- | --- | --- |
+| **Mediation** | A mediator helps the parties explore terms. The parties decide whether to settle. | Pressure, delay, unequal bargaining power or no settlement |
+| **Arbitration** | An arbitrator or tribunal decides within the authority granted by the agreement, procedure and governing law. | The cost and loss of control over the outcome |
+| **Final-offer arbitration** | The arbitrator chooses between submitted proposals under the selection rules. | The preferred compromise may be unavailable because neither side offered it. |
+: Who controls the outcome when a third party intervenes? {#tbl-34-third-party-processes}
 
 Mediation can give a stalled conversation a different structure. The mediator may meet the parties together or separately, help distinguish positions from interests, and ask what each needs from a future working relationship. For the supplier, a payment dispute could conceal an unresolved quality check or unclear acceptance procedure. Clarifying that issue may reveal a settlement that another round of price demands would miss. The parties retain the decision whether to accept.
 

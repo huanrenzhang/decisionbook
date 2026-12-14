@@ -73,9 +73,11 @@ Two tasks clarify what self-control evidence can establish. The [Stroop demonstr
 
 ## Implementation intentions {#implementation-intentions}
 
-A reminder about a free workplace flu clinic already tells employees where and when vaccination is available. Would asking them to choose their own visit time add anything? Milkman and colleagues (2011) randomly assigned employees to a basic reminder or one prompting them to write a planned date and time. Workplace vaccination was 33.1% with the basic reminder and 37.1% with the planning prompt. The raw difference in @fig-vaccination-plans is 4.0 percentage points; adjusting for employee characteristics gave 4.2 points (95% confidence interval: 0.5–7.8). A separate date-only condition at sites with multiday clinics did not reliably outperform the basic reminder.
+[]{#fig-vaccination-plans}
 
-![Raw vaccination rates at free workplace clinics for reminder-only employees (n = 1,268) and employees prompted to plan (n = 1,270; Milkman et al., 2011). The adjusted effect was 4.2 percentage points (95% CI 0.5–7.8), distinct from the 4.0-point raw difference.](../figures/study-vaccination-plans.svg){#fig-vaccination-plans fig-alt="Two bars show workplace vaccination rates of 33.1 percent with a reminder alone and 37.1 percent with a reminder and date-and-time planning prompt." .phone-fit}
+A reminder about a free workplace flu clinic already tells employees where and when vaccination is available. Would asking them to choose their own visit time add anything? In a randomized field experiment, Milkman and colleagues (2011) found that 33.1% of the 1,268 employees sent a basic reminder received a workplace vaccination. Among 1,270 employees also prompted to write down a date and time, 37.1% did.
+
+Subtracting the two rates gives a **raw difference of 4.0 percentage points**. After adjustment for employee characteristics, the estimated difference was **4.2 percentage points**, with a 95% confidence interval from 0.5 to 7.8 points. At sites with multiday clinics, a separate prompt to write down only the date did not reliably outperform the basic reminder.
 
 A different result emerged when Carrera and colleagues (2018) tested planning with 877 gym members who completed an online survey: the treatment group scheduled visits over the next two weeks, while controls recalled recent visits. Administrative records showed no increase in attendance. Planned times predicted when people visited, but asking people to make plans did not make them visit more. A plan can describe an intention accurately without changing behavior. The contrast suggests checking whether forgetting a feasible opportunity is the obstacle, or whether motivation, competing demands, and repeated scheduling remain unresolved.
 
@@ -117,19 +119,20 @@ When motivation fluctuates, preparing an easier first action and a timely prompt
 
 The techniques below change different parts of this situation: what the person is trying to achieve, how demanding the action is, what prompts it, what makes it worth repeating, and what support and feedback are available. Start with the obstacle the observation record identifies. Several tools can eventually work together, but adding them all at once would make it difficult to learn which change helped.
 
-The student suspects that choosing a starting point is delaying the first sentence. Try leaving the same two studies available on comparable writing mornings and varying whether the draft ends with a specific next sentence to write. Record whether writing begins before opening email. If it starts equally often in both conditions, the next test can ask whether having the sources ready makes a difference on its own.
+The student suspects that choosing a starting point delays the first sentence. In @tbl-writing-routine-test, what changes between mornings? Which result would suggest a different problem?
 
 []{#fig-behavior-design}
 
-In @tbl-writing-routine-test, the student keeps the papers and writing time available in both conditions. What changes is whether a specific comparison is waiting in the draft. The last row says what the student will look for before deciding what to try next.
-
-| Record | Writing test |
+| Field | The student’s plan |
 | --- | --- |
-| Goal and owner | The student wants to draft a study comparison before checking messages. |
-| Change and comparison | Keep the same two papers and the writing slot available. Leave a specific sentence to draft on test mornings and compare with similarly prepared mornings without that prompt. |
-| Observation | Record whether writing starts before opening the inbox and whether a sentence comparing the studies is drafted. |
-| Review | Keep the prompt if starting before email becomes more common across comparable mornings. If writing still stalls, record where. After a lapse, prepare the next comparison and restart at the next scheduled session. |
+| Define the behavior | Draft a comparison of two studies before opening email. |
+| Diagnose the bottleneck | I open the inbox while deciding where to begin. |
+| Redesign the decisive point | Keep the papers and writing slot ready on comparable mornings. On some, leave a specific comparison to draft. On others, omit that prompt. |
+| Measure | I expect to start before email more often with the prompt. Record starts in both conditions and check the accuracy of each comparison against the papers. |
+| Review | At the end of the test, keep the prompt if it helps me start. Check whether I also need help comparing methods. After a lapse, prepare the next comparison and restart at the next session. |
 : A test record for changing one part of a writing routine {#tbl-writing-routine-test}
+
+Imagine two endings to the student’s test. With a sentence waiting in the draft, writing begins before email on more mornings. The student has reason to keep preparing that first step and can now check the quality of the paragraphs. Or the student opens the draft on time and still gets stuck comparing the methods. Sitting down was never the whole problem. Taking one pair of papers to a tutor would test a more promising explanation than adding another reminder.
 
 ## Change friction in both directions {#friction-rewards-and-commitment}
 
@@ -169,6 +172,18 @@ A useful anchor happens reliably, is easy to recognize, and occurs where the act
 
 []{#make-the-activity-rewarding-now}
 
+What if the student knows how to start but has little reason to keep going? “I want to be a careful researcher” can guide a choice as small as checking a disputed sentence against both studies. The check is observable. A change in the way the student describes the work would tell us much less about what happens at the desk. The [evidence on identity](#identity-and-behavior-change) gives a reason to measure both.
+
+There is also a question about timing. Would you rather listen to a favorite audiobook during a walk or earn a chance to listen afterward?
+
+[]{#temptation-bundling}
+
+**Temptation bundling** pairs a desirable but effortful activity with an immediately appealing one, often by reserving the pleasure for that occasion. “I listen to this favorite audiobook only while walking” makes the walk a route to something enjoyable now. The activities occur together. Promising entertainment after completing the walk instead creates a reward following the behavior.
+
+Milkman and colleagues (2014) randomly assigned participants to gym-only access to tempting audiobooks, encouragement to restrict audiobook listening to the gym themselves, or a comparison condition. Initially, gym visits were 51% higher with restricted access and 29% higher with encouragement than in the comparison group. The effects weakened over time, especially after the Thanksgiving break.
+
+Choose a pairing that preserves the purpose of the desired activity. An audiobook may fit a familiar walk; a gripping television program is likely to compete with understanding a difficult paper. The student might test a pleasant drink or comfortable study setting instead. Check the quality of the work as well as time spent on it, and prepare how the pairing will resume after a break.
+
 :::::::: {.callout-note .research-lens icon=false collapse="true"}
 ## Reward and visible progress
 
@@ -185,14 +200,6 @@ That acceptance can be supported. Deci and colleagues (1994) experimentally vari
 Fogg’s **celebration** technique proposes acknowledging a small success while carrying out an action or immediately afterward (Fogg, 2020, n.d.). After drafting a comparison, the student might quietly notice, “I began as planned.” This recognizes the step without pretending that the paragraph is already excellent.
 
 That proposal is distinct from Woolley and Fishbach’s test of enjoyment during exercise. Their experiment did not isolate celebration or measure dopamine, and it does not establish that a self-generated celebration produces a habit.[^ch39-celebration-evidence] If the gesture feels useful, try it and observe whether it helps the routine continue. If it feels forced, the practical benefit of a clearer draft may be enough to acknowledge. Honest feedback on the writing still matters.
-
-[]{#temptation-bundling}
-
-**Temptation bundling** pairs a desirable but effortful activity with an immediately appealing one, often by reserving the pleasure for that occasion. “I listen to this favorite audiobook only while walking” makes the walk a route to something enjoyable now. The activities occur together. Promising entertainment after completing the walk instead creates a reward following the behavior.
-
-Milkman and colleagues (2014) randomly assigned participants to gym-only access to tempting audiobooks, encouragement to restrict audiobook listening to the gym themselves, or a comparison condition. Initially, gym visits were 51% higher with restricted access and 29% higher with encouragement than in the comparison group. The effects weakened over time, especially after the Thanksgiving break.
-
-Choose a pairing that preserves the purpose of the desired activity. An audiobook may fit a familiar walk; a gripping television program is likely to compete with understanding a difficult paper. The student might test a pleasant drink or comfortable study setting instead. Check the quality of the work as well as time spent on it, and prepare how the pairing will resume after a break.
 
 []{#rewards-incentives-and-progress}
 
@@ -309,18 +316,9 @@ The manager's subsequent conduct remains part of the design. As [Chapter 28](28-
 
 ## Evaluate the change and whose goals it serves {#habit-design-is-power}
 
-Return to the student’s test in @tbl-writing-routine-test. An earlier start is easy to count. The student also wanted to write a more useful comparison. The five questions in @tbl-behavior-design-workflow keep the purpose of the change in view. A blank [Behavior Redesign Canvas](../appendices/appendix-c-portable-course-tools.qmd#tool-behavior-redesign-canvas) is available for your own test.
+[]{#tbl-behavior-design-workflow}
 
-| Step | Required output | Governing question |
-| --- | --- | --- |
-| **1. Define the behavior** | One observable target action, the competing action, and the situation in which one displaces the other | What would a camera or reliable record show? |
-| **2. Diagnose the bottleneck** | The cue, immediate function or consequence, and the main constraint on the target action | Why does the current response win at this moment? |
-| **3. Redesign the decisive point** | One change to the cue, action size, friction, prompt, support, or immediate feedback | What is the smallest change that directly addresses the diagnosed bottleneck? |
-| **4. Measure** | What happens before the change, a prediction, measures of follow-through and outcome, and a test period | What observable pattern would show that the diagnosis was useful? |
-| **5. Review** | A review date and a keep, revise, or stop rule, including recovery after a lapse or harm | What will change next if the prediction succeeds or fails? |
-: A minimum behavior-design record {#tbl-behavior-design-workflow}
-
-For the student, the prediction might be: leaving the draft open with a specific comparison to make will make writing more likely to begin before email. Starting is the first thing to observe; whether the paragraph offers an accurate, useful comparison is a separate question to return to when evaluating the change.
+Use @tbl-writing-routine-test to complete the [blank record in Appendix F](../appendices/appendix-c-portable-course-tools.qmd#tool-behavior-redesign-canvas) for your own routine. What result would lead you to keep the change, revise it or stop? Pick a date to review the record.
 
 
 When someone else designs the routine, who gets to decide what counts as better behavior? The student can choose a writing arrangement, while a manager or platform designer changes conditions for other people. More reporting or longer engagement may serve the organization without serving those asked to participate.
@@ -346,32 +344,22 @@ Choose a few measures that answer distinct questions:
 
 Set a review date and decide what would justify keeping, revising, or stopping the change. A personal before-and-after comparison can inform the next attempt, but other changes may explain the result. Stronger causal claims require a comparison that can separate those explanations.
 
-The tools in @tbl-21-1 address different obstacles. Use the table to choose a change whose predicted effect you can observe, then carry that choice into the Practice Lab.
+Look for the point at which the routine breaks down in @tbl-21-1. The student who cannot interpret the two studies needs a different kind of help from the one who reaches the inbox before remembering the paper.
 
-| Technique | Purpose and example |
-| --- | --- |
-| **Goals and action planning** | Clarify the desired result and next action. **Try:** Draft and check one comparison tomorrow morning. |
-| **Small steps and graded tasks** | Reduce the starting demand; build from it. **Try:** Begin with one sentence, then develop the paragraph. |
-| **Instruction, modeling, and rehearsal** | Build knowledge and skill. **Try:** Observe a worked comparison, then try another with feedback. |
-| **Friction and environment** | Make the desired action easier and the competing action harder. **Try:** Prepare the draft; close and log out of the inbox. |
-| **Defaults and automation** | Arrange a helpful starting point or repeated action. **Try:** Open the writing workspace at startup; automate a chosen transfer. |
-| **Anchors and reminders** | Supply a prompt where action is feasible. **Try:** Open the laptop for writing, then draft the selected sentence. |
-| **Implementation intentions** | Link a specific situation to a prepared response. **Try:** If I receive criticism, ask one clarifying question first. |
-| **WOOP and coping plans** | Anticipate an obstacle and decide how to respond. **Try:** If a method is unclear, mark the question and seek an explanation. |
-| **Habit replacement** | Practice a new response at an old cue. **Try:** On getting into bed, open the prepared book. |
-| **Immediate enjoyment and temptation bundling** | Make the activity more rewarding while doing it. **Try:** Reserve a favorite audiobook for walks. |
-| **Celebration** | Notice success during or immediately after the chosen action. **Try:** Quietly acknowledge completing the first comparison sentence. |
-| **Incentives and gamification** | Link consequences or progress signals to useful behavior. **Try:** Award points for completed, checked comparisons. |
-| **Precommitment** | Change future options or consequences. **Try:** Use a chosen block on distracting apps during writing. |
-| **Time blocking and batching** | Protect an activity from competing demands. **Try:** Write in one period; handle messages in the next. |
-| **Social support and accountability** | Supply help and an agreed check-in. **Try:** Work beside a peer and review one paragraph together. |
-| **Self-monitoring and feedback** | Reveal progress and guide adjustment. **Try:** Record starts and review the quality of the work. |
-| **Fresh starts and context change** | Create an occasion to establish a new routine. **Try:** Prepare a new study setting at the start of term. |
-| **Identity and concrete practice** | Connect a valued self-description to an action and the means to perform it. **Try:** Being a careful learner includes asking for feedback on one uncertain comparison. |
-| **BRAIN and lapse recovery** | Create a pause and a route back to action. **Try:** Notice the urge, choose a response, and prepare the next opportunity. |
-: Common behavior-change techniques and their practical uses {#tbl-21-1}
+| Obstacle | One change to try | What to check |
+| --- | --- | --- |
+| Unclear first step | Prepare one sentence to draft. | Does writing continue after that sentence? |
+| Skill gap | Rehearse a comparison with feedback. | Is a fresh comparison accurate? |
+| Inbox opens first | Make the draft the default window. | Does writing start before email? Which messages wait? |
+| Missed cue | Add a reminder at the start of the writing slot. | Is writing feasible when it arrives? |
+| Recurring interruption | Rehearse an if–then response. | What happens at the next interruption? |
+| Little enjoyment | Pair writing with something pleasant. | Do persistence and quality improve? |
+| Competing urge | Practice [pausing with the urge](21-habits-wanting-and-self-control.qmd#observing-an-urge-with-brain). | Can the student return to the draft? |
+| Hard-to-see progress | Review a completed comparison with a peer. | Does feedback change the next attempt? |
+| Lapse | Schedule the next realistic start. | Does the student resume then? |
+: Selecting a technique by the obstacle it might address {#tbl-21-1}
 
-The student can start with the writing test above and use the extensions when the observation points to a different obstacle. A missed reminder, unavailable papers and resistance to the task are different results. Changing only one condition in the first test gives the student a clearer next question.
+Choose one change for the first test. Combining several can make it hard to tell which one helped.
 
 ::: {.callout-note icon=false collapse=true}
 ## Optional Media Lab
@@ -411,17 +399,9 @@ Michie and colleagues' (2013) **Behavior Change Technique Taxonomy** distinguish
 
 COM-B asks whether **capability**, **opportunity**, and **motivation** converge (Michie et al., 2011). Capability includes skill, knowledge, energy, and physical ability. Opportunity includes time, tools, permission, safety, and social context. Motivation includes reflective and automatic processes. A motivational speech cannot fix a broken opportunity structure. COM-B is useful when B=MAP's moment-level diagnosis needs a broader account of resources and institutions.
 
-| Framework | Component | Diagnostic question |
-| --- | --- | --- |
-| COM-B | Capability | Does the person have the psychological and physical capacity, including the necessary knowledge and skills? |
-| COM-B | Opportunity | Do external conditions provide the time, access, tools, permission, and social support needed? |
-| COM-B | Motivation | Do reflective intentions and automatic processes support the action? |
-| B=MAP | Motivation | Is the person sufficiently willing to act at this moment, given how easy or difficult it is? |
-| B=MAP | Ability | Is the action easy enough now, given its demands on time, effort, money, and the existing routine? |
-| B=MAP | Prompt | What calls for the action at the moment it is feasible? |
-: Components within COM-B and B=MAP; the frameworks overlap but organize the diagnosis differently {#tbl-21-diagnosis}
+[]{#tbl-21-diagnosis}
 
-Use the separate framework questions in @tbl-21-diagnosis to identify when the barrier calls for resources, access, treatment, or organizational change. Their components overlap, but a prompt at the right moment cannot substitute for missing capability or opportunity.
+Two students receive a reminder at the start of their writing slot. One cannot open the papers because the library subscription has expired. The other can open them but cannot interpret the methods. In B=MAP, ask how easy it is for each student to act when prompted. In COM-B, whose opportunity is missing and who needs help building capability? The answer changes whether you contact the library or arrange a tutorial.
 :::
 ::::
 
@@ -449,19 +429,13 @@ A new semester supplies a date. A new desk, timetable, or commute changes the co
 
 ## Practice Lab: behavior-design studio
 
-Choose one manageable everyday behavior you want to change and complete the record in @tbl-behavior-design-workflow:
+Choose one ordinary action you want to make easier. Use the five rows of @tbl-writing-routine-test or copy the [blank record in Appendix F](../appendices/appendix-c-portable-course-tools.qmd#tool-behavior-redesign-canvas). Locate the point where a different action usually wins. Check whether motivation, ability or the prompt is missing at that moment, then choose one change from @tbl-21-1.
 
-1. **Define:** write the observable target, competing action, and recurring situation.
-2. **Diagnose:** name the cue, the current action's immediate function, and the main obstacle. Use B=MAP to distinguish willingness, feasibility, and the prompt.
-3. **Redesign:** change one decisive point. Choose one primary technique from @tbl-21-1. Write the desired action, its cue or prompt, and the preparation that makes it feasible. If a competing action repeatedly wins, identify where added friction could interrupt it. If testing celebration, specify how and when you will acknowledge the completed step. If using identity, state the personally valued identity and the action that would express it. State which change you will test first.
-4. **Measure:** record what happens before the change, predict what will improve, and choose one measure of follow-through and one of the valued outcome for a short reversible test.
-5. **Review:** set a date and a rule for keeping, revising, or stopping the change. Add a way to resume after a lapse and one cost or unintended effect that would make you reconsider.
-
-Conclude with one sentence: “If this diagnosis is useful, we should observe…” Name the action or event that would support the explanation, along with one result that would send you back to the diagnosis.
+Write what you expect to see if your explanation is right. Measure both the action and what you hope to accomplish. Set a date to review the result, decide what would lead you to stop, and describe how you would begin again after a missed opportunity.
 
 ## Take it forward
 
-Imagine two endings to the student’s test. With a sentence waiting in the draft, writing begins before email on more mornings. The student has reason to keep preparing that first step and can now check the quality of the paragraphs. Or the student opens the draft on time and still gets stuck comparing the methods. Sitting down was never the whole problem. Taking one pair of papers to a tutor would test a more promising explanation than adding another reminder.
+Try walking through tomorrow morning’s routine from the student’s seat. Who decided that email should be the first thing on the screen? Even a student with a clear plan must work through a sequence of choices someone else arranged.
 
 The next chapter, [Choice Architecture](40-choice-architecture.qmd#chapter-40-start), widens the view from a particular action to the sequence of choices through which people must pass.
 

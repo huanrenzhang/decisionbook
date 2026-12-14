@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-40922f3b5b0b78c61d0289916be30c13.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2f0b64520798c070da39532f3aaa21d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -700,48 +700,42 @@ Table&nbsp;E.1: Checking a clinic reminder result from question to replication
 <div id="tbl-credibility-questions" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-credibility-questions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;E.2: Different credibility questions require different tests
+Table&nbsp;E.2: Four checks on a research finding
 </figcaption>
 <div aria-describedby="tbl-credibility-questions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
 </colgroup>
 <thead>
 <tr class="header">
-<th>Question</th>
-<th>What it asks</th>
+<th>Check</th>
 <th>New data?</th>
-<th>Main diagnostic</th>
+<th>What to ask</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><strong>Reproducibility</strong></td>
-<td>Can the reported result be regenerated from the same data, code, and procedures?</td>
 <td>No</td>
-<td>Does the computational record reproduce the table, figure, and estimate?</td>
+<td>Can the same data, code and procedures regenerate the estimate, table or figure?</td>
 </tr>
 <tr class="even">
 <td><strong>Replicability</strong></td>
-<td>Does a new study addressing the same empirical claim obtain a consistent result?</td>
 <td>Yes</td>
-<td>How does the new estimate update the cumulative evidence?</td>
+<td>How consistent is a new estimate with the earlier evidence for the same claim?</td>
 </tr>
 <tr class="odd">
 <td><strong>Robustness</strong></td>
-<td>Does the conclusion survive reasonable alternative measurements, models, exclusions, or assumptions?</td>
 <td>Not necessarily</td>
-<td>Which defensible analytical choices change the conclusion?</td>
+<td>Which defensible changes in measures, exclusions, models or assumptions alter the conclusion?</td>
 </tr>
 <tr class="even">
 <td><strong>Generalizability</strong></td>
-<td>Does the result travel to other people, tasks, institutions, treatments, outcomes, or times?</td>
 <td>Usually</td>
-<td>Which boundary conditions explain stability or heterogeneity?</td>
+<td>How does the result travel across people, tasks, settings, treatments, outcomes or times?</td>
 </tr>
 </tbody>
 </table>
@@ -752,7 +746,8 @@ Table&nbsp;E.2: Different credibility questions require different tests
 <p>A perfectly reproduced analysis can still estimate the wrong construct. A robust association can still be confounded. A direct replication can establish stability under a narrow protocol without showing that the effect travels. These are complementary tests, not ranks on one ladder.</p>
 <section id="working-memory-transfer" class="level3">
 <h3 data-anchor-id="working-memory-transfer">Practice gains and transfer are different claims</h3>
-<p>A training program can produce steadily improving scores while leaving its broader promise unfulfilled. Redick and colleagues (2013) randomly assigned young adults to twenty sessions of adaptive working-memory practice, adaptive visual-search practice, or a group receiving no training. The working-memory task required tracking whether current stimuli matched ones presented earlier in a sequence. Both practice groups improved at their assigned tasks, but the study found no positive transfer to its separate tests of cognitive ability, including fluid intelligence.</p>
+<p>Recall the <a href="../how-to-read-evidence.html#begin-with-the-claim">provider promising a 20 percent productivity gain</a>. Suppose trainees complete more practice exercises per hour. Would you expect them to handle new assignments faster at work? A training program can produce steadily improving scores while leaving its broader promise unfulfilled.</p>
+<p>Redick and colleagues (2013) randomly assigned young adults to twenty sessions of adaptive working-memory practice, adaptive visual-search practice, or a group receiving no training. The working-memory task required tracking whether current stimuli matched ones presented earlier in a sequence. Both practice groups improved at their assigned tasks, but the study found no positive transfer to its separate tests of cognitive ability, including fluid intelligence.</p>
 <p>The active comparison matters. It helps separate the specific training from repeated practice, engagement, and contact; comparison with a group doing nothing would leave those influences bundled together. <strong>Near transfer</strong> concerns similar tasks, while <strong>far transfer</strong> concerns more distant capacities or outcomes. Neither is established by improvement on the practiced task alone.</p>
 <p>Melby-Lervåg and colleagues’ (2016) meta-analysis of 145 experimental comparisons likewise found improvements on related working-memory measures but no convincing far-transfer gains against treated controls. This conclusion concerns the training programs and outcomes reviewed, rather than an inability to learn. To evaluate a new program, measure the ability it promises to improve using independent tasks and an appropriate comparison. An impressive practice curve answers only the first question: did people get better at what they practiced?</p>
 </section>
@@ -762,17 +757,18 @@ Table&nbsp;E.2: Different credibility questions require different tests
 <p>Statistical power is the probability that a specified analysis will meet a specified decision criterion under a stated effect and data-generating process. Power therefore depends on more than the number of participants. It depends on the effect worth detecting, variance, measurement reliability, allocation, clustering, attrition, compliance, multiplicity, and the estimator.</p>
 <p>Low power has an obvious consequence: real effects are often missed. Its less obvious consequence appears when only “successful” results become visible.</p>
 <p>Suppose the true effect is small. Small studies will produce a wide distribution of estimates. Most will be inconclusive. A few will be large enough to cross a significance threshold. If journals, authors, or news outlets disproportionately select those few, the visible estimates will be unusually large. This is the <strong>winner’s curse</strong>: conditional on winning the selection contest, the estimate tends to overstate the underlying signal.</p>
-<div id="fig-selected-literature-simulation" class="quarto-float quarto-figure quarto-figure-center" alt="Two histograms compare all 2,000 simulated estimates with the 328 whose two-sided p-values are below .05. Their means are .202 and .490 standard deviations; the true effect is .20. The shared horizontal scale shows effect size, and the vertical scale shows the percentage of studies in each bin.">
+<div id="fig-selected-literature-simulation" class="phone-fit reading-chart quarto-float quarto-figure quarto-figure-center" alt="Two histograms use the same bins and scales. The full set of 2,000 estimates averages 0.202 standard deviations. The 328 selected estimates average 0.490, with four negative estimates in the left tail despite a positive true effect.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-selected-literature-simulation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="../figures/selected-literature-simulation.svg" class="img-fluid figure-img" alt="Two histograms compare all 2,000 simulated estimates with the 328 whose two-sided p-values are below .05. Their means are .202 and .490 standard deviations; the true effect is .20. The shared horizontal scale shows effect size, and the vertical scale shows the percentage of studies in each bin.">
+<img src="../figures/selected-literature-simulation-reading.svg" class="phone-fit reading-chart img-fluid figure-img" alt="Two histograms use the same bins and scales. The full set of 2,000 estimates averages 0.202 standard deviations. The 328 selected estimates average 0.490, with four negative estimates in the left tail despite a positive true effect.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-selected-literature-simulation-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;E.1: Selective reporting inflates the visible mean in this teaching simulation. Percentages are calculated within each displayed set of studies. Dashed lines mark the true effect of 0.20 standard deviations.
+Figure&nbsp;E.1: One histogram uses all 2,000 simulated studies as its denominator. The other uses only the 328 with two-sided p-values below .05. The reference line marks the true effect of 0.20 standard deviations.
 </figcaption>
 </figure>
 </div>
-<p><a href="#fig-selected-literature-simulation" class="quarto-xref">Figure&nbsp;<span>E.1</span></a> isolates one mechanism. The generator uses independent normal-outcome studies with true effect 0.20 standard deviations, outcome variance 1, 50 observations per arm, and seed 20260830. A known-variance, two-sided z test with alpha .05 gives each difference in means standard error 0.20 and theoretical power 17.0%. The significance-only rule makes 328 of 2,000 studies visible; their mean estimate is 0.490, about 2.5 times the true effect, and four have the wrong sign. The deterministic generator is <code>scripts/build_methods_appendix_figures.py</code>; its study-level output and parameter record are preserved in <code>figures/source/selected-literature-simulation.csv</code> and <code>.json</code>.</p>
+<p>Compare the two distributions in <a href="#fig-selected-literature-simulation" class="quarto-xref">Figure&nbsp;<span>E.1</span></a>. If you saw only the studies that passed the significance test, how much larger would the average estimate look? Why can some of those estimates be negative even though the true effect is positive?</p>
+<p>The generator uses independent normal-outcome studies with true effect 0.20 standard deviations, outcome variance 1, 50 observations per arm, and seed 20260830. A known-variance, two-sided z test with alpha .05 gives each difference in means standard error 0.20 and theoretical power 17.0%. The significance-only rule makes 328 of 2,000 studies visible; their mean estimate is 0.490, about 2.5 times the true effect, and four have the wrong sign. The deterministic generator is <code>scripts/build_methods_appendix_figures.py</code>; its study-level output and parameter record are preserved in <code>figures/source/selected-literature-simulation.csv</code> and <code>.json</code>.</p>
 <p>This creates two risks:</p>
 <ul>
 <li><strong>Type S error:</strong> the estimated sign can be wrong.</li>
@@ -853,7 +849,7 @@ Figure&nbsp;E.1: Selective reporting inflates the visible mean in this teaching 
 <div id="tbl-research-safeguards" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-research-safeguards-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;E.3: Safeguards solve different credibility problems
+Table&nbsp;E.3: Pairing a safeguard with a further check
 </figcaption>
 <div aria-describedby="tbl-research-safeguards-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -865,50 +861,50 @@ Table&nbsp;E.3: Safeguards solve different credibility problems
 <thead>
 <tr class="header">
 <th>Safeguard</th>
-<th>What it strengthens</th>
-<th>Complementary check</th>
+<th>Contribution</th>
+<th>What else needs checking?</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td><strong>Design analysis and adequate precision</strong></td>
-<td>Reduces exaggerated selected estimates; makes informative nulls more likely</td>
-<td>Valid measurement, unbiased implementation, or generalizability</td>
+<td><strong>Design analysis and precision</strong></td>
+<td>Makes small or null estimates more informative and reduces exaggeration among selected results</td>
+<td>Is the measure valid, and was the study implemented as planned?</td>
 </tr>
 <tr class="even">
 <td><strong>Preregistration</strong></td>
-<td>Time-stamps planned hypotheses, outcomes, and analyses; reveals deviations</td>
-<td>Theory, measurement, compliance, and execution</td>
+<td>Dates the planned hypotheses, outcomes and analyses</td>
+<td>Does the design test the theory? What changed in practice?</td>
 </tr>
 <tr class="odd">
 <td><strong>Registered Reports</strong></td>
-<td>Reviews question and method before results; offers in-principle acceptance independent of outcome</td>
-<td>Implementation and interpretation</td>
+<td>Allow review and in-principle acceptance before results are known</td>
+<td>How well did the researchers carry out and interpret the test?</td>
 </tr>
 <tr class="even">
 <td><strong>Open materials and code</strong></td>
-<td>Enables inspection, reuse, and computational reproduction</td>
-<td>Ethical release of confidential data or validity of the design</td>
+<td>Support inspection, reuse and reproduction</td>
+<td>Does the design identify the effect? Can the data be shared safely?</td>
 </tr>
 <tr class="odd">
-<td><strong>Governed data access</strong></td>
-<td>Balances verification with consent, privacy, and legal constraints</td>
-<td>Access burden and re-identification risk</td>
+<td><strong>Governed access</strong></td>
+<td>Enables checks under privacy, consent and legal constraints</td>
+<td>Can reviewers gain access? Could anyone be identified?</td>
 </tr>
 <tr class="even">
-<td><strong>Multi-analyst or multiverse analysis</strong></td>
-<td>Shows sensitivity to defensible analytical choices</td>
-<td>Credibility of each included model</td>
+<td><strong>Multiple analysts or specifications</strong></td>
+<td>Reveal sensitivity to analytical choices</td>
+<td>Is each included model credible?</td>
 </tr>
 <tr class="odd">
-<td><strong>Direct and multi-site replication</strong></td>
-<td>Estimates stability and heterogeneity under declared protocols</td>
-<td>Transport to the target context</td>
+<td><strong>Direct and multisite replication</strong></td>
+<td>Estimate stability and variation across tests</td>
+<td>Which findings apply to the setting of interest?</td>
 </tr>
 <tr class="even">
 <td><strong>Corrections and retractions</strong></td>
-<td>Updates the visible record when evidence changes</td>
-<td>Earlier citations, publicity, and downstream use</td>
+<td>Update the public record</td>
+<td>Which citations and applications still rely on the earlier version?</td>
 </tr>
 </tbody>
 </table>
@@ -973,7 +969,7 @@ Table&nbsp;E.3: Safeguards solve different credibility problems
 </div>
 <div class="callout-body-container callout-body">
 <ul>
-<li><strong>Not reproduced</strong> means that a strong direct or coordinated test did not recover the focal effect under the tested protocol.</li>
+<li><strong>Not replicated</strong> means that a direct or coordinated study with new data failed to recover the focal effect under the tested protocol.</li>
 <li><strong>Attenuated or conditional</strong> means that the cumulative estimate is smaller, more heterogeneous, or more dependent on moderators than the famous version implies.</li>
 <li><strong>Reinterpreted</strong> means that later controls or analysis changed what the evidence can identify; it is not necessarily a direct replication failure.</li>
 <li><strong>Retracted or integrity-qualified</strong> records a problem with the original research record. Nonreplication alone is not evidence of misconduct.</li>
@@ -982,134 +978,49 @@ Table&nbsp;E.3: Safeguards solve different credibility problems
 </div>
 <section id="direct-or-coordinated-tests-that-did-not-reproduce-the-focal-result" class="level3">
 <h3 data-anchor-id="direct-or-coordinated-tests-that-did-not-reproduce-the-focal-result">Direct tests, coordinated replications, and integrity updates</h3>
-<p>Read <a href="#tbl-famous-direct-replication-cases" class="quarto-xref">Table&nbsp;<span>E.4</span></a> across each row, from the original claim to the later test or integrity update. A result that was not reproduced and a retraction change confidence for different reasons; the table keeps the tested procedure and the broader interpretation distinct.</p>
-<div id="tbl-famous-direct-replication-cases" class="quarto-float quarto-figure quarto-figure-center">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-famous-direct-replication-cases-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;E.4: Prominent direct and coordinated replication cases, updated 10 September 2026
-</figcaption>
-<div aria-describedby="tbl-famous-direct-replication-cases-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Famous finding</th>
-<th>Key update and defensible conclusion</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Elderly-word priming slows walking.</strong> Bargh, Chen, and Burrows (1996) reported that exposure to words associated with old age made participants walk more slowly.</td>
-<td><strong>Not reproduced under automated timing.</strong> Doyen et al.&nbsp;(2012) did not recover the effect in a larger replication with automated measurement. A second experiment produced slowing only when experimenters expected it. Expectancy and implementation are plausible moderators.</td>
-</tr>
-<tr class="even">
-<td><strong>Professor priming improves trivia performance.</strong> Dijksterhuis and van Knippenberg (1998) reported that activating the professor stereotype increased general-knowledge performance.</td>
-<td><strong>Not reproduced in a registered multilab project.</strong> Twenty-three eligible replications involving 4,493 participants produced no reliable professor-priming advantage (O’Donnell et al., 2018).</td>
-</tr>
-<tr class="odd">
-<td><strong>Holding something warm produces interpersonal warmth.</strong> Williams and Bargh (2008) reported warmer personality judgments and more prosocial choices after brief physical warmth.</td>
-<td><strong>Not reproduced in two blinded replications.</strong> Chabris et al.&nbsp;(2019) obtained near-zero estimates in two larger samples.</td>
-</tr>
-<tr class="even">
-<td><strong>Moral threat increases interest in cleansing—the “Macbeth effect.”</strong> In Study 2, Zhong and Liljenquist (2006) reported greater interest in cleansing products after copying an unethical rather than an ethical first-person story.</td>
-<td><strong>Not reproduced in three direct attempts at Study 2.</strong> Earp et al.&nbsp;(2014) did not recover the predicted preference for cleansing products.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></td>
-</tr>
-<tr class="odd">
-<td><strong>Expansive “power poses” change hormones and risk taking.</strong> Carney, Cuddy, and Yap (2010) reported higher testosterone, lower cortisol, and greater risk tolerance after brief expansive poses.</td>
-<td><strong>Focal physiological and risk effects not reproduced.</strong> Ranehill et al.&nbsp;(2015) found no effects on hormones or risk tolerance in a substantially larger sample, although self-reported feelings of power increased.</td>
-</tr>
-<tr class="even">
-<td><strong>A first act of self-control depletes a general resource.</strong> Baumeister et al.&nbsp;(1998) launched the sequential-task account of ego depletion.</td>
-<td><strong>Effects were near zero or small in coordinated tests.</strong> A preregistered 23-laboratory replication of a later sequential-task protocol estimated a near-zero effect whose interval included zero (Hagger et al., 2016). A 36-site paradigmatic test also found a very small, nonsignificant effect (Vohs et al., 2021), while another multilab project found a small significant effect (Dang et al., 2021). The protocols leave room for explanations involving motivation, fatigue, and task design (<a href="../chapters/39-behavior-design.html#chapter-39-start">Ch. 39</a>).</td>
-</tr>
-<tr class="odd">
-<td><strong>Mortality salience increases worldview defense.</strong> Greenberg et al.&nbsp;(1994) reported more favorable evaluation of a pro-American author, relative to an anti-American author, after participants wrote about death.</td>
-<td><strong>Not reproduced in Many Labs 4.</strong> Seventeen laboratories and 1,550 participants found little evidence for the focal effect using both in-house and original-author-advised protocols (Klein et al., 2022).</td>
-</tr>
-<tr class="even">
-<td><strong>Distraction produces better complex decisions than conscious thought.</strong> Dijksterhuis et al.&nbsp;(2006) reported an “unconscious-thought advantage” for multiattribute choices.</td>
-<td><strong>Not reproduced in a large replication and unsupported by the small-study pattern.</strong> Nieuwenstein et al.&nbsp;(2015) found no advantage in a sample of 399 and concluded that the meta-analytic pattern was concentrated in small studies.</td>
-</tr>
-<tr class="odd">
-<td><strong>Ill-fated disease–birth-year combinations shorten Chinese-American lives.</strong> Phillips, Ruth, and Wagner (1993) reported that Chinese-American decedents with combinations considered unfavorable in Chinese astrology and traditional medicine died 1.3–4.9 years earlier than expected.</td>
-<td><strong>Not reproduced in independent years; the original specification was also challenged.</strong> Smith (2006) found that a more direct and inclusive analysis of the 1969–1990 data provided little support for the claim, and California mortality records from 1960–1968 and 1991–2002 did not reproduce it. The reanalysis and independent years challenge both the original specification and its out-of-sample stability.</td>
-</tr>
-<tr class="even">
-<td><strong>Images of watching eyes increase generosity.</strong> Bateson et al.&nbsp;(2006) reported higher coffee-room honesty-box contributions under eye images than under flower images.</td>
-<td><strong>No reliable overall effect in two meta-analyses.</strong> Northover et al.&nbsp;(2017) found that artificial surveillance cues did not reliably increase generosity. See the <a href="#a-concrete-update-watched-eyes-and-the-honesty-box">worked case above</a>.</td>
-</tr>
-<tr class="odd">
-<td><strong>Testing whether moral reminders reduce dishonest reporting.</strong> Verschuere et al.&nbsp;(2018) coordinated 25 preregistered direct replications of a Ten Commandments recall procedure.</td>
-<td><strong>No replication of the claimed reduction.</strong> Across 5,786 participants, the replications found a small difference in the opposite direction. These results do not support the moral-reminder intervention.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></td>
-</tr>
-<tr class="even">
-<td><strong>Signing an honesty statement first reduces cheating.</strong> Shu et al.&nbsp;(2012) reported less dishonest reporting when people signed at the beginning rather than the end of a form.</td>
-<td><strong>Not reproduced; original article retracted.</strong> Five conceptual replications and a preregistered direct replication found no signing-first effect (Kristal et al., 2020). The original article was later retracted. The replication result updates the intervention claim; the retraction separately updates confidence in the original record.</td>
-</tr>
-<tr class="odd">
-<td><strong>Evenly spaced external deadlines reduce procrastination and improve performance.</strong> Ariely and Wertenbroch (2002) reported that imposed, evenly spaced deadlines outperformed self-set or end deadlines.</td>
-<td><strong>Not reproduced; original article retracted on 2 September 2026.</strong> Hyndman and Bisin’s (2026) replication of Study 2 found negligible deadline effects and no advantage of evenly spaced deadlines. The journal retracted the original article because it could no longer attest to the findings’ reliability; both authors agreed (Psychological Science, 2026). The replication challenges the spacing prescription (<a href="../chapters/20-intertemporal-decision-making.html#chapter-19-start">Ch. 20</a>).</td>
-</tr>
-<tr class="even">
-<td><strong>Holding a pen in the teeth makes cartoons funnier.</strong> Strack, Martin, and Stepper (1988) used the pen-in-mouth task as evidence for facial feedback.</td>
-<td><strong>Specific procedure not reproduced; broader mechanism has qualified support.</strong> A 17-laboratory registered replication found essentially no pen-condition difference (Wagenmakers et al., 2016). A later 19-country multilab study found effects on reported happiness for voluntary smiles and facial mimicry, while evidence from the pen-in-mouth task was less conclusive (Coles et al., 2022).</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
+<p><span id="tbl-famous-direct-replication-cases"></span></p>
+<p>These cases were last updated on September 10, 2026. Start with the procedure the researchers repeated. When a journal also took action, consider separately what happened to the published record.</p>
+<section id="what-happened-when-the-procedure-was-repeated" class="level4">
+<h4 data-anchor-id="what-happened-when-the-procedure-was-repeated">What happened when the procedure was repeated?</h4>
+<p><strong>Walking speed after words associated with old age.</strong> Bargh, Chen, and Burrows (1996) reported slower walking. Doyen et al.&nbsp;(2012) found no such slowing in a larger replication with automated timing. In a second experiment, slowing appeared only when experimenters expected it. Expectancy and implementation merit attention.</p>
+<p><strong>Professor priming and trivia.</strong> Dijksterhuis and van Knippenberg (1998) reported better general-knowledge performance after activating the professor stereotype. A registered multilab project found no reliable advantage in 23 eligible replications with 4,493 participants (O’Donnell et al., 2018).</p>
+<p><strong>Physical and interpersonal warmth.</strong> Williams and Bargh (2008) reported warmer personality judgments and more prosocial choices after brief physical warmth. Two larger blinded replications produced near-zero estimates (Chabris et al., 2019).</p>
+<p><strong>Moral threat and cleansing.</strong> After copying an unethical first-person story, participants in Study 2 of Zhong and Liljenquist (2006) reportedly expressed greater interest in cleansing products than those who copied an ethical story. Three direct tests of that “Macbeth effect” failed to recover the preference (Earp et al., 2014).<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
+<p><strong>Expansive poses.</strong> Carney, Cuddy, and Yap (2010) reported higher testosterone, lower cortisol and greater risk tolerance. A substantially larger study found no effects on hormones or risk tolerance, although self-reported feelings of power increased (Ranehill et al., 2015).</p>
+<p><strong>Self-control across successive tasks.</strong> Baumeister et al.&nbsp;(1998) proposed that an initial act of self-control depletes a general resource. A preregistered 23-laboratory replication of a later protocol yielded a near-zero estimate with an interval spanning zero (Hagger et al., 2016). A 36-site test found a very small, nonsignificant effect (Vohs et al., 2021). Another multilab project found a small significant effect (Dang et al., 2021). The protocols leave open how motivation, fatigue and task design contribute. See <a href="../chapters/39-behavior-design.html#chapter-39-start">Chapter 39</a>.</p>
+<p><strong>Mortality salience and worldview defense.</strong> Greenberg et al.&nbsp;(1994) reported that writing about death increased relative approval of a pro-American over an anti-American author. Many Labs 4 found little evidence for the effect across 17 laboratories and 1,550 participants using both in-house and original-author-advised protocols (Klein et al., 2022).</p>
+<p><strong>Distraction during complex choices.</strong> Dijksterhuis et al.&nbsp;(2006) reported an advantage for unconscious thought over deliberation in multiattribute choices. Nieuwenstein et al.&nbsp;(2015) found no advantage among 399 participants. Their meta-analysis located the apparent advantage mainly in small studies.</p>
+<p><strong>Birth years and mortality.</strong> Phillips, Ruth, and Wagner (1993) reported that Chinese-American decedents with disease and birth-year combinations considered unfavorable in Chinese astrology and traditional medicine died 1.3–4.9 years earlier than expected. Smith (2006) found little support under a more inclusive, direct analysis of the original 1969–1990 data. Independent California records for 1960–1968 and 1991–2002 also failed to replicate the finding.</p>
+<p><strong>Facial feedback.</strong> Strack, Martin, and Stepper (1988) reported that holding a pen in the teeth made cartoons seem funnier. A registered 17-laboratory replication found essentially no difference between pen conditions (Wagenmakers et al., 2016). A later study across 19 countries found effects on reported happiness for voluntary smiles and facial mimicry. Evidence from the pen task remained less conclusive (Coles et al., 2022).</p>
+</section>
+<section id="what-did-the-later-tests-and-the-journal-record-each-establish" class="level4">
+<h4 data-anchor-id="what-did-the-later-tests-and-the-journal-record-each-establish">What did the later tests and the journal record each establish?</h4>
+<p><strong>Moral reminders and dishonest reporting.</strong> Across 25 preregistered direct replications with 5,786 participants, recalling the Ten Commandments produced a small difference in the opposite direction to the proposed reduction in dishonest reporting (Verschuere et al., 2018). These tests do not support the intervention.<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a></p>
+<p><strong>Signing an honesty statement first.</strong> Shu et al.&nbsp;(2012) reported less dishonesty when people signed at the beginning of a form. Five conceptual replications and a preregistered direct replication found no signing-first effect (Kristal et al., 2020).</p>
+<p><strong>Journal action.</strong> The original article was subsequently retracted. This changes confidence in the original record independently of the replication results.</p>
+<p><strong>Evenly spaced deadlines.</strong> Ariely and Wertenbroch (2002) reported better performance with imposed, evenly spaced deadlines than with self-set or end deadlines. Hyndman and Bisin’s (2026) replication of Study 2 found negligible effects and no advantage for evenly spaced deadlines. That result challenges the <a href="../chapters/20-intertemporal-decision-making.html#chapter-19-start">spacing prescription</a>.</p>
+<p><strong>Journal action.</strong> On September 2, 2026, the journal retracted the original article because it could no longer attest to the reliability of the findings. Both authors agreed (Psychological Science, 2026).</p>
+</section>
 </section>
 <section id="famous-conclusions-that-became-smaller-conditional-or-different" class="level3">
 <h3 data-anchor-id="famous-conclusions-that-became-smaller-conditional-or-different">Famous conclusions that became smaller, conditional, or different</h3>
-<p>The cases in <a href="#tbl-famous-qualified-replication-cases" class="quarto-xref">Table&nbsp;<span>E.5</span></a> belong in the same teaching map because they are often described casually as “debunked.” That label discards the most useful information: what changed and what remains.</p>
-<div id="tbl-famous-qualified-replication-cases" class="quarto-float quarto-figure quarto-figure-center">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-famous-qualified-replication-cases-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;E.5: Famous findings revised by later evidence and analysis
-</figcaption>
-<div aria-describedby="tbl-famous-qualified-replication-cases-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Famous conclusion</th>
-<th>Key update and defensible conclusion</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>More choice demotivates—the jam-study story.</strong> Iyengar and Lepper (2000) reported that a larger display attracted more attention but a smaller display produced more purchases.</td>
-<td><strong>Attenuated and moderator-dependent.</strong> Scheibehenne, Greifeneder, and Todd’s (2010) meta-analysis found a near-zero mean effect with substantial heterogeneity; Chernev, Böckenholt, and Goodman (2015) identified conditions involving task difficulty, preference uncertainty, and decision goals. The cumulative evidence favors a conditional account of overload (<a href="../chapters/02-structuring-a-decision.html#chapter-02-start">Chs. 2</a> and <a href="../chapters/40-choice-architecture.html#chapter-40-start">40</a>).</td>
-</tr>
-<tr class="even">
-<td><strong>The marshmallow test reveals a stable trait that predicts life success.</strong> Shoda, Mischel, and Peake (1990) reported associations between preschool delay and later competencies.</td>
-<td><strong>Reinterpreted and attenuated.</strong> Watts, Duncan, and Quan (2018) used a larger, more diverse sample. Among children whose mothers had not completed college, the association between waiting and adolescent achievement was smaller than in the original studies and fell by about two thirds after controls for family background, early cognitive ability, and home environment. Experiences of an experimenter’s reliability can also change waiting (Kidd et al., 2013; <a href="../chapters/20-intertemporal-decision-making.html#chapter-19-start">Ch. 20</a>).</td>
-</tr>
-<tr class="odd">
-<td><strong>Stereotype threat explains performance gaps.</strong> Classic experiments showed that identity-relevant cues can impair performance (Steele &amp; Aronson, 1995; Spencer, Steele, &amp; Quinn, 1999).</td>
-<td><strong>Conditional and smaller in operationally realistic settings.</strong> Meta-analytic estimates vary with domain, design, setting, and publication selection; effects in settings resembling real high-stakes testing are negligible to small (Flore &amp; Wicherts, 2015; Shewach et al., 2019). The operational setting is central to interpreting the effect (<a href="../chapters/05-expectations.html#chapter-05-start">Ch. 5</a>).</td>
-</tr>
-<tr class="even">
-<td><strong>Reminders of money make people self-sufficient and less prosocial.</strong> Vohs, Mead, and Goode (2006) reported a broad package of effects across nine experiments.</td>
-<td><strong>Heterogeneous and sensitive to study selection.</strong> Lodder et al.’s (2019) meta-analysis found a positive overall average with indications of publication bias. The 47 preregistered experiments, most of which tested system justification, averaged near zero. Evaluate the evidence for each cue and outcome.</td>
-</tr>
-<tr class="odd">
-<td><strong>Explicitly naming a forgone use of money reduces purchasing.</strong> Frederick et al.&nbsp;(2009) reported that adding “keep the money for other purchases” shifted some participants away from buying.</td>
-<td><strong>Replicated on average, but smaller than the original impression.</strong> A meta-analysis of 39 experiments found a reliable but modest effect, mainly in hypothetical decisions (Maguire et al., 2023). Making opportunity cost visible can change reported choice (<a href="../chapters/02-structuring-a-decision.html#name-the-opportunity-cost">Ch. 2</a>).</td>
-</tr>
-<tr class="even">
-<td><strong>People falsely believe in the hot hand.</strong> Gilovich, Vallone, and Tversky (1985) treated basketball streak beliefs as a cognitive illusion.</td>
-<td><strong>Reinterpreted by statistical correction, not a failed replication.</strong> Miller and Sanjurjo (2018) showed that the conventional within-sequence comparison was biased against detecting positive dependence and found evidence consistent with hot-hand performance. The statistical correction changes the interpretation of the original result.</td>
-</tr>
-<tr class="odd">
-<td><strong>Choosing a chance outcome makes people believe they control it.</strong> Langer (1975) linked choice and other skill-like features to responses in chance tasks.</td>
-<td><strong>The choice-to-belief mechanism is challenged.</strong> Across 17 experiments, Klusowski et al.&nbsp;(2021) found that choosing rarely increased success beliefs beyond pre-existing misunderstandings of the options. Valuing choice is not sufficient evidence of believing that it changes the odds (<a href="../chapters/15-randomness-and-overconfidence.html#illusion-of-control">Ch. 15</a>).</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
-<p>A changed conclusion can come from new data, a better comparison, or a correction to the record. For example, Smith (2006) both reanalyzed the original Chinese-American mortality period and tested independent years. The first operation assessed robustness; the second assessed replication.</p>
+<p><span id="tbl-famous-qualified-replication-cases"></span></p>
+<p>A smaller average, a change in setting and a correction to a calculation can all weaken a familiar claim. They give a reader different reasons to revise it.</p>
+<section id="what-changed-across-studies-or-settings" class="level4">
+<h4 data-anchor-id="what-changed-across-studies-or-settings">What changed across studies or settings?</h4>
+<p><strong>Watching eyes and generosity.</strong> Bateson et al.&nbsp;(2006) observed higher coffee-room honesty-box contributions under eye images than under flower images. In two meta-analyses, Northover et al.&nbsp;(2017) found no reliable overall increase in generosity from artificial surveillance cues. See the <a href="#a-concrete-update-watched-eyes-and-the-honesty-box">worked example</a>.</p>
+<p><strong>Choice overload.</strong> A larger jam display attracted more attention while a smaller display produced more purchases (Iyengar &amp; Lepper, 2000). A meta-analysis found a near-zero mean with substantial heterogeneity (Scheibehenne et al., 2010). Task difficulty, uncertain preferences and decision goals help explain when overload is more likely (Chernev et al., 2015). See <a href="../chapters/02-structuring-a-decision.html#chapter-02-start">Chapter 2</a> and <a href="../chapters/40-choice-architecture.html#chapter-40-start">Chapter 40</a>.</p>
+<p><strong>Stereotype threat.</strong> Identity-relevant cues impaired performance in classic experiments (Steele &amp; Aronson, 1995; Spencer, Steele, &amp; Quinn, 1999). Estimates vary with domain, design, setting and publication selection. Meta-analyses found negligible to small effects in settings resembling high-stakes testing (Flore &amp; Wicherts, 2015; Shewach et al., 2019). <a href="../chapters/05-expectations.html#chapter-05-start">Chapter 5</a> examines how expectations enter performance.</p>
+<p><strong>Money reminders.</strong> Vohs, Mead, and Goode (2006) reported greater self-sufficiency and less prosocial behavior across nine experiments. Lodder et al.’s (2019) meta-analysis found a positive overall average with indications of publication bias. The 47 preregistered experiments, most of which tested system justification, averaged near zero. Compare like cues and outcomes.</p>
+<p><strong>Opportunity cost.</strong> Naming the alternative “keep the money for other purchases” shifted some participants away from buying (Frederick et al., 2009). A meta-analysis of 39 experiments found a reliable but modest effect, mainly in hypothetical decisions (Maguire et al., 2023). <a href="../chapters/02-structuring-a-decision.html#name-the-opportunity-cost">Chapter 2</a> asks what a choice displaces.</p>
+</section>
+<section id="what-changed-when-researchers-reconsidered-the-comparison" class="level4">
+<h4 data-anchor-id="what-changed-when-researchers-reconsidered-the-comparison">What changed when researchers reconsidered the comparison?</h4>
+<p><strong>The marshmallow test and later achievement.</strong> Shoda, Mischel, and Peake (1990) linked preschool delay with later competencies. In a larger, more diverse sample, Watts, Duncan, and Quan (2018) found a smaller association with adolescent achievement among children whose mothers had not completed college. Adjusting for family background, early cognitive ability and home environment reduced that association by about two thirds. Experience of an experimenter’s reliability can also change waiting (Kidd et al., 2013). See <a href="../chapters/20-intertemporal-decision-making.html#chapter-19-start">Chapter 20</a>.</p>
+<p><strong>The hot hand and a corrected calculation.</strong> Gilovich, Vallone, and Tversky (1985) interpreted basketball streak beliefs as an illusion. Miller and Sanjurjo (2018) showed that the conventional within-sequence comparison was biased against detecting positive dependence. Correcting it yielded evidence consistent with hot-hand performance. A change to the statistic changed the inference.</p>
+<p><strong>Choice and perceived control.</strong> Langer (1975) linked choice and other features associated with skill to responses in chance tasks. Across 17 experiments, choosing rarely increased success beliefs beyond pre-existing misunderstandings of the options (Klusowski et al., 2021). A person can <a href="../chapters/15-randomness-and-overconfidence.html#illusion-of-control">value the choice</a> while expecting the same odds.</p>
+<p>Return to Smith’s (2006) study of mortality. Reanalyzing the original years checked robustness. Testing independent years checked replication. A single paper can do both.</p>
+</section>
 </section>
 </section>
 <section id="references-cited-in-this-appendix" class="level2">

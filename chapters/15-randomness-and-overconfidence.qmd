@@ -32,15 +32,15 @@ A striking result becomes useful evidence when we compare it with what the under
 
 ## Randomness and apparent patterns {#which-sequence-looks-random}
 
-Before explaining the branch’s recovery, consider a simpler problem: recognizing what chance can produce. A fair coin will be tossed six times. Rank these exact sequences from most to least likely:
+Before explaining the branch’s recovery, consider what chance can produce. Suppose we toss a fair coin six times independently. Rank these exact sequences from most to least likely.
 
 1. H H H H H H
 2. H H H T T T
 3. H T H T H T
 
-The first looks designed, while the third looks comfortably random. Yet every specified sequence has the same probability: one in 64.
+Six heads in a row may look suspicious. So may perfect alternation. Each of these exact sequences has a probability of one in 64.
 
-The intuition answers a different question: *Which sequence resembles my prototype of randomness?* Alternation looks random; a run looks meaningful. Probability asks which event was specified before the tosses and how many elementary outcomes it contains.
+Which sequence best resembles your idea of randomness? You can answer that question by looking at the pattern. To calculate a probability, first specify the event and count how many equally likely outcomes it contains.
 
 The distinction also explains why “three heads and three tails in any order” is more likely than “all heads or all tails.” The first category contains twenty exact sequences; the second contains two. Each exact outcome remains equally likely. Categories differ because they collect different numbers of outcomes.
 
@@ -94,9 +94,11 @@ The flight-instructor example illustrates the attribution trap. Praise follows u
 
 Regression does not show that an intervention had no effect. It shows why before–after change among units selected for extreme outcomes does not identify the effect by itself. Use comparison groups, repeated pre-periods, credible counterfactuals, and uncertainty intervals. A real treatment effect and regression can occur together.
 
-![A teaching simulation of 50 measurement pairs illustrates regression to the mean. With a correlation near 0.40, an initial result two standard deviations above average predicts a second result only 0.8 standard deviations above average. The optional analysis gives the simulation specification.](../figures/regression-conditional-shrinkage.svg){#fig-regression-conditional-shrinkage fig-alt="A fixed-seed simulation of 50 standardized measurement pairs has an approximately 0.40 sample correlation under a declared normal data-generating process. The conditional prediction line is flatter than the no-noise identity line. Guides show that an initial value two standard deviations above average predicts a second value 0.8 standard deviations above average." width=100%}
+Start at +2 on the horizontal axis of @fig-regression-conditional-shrinkage and follow the guides to +0.8. Now mirror that comparison for the branch manager’s bad quarter. Start at −2. Where does the prediction line put the next quarter?
 
-Return to the branch manager. If the bad quarter was two standard deviations below average and the same illustrative correlation of 0.40 applied, the model would predict the next quarter at 0.8 standard deviations below average without any managerial change. That is a visible recovery of 1.2 standard deviations. @fig-regression-conditional-shrinkage shows the corresponding geometry. The recovery can be real while its attribution to the rescue plan remains unproven. Compare the branch with similarly troubled branches, examine several earlier periods, and identify which changes the manager actually introduced. That makes room for a managerial effect while accounting for the recovery that might have happened anyway.
+![Regression to the mean in a teaching simulation of 50 measurement pairs. The optional analysis specifies the model.](../figures/regression-conditional-shrinkage.svg){#fig-regression-conditional-shrinkage fig-alt="A fixed-seed simulation of 50 standardized measurement pairs has a sample correlation near 0.40. The prediction line is flatter than the identity line. Guides at an initial value of plus two lead to a predicted value of plus 0.8. Individual points lie on both sides of the prediction line." width=100%}
+
+With the same illustrative correlation of 0.40, a first quarter two standard deviations below average predicts a second quarter **0.8 standard deviations below average** without any managerial change. That is an expected recovery of 1.2 standard deviations. The scattered points show how much individual outcomes can differ from their predictions. To assess the rescue plan, compare the branch with similarly troubled branches, examine several earlier periods and identify which changes the manager actually introduced.
 
 :::: {#math-regression-model}
 ::: {.callout-note .research-lens .mathematical-analysis icon=false collapse=true}
@@ -181,20 +183,16 @@ Langer's (1975) classic studies helped establish the topic, but one familiar inf
 
 ## Overconfidence: three different errors {#confidence-must-face-a-distribution}
 
-The branch manager is now sure the rescue plan will work elsewhere. But what exactly is the claim: a large improvement, better results than other managers, or very little uncertainty? **Overconfidence** means that confidence exceeds the accuracy or justification it warrants. Moore and Healy (2008) distinguish three forms that should be measured separately:
+The branch manager is now sure the rescue plan will work elsewhere. Does the manager expect a large improvement, better results than other managers, or very little uncertainty? **Overconfidence** means that confidence exceeds what accuracy or evidence warrants. Moore and Healy (2008) distinguish three forms. Consider one person forecasting a test score, a rank and a range of possible scores in @tbl-confidence-calibration.
 
-- **Overestimation:** overestimating one's performance or ability. Predicting a score of 80 and obtaining 60 is an overestimate on that occasion.
-- **Overplacement:** overestimating one's position relative to a defined comparison group. Someone who expects to rank in the top tenth but ranks near the middle has misplaced their relative standing. Being above average is not itself a bias.
-- **Overprecision:** being too certain that a judgment is correct, for example by giving uncertainty intervals that are too narrow.
-
-Each requires a different comparison, as @tbl-confidence-calibration shows. Asking a confident person to “think harder” supplies none of them.
-
-| Form of overconfidence | Comparison required | Useful feedback |
+| Error | Example forecast | How to check it |
 | --- | --- | --- |
-| Overestimation | Predicted versus measured performance | Record estimates and outcomes on the same scale across comparable tasks. |
-| Overplacement | Predicted versus measured relative standing | Specify the comparison group and criterion, then check the predicted rank. |
-| Overprecision | Stated certainty versus accuracy across comparable judgments | Compare prediction-interval coverage with its stated level, or probability judgments with observed event frequencies. |
-: Three forms of overconfidence require different comparisons {#tbl-confidence-calibration}
+| Overestimation of performance | “I’ll score 80.” | An actual score of 60 means an overestimate of 20 points. |
+| Overplacement relative to others | “I’ll be in the top tenth of my class.” | Compare the predicted rank with the actual rank in that class. A middle rank falls short. |
+| Overprecision about the result | “I’m 90% sure I’ll score between 75 and 85.” | Across comparable tests, how often do the person’s 90% intervals contain the actual score? |
+: Three forms of overconfidence {#tbl-confidence-calibration}
+
+One missed interval is compatible with well-calibrated uncertainty. Consistently low coverage across many comparable judgments suggests the intervals are too narrow.
 
 
 The forms can move in opposite directions. In Moore and Healy's experiments, difficult tasks could produce overestimation of one's score alongside underplacement relative to others; easy tasks could reverse that combination. An error therefore needs a specified task, scale, comparison group, and repeated assessment.
@@ -259,7 +257,11 @@ Thus a forecast of $p=0.70$ scores $(0.70-1)^2=0.09$ if the event occurs and $(0
 :::
 ::::
 
-Research in geopolitical forecasting tournaments suggests that **probabilistic forecasting** can improve through repeatable practices: define the event precisely, start from reference classes, decompose the problem, update in small increments, seek disconfirming information, aggregate independent views, and obtain feedback (Mellers et al., 2014). Numeric probabilities also reveal false agreement. Two colleagues may both say “likely” while one means 55 percent and the other 90 percent.
+Suppose two forecasters assessed the same 200 events. One hundred happened. Forecaster B gave every event a 50% chance. Forecaster A gave 100 events a 20% chance and the other 100 an 80% chance. Twenty events in the first group happened and 80 in the second.
+
+**Which forecaster would you consult next time?** Both were calibrated on this record. Only A distinguished the events that happened more often from those that happened less often. B’s squared error was 0.25 every time. For A, the probability was 0.2 away from the outcome in 160 cases and 0.8 away in the remaining 40. Averaging 160 scores of 0.04 and 40 scores of 0.64 gives **0.16**. A’s greater resolution helped even though both forecasters got the overall frequency right.
+
+In a geopolitical forecasting tournament, time spent deliberating and frequency of updating were among the predictors of accuracy (Mellers et al., 2015). How might you put **probabilistic forecasting** to work? Drawing on this chapter and the last, I suggest defining the event precisely, starting with reference classes, breaking the problem into parts, updating in small steps as evidence warrants, seeking contrary evidence, combining independent views, and getting feedback. Even the first numerical forecast can uncover a disagreement. Two colleagues may both say “likely” while one means 55 percent and the other 90 percent.
 
 | Field | Example |
 | --- | --- |
@@ -269,12 +271,18 @@ Research in geopolitical forecasting tournaments suggests that **probabilistic f
 | Main evidence | Prototype passed; staffing remains incomplete |
 | Alternative pathways | Certification, integration, staffing, or scope delay |
 | Update triggers | Test failure, staff appointment, scope change |
-| Outcome and score | Enter after resolution; preserve the original forecast |
+| Outcome and score | Once the deadline passes, record the result and score the original 0.65 forecast. |
 : A minimal forecast ledger {#tbl-probability-forecast-ledger}
 
-The dated entries in @tbl-probability-forecast-ledger matter because memory rounds forecasts toward outcomes. “We knew it might fail” can describe almost any vague prior statement. A dated number, event definition, and update rule allow learning to survive hindsight.
+The dated entries in @tbl-probability-forecast-ledger matter because memory rounds forecasts toward outcomes. “We knew it might fail” can describe almost any vague prior statement. Calculate the Brier score twice. Suppose first that the supplier passes by the deadline with a signed report, then that it fails.
 
-The same discipline is needed when AI supplies the forecast. [Chapter 42](42-deciding-with-data-and-ai.qmd#test-the-whole-decision) carries calibration and sampling into the evaluation of machine predictions: reserve observations that were not used to fit or tune the model, make the test resemble its intended use, and examine whether its probabilities support better actions. This is how the book's treatment of uncertainty helps distinguish a promising demonstration from evidence that a decision process has improved.
+::: {.callout-tip icon=false collapse=true}
+## Check the two scores
+
+A pass scores (1 − 0.65)² = **0.1225**. A failure scores (0 − 0.65)² = **0.4225**. A failure costs more here because the forecast favored a pass.
+:::
+
+The same discipline is needed when artificial intelligence supplies the forecast. [Chapter 42](42-deciding-with-data-and-ai.qmd#test-the-whole-decision) carries calibration and sampling into the evaluation of machine predictions: reserve observations that were not used to fit or tune the model, make the test resemble its intended use, and examine whether its probabilities support better actions. This is how the book's treatment of uncertainty helps distinguish a promising demonstration from evidence that a decision process has improved.
 
 ### Combine causal forecasts with the outside view {#from-a-project-story-to-a-forecast-system}
 
@@ -365,7 +373,7 @@ Lovallo, D., & Kahneman, D. (2003). Delusions of success: How optimism undermine
 :::
 
 ::: {.reference}
-Mellers, B., Stone, E., Atanasov, P., Rohrbaugh, N., Metz, S. E., Ungar, L., Bishop, M. M., Horowitz, M., Merkle, E., & Tetlock, P. E. (2014). The psychology of intelligence analysis: Drivers of prediction accuracy in world politics. *Journal of Experimental Psychology: Applied, 20*(1), 1–14.
+Mellers, B., Stone, E., Atanasov, P., Rohrbaugh, N., Metz, S. E., Ungar, L., Bishop, M. M., Horowitz, M., Merkle, E., & Tetlock, P. E. (2015). The psychology of intelligence analysis: Drivers of prediction accuracy in world politics. *Journal of Experimental Psychology: Applied, 21*(1), 1–14. https://doi.org/10.1037/xap0000040
 :::
 
 ::: {.reference}

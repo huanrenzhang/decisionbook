@@ -35,9 +35,19 @@ A frame organizes what a decision appears to be about. Sometimes equivalent desc
 
 **Framing** concerns how information or a problem is described and organized. In the survival example, the outcome is held constant while the emphasis changes. In “Should we cut costs?” versus “Which service must we preserve?”, different objectives become focal. These are related questions about representation, but only the first is a test using complementary numerical descriptions.
 
-Imagine holding a window frame in front of you and judging a neighborhood through its opening. Look first at the three upper frames in @fig-framing-three-windows. The buildings might suggest a densely built district, the trees an extensive park, and the falling droplets a rainy street. The lighter surroundings illustrate these possible reconstructions. Now look below: the three selected views belong to one neighborhood. The wider scene reveals a lawn sprinkler outside the third frame, explaining the droplets without rain. The contents of each frame have stayed exactly the same; what differs above is the wider scene imagined around them.
+Look through the three frames in @fig-framing-three-windows. What kind of neighborhood do you picture around each view? Before you look at the whole street, write down where you think the water in the third frame is coming from.
 
-![One scene, different imagined surroundings.](../figures/framing-three-windows.png){#fig-framing-three-windows fig-alt="Below, three identical wooden frames select buildings, a park, and rain-like streaks of falling water over wet pavement from one neighborhood. A lawn sprinkler is visible just outside the third frame. Above, the same frames and their contents are repeated without change against lighter imagined surroundings: a dense city, an extensive park, and a rainy street. The imagined rain slants in the same direction as the water inside the frame. The partial view hides the water's actual source." width=100% .phone-fit}
+![Three views and the surroundings you might imagine.](../figures/framing-three-windows.png){#fig-framing-three-windows fig-alt="Three wooden frames show buildings, trees and falling water over wet pavement. The lighter surroundings suggest a dense city, a large park and a rainy street." .phone-fit .street-first}
+
+::: {.callout-note icon=false collapse=true}
+## See the whole street
+
+Find each view again in @fig-street-reveal. What can you see now that lay just outside the third frame?
+
+![The three views in one neighborhood.](../figures/framing-three-windows.png){#fig-street-reveal fig-alt="The same buildings, trees and falling droplets are visible in a single street scene. A lawn sprinkler just outside the third frame sprays water across the pavement." .phone-fit .street-reveal}
+
+A lawn sprinkler explains the falling droplets without any rain. Everything inside the three frames stayed the same. What changed was how much of the surrounding street you could see.
+:::
 
 A verbal frame can work like this physical frame: it brings selected information into focus, and that information can become the starting point for a more complete story. Describing a proposal as a housing project, a threat to green space, or a maintenance burden directs attention toward different considerations and invites different expectations about its consequences. The risk is to mistake a reconstruction for something the evidence already established. A view can be accurate within its boundaries while supporting an unwarranted impression of the whole.
 
@@ -85,20 +95,24 @@ The same equivalence test applies when people choose between programs with uncer
 ::: {.callout-note .predict-first icon=false}
 ## Choose before reading the result
 
-[Predict first]{.reading-label}
+One program will save 200 people. The other gives a one-third chance of saving all 600 and a two-thirds chance of saving nobody. Write down which program you would choose before continuing.
+:::
 
-Read the first row and record your choice. Then read the second row. Assuming the stated outcomes are complete, would you choose the corresponding program again?
+::: {.callout-note icon=false collapse=true}
+## Compare the two descriptions
+
+Read the lives-lost row of @tbl-disease-framing. Assuming the stated outcomes are complete, would you choose the corresponding program again?
 
 | Description | Sure program | Risky program |
 | --- | --- | --- |
-| Lives saved | 200 people survive. | One-third chance that all 600 survive; otherwise nobody survives. |
-| Lives lost | 400 people die. | One-third chance that nobody dies; otherwise all 600 die. |
+| Lives saved | 200 survive. | One-third chance all 600 survive. Otherwise nobody survives. |
+| Lives lost | 400 die. | One-third chance nobody dies. Otherwise all 600 die. |
 : Two descriptions of the same programs {#tbl-disease-framing}
+
+Of the **152 respondents** given the lives-saved version, **72% chose the sure program**. In a separate group of **155** given the lives-lost version, only **22% chose it** and **78% preferred the gamble**. The majority preference reversed across groups. We cannot tell how many individuals would have switched programs. You saw both descriptions, so you had an opportunity to recognize the equivalence that respondents who saw only one description lacked.
 :::
 
-Of the **152 respondents** given the lives-saved version, **72% chose the sure program**. In a different group of **155** given the lives-lost version, only **22% chose it**; **78% preferred the gamble**. The majority preference reversed across descriptions.
-
-The rows of @tbl-disease-framing preserve the same final possibilities and probabilities. The first makes a guaranteed rescue focal; the second foregrounds a guaranteed loss. [Chapter 17](17-prospect-theory.qmd#the-prospect-theory-model) uses the example to examine how reference points and probability weighting can produce that pattern.
+Both descriptions preserve the same final possibilities and probabilities. The first makes a guaranteed rescue focal. The second foregrounds a guaranteed loss. [Chapter 17](17-prospect-theory.qmd#the-prospect-theory-model) uses the example to examine how reference points and probability weighting can produce that pattern.
 
 If equivalent frames produce different choices, the ethical answer is not to search for a perfectly neutral sentence. Every description highlights something. Present complementary frames, preserve the same denominator and horizon, and ask which trade-off each wording makes easier to see. Equivalent facts can become different decisions because people process meaning, not equivalence alone.
 
@@ -108,11 +122,17 @@ A message can also change the goal it emphasizes. **Goal framing** presents the 
 
 A gain or loss message highlights a consequence of acting. A question can go further and treat the decision to act as already settled. It helps to listen for the choice you are being offered and the choice the question has passed over.
 
-A restaurant server can ask, “Do you want an egg with your ramen?” Or the server can ask, “Would you like one egg or two?” The second question assumes the decision to add eggs and shifts attention to quantity. It therefore does more than describe equivalent facts differently: it also foregrounds a constrained menu. [Choice Architecture](40-choice-architecture.qmd#choice-architecture-the-environment-gets-a-vote) returns to this overlap and asks whether “no” remains a genuine, easy response.
+[]{#fig-assumed-choice-eggs}
 
-![Two questions make different options salient. “Do you want an egg?” keeps no and yes visible, whereas “Would you like one egg or two?” makes eating implicit and asks only about quantity.](../figures/assumed-choice-eggs.svg){#fig-assumed-choice-eggs fig-alt="Two side-by-side menu panels. The first asks whether the person wants an egg and displays no and yes. The second asks whether the person wants one or two eggs and displays only one and two. The second question makes adding an egg implicit." width=100%}
+Imagine ordering ramen. Read the server’s two questions aloud.
 
-In @fig-assumed-choice-eggs, adding “no egg” restores an option hidden by the second question. “Would you prefer delivery this week or next week?” similarly treats purchase as settled. These are cases of **substantive reframing**: the inquiry changes which options, objectives, or causal accounts receive consideration. They deserve scrutiny even though they are not tests of equivalent numerical descriptions.
+> “Do you want an egg with your ramen?”
+>
+> “Would you like one egg or two?”
+
+Which answer feels awkward the second time? Try rewriting the question so that “no egg” is as easy to say as “one” or “two.” Now try “Would you prefer delivery this week or next week?” Which decision has the speaker already made for you?
+
+The second question about eggs shifts attention from whether to add an egg to how many. The delivery question treats the purchase as settled. This is **substantive reframing**. A question can change which options, objectives or explanations people consider. [Choice Architecture](40-choice-architecture.qmd#choice-architecture-the-environment-gets-a-vote) examines how to keep refusal a genuine, easy option.
 
 ::: {#personal-story-leaving-the-park .callout-note .personal-example icon=false}
 ## From my experience: leaving the amusement park
@@ -124,7 +144,9 @@ The question shifts the decision from *whether* to leave to *when* to leave. Com
 The choice works as a shared agreement when I can genuinely accept either answer and honor the extra time. Leaving is the boundary; the timing is hers to choose.
 :::
 
-A question can therefore shape both the options considered and the person's sense of autonomy. Having a meaningful say can support willingness to act; self-determination theory connects such ownership with more autonomous motivation (Deci & Ryan, 2000). The practical opportunity is to make clear what must happen while inviting a real choice about how or when it happens.
+What was fixed in each conversation? At the park, we had to leave. My daughter could decide when, within the five minutes we had. At the restaurant, the customer had yet to agree to buy an egg. If we had to catch a bus immediately, offering my daughter five more minutes would have been just as misleading as treating the egg order as settled.
+
+A question can shape both the options considered and the person's sense of autonomy. Having a meaningful say can support willingness to act; self-determination theory connects such ownership with more autonomous motivation (Deci & Ryan, 2000). The practical opportunity is to make clear what must happen while inviting a real choice about how or when it happens.
 
 Survey questions can also direct attention to different consequences of a policy. Asking about protecting local jobs highlights workers, while asking about restrictions on lower-priced imports highlights consumers. The descriptions may concern one policy without supplying equivalent information.
 
@@ -136,11 +158,13 @@ For a company facing declining sales, “Why are salespeople not working hard en
 
 Asking a witness what happened should help recover information about an event. Yet the question can supply an interpretation that influences the report itself. When later decisions or judgments of responsibility rely on that report, the wording becomes part of the evidence-generating process.
 
-Loftus and Palmer (1974) showed 45 students seven films of car accidents, varying one verb in the speed question across five groups of nine. Mean estimates ranged from **31.8 mph** for “contacted” to **34.0 mph** for “hit” and **40.8 mph** for “smashed.” The cars on film had not sped up; a word in the question produced a nine-mile-per-hour spread in the estimates.
+Loftus and Palmer (1974) showed 45 students seven films of car accidents. Five groups of nine received different verbs in a question about speed. In the first panel of @fig-wording-memory-study-redraw, compare “contacted” with “smashed.” Mean estimates differed by nine miles per hour (mph) for the same films.
 
-That first result could reflect a changed report without a changed memory. A second experiment therefore asked about broken glass one week later. There was none in the film, yet **16 of 50** students previously asked about “smashed” reported seeing it, compared with **7 of 50** asked about “hit” and **6 of 50** controls who received no speed question. @fig-wording-memory-study-redraw keeps the immediate estimate and later report separate.
+Was this only a change in the immediate estimate? A second experiment asked a different question one week later. Had the students seen broken glass? **There was none in the film.** Compare the two wording groups with the students who had received no speed question.
 
-![Question wording changed both immediate speed estimates and later reports of nonexistent broken glass. Published values from Loftus and Palmer (1974).](../figures/wording-memory-study-redraw.svg){#fig-wording-memory-study-redraw fig-alt="A two-panel original chart. In Experiment 1, with 45 students in five groups of nine, mean speed estimates rise from 31.8 miles per hour for contacted to 40.8 for smashed. In Experiment 2, with 50 students per group, 32 percent of the smashed group reported broken glass versus 14 percent of the hit group and 12 percent of controls, although no broken glass appeared."}
+![Mean speed estimates and later reports of broken glass in separate experiments (Loftus & Palmer, 1974).](../figures/wording-memory-study-redraw-reading.svg){#fig-wording-memory-study-redraw fig-alt="Experiment 1, nine students per wording. Mean speed in mph was 40.8 for smashed, 39.3 for collided, 38.1 for bumped, 34.0 for hit and 31.8 for contacted. Experiment 2, 50 students per group. Broken glass was absent, yet 32% of the smashed group, 14% of the hit group and 12% of those asked no speed question reported it." .phone-fit .reading-chart}
+
+Of the 50 students asked about “smashed,” **16** reported seeing glass, compared with **7 of 50** asked about “hit” and **6 of 50** controls.
 
 The results concern speed estimates and later reports, with the second experiment supporting an influence of wording beyond the immediate estimate. They fit a broader account of reconstructive memory (Bartlett, 1932). The **misinformation effect** names a related pattern: misleading information encountered after an event can distort later reports of what happened (Loftus, 2005). A confident recollection therefore needs a source history as well as a vivid description.
 
@@ -160,7 +184,7 @@ A team convinced that customers misunderstand its product may keep improving the
 
 []{#fig-framing-view-and-context}
 
-The window metaphor in @fig-framing-three-windows suggests a second move: widen the view. The wider scene can test what we have imagined beyond the available evidence.
+The change from @fig-framing-three-windows to @fig-street-reveal suggests a second move. Widen the view to test what you have imagined beyond the available evidence.
 
 In a decision, widening the view means asking which relevant consequences, alternatives, or constraints have been left outside the description. An employee may see a new procedure as extra work where a manager sees control of errors. Both consequences could be real. Comparing them is more useful than simply replacing a negative label with a positive one.
 
@@ -174,14 +198,14 @@ Framing is particularly sensitive in medicine. Patients need information in ways
 
 The same care applies in management. A label such as “rightsizing” should not obscure job losses, and calling a workload a “stretch goal” does not establish that it is sustainable. The safeguards in @tbl-15-1 follow what the frame changed: restate equivalent quantities, reopen missing alternatives, or test an implied cause.
 
-| Frame type | What changes | Safeguard |
+| Frame | What changes? | Check |
 | --- | --- | --- |
-| Attribute frame | Which side of an equivalent description is focal. | Present both logically equivalent forms. |
-| Risky-choice frame | Whether outcomes are coded as gains or losses. | Make the reference point explicit. |
-| Goal frame | Whether action pursues benefit or avoids cost. | Match the frame to accurate stakes and efficacy. |
-| Question frame | Which alternatives and causes enter search. | Ask a second question from another stakeholder’s perspective. |
-| Causal frame | Who or what appears responsible. | Test competing mechanisms before assigning blame. |
-: Framing mechanisms and safeguards {#tbl-15-1}
+| Attribute | Same quantity, different emphasis. | Show both lean and fat percentages. |
+| Risky choice | Same probabilities and outcomes, expressed as gains or losses. | State the reference point and show both descriptions. |
+| Goal | Benefits of acting or costs of inaction come to mind. | Check the stakes and what the action can achieve. |
+| Question | “One egg or two?” narrows the menu. | Restore “no egg” as an explicit option. |
+| Cause | The wording suggests who or what is responsible. | Test competing explanations. |
+: How to check what a frame changes {#tbl-15-1}
 
 The outbreak choices establish what can change when consequences are described as gains or losses. [Chapter 17](17-prospect-theory.qmd#chapter-17-start) takes the result as a question for a model. It asks how the reference point, the size of a change and the weight attached to a probability can work together.
 

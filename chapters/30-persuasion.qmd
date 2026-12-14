@@ -80,15 +80,15 @@ These models connect persuasion to the rest of the book. Heuristics, fluency, au
 
 Attitudes formed or changed through greater elaboration tend, under appropriate conditions, to be more persistent, resistant to counterpersuasion, and predictive of behavior because they are connected to a more developed structure of supporting thoughts. Lower-elaboration change may be more fragile, though repetition, identity, learning, and later experience can stabilize it.
 
-In the platform meeting, a dense technical report may help an interested specialist while overwhelming a colleague who has ten minutes between tasks. The intersecting axes in @fig-elaboration-quadrant separate wanting to evaluate the proposal from having the knowledge, time, and attention to do so.
+A specialist wants to check the platform’s privacy rules but has only ten minutes between tasks. Another colleague has the expertise and time to inspect those rules but sees little at stake in the change. Find both people in @fig-elaboration-quadrant. What would each gain from a long technical report?
 
-![Motivation and ability to evaluate a message jointly shape elaboration. The quadrants summarize continuous dimensions rather than fixed audience types (Petty & Briñol, 2012).](../figures/elaboration-quadrant.svg){#fig-elaboration-quadrant fig-alt="Two axes intersect at the center: motivation increases upward and ability increases to the right. High motivation with low ability means willing but constrained; high ability with low motivation means able but less motivated. Little scrutiny is likely when both are low, and careful scrutiny is more likely when both are high." .phone-fit}
+![Two hypothetical readers of the same proposal. Motivation and ability to evaluate the message vary continuously (Petty & Briñol, 2012).](../figures/elaboration-quadrant-reading.svg){#fig-elaboration-quadrant fig-alt="Motivation increases upward and ability to evaluate the proposal increases to the right. The interested specialist has little time and appears toward the upper left. The expert with little at stake appears toward the lower right." .phone-fit .reading-chart}
 
 []{#tbl-25-1}
 
-Motivated listeners who have the ability to evaluate the proposal need strong evidence, clear causal reasoning, and room to examine uncertainty and counterarguments. If they want to engage but lack time or background knowledge, reduce jargon, explain unfamiliar steps, and make the information easier to inspect.
+The specialist could use a short excerpt showing who can open the activity log and a link to the full policy for later review. The second colleague might first want to know whether the change affects any decisions they make.
 
-Capable but less motivated listeners first need a genuine reason to care about the proposal. When both motivation and ability are low, keep the message brief, make its source and basis clear, and identify one understandable next step without hiding qualifications or exploiting inattention.
+Now place a third colleague who must approve the proposal but has never seen an activity log. What would you show first? Suppose the colleague has an hour to work through an example with the specialist. Where would you place them now, and what would you change in the message?
 
 []{#influence-cues-are-signals-not-buttons}
 
@@ -149,26 +149,21 @@ The [culture chapter](29-culture-personality-and-identity.qmd#chapter-29-start) 
 
 As the [map comparison in Chapter 33](33-communication.qmd#communication-as-projection) shows, a description can bring one feature into view while giving another less space. Opening with fewer duplicated tasks helps employees see the proposed benefit. If they are listening for who can see their activity records, they may take the same message as a reason to worry about monitoring. Give them enough of both views to judge the proposal: show where the coordination gains would come from, who would have access to which records, and what safeguards would apply. Ask what they understood the platform to change before treating silence as agreement.
 
-**Facts do not speak for themselves.** In panel A of @fig-model-underdetermination, the observations are visible, but their meaning remains open. Is the outcome increasing steadily, accelerating, or beginning to level off? Panels B–D place different curves over exactly the same points, on exactly the same scales. Each curve makes a different story salient without changing the observations.
+**Facts do not speak for themselves.** In @fig-model-underdetermination, start with panel A. Before inspecting the fitted curves, sketch what you expect to happen next. Is the outcome increasing steadily, accelerating or beginning to level off? Now compare panels B–D. Each curve suggests a different story about the same observations.
 
 ![Same evidence, different stories. Every panel repeats the same 32 synthetic observations of an outcome over time, on identical scales. The curves are least-squares fits under assumed steady, accelerating, and tapering trend shapes.](../figures/model-underdetermination.svg){#fig-model-underdetermination fig-alt="Four panels contain identical scattered observations with an overall upward pattern. Time increases from left to right and the outcome from bottom to top. The first panel shows only points. The others show least-squares fits of a straight rising line, an accelerating curve, and a tapering curve. No points or axis scales change between panels." .phone-fit width=100%}
 
-**Evidence constrains models; assumptions help select among them.** The curves are fitted by minimizing squared errors, but each fit assumes a particular trend shape.[^ch30-trend-fits] The three stories are not equally credible merely because we can fit them. We need to examine how well each accounts for the observations, what mechanism could produce its shape, and what further evidence would distinguish the alternatives. For the platform proposal, the same rising adoption figures might be presented as steady progress, gathering momentum, or early enthusiasm approaching its limit. A persuasive message should explain why its interpretation deserves more weight and what result would count against it.
+Each curve minimizes the sum of squared errors under its own assumption about how adoption changes over time.[^ch30-trend-fits] The accelerating curve fits these observations best among the three. Would another month of observations favor the same forecast?
+
+Even a perfect forecast of uptake would leave the employees’ question open. A manager could insist on daily use of a system that wastes time. A team could freely choose a system that saves it. Both could produce the same rising curve. What would let you tell those explanations apart? Compare the time teams spend reconciling duplicate files under each workflow. Check whether employees continue using the platform when the old system remains available and declining carries no penalty. One comparison concerns time saved. The other concerns willingness to use the system. Neither alone can explain every employee’s choice.
 
 [^ch30-trend-fits]: Each model fits an intercept and an amplitude in $y=a+b\,g(t)$, using $g(t)=t$, $t^2$, or $1-e^{-t/3.5}$. These shapes, including the tapering curve's time scale of 3.5, are held fixed. The sums of squared residuals are approximately 6,865, 6,513, and 8,448, respectively: the accelerating form fits these data best among the three. With an intercept, least squares makes the signed residuals sum to zero; it does not require equal numbers of points above and below the curve.
 
-A useful starting point is therefore to identify what the audience expects and what evidence could change that expectation. Predictive processing offers an analogy from perception and action, where information is related to predictions (Clark, 2013). The sequence in @tbl-25-model-update and the barrier matrix that follows are practical syntheses for examining a proposal; the preceding studies test particular processes that can influence its reception.
+[]{#tbl-25-model-update}
 
-| Stage | Diagnostic question | Design move |
-| --- | --- | --- |
-| Current model | What does this audience expect, and why is that expectation intelligible? | Begin inside shared reality. |
-| Meaningful mismatch | What relevant observation can the old model not explain? | Surface one real, consequential gap. |
-| Candidate model | What better explanation resolves the gap? | State the mechanism, not merely a preferred conclusion. |
-| Evidence | Why should the new account receive more weight? | Match source, comparison, test, and uncertainty to the claim. |
-| Action | What feasible next step follows if the update is accepted? | Name who does what, by when, while preserving refusal. |
-: A practical model-updating sequence {#tbl-25-model-update}
+Predictive processing offers an analogy from perception and action, where new information can challenge what we expect (Clark, 2013). Suppose an employee says, “A shared file will save us time reconciling versions, but I’ll spend even longer keeping the record up to date.” What would the team have to measure for this employee to reconsider?
 
-For the platform proposal, ask employees what makes adoption unattractive or difficult. Their answers might reveal several barriers requiring different responses:
+Ask other employees what makes adoption unattractive or difficult. Their answers might reveal several barriers requiring different responses.
 
 | Barrier | What the audience may be thinking | Appropriate design response |
 | --- | --- | --- |
@@ -185,7 +180,7 @@ For the platform proposal, ask employees what makes adoption unattractive or dif
 ::: {.callout-tip .activity icon=false}
 ## Bring one message to redesign
 
-Choose a product, policy, behavior-change request, difficult conversation, or research claim. In six lines, write: audience; desired response; current model; main barrier; credible evidence; constraint. Then write one observation that would genuinely discriminate the old model from your proposed one. If you cannot state that test, you may have a preference rather than a persuasive explanation.
+Use the platform proposal or choose a change you want to propose. In six lines, name your audience, the response you want, what they expect now, their main objection, the evidence you have, and one constraint you must respect. Keep these notes for the Practice Lab.
 :::
 
 ## Build a proposal the audience can evaluate {#the-platform-proposal-redesigned}
@@ -196,15 +191,21 @@ What would employees actually hear at the end of this process? A project leader 
 >
 > “Here is the proposed workflow, alongside the written rules for access to activity data. Where would either create a problem for your team? If we can address those concerns, we’d like two volunteer teams to test the system for six weeks, with time set aside for training. Before we start, let’s agree on what to measure, how to report concerns independently, and which results would lead us to stop, revise, or expand the trial.”
 
-Employees can inspect the access rules now. Whether the system actually reduces duplicate work is a prediction that still needs testing. Keeping the two claims separate gives employees a reason to engage with the pilot even if they reserve judgment about adoption.
+Consider the claim “Under these rules, a supervisor cannot use an employee’s activity log in a performance review.” Employees can inspect the written rules. Do they explicitly prohibit that use, or do they merely list who can open the log? The **warrant** is the reasoning that connects evidence to a claim. A list of people with access tells us who can read the records. We still need a rule governing what those people may do with them. We would need another check to learn whether anyone breaks that rule.
 
-The account of wasted time should illuminate an observed problem; invented threats of dismissal would distort the choice. Check the messenger, example, evidence, and requested action against the proposal’s stated purpose. If their effectiveness depends on hiding a cost or manufacturing an obligation, revise them.
+Return to the employee who expects the paperwork to outweigh the time saved. A demonstration can show that two people can update one file. During the six-week pilot, ask teams to record time spent maintaining the shared record as well as time spent reconciling files. Compare the total with time spent on the same tasks under the existing workflow, taking differences in workload into account. Which result would make the project leader reconsider, too?
 
 A defensible proposal gives people reasons they can examine, along with room to question or refuse it. The pilot gives both sides evidence for accepting, revising, or rejecting the proposal. [Message Design](32-message-design.qmd#chapter-32-start) turns this diagnosis into a usable draft.
 
 ## Practice Lab
 
-Choose one organizational change that has met resistance. Produce a one-page persuasion brief containing: the desired response; the audience's current model; a completed barrier matrix; one claim-evidence-warrant chain; the messenger and why that source deserves weight; the appropriate emotional stake; a feasible next action; and one observation that would make you revise or withdraw the proposal. End with the transparency test: would you still use this design if the audience could see the brief?
+[]{#proposal-to-revise}
+
+Turn your six lines into the first draft of a proposal. If you are starting here, use the platform pilot above. State the decision you want the audience to make, then write the strongest reason they might have for saying no. Use @tbl-25-barriers to decide whether you need better evidence, a change to the proposal, or both.
+
+Choose one claim on which your request depends. What evidence can you offer? Why would that evidence support the claim? Write the warrant in a sentence the audience could question. Name the person best placed to explain the evidence, what is at stake for the listener, and one finding that would make you withdraw the request. Would you still use this approach if the audience could see your notes?
+
+Keep the proposal. In [Chapter 31](31-storytelling.qmd#story-for-the-proposal) you will decide whether a story helps the audience judge it. In [Chapter 32](32-message-design.qmd#revise-after-a-refusal) you will hear an objection and decide what to ask for next.
 
 ## Take it forward
 

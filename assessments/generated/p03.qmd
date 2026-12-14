@@ -149,7 +149,7 @@
 <dt>A. The delayed lottery; its discounted expected value is €72. <span class="practice-verdict">(Correct)</span></dt><dd>0.9×(0.8×100) = 72, above 70.</dd>
 <dt>B. The delayed lottery; its discounted expected value is €90. <span class="practice-verdict">(Incorrect)</span></dt><dd>This ignores the 20% chance of no payment.</dd>
 <dt>C. The options tie; discounting cancels the probability. <span class="practice-verdict">(Incorrect)</span></dt><dd>Probability and discounting both enter multiplicatively.</dd>
-<dt>D. The certain payment; the lottery is worth €8 today. <span class="practice-verdict">(Incorrect)</span></dt><dd>This uses the 10% discount rate as the weight instead of the 0.9 discount factor.</dd>
+<dt>D. The certain payment; the lottery is worth €8 today. <span class="practice-verdict">(Incorrect)</span></dt><dd>This multiplies the expected €80 by the fraction removed, 0.1. The amount retained is 0.9 × €80 = €72.</dd>
 <dt>E. The certain payment; the lottery is worth €64 today. <span class="practice-verdict">(Incorrect)</span></dt><dd>This applies the 0.8 probability twice and omits discounting.</dd>
 </dl><p class="practice-source">Review: <a href="../chapters/16-risk-and-uncertainty.html">Chapter 16</a> · <a href="../chapters/20-intertemporal-decision-making.html">Chapter 20</a>. <a href="#p03-09">Back to question 9</a></p></li>
 <li data-answer="1" data-question="p03-10"><h3>Question 10: B</h3><p class="practice-your-answer" hidden></p><dl>
@@ -369,7 +369,7 @@ Review: [Chapter 18](../chapters/18-decisions-from-experience.qmd) · [Chapter 2
 - **A. The delayed lottery; its discounted expected value is €72. (Correct)** 0.9×(0.8×100) = 72, above 70.
 - **B. The delayed lottery; its discounted expected value is €90. (Incorrect)** This ignores the 20% chance of no payment.
 - **C. The options tie; discounting cancels the probability. (Incorrect)** Probability and discounting both enter multiplicatively.
-- **D. The certain payment; the lottery is worth €8 today. (Incorrect)** This uses the 10% discount rate as the weight instead of the 0.9 discount factor.
+- **D. The certain payment; the lottery is worth €8 today. (Incorrect)** This multiplies the expected €80 by the fraction removed, 0.1. The amount retained is 0.9 × €80 = €72.
 - **E. The certain payment; the lottery is worth €64 today. (Incorrect)** This applies the 0.8 probability twice and omits discounting.
 
 Review: [Chapter 16](../chapters/16-risk-and-uncertainty.qmd) · [Chapter 20](../chapters/20-intertemporal-decision-making.qmd). [Back to question 9](#p03-09).

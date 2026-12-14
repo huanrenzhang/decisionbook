@@ -18,7 +18,9 @@ aliases:
 
 Lena, a test engineer, emails seven colleagues after a component fails its safety check for the second time that week. The senior manager, Sam, replies, “It is probably fine,” and nobody adds a comment. By noon, the issue has no named owner. Does the silence mean that the others checked the evidence and agreed, that they are reluctant to challenge the manager, or that each expects someone else to investigate?
 
-Those explanations call for different remedies. An invitation to speak may help with withheld doubts, but it will not assign an inspection to anyone. Other people can influence what we believe, what we say, and what we do, without those changes matching one another. We begin with everyday requests, where this distinction is easy to miss, before returning to authority and shared responsibility.
+Before reading on, write Lena’s next message. Would you ask each colleague privately whether the component is safe, ask for a test result the others might not have seen, or ask who will investigate and when? What might still be missing after you receive an answer?
+
+A person can believe the test matters, say nothing, and expect a colleague to act. To see how other people can affect what we believe, what we say, and what we do in different ways, start with everyday requests.
 
 ::: {.callout-note .core-idea icon=false}
 ## Core Idea
@@ -63,18 +65,18 @@ A request need not create an obligation to influence a choice. It can also chang
 
 Shared identity goes beyond liking an individual. A request from “one of us” may invoke mutual obligation or make refusal feel disloyal. This influence is often called **unity** in practical accounts of influence; its scientific foundations lie in research on social identity and group membership. The [group-membership experiments in Chapter 25](25-cooperation-and-social-preferences.qmd#group-identity-changes-the-social-boundary) show how even arbitrary divisions can affect whose interests receive weight. [Culture, Personality, and Identity](29-culture-personality-and-identity.qmd#identity-turns-what-do-i-want-into-who-are-we) examines how different identities become relevant to a choice. Group membership can organize trust and cooperation, but does not establish the truth of a claim or the merits of a request.
 
-The cues in @tbl-25-influence-signals summarize the distinctions developed here and in the neighboring chapters. The table is a practical checklist, not a single validated theory or a set of effects guaranteed to occur together. Some cues provide relevant information; others alter the social cost of refusing. The task is to discover what the cue is doing in this decision.
+Would Lena’s team have more reason to trust five independent reports or five colleagues passing on a single report? In @tbl-25-influence-signals, ask which cues supply information and which change the cost of refusing. These questions draw on several studies and serve as a practical checklist.
 
-| Cue | What it may change | What to examine |
-| --- | --- | --- |
-| Reason-giving | The apparent justification for a request | Does the explanation supply information that matters? |
-| Social proof | Beliefs about what others know or do | Are the observations independent and the comparison group relevant? |
-| Commitment | The pressure to continue an earlier choice | Were the later terms known, and does continuing still serve the purpose? |
-| Reciprocity | A felt obligation to repay help or a concession | Is the new request worthwhile apart from the feeling of debt? |
-| Authority | Deference to expertise or an institutional role | What relevant knowledge and accountability support the instruction? |
-| Scarcity | Desirability, urgency, or the cost of waiting | Is the constraint real, and what does it establish about value? |
-| Liking | Willingness to help or accept a recommendation | Would the reasons stand without personal affinity? |
-| Shared identity | Mutual obligation and the cost of dissent | Can a member question the request without losing belonging? |
+| Cue | What to check before agreeing |
+| --- | --- |
+| Reason-giving | What relevant fact does the explanation add? |
+| Social proof | How independent are the reports? Did the others face constraints like ours? |
+| Commitment | Did we know the later terms when we agreed to start? |
+| Reciprocity | Would we accept this request without the debt we feel? |
+| Authority and prestige | Who has authority to give the instruction? Whose work demonstrates expertise in this particular problem? |
+| Scarcity | Is the deadline real, and what would waiting cost? |
+| Liking | Would the reasons persuade us coming from a stranger? |
+| Shared identity | Can someone disagree and still belong? |
 : Questions for evaluating influence cues {#tbl-25-influence-signals}
 
 Lena’s safety email now presents a more specific problem. Her manager’s reassurance could contain useful expertise, but it could also make challenge socially costly. The next step is to examine what authority contributes to the decision.
@@ -110,11 +112,15 @@ A safeguard earns its place by revealing evidence, disagreement, or responsibili
 
 ## When the group knows more than the discussion reveals
 
-Suppose each person in the safety thread holds a different piece of evidence. Lena has the new test result, a colleague remembers a similar fault, and Sam has yesterday’s reassuring supplier report. A meeting can repeat that shared report while leaving the two warning signs unconnected.
+Suppose Lena’s email reported the second failure but omitted the test conditions. Only she knows how closely the two tests matched. A colleague remembers a similar fault on another line. Everyone has read yesterday’s reassuring supplier report. A meeting could repeat that report several times without connecting the two warning signs.
 
 Stasser and Titus (1985) studied this problem by distributing information about candidates among group members. Some facts were shared; others were known to only one member. In the hidden-profile condition, combining the unshared facts could reveal an alternative that each person’s initial information made less attractive. Discussion tended to favor shared and preference-consistent information, so having the relevant facts somewhere in the group did not ensure that they shaped its choice.
 
-For Lena’s team, an evidence round gives each person time to describe an observation others may have missed. The same procedure would serve the [bike company’s production meeting](26-social-norms-and-conformity.qmd#independence-before-discussion). Everyone has heard that the folding bike sold out. Before debating expansion, put the size of the first batch, the count of paid deposits, and the commuter orders that a changeover would delay beside one another. A private poll can reveal disagreement. Pooling what each person knows addresses a different difficulty, **shared-information bias**.
+An evidence round gives Lena and her colleague a chance to describe observations others may have missed. Asking each person privately whether they agree with Sam could reveal disagreement while leaving both observations out of the discussion. The tendency to give information everyone has in common more attention than facts held by one member is called **shared-information bias**.
+
+[]{#pooling-the-bikes-evidence}
+
+Try the same distinction in the [bike company’s production meeting](26-social-norms-and-conformity.qmd#independence-before-discussion). Everyone knows the folding bike sold out. Suppose everyone also favors moving production to the new model. Who knows how small the first batch was? Who can count firm orders at the advertised price and date? Who knows which commuter deliveries a changeover would delay? Put the three answers side by side before asking the team to reconsider its recommendation.
 
 ## Bystanders and pluralistic ignorance
 
@@ -155,17 +161,18 @@ Use @tbl-group-failure-pathways to select the next observation and action. The s
 ::: {.callout-note icon=false}
 ## Diagnose the pathway
 
-| Pathway | What must be distinguished | Safeguard |
-|---|---|---|
-| **Directive authority** | A leader signals a preferred answer, controls the agenda, or raises the cost of disagreement. | When feasible, capture judgments before the leader states a preference; have the leader ask for evidence and speak last; retain an escalation route outside the chain of command. |
-| **Suppressed dissent and false unanimity** | Members withhold objections because speaking is costly, and public silence is then mistaken for private agreement. | Elicit concerns privately before public discussion, invite specific counterevidence, record unresolved minority views, and show how dissent affected the decision. |
-| **Shared-information bias** | Discussion repeats information everyone already holds while unique or preference-inconsistent evidence remains unpooled; hidden-profile tasks expose this failure. | Inventory who holds which evidence before advocacy, give unique information a dedicated round, and delay preference aggregation until the evidence map is visible. |
-| **Pluralistic ignorance** | Several people privately doubt the apparent norm but infer from others' silence that they are unusual. | Separately elicit private judgments and estimates of the group's judgment, then reveal the distributions without exposing individuals to retaliation. |
-| **Diffusion of responsibility** | Several possible actors each expect someone else to notice, decide, or intervene. | Name one next owner, an observable trigger, a deadline, confirmation of receipt, and a backup escalation if the action does not occur. |
-
-: Distinct pathways through which groups can suppress evidence, dissent, or action—and the safeguard matched to each pathway. {#tbl-group-failure-pathways}
+| Pathway | Clue | First step |
+| --- | --- | --- |
+| Directive authority | The first answer comes from the manager. | Record judgments before the manager speaks. |
+| Suppressed dissent | A colleague voices a concern only in private. | Provide a protected way to raise objections. |
+| Shared-information bias | The same report keeps coming up. | Give each person a turn to share a fact others may lack. |
+| Pluralistic ignorance | Several doubters each think they are alone. | Compare private judgments with estimates of others’ views, protecting anonymity. |
+| Diffusion of responsibility | Everyone expects someone else to act. | Ask one person to accept responsibility by a stated time. |
+: Five reasons a concern may go unanswered {#tbl-group-failure-pathways}
 
 :::
+
+In Lena’s case, have the person responsible confirm receipt and specify when the inspection result is due. Agree in advance who will follow up if confirmation or the result fails to arrive. A colleague who cannot raise a concern safely with the manager needs another route to report it.
 
 []{#two-links-outward}
 
@@ -184,7 +191,9 @@ Choose a request you accepted despite reservations, or use the safety-email exam
 
 ## Take it forward
 
-The safety email can now end differently: “Lena will inspect the component by 3 p.m. and post the evidence here. Until then, we will follow the existing safety procedure; if the inspection cannot be completed, Sam will escalate it.” Colleagues can still challenge the assessment, but they no longer need to guess who owns the next step.
+Compare your first message with this possible reply from Sam. “Marta is the test engineer on duty today. Marta, please confirm you have the case, review the two failures with Lena and post your assessment by 3 p.m. We’ll follow the existing safety procedure in the meantime. If you can’t take the case or complete the check in time, let me know immediately so I can escalate it.”
+
+If Lena had to lead every investigation she initiated, what might that do to her willingness to report the next failure? Rotating responsibility among qualified engineers keeps her evidence in the discussion while sharing the extra work. Check who actually takes the cases and which reports still go unanswered.
 
 The same invitation to question Sam may feel routine to one colleague and disrespectful or risky to another. Authority, silence, and dissent acquire meaning within relationships and local expectations. [Culture, Personality, and Identity](29-culture-personality-and-identity.qmd#chapter-29-start) therefore asks what the same observable action means here.
 

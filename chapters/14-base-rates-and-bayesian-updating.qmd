@@ -39,9 +39,9 @@ A validated screen may look like a portable measure of candidate quality. Yet th
 
 Suppose the screen passes 80% of applicants who would meet the standard and 30% of applicants who would fall short. Compare two pools of 10,000. One includes 20% who would meet the standard. A preselected pool includes 50%. Assume the screen works at the same rates in both.
 
-**Predict first.** In each pool, which group supplies more positive screens? Read the positive counts in @fig-probability-judgment-map and add the two routes before dividing.
+**Predict first.** Of the applicants who pass the screen, what share would meet the standard in each pool? Use the totals at the ends of the bars in @fig-probability-judgment-map. Write down the numerator and denominator for each answer before dividing.
 
-![Two routes to a positive screen in each hypothetical pool of 10,000 applicants. True positives are measured against the full set of positive screens.](../figures/hiring-screen-positive-pools.svg){#fig-probability-judgment-map fig-alt="The broad pool has 1,600 true positives and 2,400 false positives, so 40 percent of 4,000 positives would meet the standard. The preselected pool has 4,000 true positives and 1,500 false positives, so about 72.7 percent of 5,500 positives would meet it." .phone-fit}
+![Applicants who pass the screen in two hypothetical pools of 10,000.](../figures/hiring-screen-positive-pools-reading.svg){#fig-probability-judgment-map fig-alt="In the broad pool, 4,000 applicants pass. Of these, 1,600 would meet the standard and 2,400 would fall short. In the preselected pool, 5,500 pass. Of these, 4,000 would meet the standard and 1,500 would fall short." .phone-fit .reading-chart}
 
 In the broad pool, 1,600 of 4,000 applicants with positive screens would meet the standard, or **40%**. In the preselected pool, 4,000 of 5,500 would meet it, or about **72.7%**. Interpreting a positive result requires the starting population and evidence that the sensitivity and false-positive rate carry across pools.
 
@@ -168,15 +168,30 @@ Everything after the vertical bar identifies the group being counted within. Thu
 
 ### Monty Hall: two host rules, two inferences
 
-In the **Monty Hall problem** (Selvin, 1975), a car is equally likely to be behind any of three doors. You select one. A host who knows the location must open an unchosen door containing a goat and must then offer a switch to the remaining closed door. Should you switch?
+In the **Monty Hall problem** (Selvin, 1975), a car is equally likely to be behind any of three doors. Each other door hides a goat. Pick Door 1 and keep that first choice fixed. The host opens an unchosen door and reveals a goat. You can keep Door 1 or switch to the remaining closed door. Should you switch?
 
-In @fig-monty-hall-two-hosts, trace the rule for the host who knows where the car is. If there are two available goat doors, assume the host chooses between them at random.
+[]{#fig-monty-hall-two-hosts}
 
-![The standard Monty Hall protocol keeps the information-generating rule visible. The initial choice has probability one-third, the two unchosen doors carry two-thirds together, and a knowledgeable host must reveal a goat before offering a switch, using a random tie-break when either goat door is available. The remaining unchosen door retains the two-thirds branch.](../figures/monty-hall-protocol.svg){#fig-monty-hall-two-hosts fig-alt="Three stages show a Monty Hall problem. First, the chosen door receives one-third probability and the two unchosen doors receive two-thirds together. Second, a knowledgeable host opens an unchosen goat door under a constrained rule, choosing randomly when either goat door could be opened. Third, keeping retains one-third while switching receives two-thirds." width=100%}
+An **informed host** must reveal a goat and offer a switch. If both unchosen doors hide goats, the host flips a fair coin to decide which to open. An **uninformed host** always flips that coin and sometimes reveals the car. If the uninformed host reveals a goat, a switch is always offered. Count only games with a goat reveal behind **either** unchosen door.
 
-Your initial selection has a one-third chance of containing the car. If it was correct, switching loses. If it was wrong, which happens with probability two-thirds, the host must remove the other goat, so switching wins. The always-switch strategy therefore wins two-thirds of games under these rules. The opened door is selected using information about the prize; it is not an independent random loss of one possibility.
+To count the possibilities, give each car location two equally likely coin outcomes. When the informed host has only one possible goat door, both coin outcomes lead to that door. In @tbl-monty-hall-rules, each entry counts how many of the two outcomes leave a game in play.
 
-Change the procedure and the inference changes. Suppose an uninformed host opens one of the unchosen doors at random, and we consider only games where it reveals a goat. Among those retained games, the initial choice contains the car half the time. A goat is certain when the initial choice was right, but only half as likely when it was wrong: the retained weights are $1/3$ and $(2/3)(1/2)=1/3$. Switching now wins half the time.
+| Car location | Informed host | Uninformed host |
+| --- | ---: | ---: |
+| Door 1, your pick | 2 | 2 |
+| Door 2 | 2 | 1 |
+| Door 3 | 2 | 1 |
+: Cases with a goat reveal out of two per car location {#tbl-monty-hall-rules}
+
+Add each column. Switching wins in the last two rows. What fraction of the retained games does switching win under each rule?
+
+::: {.callout-tip icon=false collapse=true}
+## Check the two rates
+
+With the informed host all six cases remain. Switching wins four of six, or **two-thirds**. Whenever your first choice missed the car, the host had to open the other goat door.
+
+With the uninformed host only four cases remain. Both cases in which your first choice was right survive, but only half the cases in which you were wrong survive. Switching wins two of four, or **one-half**.
+:::
 
 This comparison is why the sampling rule belongs in a probability model (Gill, 2011). When someone shows you a favorable case, ask how they selected it from the cases they could have shown.
 
@@ -215,7 +230,11 @@ For each prompt, write the target conditional before answering.
 
 ## Practice Lab
 
-Take one positive test, screening result, warning signal, or performance indicator. Produce a one-page **Bayesian audit** using a population of 10,000. State the target conditional probability, choose and defend two plausible reference classes, show true positives and false positives under each, and identify one omitted alternative or measurement problem. The observable output is the two natural-frequency trees and a decision rule that states what action changes at which posterior range.
+Take one positive test, screening result, warning signal, or performance indicator. For a one-page **Bayesian audit**, state the conditional probability you need and defend two plausible reference classes. Draw a tree for 10,000 cases in each class. Show how many true and false positives each produces and identify one omitted alternative or measurement problem.
+
+Would you act on a positive result? Try a simple rule first. Suppose a false alarm costs two units, missing a real problem costs one, and correct decisions cost nothing. Imagine three cases, each with a two-thirds chance of a problem. Acting on all three gives you one false alarm on average, at an expected cost of two units. Doing nothing gives you two missed cases on average, also at an expected cost of two units. Acting has the lower expected cost once the probability of a problem exceeds **two thirds**.
+
+Which consequences matter in your own case, and who bears them? Give a cutoff you can defend or say what you still need to learn. [Chapter 42](42-deciding-with-data-and-ai.qmd#one-rain-forecast-two-sensible-choices) revisits how the cost of each mistake changes the action.
 
 ## Take it forward
 

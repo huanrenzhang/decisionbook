@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="722" viewBox="0 0 360 361" data-layout="compact" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Rare events can be absent</title><desc id="desc">The chance of no event in n independent draws is (1 − p) raised to n. Dots show seven and fifteen draws for one and five percent event rates.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="12" y="23" font-size="17" fill="#17324d" text-anchor="start" font-weight="700">Chance of missing the event</text>
+<line x1="20" y1="43" x2="40" y2="43" stroke="#176889" stroke-width="3" stroke-dasharray="none"/>
+<text x="46" y="48" font-size="14" fill="#17324d" text-anchor="start" font-weight="400">1% per draw</text>
+<line x1="195" y1="43" x2="215" y2="43" stroke="#b44b25" stroke-width="3" stroke-dasharray="6 3"/>
+<text x="221" y="48" font-size="14" fill="#17324d" text-anchor="start" font-weight="400">5% per draw</text>
+<line x1="52" y1="295" x2="338" y2="295" stroke="#405c71" stroke-width="1" stroke-dasharray="none"/>
+<text x="45" y="300" font-size="14" fill="#405c71" text-anchor="end" font-weight="400">0%</text>
+<line x1="52" y1="249.6" x2="338" y2="249.6" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="45" y="254.6" font-size="14" fill="#405c71" text-anchor="end" font-weight="400">20%</text>
+<line x1="52" y1="204.2" x2="338" y2="204.2" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="45" y="209.2" font-size="14" fill="#405c71" text-anchor="end" font-weight="400">40%</text>
+<line x1="52" y1="158.8" x2="338" y2="158.8" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="45" y="163.8" font-size="14" fill="#405c71" text-anchor="end" font-weight="400">60%</text>
+<line x1="52" y1="113.4" x2="338" y2="113.4" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="45" y="118.4" font-size="14" fill="#405c71" text-anchor="end" font-weight="400">80%</text>
+<line x1="52" y1="68" x2="338" y2="68" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="45" y="73" font-size="14" fill="#405c71" text-anchor="end" font-weight="400">100%</text>
+<line x1="52" y1="295" x2="52" y2="68" stroke="#405c71" stroke-width="1" stroke-dasharray="none"/>
+<line x1="52" y1="295" x2="52" y2="299" stroke="#405c71" stroke-width="1" stroke-dasharray="none"/>
+<text x="52" y="315" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">0</text>
+<line x1="109.2" y1="295" x2="109.2" y2="299" stroke="#405c71" stroke-width="1" stroke-dasharray="none"/>
+<text x="109.2" y="315" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">20</text>
+<line x1="166.4" y1="295" x2="166.4" y2="299" stroke="#405c71" stroke-width="1" stroke-dasharray="none"/>
+<text x="166.4" y="315" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">40</text>
+<line x1="223.6" y1="295" x2="223.6" y2="299" stroke="#405c71" stroke-width="1" stroke-dasharray="none"/>
+<text x="223.6" y="315" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">60</text>
+<line x1="280.8" y1="295" x2="280.8" y2="299" stroke="#405c71" stroke-width="1" stroke-dasharray="none"/>
+<text x="280.8" y="315" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">80</text>
+<line x1="338" y1="295" x2="338" y2="299" stroke="#405c71" stroke-width="1" stroke-dasharray="none"/>
+<text x="338" y="315" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">100</text>
+<line x1="72.02" y1="68" x2="72.02" y2="271" stroke="#405c71" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="72.02" y="286" font-size="14" fill="#17324d" text-anchor="middle" font-weight="700">7</text>
+<line x1="94.9" y1="68" x2="94.9" y2="271" stroke="#405c71" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="94.9" y="286" font-size="14" fill="#17324d" text-anchor="middle" font-weight="700">15</text>
+<polyline points="52.000,68.000 54.860,70.270 57.720,72.517 60.580,74.742 63.440,76.945 66.300,79.125 69.160,81.284 72.020,83.421 74.880,85.537 77.740,87.632 80.600,89.705 83.460,91.758 86.320,93.791 89.180,95.803 92.040,97.795 94.900,99.767 97.760,101.719 100.620,103.652 103.480,105.565 106.340,107.460 109.200,109.335 112.060,111.192 114.920,113.030 117.780,114.850 120.640,116.651 123.500,118.435 126.360,120.200 129.220,121.948 132.080,123.679 134.940,125.392 137.800,127.088 140.660,128.767 143.520,130.429 146.380,132.075 149.240,133.704 152.100,135.317 154.960,136.914 157.820,138.495 160.680,140.060 163.540,141.610 166.400,143.143 169.260,144.662 172.120,146.165 174.980,147.654 177.840,149.127 180.700,150.586 183.560,152.030 186.420,153.460 189.280,154.875 192.140,156.276 195.000,157.664 197.860,159.037 200.720,160.397 203.580,161.743 206.440,163.075 209.300,164.394 212.160,165.701 215.020,166.994 217.880,168.274 220.740,169.541 223.600,170.795 226.460,172.037 229.320,173.267 232.180,174.484 235.040,175.690 237.900,176.883 240.760,178.064 243.620,179.233 246.480,180.391 249.340,181.537 252.200,182.672 255.060,183.795 257.920,184.907 260.780,186.008 263.640,187.098 266.500,188.177 269.360,189.245 272.220,190.303 275.080,191.350 277.940,192.386 280.800,193.412 283.660,194.428 286.520,195.434 289.380,196.429 292.240,197.415 295.100,198.391 297.960,199.357 300.820,200.314 303.680,201.260 306.540,202.198 309.400,203.126 312.260,204.045 315.120,204.954 317.980,205.855 320.840,206.746 323.700,207.629 326.560,208.502 329.420,209.367 332.280,210.224 335.140,211.071 338.000,211.911" fill="none" stroke="#176889" stroke-width="2.6" stroke-dasharray="none" stroke-linejoin="round"/>
+<circle cx="72.02" cy="83.4212" r="4.2" fill="#176889" stroke="white" stroke-width="1"/>
+<circle cx="94.9" cy="99.7668" r="4.2" fill="#176889" stroke="white" stroke-width="1"/>
+<polyline points="52.000,68.000 54.860,79.350 57.720,90.132 60.580,100.376 63.440,110.107 66.300,119.352 69.160,128.134 72.020,136.477 74.880,144.404 77.740,151.933 80.600,159.087 83.460,165.882 86.320,172.338 89.180,178.471 92.040,184.298 94.900,189.833 97.760,195.091 100.620,200.087 103.480,204.832 106.340,209.341 109.200,213.624 112.060,217.693 114.920,221.558 117.780,225.230 120.640,228.718 123.500,232.033 126.360,235.181 129.220,238.172 132.080,241.013 134.940,243.713 137.800,246.277 140.660,248.713 143.520,251.027 146.380,253.226 149.240,255.315 152.100,257.299 154.960,259.184 157.820,260.975 160.680,262.676 163.540,264.292 166.400,265.828 169.260,267.286 172.120,268.672 174.980,269.988 177.840,271.239 180.700,272.427 183.560,273.556 186.420,274.628 189.280,275.647 192.140,276.614 195.000,277.533 197.860,278.407 200.720,279.236 203.580,280.025 206.440,280.773 209.300,281.485 212.160,282.161 215.020,282.802 217.880,283.412 220.740,283.992 223.600,284.542 226.460,285.065 229.320,285.562 232.180,286.034 235.040,286.482 237.900,286.908 240.760,287.313 243.620,287.697 246.480,288.062 249.340,288.409 252.200,288.739 255.060,289.052 257.920,289.349 260.780,289.632 263.640,289.900 266.500,290.155 269.360,290.397 272.220,290.627 275.080,290.846 277.940,291.054 280.800,291.251 283.660,291.438 286.520,291.617 289.380,291.786 292.240,291.946 295.100,292.099 297.960,292.244 300.820,292.382 303.680,292.513 306.540,292.637 309.400,292.755 312.260,292.868 315.120,292.974 317.980,293.075 320.840,293.172 323.700,293.263 326.560,293.350 329.420,293.432 332.280,293.511 335.140,293.585 338.000,293.656" fill="none" stroke="#b44b25" stroke-width="2.6" stroke-dasharray="6 3" stroke-linejoin="round"/>
+<circle cx="72.02" cy="136.477" r="4.2" fill="#b44b25" stroke="white" stroke-width="1"/>
+<circle cx="94.9" cy="189.833" r="4.2" fill="#b44b25" stroke="white" stroke-width="1"/>
+<text x="87" y="145" font-size="15" fill="#b44b25" text-anchor="start" font-weight="700">70%</text>
+<text x="195" y="343" font-size="15" fill="#17324d" text-anchor="middle" font-weight="400">Independent draws from the risky option</text>
+</svg>

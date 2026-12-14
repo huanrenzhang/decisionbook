@@ -10,16 +10,9 @@ Start with a decision you want to understand, or read the seven parts in order t
 
 []{#the-long-form-journey}
 
-If you are reading straight through, start with the friend’s lunchtime message in the [Preface](index.qmd). The four stages in @tbl-long-form-journey build on one another.
+[]{#tbl-long-form-journey}
 
-| Focus | Parts | Central task |
-| --- | --- | --- |
-| Individual choice | I–III | Understand how judgments form and how people choose under uncertainty, risk, and delay. |
-| Social decisions and influence | IV–V | Examine interdependence, persuasion, communication, and connection. |
-| Negotiated agreement | VI | Develop a joint decision among parties with different interests and alternatives. |
-| Better decision processes | VII | Redesign behavior, choices, and organizational procedures, then examine the results. |
-
-: The book's main reading route. {#tbl-long-form-journey}
+Start with the friend’s lunchtime message in the [Preface](index.qmd). The book moves from individual choices (Parts I–III) through social decisions and influence (Parts IV–V) to negotiated agreements (Part VI) and ways to improve how we decide (Part VII).
 
 If you have a particular decision in mind, use @tbl-reading-routes to enter at the point where you are stuck. Each link takes you to the case or method you can try first.
 
@@ -30,7 +23,7 @@ If you have a particular decision in mind, use @tbl-reading-routes to enter at t
 | Why do market prices sometimes depart from underlying value? | Start with [prices as signals](chapters/27-markets-mispricing-and-bubbles.qmd#prices-as-social-signals), then explore [learning from rare events](chapters/18-decisions-from-experience.qmd#chapter-18-start). |
 | Why is my team agreeing so readily? | Start with [public agreement](chapters/26-social-norms-and-conformity.qmd#chapter-26-start), then explore [unshared evidence](chapters/28-social-influence.qmd#match-the-safeguard-to-the-missing-step). |
 | Why did a reasonable message land badly? | Start with [the platform proposal](chapters/30-persuasion.qmd#chapter-30-start), then explore [the accountability email](chapters/33-communication.qmd#meaning-is-inferred-tested-and-repaired). |
-| What can I do after the other side says no? | Start with [the supplier’s refusal](chapters/35-negotiation-as-joint-decision-making.qmd#chapter-35-start), then explore [the package it might accept](chapters/37-integrative-negotiation.qmd#build-the-supplier-package). |
+| What can I do after the other side says no? | Compare [a request for early delivery](chapters/35-negotiation-as-joint-decision-making.qmd#chapter-35-start) with [a request for exclusivity](chapters/37-integrative-negotiation.qmd#chapter-37-start). What would you ask each supplier? |
 | How can I change a routine that keeps getting in the way? | Start with [the writing routine](chapters/39-behavior-design.qmd#tbl-writing-routine-test), then explore [the enrollment form](chapters/40-choice-architecture.qmd#the-plausible-path-where-architecture-enters-the-loop). |
 
 : Short reading routes for a particular decision. {#tbl-reading-routes}
@@ -41,9 +34,11 @@ Each chapter's opening situation establishes a question that the main argument d
 
 The central studies belong to the main argument: their comparisons and findings explain why an idea deserves attention. **Research Lens** boxes and **optional research notes** examine models, measurement, or debates in greater depth. Occasional applications, including the **Applied Module** in the strategic-thinking chapter, extend an idea into a particular domain.
 
-A **Practice Lab** asks you to produce something: a forecast, a question, a decision record, a message, or a proposed change. Choose a manageable example and make the output specific enough to inspect. You can use a fictional case when a personal one would be sensitive.
+A **Practice Lab** asks you to make something you can examine, such as a forecast, a question, a decision record, a message, or a proposed change. Choose a manageable example and make the output specific enough to inspect. You can use a fictional case when a personal one would be sensitive.
 
-Each chapter ends with **five multiple-choice questions**, and each part ends with a **ten-question review** connecting its chapters. Choose one answer from A–E for every question. In the web edition, open the practice section beneath its heading. **Check answers** becomes available when the set is complete; it reveals your score and explains every alternative. **Try again** starts a fresh attempt. The EPUB places a linked answer section after each complete set, so you can record your choices before checking. Some questions use the mathematical examples and the decision-analysis methods in Appendix A.
+Keep the dated note you make in [Chapter 1](chapters/01-understanding-decision-making.qmd#first-decision-note). In [Chapter 7](chapters/07-rationalization.qmd#remember-before-reading), try to recall what you wrote before looking back. In [Chapter 41](chapters/41-decision-hygiene.qmd#production-decision-record), you can review a decision of your own or work through the bike company’s record. You can start there even if you have no earlier notes. If a choice remains open, check what you have learned so far and leave the outcome for later.
+
+Each chapter ends with **five multiple-choice questions**, and each part ends with a **ten-question review** connecting its chapters. Choose one answer from A–E for every question. In the web edition, open the practice section beneath its heading. **Check answers** becomes available when the set is complete; it reveals your score and explains every alternative. **Try again** starts a fresh attempt. The EPUB places a linked answer section after each complete set, so you can record your choices before checking. For practice with calculations, keep the chapter’s numerical examples and the methods in [Appendix A](appendices/appendix-a-rational-choice-and-decision-analysis.qmd#rational-choice-and-decision-analysis) at hand. Try each part’s transfer exercise before reading the discussion that follows. You may reach a different decision if you can explain which assumption changes it.
 
 **Footnotes** provide methodological details and qualifications that some readers may want to examine more closely. The main text identifies the study's comparison and outcome as part of explaining its result.
 
@@ -61,24 +56,24 @@ Finally, decide how you would discover that the proposal is causing harm. [Appen
 
 ## Find your place in the book {#follow-the-highlighted-loop}
 
-The [Preface map](index.qmd#fig-master-loop) follows a decision from the first observation to what we can learn afterward.
+[]{#tbl-navigation-vocabulary}
 
-When you use the map, keep the four terms in @tbl-navigation-vocabulary distinct: interpreting what something means, predicting an outcome, forming an expectation, and deciding how much the outcome matters answer different questions.
+Return to the [sellout in the Preface](index.qmd). Four questions take you from the news to a decision about the next batch.
 
-| Term | Meaning in this book |
-| --- | --- |
-| **Interpret** | Work out what an observation, action, or message means in context. |
-| **Predict** | Anticipate the consequences of an option, including uncertainty. |
-| **Expectation** | A belief about what will happen; in some settings, that belief can also help change the outcome. |
-| **Value** | Assess how desirable or otherwise important a predicted consequence is. |
+- **Interpret.** Did the bikes sell out because demand was high, because the first batch was small, or both?
+- **Predict.** How many orders would the company receive at the advertised price and delivery date?
+- **Expectation.** Your answer is a belief about what will happen. How might that belief change the production schedule and, in turn, the orders the company can fill?
+- **Value.** What would an earlier shipment be worth to one customer, and what would a missed delivery cost another?
 
-: Vocabulary for following the decision process. {#tbl-navigation-vocabulary}
-
-Chapter 4 also introduces the technical use of *prediction* in theories of perception and distinguishes it from forecasting future consequences.
+[Chapter 4](chapters/04-predictive-mind.qmd#tbl-two-meanings-prediction) also distinguishes the technical use of *prediction* in perception from forecasting future consequences.
 
 []{#use-the-recurring-cases-cumulatively}
 
-Follow the [prospective investor](chapters/01-understanding-decision-making.qmd#investment-decision-mapped) from a friend’s message to a choice about buying shares. Then take the same news [inside the bike company](chapters/26-social-norms-and-conformity.qmd#chapter-26-start) and examine [what the team records before committing a production line](chapters/41-decision-hygiene.qmd#production-decision-record). Start with the [supplier’s delivery record](chapters/18-decisions-from-experience.qmd#worked-application-a-supplier-has-never-failed-us), then follow the [refusal](chapters/35-negotiation-as-joint-decision-making.qmd#chapter-35-start) into [package design](chapters/37-integrative-negotiation.qmd#build-the-supplier-package) and [implementation](chapters/38-designing-better-agreements.qmd#start-with-a-minimum-viable-agreement). Follow the [accountability message](chapters/33-communication.qmd#meaning-is-inferred-tested-and-repaired) into the [missed-deadline conversation](chapters/34-connection.qmd#repair-meaning-and-relationship).
+Follow the [prospective investor](chapters/01-understanding-decision-making.qmd#investment-decision-mapped) from a friend’s message to a choice about buying shares. Then take the same news [inside the company](chapters/26-social-norms-and-conformity.qmd#chapter-26-start). What does the team know about orders that an investor could only guess? What would a [production record](chapters/41-decision-hygiene.qmd#production-decision-record) let the team learn later?
+
+If you are choosing between jobs, begin with [what you can ask before Friday](chapters/02-structuring-a-decision.qmd#from-diagnosis-to-a-better-decision). Imagine [an ordinary Tuesday](chapters/22-deciding-for-a-better-life.qmd#ordinary-tuesday) in each job, then ask [which terms you might negotiate](chapters/36-distributive-negotiation.qmd#student-evening-rotation).
+
+The supplier examples pose related problems for different buyers. Consider [eight years of reliable deliveries](chapters/18-decisions-from-experience.qmd#worked-application-a-supplier-has-never-failed-us), then compare the two refusals above. [Chapter 38](chapters/38-designing-better-agreements.qmd#start-with-a-minimum-viable-agreement) tests a hypothetical agreement when an urgent order arrives. For two versions of a missed deadline, compare [a request for accountability](chapters/33-communication.qmd#meaning-is-inferred-tested-and-repaired) with [an accusation of unreliability](chapters/34-connection.qmd#chapter-34-start). What would each person need to put right?
 
 When a familiar case returns, look for the new question it helps answer. [How to Read the Evidence in This Book](how-to-read-evidence.qmd#how-to-read-the-evidence-in-this-book) offers a short guide to evaluating the studies along the way.
 

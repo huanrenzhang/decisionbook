@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="242" viewBox="0 0 360 121" data-layout="compact" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Name the ink colors</title><desc id="desc">Both rows use red, blue, green and orange in order. The first shows Xs. The second spells BLUE, GREEN, RED, BLUE.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="43" y="42" font-size="22" fill="#c0392b" text-anchor="middle" font-weight="700">XXXX</text>
+<text x="43" y="98" font-size="22" fill="#c0392b" text-anchor="middle" font-weight="700">BLUE</text>
+<text x="134" y="42" font-size="22" fill="#2779a7" text-anchor="middle" font-weight="700">XXXX</text>
+<text x="134" y="98" font-size="22" fill="#2779a7" text-anchor="middle" font-weight="700">GREEN</text>
+<text x="225" y="42" font-size="22" fill="#2c824e" text-anchor="middle" font-weight="700">XXXX</text>
+<text x="225" y="98" font-size="22" fill="#2c824e" text-anchor="middle" font-weight="700">RED</text>
+<text x="316" y="42" font-size="22" fill="#c77900" text-anchor="middle" font-weight="700">XXXX</text>
+<text x="316" y="98" font-size="22" fill="#c77900" text-anchor="middle" font-weight="700">BLUE</text>
+</svg>

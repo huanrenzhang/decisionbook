@@ -43,7 +43,7 @@ An **example** can clarify a concept without developing an unfolding situation: 
 Bruner (1986, 1990) distinguished narrative thinking, organized around agents and consequences, from reasoning through categories and general principles. Both can help us understand a problem. Fisher (1984, 1987) likewise distinguished a story’s coherence from its fit with an audience’s experiences and values. These accounts explain why a story may feel meaningful; neither coherence nor familiarity establishes that its causal account is correct.
 
 
-Practitioner writers such as Lisa Cron and Will Storr offer useful craft questions: What does the protagonist want? What changes? Which belief becomes less workable?
+For the writer, three questions follow. What does the protagonist want? What changes? Which belief becomes harder to defend?
 
 []{#information-is-not-yet-narrative}
 
@@ -57,7 +57,7 @@ In our fictional continuation, Sara initially dismisses the comment as unfair. T
 
 The [previous chapter](30-persuasion.qmd#chapter-30-start) treated a model as an explanation of what is happening and what to expect. A story can make a change in that explanation visible: Sara begins by equating quick solutions with helpful leadership, encounters information that troubles this view, and tries another way of running a meeting.
 
-The change in her meetings suggests a possible consequence of her earlier habit. We still have only one colleague’s comment and one newly disclosed risk. Would the same colleague have spoken that day even if Sara had offered her own solution first?
+We still have only one colleague’s comment and one newly disclosed risk. Would the same colleague have spoken that day even if Sara had offered her own solution first? Write down one other reason this risk might have surfaced today.
 
 
 []{#why-facts-alone-can-fail}
@@ -69,20 +69,13 @@ Following Sara’s hesitation lets readers examine why a choice is difficult, wh
 
 ## Four mechanisms of narrative persuasion
 
-A reader may follow Sara closely and still leave without understanding how to change a meeting. Another may remember her embarrassment while forgetting the information that challenged her belief. Holding attention, making a choice understandable, and leaving a useful lesson are different jobs. To design the story, identify which job the message needs. Research and theory suggest several overlapping ways stories can affect readers, including absorption in the narrative, identification with a character, and imagining consequences (Green & Brock, 2000; Cohen, 2001; van Laer et al., 2014). The four families in @tbl-26-1 connect these mechanisms to a writing decision and a risk: earning attention, for example, is useful only if the suspense serves a relevant question.
+A reader may follow Sara closely and still leave without understanding how to change a meeting. Another may remember her embarrassment while forgetting the information that challenged her belief. Holding attention, making a choice understandable, and leaving a useful lesson are different jobs. Research and theory suggest several overlapping ways stories can affect readers, including absorption in the narrative, identification with a character, and imagining consequences (Green & Brock, 2000; Cohen, 2001; van Laer et al., 2014).
 
-
-| Mechanism family | Design question | Risk |
-| --- | --- | --- |
-| Attention and curiosity | What unresolved question earns attention? | Manufactured suspense can hide weak relevance. |
-| Identity and self-reference | Whose goals and constraints can the audience understand? | A single perspective can erase affected others. |
-| Emotion, memory, and reduced resistance | What should matter and remain retrievable? | Feeling can exceed the evidence and bypass scrutiny. |
-| Simulation and causal understanding | What mechanism links choice to consequence? | Coherence can be mistaken for causal proof. |
-: Narrative mechanisms, design questions, and risks {#tbl-26-1}
+[]{#tbl-26-1}
 
 ### Attention and curiosity {#attention-and-curiosity}
 
-The comment Sara receives creates an unresolved question: could the effort she regards as helpful be making the team less able to ask for help? Readers have a reason to continue because the answer matters to what she should do next. That is the useful role of curiosity in a story opening.
+What question gives the reader a reason to continue? Sara regards her advice as helpful. Could it be making the team less willing to ask for help? The answer matters to what she should do next. Suspense about an unrelated detail could distract from that decision.
 
 Background earns attention when it helps resolve such a question. “Our organization was founded in 1986 and has always valued innovation” gives a reader little to investigate. “The new system solved the problem in every demonstration, yet no one used it” presents a discrepancy worth explaining. The opening needs enough context to make the difficulty intelligible, rather than a long history before the difficulty appears.
 
@@ -102,7 +95,7 @@ For instance, a change story told entirely from the project leader’s viewpoint
 
 []{#identification}
 
-From outside the meeting, it is easy to tell Sara to stop supplying every answer. From her position, holding back means changing the very behavior she has regarded as helpful leadership. Readers need access to that tension to understand what the proposed change asks of her. **Identification** occurs when audience members imaginatively take the perspective of a character, share goals or emotions, and experience events partly from inside the character's situation. Identification differs from liking. You may identify with a character you do not entirely like because you understand their motives or feel their struggle from within.
+Whose goals and constraints will the reader understand? From outside the meeting, it is easy to tell Sara to stop supplying every answer. From her position, holding back means changing the very behavior she has regarded as helpful leadership. Readers need access to that tension to understand what the proposed change asks of her. **Identification** occurs when audience members imaginatively take the perspective of a character, share goals or emotions, and experience events partly from inside the character's situation. Identification differs from liking. You may identify with a character you do not entirely like because you understand their motives or feel their struggle from within.
 
 Following a character can shift the question from “What do I think of this person?” toward “What would this situation be like from their position?” Sara need not be wholly admirable for readers to understand her wish to appear competent.
 
@@ -118,7 +111,7 @@ Use identification to expand the perspectives available for judgment. After foll
 
 ### Emotion, memory, and reduced resistance {#emotion-memory-and-reduced-resistance}
 
-Stories can make information consequential by connecting it to what a character values. Emotion is not merely decoration added to cognition. It helps prioritize attention, encode memory, guide action, and signal what matters. In a story, emotion arises from stakes: someone wants something, something could be lost, and the outcome is uncertain. Without stakes, there is little reason to care.
+What should the reader remember once the feeling fades? Stories make information consequential by connecting it to what a character values. Emotion helps prioritize attention, encode memory, guide action and signal what matters. The stakes become clear when readers understand what someone wants, what they could lose and why the outcome is uncertain.
 
 A common mistake in academic and managerial communication is to remove all emotion in the name of objectivity. Objectivity is important for evidence, but persuasion requires significance. A story can preserve accuracy while making significance visible. "The project was delayed by six months" is information. The meaning becomes clearer when we understand who was affected: a small supplier that invested in new equipment, expected a contract, lost revenue, laid off workers, and became reluctant to join future innovation partnerships.
 
@@ -133,7 +126,7 @@ After the story, ask students which assumptions made its ending seem reasonable 
 
 ### Simulation and causal understanding {#simulation-and-causal-understanding}
 
-Students may readily endorse “report unfavorable results” or “look for shared interests” without seeing why either becomes difficult in practice. A favor can create felt obligation; an urgent demand can hide the interest that would make a trade possible. If teaching stops at the rule, the obstacle remains unexamined. Stories let students rehearse the decision before facing its consequences: What do we know? What is uncertain? What are the options? What are the risks? What would I do?
+What links the character’s choice to the outcome? Students may readily endorse “report unfavorable results” or “look for shared interests” without seeing why either becomes difficult in practice. A favor can create felt obligation. An urgent demand can hide the interest that would make a trade possible. Ask students to pause before the outcome is known. What could the character do with the information available at that moment, and what might go wrong?
 
 Such rehearsal can help people trace a proposed causal sequence: a favor creates an obligation, the obligation makes disclosure uncomfortable, and withholding information changes the eventual decision. The value lies in exposing those steps for examination, including where the imagined sequence could unfold differently.
 
@@ -161,31 +154,31 @@ Nor does synchronized activity mean that viewers agree with a character or draw 
 
 ## Keep individual stories in proportion {#the-powerand-dangerof-one}
 
-Imagine receiving five one-dollar bills for completing a survey, then opening a request to donate some of them to charity. One letter introduces an individual child; another describes the scale of the food crisis; a third combines the child with those statistics. Would the combination preserve the child's emotional force while adding a sense of proportion?
+Imagine receiving five one-dollar bills for completing a survey, then opening a request to donate some of them to charity. One letter introduces an individual child. Another describes the scale of the food crisis. A third combines the child’s story with those statistics.
 
-Small, Loewenstein, and Slovic (2007, Study 3) tested these three appeals with 159 people recruited on a university campus, who could donate from a small payment. Average donations were \$2.38 for the identifiable child alone, \$1.14 for statistics alone, and \$1.43 for the combined appeal. Adding the statistics reduced giving relative to the child alone. The result makes the design problem harder: information about scale can weaken the response that a personal account first creates.
+Small, Loewenstein, and Slovic (2007, Study 3) tested these three appeals with 159 people recruited on a university campus. Before looking at @fig-donation-information, predict where the combined appeal will rank. Would adding the statistics lead people to give more than they would after reading the child’s story alone?
 
-The three bars in @fig-donation-information show why an emotionally stronger appeal is not automatically a more informative one. The study measured how much people gave, rather than whether the money reached its most effective use.
+![Mean donations from a $5 payment in Small et al. (2007, Study 3), with 159 participants.](../figures/study-donation-information.svg){#fig-donation-information fig-alt="Mean donations were $2.38 for the identifiable child alone, $1.14 for statistics alone and $1.43 for the combined appeal." .phone-fit}
 
-![Mean donations from a $5 payment in Small et al. (2007), Study 3 (159 participants). The identifiable-child condition exceeded both alternatives; the two lower means were not statistically distinguished. This comparison measures giving, not the quality of resource allocation.](../figures/study-donation-information.svg){#fig-donation-information fig-alt="Mean donations were $2.38 for the identifiable child alone, $1.14 for statistics alone, and $1.43 for the combined appeal." .phone-fit}
+The child’s story alone elicited more giving than either alternative. Adding statistics reduced the mean donation from \$2.38 to \$1.43. The difference between the combined appeal and statistics alone (\$1.14) was statistically inconclusive. The study measured how much people gave. Which use of the money would have done the most good remains open.
 
 A compelling case still needs a denominator. One vivid victim can dominate attention while many unseen victims receive little; a striking customer complaint can similarly outweigh a much larger service record. The [availability problem](09-availability-affect-and-representativeness.qmd#chapter-09-start) returns here through a narrative we can readily imagine and recall.
 
 The ethical task is to help people care and judge proportionately, even when those goals pull in different directions. State what the individual case illustrates, how representative it is, and what different uses of help could achieve. Evaluate comprehension and the quality of the resulting decision alongside immediate donations.
 
-Sara’s story raises the same issue for a different decision. One member of her team reported a risk after she held back. To find out whether changing her meetings helps colleagues raise concerns earlier, she would need to follow other meetings and listen to colleagues whose experience differed. The story tells us where to look for evidence.
+Return to Sara’s meeting. Suppose a colleague says, “I spoke up because the supplier canceled this morning. Yesterday we still had a delivery date.” The risk itself may have changed. A new emergency could have prompted a warning even if Sara had opened with an answer.
+
+What records could challenge Sara’s explanation? Compare the date a warning first reached a team member with the date it reached the meeting. Look at comparable risks before and after the change, including concerns that never appeared in the minutes. If only emergencies reach her and the delay stays the same, Sara has little reason to think that waiting to speak has helped. An account from a quiet colleague could tell her where to look next.
 
 ## Practice Lab
 
-Select one existing message that uses a story—or one abstract claim for which a story has been proposed. Complete a one-page **narrative diagnosis**:
+[]{#story-for-the-proposal}
 
-1. **Decision:** What belief or choice should the message help the audience examine?
-2. **Narrative job:** Which one function is most needed—attention, simulation, identity and self-reference, or emotion and memory?
-3. **Form:** Is a story necessary, or would a direct statement, example, comparison, or case make the point with less distortion?
-4. **Evidence companion:** If a story is retained, name the denominator or scale estimate, relevant comparison, evidence for the proposed mechanism, strongest alternative account, and one affected perspective the story leaves out.
-5. **Verdict:** Retain, replace, or omit the story, and give the reason in one sentence.
+Reopen [your proposal from Chapter 30](30-persuasion.qmd#proposal-to-revise). If you are starting here, use Sara’s proposed change to the meeting. Write a direct request, then try a version that follows one person through the choice. What can the reader understand from the story that the direct version leaves out?
 
-[Chapter 32](32-message-design.qmd#chapter-32-start) provides the construction workflow if your diagnosis gives the story a clear job.
+Check the story against the decision. Whose experience does it help the reader imagine, and whose does it leave out? Identify the comparison needed to judge how common that experience is. Give one alternative explanation for the outcome and name the evidence that could distinguish it from yours.
+
+Keep the story, replace it with a shorter example, or leave it out. Give your reason in one sentence. If Sara’s experience makes an improvement seem established, a direct request to try the change and record when warnings arrive may serve the team better. Take the version you chose to [Chapter 32](32-message-design.qmd#revise-after-a-refusal).
 
 ## Take it forward
 
@@ -207,11 +200,6 @@ Bruner, J. (1986). Actual minds, possible worlds. Harvard University Press.
 ::: {.reference}
 Bruner, J. (1990). Acts of meaning. Harvard University Press.
 :::
-
-::: {.reference}
-Bruner, J. (1991). The narrative construction of reality. *Critical Inquiry, 18*(1), 1–21. https://doi.org/10.1086/448619
-:::
-
 ::: {.reference}
 Cohen, J. (2001). Defining identification: A theoretical look at the identification of audiences with media characters. Mass Communication and Society, 4(3), 245-264.
 :::
@@ -247,3 +235,7 @@ Stephens, G. J., Silbert, L. J., & Hasson, U. (2010). Speaker–listener neural 
 ::: {.reference}
 van Laer, T., de Ruyter, K., Visconti, L. M., & Wetzels, M. (2014). The extended transportation-imagery model: A meta-analysis of the antecedents and consequences of consumers' narrative transportation. Journal of Consumer Research, 40(5), 797-817.
 :::
+
+## Further reading {#further-reading-31}
+
+Bruner, J. (1991). [The narrative construction of reality](https://doi.org/10.1086/448619). *Critical Inquiry, 18*(1), 1–21.

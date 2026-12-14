@@ -80,14 +80,6 @@ figcaption {
   line-height: 1.3;
 }
 
-/* Preserve the elevator photo's native width to avoid enlargement blur. */
-#fig-hotel-elevator-numbering img {
-  width: 193px !important;
-  max-width: 100% !important;
-  margin-left: auto;
-  margin-right: auto;
-}
-
 /* Begin the end-of-chapter recognition cue on a new page in paginated readers. */
 #recognition-reveal {
   break-before: page;
@@ -239,3 +231,172 @@ th[scope="rowgroup"] {
 .practice-question { margin: 1.2em 0; break-inside: avoid; page-break-inside: avoid; }
 .practice-answer-key { break-before: page; page-break-before: always; margin-top: 2em; }
 .practice-answer-key li { margin-bottom: .5em; }
+
+/* Keep narrow charts at reading size and use the original illustrations
+   as two separate views, with the text labels supplied in the captions. */
+figure.quarto-float-fig > div[aria-describedby] > img.reading-chart {
+  display: block;
+  width: 100% !important;
+  min-width: 0;
+  max-width: 480px !important;
+  margin: 0 auto;
+  max-height: none;
+  height: auto;
+}
+figure.quarto-float-fig > div[aria-describedby] > img.long-grid {
+  max-width: 380px !important;
+}
+figure.quarto-float-fig img.sensory-first,
+figure.quarto-float-fig img.sensory-second,
+figure.quarto-float-fig img.street-first,
+figure.quarto-float-fig img.street-reveal {
+  width: 100% !important;
+  min-width: 0;
+  max-height: none;
+  height: auto !important;
+  aspect-ratio: 1536 / 364;
+  object-fit: cover;
+  object-position: center top;
+}
+figure.quarto-float-fig img.sensory-second { object-position: center 78.6%; }
+figure.quarto-float-fig img.street-first { aspect-ratio: 1536 / 510; }
+figure.quarto-float-fig img.street-reveal {
+  aspect-ratio: 1536 / 548;
+  object-position: center bottom;
+}
+#fig-daughter-finger-counting img,
+#fig-personal-mimicry-crossed-arms img,
+#fig-hotel-elevator-numbering img {
+  display: block;
+  width: 280px !important;
+  max-width: 100% !important;
+  height: auto !important;
+  margin: 0 auto;
+}
+#fig-daughter-finger-counting img { width: 220px !important; }
+@media print {
+  #fig-street-reveal { page-break-before: always; break-before: page; }
+}
+
+/* A narrow view still needs the two alternatives on the same row. */
+@media (max-width: 600px) {
+  figure.quarto-float-tbl table {
+    font-size: .88rem;
+    line-height: 1.38;
+    width: 100%;
+    margin-inline: 0;
+  }
+  figure.quarto-float-tbl table :is(th,td) {
+    padding: .42em .34em;
+    text-align: left;
+    vertical-align: top;
+    hyphens: auto;
+    overflow-wrap: anywhere;
+  }
+  figure.quarto-float-tbl table .text-end { text-align: right; }
+
+  /* Keep each linked case with its question and evidence. The actual
+     table headers stay in the document for assistive technology. */
+  /* Pandoc supplies percentage colgroups in XHTML even for unweighted
+     tables. A stacked row needs the whole column at this breakpoint. */
+  [id^="tbl-example-"] figure.quarto-float-tbl table {
+    display: block;
+    box-sizing: border-box;
+  }
+  [id^="tbl-example-"] figure.quarto-float-tbl colgroup { display: none; }
+  [id^="tbl-example-"] figure.quarto-float-tbl thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  [id^="tbl-example-"] figure.quarto-float-tbl tbody,
+  [id^="tbl-example-"] figure.quarto-float-tbl tr,
+  [id^="tbl-example-"] figure.quarto-float-tbl td {
+    display: block;
+    text-align: left;
+    width: auto;
+    border: 0;
+    padding: 0;
+    margin: 0;
+  }
+  [id^="tbl-example-"] figure.quarto-float-tbl tbody > tr {
+    border-top: 1px solid #91a5b0;
+    padding: .65em .35em;
+    break-inside: avoid;
+  }
+  [id^="tbl-example-"] figure.quarto-float-tbl td:first-child {
+    font-weight: bold;
+    margin-bottom: .28em;
+  }
+  [id^="tbl-example-"] figure.quarto-float-tbl td:last-child {
+    margin-top: .18em;
+    font-style: italic;
+  }
+  [id^="tbl-example-"] figure.quarto-float-tbl td:last-child::before {
+    content: "Evidence · ";
+    font-style: normal;
+    font-weight: bold;
+  }
+}
+
+@media (max-width: 600px) {
+  #tbl-beauty-contest-groups table,
+  #tbl-mpharm-packages table { table-layout: auto; }
+  #tbl-beauty-contest-groups th:first-child { width: 35%; }
+  #tbl-beauty-contest-groups th,
+  #tbl-beauty-contest-groups td,
+  #tbl-mpharm-packages th,
+  #tbl-mpharm-packages td {
+    padding: .5em .22em;
+    font-size: .83rem;
+    hyphens: manual;
+  }
+  #tbl-beauty-contest-groups td:first-child { hyphens: auto; }
+  #tbl-mpharm-packages th:first-child { width: 11%; }
+  #tbl-mpharm-packages th:last-child { width: 26%; }
+  #tbl-mpharm-packages th { hyphens: auto; }
+  [id^="tbl-example-"] figure.quarto-float-tbl thead {
+    white-space: nowrap;
+  }
+
+  /* Give long comparisons the full line on smaller screens. */
+  #tbl-finance-anomalies { --col2: "Historical comparison"; --col3: "Possible behavioral explanation"; --col4: "Rival explanation or test"; }
+  #tbl-evidence-designs { --col2: "What creates the comparison?"; --col3: "Strong use"; --col4: "Central assumption or limit"; }
+  #tbl-33-information-matrix { --col2: "Claiming value"; --col3: "Creating value"; --col4: "A first move"; }
+  #tbl-21-digital-loop { --col2: "Helpful use"; --col3: "Capture risk"; --col4: "Agency safeguard"; }
+  #tbl-culture-employment-blueprints { --col2: "Hiring criterion"; --col3: "Source of attachment"; --col4: "Work control"; }
+  @supports (content: var(--col2)) {
+    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) table {
+      display: block;
+      box-sizing: border-box;
+    }
+    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) colgroup { display: none; }
+    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) thead {
+      position: absolute;
+      clip-path: inset(50%);
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) :is(tbody,tr,td) {
+      display: block;
+      width: auto;
+      margin: 0;
+      text-align: left;
+      border: 0;
+    }
+    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td:first-child {
+      border-top: 1px solid #91a5b0;
+      background: #e8f0f5;
+      color: #17324d;
+      font-weight: bold;
+    }
+    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td::before { font-weight: bold; }
+    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td:nth-child(2)::before { content: var(--col2) " · "; }
+    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td:nth-child(3)::before { content: var(--col3) " · "; }
+    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td:nth-child(4)::before { content: var(--col4) " · "; }
+  }
+}

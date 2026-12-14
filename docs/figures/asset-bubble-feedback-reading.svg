@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="482" viewBox="0 0 360 241" data-layout="compact" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">A possible price feedback loop</title><desc id="desc">Higher prices may raise expected resale gains, prompting additional buying that can raise prices again.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="180" y="30" font-size="18" fill="#17324d" text-anchor="middle" font-weight="700">Price rises</text>
+<text x="274" y="166" font-size="16" fill="#17324d" text-anchor="middle" font-weight="700">Buyers expect</text>
+<text x="274" y="186" font-size="16" fill="#17324d" text-anchor="middle" font-weight="700">resale gains</text>
+<text x="80" y="166" font-size="16" fill="#17324d" text-anchor="middle" font-weight="700">More buyers</text>
+<text x="80" y="186" font-size="16" fill="#17324d" text-anchor="middle" font-weight="700">place orders</text>
+<path fill="none" stroke="#176889" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" d="M239 27 Q304 48 281 134 M275 121 L281 134 L293 125 M239 202 Q180 243 121 202 M135 199 L121 202 L125 216 M79 134 Q56 48 121 27 M107 22 L121 27 L114 41"/>
+</svg>

@@ -281,7 +281,7 @@ A screen has 90% sensitivity and a 10% false-positive rate in each of two groups
 - 90% in A and 50% in B | This reverses the correctly calculated posterior rates.
 
 ## C15.01 | independent-trials | easy | apply | 15
-A fair coin has landed heads four times. What is the probability of heads on the next toss?
+A fair coin is tossed independently each time. The first four tosses were heads. What is the probability of heads on the next toss?
 + 1/2 | In the usual fair-coin model, tosses are independent, so the previous heads do not change the next-toss probability of 1/2.
 - 1/5 | Past heads do not create a balancing requirement.
 - 4/5 | Four previous heads do not make the next toss 80% likely.
@@ -393,9 +393,9 @@ A project succeeds if at least one of two independent components works. Each com
 - 40% success and 60% failure | These do not follow from either the rule or independence.
 
 ## P02.10 | calibration-and-resolution | hard | analyze | 8,15
-Across 200 resolved events, A assigned 20% to 100 events, of which 20 occurred, and 80% to 100 events, of which 80 occurred. B assigned 50% to all 200. What does this record show?
-+ Both are calibrated on this record; A has greater resolution. | Both match frequencies at their stated probabilities, while A separates lower- from higher-frequency groups.
-- Only A is calibrated; both have equal resolution. | B's 50% equals the overall 100/200 frequency, and A separates risks better.
-- Only B is calibrated; A has greater resolution. | A's two forecast bins each match their outcome frequency.
-- Both are calibrated; B has greater resolution. | B assigns a constant probability and does not distinguish risk groups.
-- Neither is calibrated; both have equal resolution. | The observed frequencies match both sets of stated probabilities.
+Two teams forecast delays on the same 150 shipments. A assigns a 40% chance of delay to each shipment. B assigns 25% to 100 shipments and 70% to the other 50. The two groups have 25 and 35 delays, respectively. What does this record show?
++ Both are calibrated and B has greater resolution. | Overall, 60 of 150 shipments were delayed. B also matches both group rates, 25 of 100 and 35 of 50, while distinguishing groups with different risks.
+- Only B is calibrated and B has greater resolution. | A correctly reports the overall rate of 60 in 150. Using one probability limits resolution but can still give calibration.
+- Only A is calibrated and B has greater resolution. | Both rates reported by B match the group frequencies. Averaging the two percentages without weighting would ignore the unequal group sizes.
+- Both are calibrated and A has greater resolution. | A gives every shipment the same forecast, so A cannot distinguish the two groups.
+- Both are calibrated and their resolution is equal. | Matching the overall frequency leaves open whether the forecasts separate high-risk from low-risk shipments. Only B does so here.

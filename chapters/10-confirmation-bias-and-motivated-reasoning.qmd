@@ -62,6 +62,10 @@ Check your predictions against @tbl-two-triples.
 Wason's rule was any three numbers in increasing order. The test 2, 5, 9 fits that rule and rules out the proposed step of two. The test 4, 6, 8 fits both. A positive answer to it leaves the rival hypothesis intact.
 :::
 
+Now ask a new user to export last month's transactions to a spreadsheet. The user searches three menus and gives up. Which colleague was right? Either explanation predicts that a user could fail.
+
+First check whether this version of the app can export those transactions for that account. If it can, randomly assign new users to try the same task with the usual menu or with a clearly visible link to the existing function. A higher completion rate among users given the link would support the claim that the function was hard to find. If the required export is missing, no change of label can supply it. The team then needs to learn how many customers want it and what they would give up to have it.
+
 In another classic line of work, Lord, Ross, and Lepper (1979) gave people who supported or opposed capital punishment mixed evidence about whether the death penalty deters crime. Rather than moving toward each other, participants interpreted the evidence in ways that strengthened their original positions. Supporters saw the pro-deterrence study as stronger; opponents saw the anti-deterrence study as stronger. Participants reported greater polarization after considering the mixed evidence.
 
 This pattern is sometimes called **biased assimilation**: people interpret evidence through their prior beliefs. It is related to **myside bias**, the tendency to evaluate evidence and arguments in ways that favor one's own position. Across the tasks reviewed by Stanovich and colleagues (2013), the size of myside bias had little relationship with intelligence. Strong cognitive ability therefore gives us no simple assurance of impartial evaluation.
@@ -114,7 +118,7 @@ When an excessively favorable belief concerns future outcomes, it is often calle
 
 ## Attribution: weighing the person and the situation {#attribution-behavior-is-visible-situations-are-not}
 
-Attribution is the causal explanation attached to an action. A colleague misses a deadline. Was the cause carelessness, an impossible workload, ambiguous instructions, a dependency that failed, or a reasonable choice to protect a more important task? The observed behavior is the same. The implied remedy is not.
+Attribution is the causal explanation attached to an action. A colleague misses a deadline. Was the cause carelessness, an impossible workload, ambiguous instructions, a dependency that failed, or a reasonable choice to protect a more important task? Check the handoff record. If the files arrived after the deadline, even a careful colleague could have been late. If they arrived on time, look for a different explanation before deciding how to prevent the next delay.
 
 Jones and Harris (1967) separated a person's apparent position from the freedom to express it. Participants read essays supporting or opposing Fidel Castro, then estimated the writer's own attitude. Some were told the writer had chosen which position to defend; others knew it had been assigned. The assignment information reduced the inference, but did not eliminate it: even an assigned essay shifted judgments of the writer's beliefs in the direction the essay defended. Observers noticed the constraint yet still treated the resulting behavior as evidence about the person.
 
@@ -169,8 +173,7 @@ Choose one consequential belief held by you or a team. Produce a **disconfirmati
 
 ## Take it forward
 
-Give the two colleagues one task for a customer to attempt. Before watching, have each write down where the customer would get stuck if their explanation were right. A customer who cannot find an existing function suggests a different redesign from one who finds the right menu and discovers the function is missing. Both problems could occur. Recording which one occurred gives the team a reason to change a specific part of the app.
-
+Suppose a visible link helps new customers export their transactions. Would the same change help experienced customers? Keep the task fixed and repeat the comparison with them. To learn whether the problem extends to another task, keep the kind of customer fixed and change the task. Before each test, ask the two colleagues which result would change what they recommend building.
 
 ## Chapter practice {#practice-c10}
 

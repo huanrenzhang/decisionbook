@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-40922f3b5b0b78c61d0289916be30c13.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2f0b64520798c070da39532f3aaa21d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -727,7 +727,8 @@ window.Quarto = {
 </section>
 <section id="opening-puzzle-should-a-sophisticated-player-choose-zero" class="level2">
 <h2 data-anchor-id="opening-puzzle-should-a-sophisticated-player-choose-zero">Anticipating how far others reason</h2>
-<p>In a group of at least three people, everyone chooses a real number from 0 to 100. The person closest to two-thirds of the group’s mean wins a fixed prize, shared equally in a tie. Choose your number before continuing.</p>
+<p>In a group of at least three people, everyone chooses a real number from 0 to 100. The person closest to two-thirds of the group’s mean wins a fixed prize, shared equally in a tie.</p>
+<p><strong>Write down your number privately.</strong> What mean do you expect, and why? If you were playing first with a group of chief executives and then with a group of game theorists, would you change your choice? Record both predictions before reading on.</p>
 <p>The face task rewarded matching another person’s answer. Here the target itself depends on everyone’s answers, including yours. If the mean were 45, the target would be 30; if it were 30, the target would be 20. A number becomes a good choice through its relation to what the group chooses.</p>
 <p>One starting guess is that people will choose roughly at random across the range, giving an expected mean of 50. Two-thirds of that is about 33. But the other players can see the same rule. If you expect them to take that step, a number around 22 becomes attractive. If you expect them to anticipate that step too, you may aim near 15.</p>
 <p>These numbers approximate where a player might aim. Your own number influences the mean, and winning depends on how close the other numbers are to the target. Reasoning from an expected average becomes more useful in a large group, where your own effect on that average is small.</p>
@@ -752,7 +753,8 @@ window.Quarto = {
 <p>The three situations have raised the same difficulty in different forms: you are deciding while other people are deciding too. Is there a combination of choices at which nobody would gain by changing their own choice alone?</p>
 <p>A <strong>Nash equilibrium</strong> is such a combination: each player’s strategy is a best response to the others (Nash, 1950). A <strong>best response</strong> gives the highest payoff against the other players’ specified strategies. Equilibrium describes how the choices fit together; it does not require that the players reached them through a particular thought process.</p>
 <p>In the meeting problem, suppose both people choose an accessible place and time where they can meet. Switching elsewhere alone would defeat their purpose. Many meeting arrangements could have this property, so identifying an equilibrium does not yet explain which one you and your new acquaintance will select. Likewise, several matching faces could satisfy the reward rule in the second exercise.</p>
-<p>The guessing game has a different endpoint. Under its specified rules, the unique Nash equilibrium is for everyone to choose zero (Nagel, 1995). If everyone else chooses zero, choosing zero shares the prize. Choosing a positive number raises the mean, but in a group of at least three it leaves the zero-choosers closer to the resulting target, so the deviation loses.</p>
+<p>In the guessing game, everyone choosing zero is a Nash equilibrium (Nagel, 1995). If everyone else chooses zero, choosing zero shares the prize. Choosing a positive number raises the mean, but in a group of at least three it leaves the zero-choosers closer to the resulting target. You would lose.</p>
+<p>This checks one combination. Could another set of fixed guesses also be an equilibrium? In a <strong>pure-strategy equilibrium</strong>, each player chooses a definite number and nobody can gain by switching alone. Under these rules, the only such equilibrium has everyone choosing zero. The <a href="#guessing-game-uniqueness">argument below</a> shows why any other set leaves at least one player with a profitable change.</p>
 <p><span id="fig-level-k-reasoning-ladder"></span></p>
 <p>Choosing zero by yourself does not put the group in equilibrium. If others choose positive numbers, zero can lose. Your decision still depends on what you have reason to expect from these players. <a href="../chapters/24-coordination-and-focal-points.html#chapter-24-start">Coordination and Focal Points</a> introduces payoff matrices and develops equilibrium analysis from this starting point.</p>
 </section>
@@ -783,7 +785,8 @@ window.Quarto = {
 <h2 data-anchor-id="practice-lab">Practice Lab</h2>
 <details class="exercise-disclosure"><summary>Open exercise</summary>
 <div>
-<p>Revisit the three examples in order. For the meeting problem, pair people who know little about one another and ask them to imagine being separated at a crowded event. Have each choose a place to wait independently, then compare the cues each expected the other to recognize. For the face task, give everyone the same set of labeled portraits, then compare private rankings with rewarded matching choices. For the guessing game, record an initial choice and prediction of the mean, then play five rounds with feedback.</p>
+<p><strong>On your own</strong>, reopen the two predictions you made before seeing the group means. For each group, compare two-thirds of the observed mean with your intended choice. Which assumption about the players would you reconsider? Can you tell from the mean alone whether your number would have won if you had joined the game?</p>
+<p><strong>With a group</strong>, revisit the three examples in order. For the meeting problem, pair people who know little about one another and ask them to imagine being separated at a crowded event. Have each choose a place to wait independently, then compare the cues each expected the other to recognize. For the face task, give everyone the same set of labeled portraits, then compare private rankings with rewarded matching choices. For the guessing game, record an initial choice and prediction of the mean, then play five rounds with feedback.</p>
 <p>Before revealing each result, ask participants what they expect others to do and why. Afterward, identify one change in behavior and develop two possible explanations. Propose a change in information or incentives that would make those explanations predict different choices. Knowing an equilibrium answer is less informative than being able to explain when it would help predict the people actually playing.</p>
 </div>
 </details>
@@ -814,24 +817,17 @@ f(h)=\frac{e^{-\tau}\tau^h}{h!},
 <div id="tbl-beauty-contest-groups" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-beauty-contest-groups-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;23.1: Descriptive guessing-game results and fitted reasoning depths (Camerer et al., 2004, Table II)
+Table&nbsp;23.1: Mean and modal choices and fitted reasoning depths by sample (Camerer et al., 2004, Table II)
 </figcaption>
 <div aria-describedby="tbl-beauty-contest-groups-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
-<colgroup>
-<col style="width: 15%">
-<col style="width: 21%">
-<col style="width: 21%">
-<col style="width: 21%">
-<col style="width: 21%">
-</colgroup>
 <thead>
 <tr class="header">
-<th>Participant pool</th>
-<th style="text-align: right;">Sample size</th>
-<th style="text-align: right;">Mean choice</th>
-<th style="text-align: right;">Modal choice</th>
-<th style="text-align: right;">Fitted <span class="math inline">\(\tau\)</span></th>
+<th>Participants</th>
+<th style="text-align: right;"><em>n</em></th>
+<th style="text-align: right;">Mean</th>
+<th style="text-align: right;">Mode</th>
+<th style="text-align: right;">Fitted τ</th>
 </tr>
 </thead>
 <tbody>
@@ -897,8 +893,17 @@ Table&nbsp;23.1: Descriptive guessing-game results and fitted reasoning depths (
 </figure>
 </div>
 <p>Substantial variation remains within these pools, and alternative beliefs can produce the same number. The close fitted means do not independently validate the model: they were the fitting target. A stronger test compares predictions against new choices or experimental changes on which rival explanations disagree.</p>
+<section id="guessing-game-uniqueness" class="level3">
+<h3 data-anchor-id="guessing-game-uniqueness">Why no other set of fixed guesses works</h3>
+<p>Suppose there are <span class="math inline">\(n\geq3\)</span> players, each choosing any real number from 0 to 100, with the closest players dividing the prize equally. Consider two possibilities.</p>
+<ol type="1">
+<li><strong>Someone gets nothing.</strong> Let <span class="math inline">\(S\)</span> be the sum of everyone else’s guesses. The player who lost can choose <span class="math inline">\(x=2S/(3n-2)\)</span>. This number lies between 0 and 100 and hits the new target exactly, since <span class="math inline">\(x=2(S+x)/(3n)\)</span>. Even a tie would give this player a share of the prize.</li>
+<li><strong>Everyone ties and the largest guess is positive.</strong> The target is below the largest guess. Let <span class="math inline">\(d\)</span> be the distance from that guess to the target. Everyone else is also <span class="math inline">\(d\)</span> away. If one player with the largest guess moves down to the old target, the target moves down by just <span class="math inline">\(2d/(3n)\)</span>, less than half of <span class="math inline">\(d\)</span>. That player is now less than <span class="math inline">\(d/2\)</span> from the new target. Every other player is more than <span class="math inline">\(d/2\)</span> away from it. The player wins the whole prize.</li>
+</ol>
+<p>Only the all-zero tie survives both checks.</p>
 <p>The zero endpoint in the guessing game can also be approached through iterated elimination of weakly dominated high choices. The target cannot exceed <span class="math inline">\(66\frac{2}{3}\)</span>; after excluding choices above that bound, the next upper bound is <span class="math inline">\(44\frac{4}{9}\)</span>, then <span class="math inline">\(29\frac{17}{27}\)</span>, and so on toward zero (Nagel, 1995). A weakly dominated choice never yields more than an alternative against the others’ possible choices and yields less in at least some cases. This is a stronger assumption about what players rule out than simply saying that they want to win. <a href="../chapters/24-coordination-and-focal-points.html#chapter-24-start">Chapter 24</a> develops the comparison of strategies.</p>
 <p>Coricelli and Nagel (2009) compared play against human and computer opponents using behavioral and neural measures. Their findings associate strategic reasoning with differences in processing when the opponent changes. Such evidence can help discriminate between accounts.</p>
+</section>
 </div>
 </div>
 </div>
@@ -935,11 +940,11 @@ Table&nbsp;23.1: Descriptive guessing-game results and fitted reasoning depths (
 </div>
 <div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Buyers and sellers can stand to gain from trade yet fail to find acceptable terms. Compare <a href="#tbl-market-institutions" class="quarto-xref">Table&nbsp;<span>23.2</span></a>: each rule changes who can act, what they observe, and how a price forms.</p>
+<p>Try a fish market with private buyer values and seller costs, extending the experimental-market tradition of Smith (1962). Use each rule in <a href="#tbl-market-institutions" class="quarto-xref">Table&nbsp;<span>23.2</span></a> for one round with the same values and costs. Before trading, predict which rule will favor buyers, which will favor sellers and which will let more trades take place.</p>
 <div id="tbl-market-institutions" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-market-institutions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;23.2: Market institutions alter information, timing, and bargaining power
+Table&nbsp;23.2: Three ways to trade the same fish
 </figcaption>
 <div aria-describedby="tbl-market-institutions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -950,33 +955,33 @@ Table&nbsp;23.2: Market institutions alter information, timing, and bargaining p
 </colgroup>
 <thead>
 <tr class="header">
-<th>Institution</th>
-<th>Basic rule</th>
-<th>Strategic consequence to inspect</th>
+<th>Market</th>
+<th>Who proposes a price?</th>
+<th>When does a trade occur?</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Continuous double auction</td>
-<td>Buyers and sellers submit and accept bids and asks during the trading period.</td>
-<td>Rapid feedback can aid price discovery; timing and order visibility affect bargaining.</td>
+<td>Buyers bid and sellers ask throughout the round.</td>
+<td>A buyer accepts an ask or a seller accepts a bid.</td>
 </tr>
 <tr class="even">
-<td>Posted-offer market</td>
-<td>Sellers post take-it-or-leave-it prices and buyers choose among them.</td>
-<td>Search and substitutability affect sellers’ pricing power.</td>
+<td>Posted offers</td>
+<td>Sellers post take-it-or-leave-it prices.</td>
+<td>A buyer accepts an available offer.</td>
 </tr>
 <tr class="odd">
 <td>Call market</td>
-<td>Orders are pooled and matched at a scheduled clearing time.</td>
-<td>Pooling reduces continuous speed competition; clearing and rationing rules determine trades.</td>
+<td>Buyers and sellers submit orders before a deadline.</td>
+<td>At the deadline, compatible orders are matched under an announced clearing and rationing rule.</td>
 </tr>
 </tbody>
 </table>
 </div>
 </figure>
 </div>
-<p>A fish-market activity can assign private buyer values and seller costs, then vary supply across rounds, extending the experimental-market tradition of Smith (1962). Run the same underlying values under different trading rules. Compare prices, quantity, total surplus, and its division between buyers and sellers. Hold the economic environment as constant as possible so that differences can be traced to the rules under study.</p>
+<p>Compare prices, quantity, total surplus and its division between buyers and sellers. Which predictions held up? If everyone played the rounds in the same order, what might experience have changed?</p>
 </div>
 </div>
 </div>

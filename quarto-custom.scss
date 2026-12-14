@@ -115,7 +115,8 @@ h2 { margin-top: 2.8rem; padding-top: 1.1rem; border-top: 1px solid var(--book-l
 .reference p { margin: 0; }
 
 .quarto-figure { margin: 2rem 0; }
-.quarto-figure img {
+.quarto-figure img,
+.recognition-switch summary > img {
   width: 100%;
   height: auto;
   max-height: 620px;
@@ -125,6 +126,46 @@ h2 { margin-top: 2.8rem; padding-top: 1.1rem; border-top: 1px solid var(--book-l
   background: white;
 }
 .quarto-figure figcaption { color: var(--book-muted); font-size: .9rem; }
+
+// Keep the replay and its cue in the same position. Native details keeps
+// the answer out of the first view even before JavaScript is available.
+.recognition-switch {
+  margin: 1.25rem 0;
+  summary {
+    display: block;
+    list-style: none;
+    cursor: pointer;
+    border-radius: .65rem;
+  }
+  summary::-webkit-details-marker { display: none; }
+  .reveal-action {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    padding: .65rem 1rem;
+    min-height: 48px;
+    background: var(--book-panel);
+    border: 1px solid var(--book-line);
+    border-radius: .65rem;
+    font-weight: 650;
+    color: var(--book-accent);
+  }
+  .reveal-action::before {
+    content: "";
+    width: .56rem;
+    height: .56rem;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(-45deg);
+  }
+  &[open] .reveal-action::before { transform: rotate(45deg); }
+  summary:hover .reveal-action { border-color: var(--book-accent); }
+  summary:focus-visible { outline: 3px solid var(--book-accent); outline-offset: 3px; }
+  summary > img { display: block; }
+  summary > img, .quarto-figure { margin: .75rem 0; }
+  .show-patches, &[open] .show-scene, &[open] summary > img { display: none; }
+  &[open] .show-patches { display: inline; }
+}
 
 table { font-size: .94rem; }
 thead th { background: var(--book-panel); }
@@ -209,6 +250,8 @@ th[scope="rowgroup"] { vertical-align: middle; }
 @media print {
   .quarto-figure, table, .callout { break-inside: avoid; }
   #recognition-reveal { break-before: page; page-break-before: always; }
+  .recognition-switch summary { display: none; }
+  .recognition-switch::details-content { content-visibility: visible; display: block; }
 }
 
 .author-profile {
@@ -377,4 +420,161 @@ th[scope="rowgroup"] { vertical-align: middle; }
 @media print {
   .book-practice .practice-controls, .book-practice .practice-score { display: none; }
   .book-practice .practice-question { break-inside: avoid; }
+}
+
+/* Keep narrow charts at reading size and use the original illustrations
+   as two separate views, with the text labels supplied in the captions. */
+figure.quarto-float-fig > div[aria-describedby] > img.reading-chart {
+  display: block;
+  width: 100% !important;
+  min-width: 0;
+  max-width: 480px !important;
+  margin: 0 auto;
+  max-height: none;
+  height: auto;
+}
+figure.quarto-float-fig > div[aria-describedby] > img.long-grid {
+  max-width: 380px !important;
+}
+figure.quarto-float-fig img.sensory-first,
+figure.quarto-float-fig img.sensory-second,
+figure.quarto-float-fig img.street-first,
+figure.quarto-float-fig img.street-reveal {
+  width: 100% !important;
+  min-width: 0;
+  max-height: none;
+  height: auto !important;
+  aspect-ratio: 1536 / 364;
+  object-fit: cover;
+  object-position: center top;
+}
+figure.quarto-float-fig img.sensory-second { object-position: center 78.6%; }
+figure.quarto-float-fig img.street-first { aspect-ratio: 1536 / 510; }
+figure.quarto-float-fig img.street-reveal {
+  aspect-ratio: 1536 / 548;
+  object-position: center bottom;
+}
+#fig-daughter-finger-counting img,
+#fig-personal-mimicry-crossed-arms img,
+#fig-hotel-elevator-numbering img {
+  display: block;
+  width: 280px !important;
+  max-width: 100% !important;
+  height: auto !important;
+  margin: 0 auto;
+}
+#fig-daughter-finger-counting img { width: 220px !important; }
+@media print {
+  #fig-street-reveal { page-break-before: always; break-before: page; }
+}
+
+/* A narrow view still needs the two alternatives on the same row. */
+@media (max-width: 600px) {
+  figure.quarto-float-tbl table {
+    font-size: .88rem;
+    line-height: 1.38;
+    width: 100%;
+    margin-inline: 0;
+  }
+  figure.quarto-float-tbl table :is(th,td) {
+    padding: .42em .34em;
+    text-align: left;
+    vertical-align: top;
+    hyphens: auto;
+    overflow-wrap: anywhere;
+  }
+  figure.quarto-float-tbl table .text-end { text-align: right; }
+
+  /* Keep each linked case with its question and evidence. The actual
+     table headers stay in the document for assistive technology. */
+  [id^="tbl-example-"] figure.quarto-float-tbl thead {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  [id^="tbl-example-"] figure.quarto-float-tbl tbody,
+  [id^="tbl-example-"] figure.quarto-float-tbl tr,
+  [id^="tbl-example-"] figure.quarto-float-tbl td {
+    display: block;
+    text-align: left;
+    width: auto;
+    border: 0;
+    padding: 0;
+    margin: 0;
+  }
+  [id^="tbl-example-"] figure.quarto-float-tbl tbody > tr {
+    border-top: 1px solid #91a5b0;
+    padding: .65em .35em;
+    break-inside: avoid;
+  }
+  [id^="tbl-example-"] figure.quarto-float-tbl td:first-child {
+    font-weight: bold;
+    margin-bottom: .28em;
+  }
+  [id^="tbl-example-"] figure.quarto-float-tbl td:last-child {
+    margin-top: .18em;
+    font-style: italic;
+  }
+  [id^="tbl-example-"] figure.quarto-float-tbl td:last-child::before {
+    content: "Evidence · ";
+    font-style: normal;
+    font-weight: bold;
+  }
+}
+
+@media (max-width: 600px) {
+  #tbl-beauty-contest-groups table,
+  #tbl-mpharm-packages table { table-layout: auto; }
+  #tbl-beauty-contest-groups th:first-child { width: 35%; }
+  #tbl-beauty-contest-groups th,
+  #tbl-beauty-contest-groups td,
+  #tbl-mpharm-packages th,
+  #tbl-mpharm-packages td {
+    padding: .5em .22em;
+    font-size: .83rem;
+    hyphens: manual;
+  }
+  #tbl-beauty-contest-groups td:first-child { hyphens: auto; }
+  #tbl-mpharm-packages th:first-child { width: 11%; }
+  #tbl-mpharm-packages th:last-child { width: 26%; }
+  #tbl-mpharm-packages th { hyphens: auto; }
+  [id^="tbl-example-"] figure.quarto-float-tbl thead {
+    white-space: nowrap;
+  }
+
+  /* Give long comparisons the full line on smaller screens. */
+  #tbl-finance-anomalies { --col2: "Historical comparison"; --col3: "Possible behavioral explanation"; --col4: "Rival explanation or test"; }
+  #tbl-evidence-designs { --col2: "What creates the comparison?"; --col3: "Strong use"; --col4: "Central assumption or limit"; }
+  #tbl-33-information-matrix { --col2: "Claiming value"; --col3: "Creating value"; --col4: "A first move"; }
+  #tbl-21-digital-loop { --col2: "Helpful use"; --col3: "Capture risk"; --col4: "Agency safeguard"; }
+  #tbl-culture-employment-blueprints { --col2: "Hiring criterion"; --col3: "Source of attachment"; --col4: "Work control"; }
+  @supports (content: var(--col2)) {
+    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) thead {
+      position: absolute;
+      clip-path: inset(50%);
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) :is(tbody,tr,td) {
+      display: block;
+      width: auto;
+      margin: 0;
+      text-align: left;
+      border: 0;
+    }
+    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td:first-child {
+      border-top: 1px solid #91a5b0;
+      background: #e8f0f5;
+      color: #17324d;
+      font-weight: bold;
+    }
+    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td::before { font-weight: bold; }
+    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td:nth-child(2)::before { content: var(--col2) " · "; }
+    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td:nth-child(3)::before { content: var(--col3) " · "; }
+    :is(#tbl-finance-anomalies,#tbl-evidence-designs,#tbl-33-information-matrix,#tbl-21-digital-loop,#tbl-culture-employment-blueprints) td:nth-child(4)::before { content: var(--col4) " · "; }
+  }
 }

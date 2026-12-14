@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1010" viewBox="0 0 360 505" data-layout="compact" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Study shares within each set</title><desc id="desc">Same bins and percentage scales for all 2,000 simulated estimates and the 328 selected studies. Four selected estimates were negative. The true effect is 0.20.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="196" y="24" font-size="15" fill="#b44b25" text-anchor="middle" font-weight="700">True effect +0.20</text>
+<text x="10" y="58" font-size="16" fill="#17324d" text-anchor="start" font-weight="700">All 2,000 studies</text>
+<text x="346" y="58" font-size="15" fill="#405c71" text-anchor="end" font-weight="400">Mean 0.202</text>
+<line x1="49" y1="224" x2="343" y2="224" stroke="#405c71" stroke-width="1" stroke-dasharray="none"/>
+<text x="42" y="229" font-size="14" fill="#405c71" text-anchor="end" font-weight="400">0%</text>
+<line x1="49" y1="152.75" x2="343" y2="152.75" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="42" y="157.75" font-size="14" fill="#405c71" text-anchor="end" font-weight="400">25%</text>
+<line x1="49" y1="81.5" x2="343" y2="81.5" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="42" y="86.5" font-size="14" fill="#405c71" text-anchor="end" font-weight="400">50%</text>
+<rect x="84.68" y="223.715" width="10.96" height="0.285" fill="#176889"/>
+<rect x="96.44" y="223.715" width="10.96" height="0.285" fill="#176889"/>
+<rect x="108.2" y="223.002" width="10.96" height="0.9975" fill="#176889"/>
+<rect x="119.96" y="222.433" width="10.96" height="1.5675" fill="#176889"/>
+<rect x="131.72" y="216.732" width="10.96" height="7.2675" fill="#176889"/>
+<rect x="143.48" y="212.458" width="10.96" height="11.5425" fill="#176889"/>
+<rect x="155.24" y="204.335" width="10.96" height="19.665" fill="#176889"/>
+<rect x="167" y="191.225" width="10.96" height="32.775" fill="#176889"/>
+<rect x="178.76" y="180.252" width="10.96" height="43.7475" fill="#176889"/>
+<rect x="190.52" y="175.835" width="10.96" height="48.165" fill="#176889"/>
+<rect x="202.28" y="180.537" width="10.96" height="43.4625" fill="#176889"/>
+<rect x="214.04" y="191.51" width="10.96" height="32.49" fill="#176889"/>
+<rect x="225.8" y="204.62" width="10.96" height="19.38" fill="#176889"/>
+<rect x="237.56" y="211.46" width="10.96" height="12.54" fill="#176889"/>
+<rect x="249.32" y="216.875" width="10.96" height="7.125" fill="#176889"/>
+<rect x="261.08" y="221.292" width="10.96" height="2.7075" fill="#176889"/>
+<rect x="272.84" y="223.287" width="10.96" height="0.7125" fill="#176889"/>
+<rect x="284.6" y="223.715" width="10.96" height="0.285" fill="#176889"/>
+<text x="10" y="272" font-size="16" fill="#17324d" text-anchor="start" font-weight="700">328 with p &lt; .05</text>
+<text x="346" y="272" font-size="15" fill="#405c71" text-anchor="end" font-weight="400">Mean 0.490</text>
+<line x1="49" y1="438" x2="343" y2="438" stroke="#405c71" stroke-width="1" stroke-dasharray="none"/>
+<text x="42" y="443" font-size="14" fill="#405c71" text-anchor="end" font-weight="400">0%</text>
+<line x1="49" y1="366.75" x2="343" y2="366.75" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="42" y="371.75" font-size="14" fill="#405c71" text-anchor="end" font-weight="400">25%</text>
+<line x1="49" y1="295.5" x2="343" y2="295.5" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="42" y="300.5" font-size="14" fill="#405c71" text-anchor="end" font-weight="400">50%</text>
+<rect x="84.68" y="436.262" width="10.96" height="1.7378" fill="#176889"/>
+<rect x="96.44" y="436.262" width="10.96" height="1.7378" fill="#176889"/>
+<rect x="214.04" y="417.146" width="10.96" height="20.8537" fill="#176889"/>
+<rect x="225.8" y="319.829" width="10.96" height="118.171" fill="#176889"/>
+<rect x="237.56" y="361.537" width="10.96" height="76.4634" fill="#176889"/>
+<rect x="249.32" y="394.555" width="10.96" height="43.4451" fill="#176889"/>
+<rect x="261.08" y="421.491" width="10.96" height="16.5091" fill="#176889"/>
+<rect x="272.84" y="433.655" width="10.96" height="4.34451" fill="#176889"/>
+<rect x="284.6" y="436.262" width="10.96" height="1.7378" fill="#176889"/>
+<text x="49" y="459" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">−0.8</text>
+<text x="107.8" y="459" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">−0.4</text>
+<text x="166.6" y="459" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">0</text>
+<text x="225.4" y="459" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">0.4</text>
+<text x="284.2" y="459" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">0.8</text>
+<text x="343" y="459" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">1.2</text>
+<text x="112" y="389" font-size="14" fill="#17324d" text-anchor="middle" font-weight="400">4 negative</text>
+<text x="112" y="406" font-size="14" fill="#17324d" text-anchor="middle" font-weight="400">estimates</text>
+<line x1="112" y1="413" x2="99.8099" y2="429" stroke="#17324d" stroke-width="1.3" stroke-dasharray="none"/>
+<line x1="196" y1="33" x2="196" y2="438" stroke="#b44b25" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="193" y="489" font-size="15" fill="#17324d" text-anchor="middle" font-weight="400">Estimated effect in standard deviations</text>
+</svg>

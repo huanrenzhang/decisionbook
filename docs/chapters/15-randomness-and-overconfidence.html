@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-40922f3b5b0b78c61d0289916be30c13.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2f0b64520798c070da39532f3aaa21d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -685,14 +685,14 @@ window.Quarto = {
 </section>
 <section id="which-sequence-looks-random" class="level2">
 <h2 data-anchor-id="which-sequence-looks-random">Randomness and apparent patterns</h2>
-<p>Before explaining the branch’s recovery, consider a simpler problem: recognizing what chance can produce. A fair coin will be tossed six times. Rank these exact sequences from most to least likely:</p>
+<p>Before explaining the branch’s recovery, consider what chance can produce. Suppose we toss a fair coin six times independently. Rank these exact sequences from most to least likely.</p>
 <ol type="1">
 <li>H H H H H H</li>
 <li>H H H T T T</li>
 <li>H T H T H T</li>
 </ol>
-<p>The first looks designed, while the third looks comfortably random. Yet every specified sequence has the same probability: one in 64.</p>
-<p>The intuition answers a different question: <em>Which sequence resembles my prototype of randomness?</em> Alternation looks random; a run looks meaningful. Probability asks which event was specified before the tosses and how many elementary outcomes it contains.</p>
+<p>Six heads in a row may look suspicious. So may perfect alternation. Each of these exact sequences has a probability of one in 64.</p>
+<p>Which sequence best resembles your idea of randomness? You can answer that question by looking at the pattern. To calculate a probability, first specify the event and count how many equally likely outcomes it contains.</p>
 <p>The distinction also explains why “three heads and three tails in any order” is more likely than “all heads or all tails.” The first category contains twenty exact sequences; the second contains two. Each exact outcome remains equally likely. Categories differ because they collect different numbers of outcomes.</p>
 <p>Randomness is clumpier than intuition expects. When many sequences, people, schools, funds, products, or locations are observed, some will display striking runs and clusters even when the underlying process is unchanged. A pattern invites explanation; a statistical model asks how surprising that pattern was given all the opportunities for one to appear.</p>
 <div id="math-coin-sequences">
@@ -753,17 +753,18 @@ SE(\hat p)=\sqrt{\frac{p(1-p)}{n}}.
 <p>For illustration, suppose two measurements have a correlation of 0.40. A first result two standard deviations above average then predicts a second result only 0.8 standard deviations above average under a simple linear model. The person remains above average; the prediction is less extreme because the first observation was partly unreliable.</p>
 <p>The flight-instructor example illustrates the attribution trap. Praise follows unusually good performance and criticism follows unusually poor performance. The next attempt often looks worse after praise and better after criticism. An instructor may conclude that criticism improves performance and praise harms it, although part of both movements reflects regression (Kahneman &amp; Tversky, 1973).</p>
 <p>Regression does not show that an intervention had no effect. It shows why before–after change among units selected for extreme outcomes does not identify the effect by itself. Use comparison groups, repeated pre-periods, credible counterfactuals, and uncertainty intervals. A real treatment effect and regression can occur together.</p>
-<div id="fig-regression-conditional-shrinkage" class="quarto-float quarto-figure quarto-figure-center" alt="A fixed-seed simulation of 50 standardized measurement pairs has an approximately 0.40 sample correlation under a declared normal data-generating process. The conditional prediction line is flatter than the no-noise identity line. Guides show that an initial value two standard deviations above average predicts a second value 0.8 standard deviations above average.">
+<p>Start at +2 on the horizontal axis of <a href="#fig-regression-conditional-shrinkage" class="quarto-xref">Figure&nbsp;<span>15.1</span></a> and follow the guides to +0.8. Now mirror that comparison for the branch manager’s bad quarter. Start at −2. Where does the prediction line put the next quarter?</p>
+<div id="fig-regression-conditional-shrinkage" class="quarto-float quarto-figure quarto-figure-center" alt="A fixed-seed simulation of 50 standardized measurement pairs has a sample correlation near 0.40. The prediction line is flatter than the identity line. Guides at an initial value of plus two lead to a predicted value of plus 0.8. Individual points lie on both sides of the prediction line.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-regression-conditional-shrinkage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="../figures/regression-conditional-shrinkage.svg" class="img-fluid figure-img" style="width:100.0%" alt="A fixed-seed simulation of 50 standardized measurement pairs has an approximately 0.40 sample correlation under a declared normal data-generating process. The conditional prediction line is flatter than the no-noise identity line. Guides show that an initial value two standard deviations above average predicts a second value 0.8 standard deviations above average.">
+<img src="../figures/regression-conditional-shrinkage.svg" class="img-fluid figure-img" style="width:100.0%" alt="A fixed-seed simulation of 50 standardized measurement pairs has a sample correlation near 0.40. The prediction line is flatter than the identity line. Guides at an initial value of plus two lead to a predicted value of plus 0.8. Individual points lie on both sides of the prediction line.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-regression-conditional-shrinkage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;15.1: A teaching simulation of 50 measurement pairs illustrates regression to the mean. With a correlation near 0.40, an initial result two standard deviations above average predicts a second result only 0.8 standard deviations above average. The optional analysis gives the simulation specification.
+Figure&nbsp;15.1: Regression to the mean in a teaching simulation of 50 measurement pairs. The optional analysis specifies the model.
 </figcaption>
 </figure>
 </div>
-<p>Return to the branch manager. If the bad quarter was two standard deviations below average and the same illustrative correlation of 0.40 applied, the model would predict the next quarter at 0.8 standard deviations below average without any managerial change. That is a visible recovery of 1.2 standard deviations. <a href="#fig-regression-conditional-shrinkage" class="quarto-xref">Figure&nbsp;<span>15.1</span></a> shows the corresponding geometry. The recovery can be real while its attribution to the rescue plan remains unproven. Compare the branch with similarly troubled branches, examine several earlier periods, and identify which changes the manager actually introduced. That makes room for a managerial effect while accounting for the recovery that might have happened anyway.</p>
+<p>With the same illustrative correlation of 0.40, a first quarter two standard deviations below average predicts a second quarter <strong>0.8 standard deviations below average</strong> without any managerial change. That is an expected recovery of 1.2 standard deviations. The scattered points show how much individual outcomes can differ from their predictions. To assess the rescue plan, compare the branch with similarly troubled branches, examine several earlier periods and identify which changes the manager actually introduced.</p>
 <div id="math-regression-model">
 <div class="research-lens mathematical-analysis callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
@@ -842,17 +843,11 @@ Y=\theta+\varepsilon,
 </section>
 <section id="confidence-must-face-a-distribution" class="level2">
 <h2 data-anchor-id="confidence-must-face-a-distribution">Overconfidence: three different errors</h2>
-<p>The branch manager is now sure the rescue plan will work elsewhere. But what exactly is the claim: a large improvement, better results than other managers, or very little uncertainty? <strong>Overconfidence</strong> means that confidence exceeds the accuracy or justification it warrants. Moore and Healy (2008) distinguish three forms that should be measured separately:</p>
-<ul>
-<li><strong>Overestimation:</strong> overestimating one’s performance or ability. Predicting a score of 80 and obtaining 60 is an overestimate on that occasion.</li>
-<li><strong>Overplacement:</strong> overestimating one’s position relative to a defined comparison group. Someone who expects to rank in the top tenth but ranks near the middle has misplaced their relative standing. Being above average is not itself a bias.</li>
-<li><strong>Overprecision:</strong> being too certain that a judgment is correct, for example by giving uncertainty intervals that are too narrow.</li>
-</ul>
-<p>Each requires a different comparison, as <a href="#tbl-confidence-calibration" class="quarto-xref">Table&nbsp;<span>15.1</span></a> shows. Asking a confident person to “think harder” supplies none of them.</p>
+<p>The branch manager is now sure the rescue plan will work elsewhere. Does the manager expect a large improvement, better results than other managers, or very little uncertainty? <strong>Overconfidence</strong> means that confidence exceeds what accuracy or evidence warrants. Moore and Healy (2008) distinguish three forms. Consider one person forecasting a test score, a rank and a range of possible scores in <a href="#tbl-confidence-calibration" class="quarto-xref">Table&nbsp;<span>15.1</span></a>.</p>
 <div id="tbl-confidence-calibration" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-confidence-calibration-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;15.1: Three forms of overconfidence require different comparisons
+Table&nbsp;15.1: Three forms of overconfidence
 </figcaption>
 <div aria-describedby="tbl-confidence-calibration-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -863,32 +858,33 @@ Table&nbsp;15.1: Three forms of overconfidence require different comparisons
 </colgroup>
 <thead>
 <tr class="header">
-<th>Form of overconfidence</th>
-<th>Comparison required</th>
-<th>Useful feedback</th>
+<th>Error</th>
+<th>Example forecast</th>
+<th>How to check it</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Overestimation</td>
-<td>Predicted versus measured performance</td>
-<td>Record estimates and outcomes on the same scale across comparable tasks.</td>
+<td>Overestimation of performance</td>
+<td>“I’ll score 80.”</td>
+<td>An actual score of 60 means an overestimate of 20 points.</td>
 </tr>
 <tr class="even">
-<td>Overplacement</td>
-<td>Predicted versus measured relative standing</td>
-<td>Specify the comparison group and criterion, then check the predicted rank.</td>
+<td>Overplacement relative to others</td>
+<td>“I’ll be in the top tenth of my class.”</td>
+<td>Compare the predicted rank with the actual rank in that class. A middle rank falls short.</td>
 </tr>
 <tr class="odd">
-<td>Overprecision</td>
-<td>Stated certainty versus accuracy across comparable judgments</td>
-<td>Compare prediction-interval coverage with its stated level, or probability judgments with observed event frequencies.</td>
+<td>Overprecision about the result</td>
+<td>“I’m 90% sure I’ll score between 75 and 85.”</td>
+<td>Across comparable tests, how often do the person’s 90% intervals contain the actual score?</td>
 </tr>
 </tbody>
 </table>
 </div>
 </figure>
 </div>
+<p>One missed interval is compatible with well-calibrated uncertainty. Consistently low coverage across many comparable judgments suggests the intervals are too narrow.</p>
 <p>The forms can move in opposite directions. In Moore and Healy’s experiments, difficult tasks could produce overestimation of one’s score alongside underplacement relative to others; easy tasks could reverse that combination. An error therefore needs a specified task, scale, comparison group, and repeated assessment.</p>
 <p>Gathering more information does not necessarily close the gap between confidence and accuracy. Oskamp (1965) gave 32 judges, including eight clinical psychologists, one person’s case history in four stages. After each stage, they answered the same 25 multiple-choice questions about that person’s attitudes and behavior and rated their confidence. As the account grew from basic demographic facts into a detailed life history, average confidence rose significantly, from 33.2% to 52.8%. Accuracy changed from 26.0% to 27.8%, with no statistically significant improvement between the first and final stages.</p>
 <p><a href="#fig-confidence-accuracy" class="quarto-xref">Figure&nbsp;<span>15.2</span></a> separates the two trajectories: confidence rose at every stage, while accuracy fluctuated within a much narrower range.</p>
@@ -955,7 +951,9 @@ BS=(p-o)^2.
 </div>
 </div>
 </div>
-<p>Research in geopolitical forecasting tournaments suggests that <strong>probabilistic forecasting</strong> can improve through repeatable practices: define the event precisely, start from reference classes, decompose the problem, update in small increments, seek disconfirming information, aggregate independent views, and obtain feedback (Mellers et al., 2014). Numeric probabilities also reveal false agreement. Two colleagues may both say “likely” while one means 55 percent and the other 90 percent.</p>
+<p>Suppose two forecasters assessed the same 200 events. One hundred happened. Forecaster B gave every event a 50% chance. Forecaster A gave 100 events a 20% chance and the other 100 an 80% chance. Twenty events in the first group happened and 80 in the second.</p>
+<p><strong>Which forecaster would you consult next time?</strong> Both were calibrated on this record. Only A distinguished the events that happened more often from those that happened less often. B’s squared error was 0.25 every time. For A, the probability was 0.2 away from the outcome in 160 cases and 0.8 away in the remaining 40. Averaging 160 scores of 0.04 and 40 scores of 0.64 gives <strong>0.16</strong>. A’s greater resolution helped even though both forecasters got the overall frequency right.</p>
+<p>In a geopolitical forecasting tournament, time spent deliberating and frequency of updating were among the predictors of accuracy (Mellers et al., 2015). How might you put <strong>probabilistic forecasting</strong> to work? Drawing on this chapter and the last, I suggest defining the event precisely, starting with reference classes, breaking the problem into parts, updating in small steps as evidence warrants, seeking contrary evidence, combining independent views, and getting feedback. Even the first numerical forecast can uncover a disagreement. Two colleagues may both say “likely” while one means 55 percent and the other 90 percent.</p>
 <div id="tbl-probability-forecast-ledger" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-probability-forecast-ledger-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -1000,22 +998,38 @@ Table&nbsp;15.2: A minimal forecast ledger
 </tr>
 <tr class="odd">
 <td>Outcome and score</td>
-<td>Enter after resolution; preserve the original forecast</td>
+<td>Once the deadline passes, record the result and score the original 0.65 forecast.</td>
 </tr>
 </tbody>
 </table>
 </div>
 </figure>
 </div>
-<p>The dated entries in <a href="#tbl-probability-forecast-ledger" class="quarto-xref">Table&nbsp;<span>15.2</span></a> matter because memory rounds forecasts toward outcomes. “We knew it might fail” can describe almost any vague prior statement. A dated number, event definition, and update rule allow learning to survive hindsight.</p>
-<p>The same discipline is needed when AI supplies the forecast. <a href="../chapters/42-deciding-with-data-and-ai.html#test-the-whole-decision">Chapter 42</a> carries calibration and sampling into the evaluation of machine predictions: reserve observations that were not used to fit or tune the model, make the test resemble its intended use, and examine whether its probabilities support better actions. This is how the book’s treatment of uncertainty helps distinguish a promising demonstration from evidence that a decision process has improved.</p>
+<p>The dated entries in <a href="#tbl-probability-forecast-ledger" class="quarto-xref">Table&nbsp;<span>15.2</span></a> matter because memory rounds forecasts toward outcomes. “We knew it might fail” can describe almost any vague prior statement. Calculate the Brier score twice. Suppose first that the supplier passes by the deadline with a signed report, then that it fails.</p>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Check the two scores
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>A pass scores (1 − 0.65)² = <strong>0.1225</strong>. A failure scores (0 − 0.65)² = <strong>0.4225</strong>. A failure costs more here because the forecast favored a pass.</p>
+</div>
+</div>
+</div>
+<p>The same discipline is needed when artificial intelligence supplies the forecast. <a href="../chapters/42-deciding-with-data-and-ai.html#test-the-whole-decision">Chapter 42</a> carries calibration and sampling into the evaluation of machine predictions: reserve observations that were not used to fit or tune the model, make the test resemble its intended use, and examine whether its probabilities support better actions. This is how the book’s treatment of uncertainty helps distinguish a promising demonstration from evidence that a decision process has improved.</p>
 <section id="from-a-project-story-to-a-forecast-system" class="level3">
 <h3 data-anchor-id="from-a-project-story-to-a-forecast-system">Combine causal forecasts with the outside view</h3>
 <p>Breaking a project into possible failure routes should make its forecast more informative. But combining those routes carelessly can undo the benefit if they share causes or trigger one another.</p>
 <p>A project team assigns 15 percent to supplier delay, 10 percent to regulatory delay, and 20 percent to software delay. The probability of <strong>at least one of these delays</strong> must lie between 20 percent and 45 percent: it cannot be smaller than the largest component, and adding the components would count any overlapping delays more than once. Under an illustrative independence assumption, the chance of at least one delay would be 38.8 percent. But a supplier delay might cause a software delay, so independence needs evidence. An event tree with conditional probabilities can make those dependencies explicit; the <a href="../chapters/14-base-rates-and-bayesian-updating.html#chapter-14-start">probability rules in Chapter 14</a> provide the first consistency check.</p>
 <div id="math-combined-delays">
 <div class="research-lens mathematical-analysis callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1024,7 +1038,7 @@ Table&nbsp;15.2: A minimal forecast ledger
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Under independence, multiply the probabilities that each delay does <em>not</em> occur, then subtract that joint no-delay probability from one:</p>
 <p><span class="math display">\[
@@ -1060,7 +1074,7 @@ Table&nbsp;15.2: A minimal forecast ledger
 <p id="quiz-c15-instructions">Choose one answer for each of the 5 questions. Complete the set, then select <strong>Check answers</strong> to see your score and explanations. Each question is worth one point.</p>
 <noscript><p>For a self-check without JavaScript, record your choices, then open the answer key below.</p></noscript>
 <fieldset class="practice-question" id="c15-01" aria-describedby="quiz-c15-instructions">
-<legend><span class="practice-number">1.</span> A fair coin has landed heads four times. What is the probability of heads on the next toss?</legend>
+<legend><span class="practice-number">1.</span> A fair coin is tossed independently each time. The first four tosses were heads. What is the probability of heads on the next toss?</legend>
 <label class="practice-option" for="c15-01-a"><input type="radio" id="c15-01-a" name="c15-01" value="0"><span><strong>A.</strong> 1/16</span></label>
 <label class="practice-option" for="c15-01-b"><input type="radio" id="c15-01-b" name="c15-01" value="1"><span><strong>B.</strong> 1/2</span></label>
 <label class="practice-option" for="c15-01-c"><input type="radio" id="c15-01-c" name="c15-01" value="2"><span><strong>C.</strong> 1/32</span></label>
@@ -1183,7 +1197,7 @@ Table&nbsp;15.2: A minimal forecast ledger
 <p>Lovallo, D., &amp; Kahneman, D. (2003). Delusions of success: How optimism undermines executives’ decisions. <em>Harvard Business Review, 81</em>(7), 56–63.</p>
 </div>
 <div class="reference">
-<p>Mellers, B., Stone, E., Atanasov, P., Rohrbaugh, N., Metz, S. E., Ungar, L., Bishop, M. M., Horowitz, M., Merkle, E., &amp; Tetlock, P. E. (2014). The psychology of intelligence analysis: Drivers of prediction accuracy in world politics. <em>Journal of Experimental Psychology: Applied, 20</em>(1), 1–14.</p>
+<p>Mellers, B., Stone, E., Atanasov, P., Rohrbaugh, N., Metz, S. E., Ungar, L., Bishop, M. M., Horowitz, M., Merkle, E., &amp; Tetlock, P. E. (2015). The psychology of intelligence analysis: Drivers of prediction accuracy in world politics. <em>Journal of Experimental Psychology: Applied, 21</em>(1), 1–14. https://doi.org/10.1037/xap0000040</p>
 </div>
 <div class="reference">
 <p>Miller, J. B., &amp; Sanjurjo, A. (2018). Surprised by the hot hand fallacy? A truth in the law of small numbers. <em>Econometrica, 86</em>(6), 2019–2047.</p>

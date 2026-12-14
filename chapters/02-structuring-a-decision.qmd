@@ -99,7 +99,7 @@ These moves matter because careful comparison cannot recover a better path that 
 
 []{#build-options-from-available-means}
 
-Sometimes the uncertainty concerns what to offer, not merely which existing offer to accept. Dew and colleagues (2009) asked 27 experienced entrepreneurs and 37 MBA students to think aloud through the same venture problems. The entrepreneurs more often began with resources already available, potential partners, and losses they could afford; the students relied more on forecasts and selecting a target market. The researchers called the former approach **effectuation**: developing possible ends from available means and commitments. This comparison reveals different approaches to constructing options.
+Sometimes the uncertainty concerns what to offer, not merely which existing offer to accept. Dew and colleagues (2009) asked 27 experienced entrepreneurs and 37 students in a master’s program in business administration to think aloud through the same venture problems. The entrepreneurs more often began with resources already available, potential partners, and losses they could afford; the students relied more on forecasts and selecting a target market. The researchers called the former approach **effectuation**: developing possible ends from available means and commitments. This comparison reveals different approaches to constructing options.
 
 For someone considering a new service, the first decision might therefore be to run one small paid trial with an interested customer. The trial can reveal both what customers value and what the provider can deliver before either commits to a larger operation. It needs a budget, a stopping rule, and a question worth answering. The student choosing a job could similarly ask whether a short project or a conversation with future colleagues would reveal a feasible role that neither written offer captures.
 
@@ -121,7 +121,7 @@ Each offer makes its own benefits visible: training, responsibility, income, or 
 
 Opportunity cost depends on the alternative set. Discovering a better feasible option raises the cost of accepting every proposal already on the table. Conversely, if the apparent alternative is not actually feasible, it should not be used to exaggerate the sacrifice.
 
-Research on opportunity-cost neglect shows that people do not always generate the displaced alternative spontaneously. Frederick et al. (2009) demonstrated this with a minimal change in how a hypothetical purchase was described. One hundred and fifty students imagined deciding whether to buy a desirable DVD for $14.99. When the alternative was simply “not buy,” 75% chose the DVD. When that same alternative added the reminder “Keep the $14.99 for other purchases,” the purchase rate fell to 55%. The objective options had not changed; the reminder made an otherwise implicit use of the money easier to represent.
+Research on opportunity-cost neglect shows that people do not always generate the displaced alternative spontaneously. Frederick et al. (2009) demonstrated this with a minimal change in how a hypothetical purchase was described. One hundred and fifty students imagined deciding whether to buy a movie on DVD for $14.99. When the alternative was simply “not buy,” 75% chose the DVD. When that same alternative added the reminder “Keep the $14.99 for other purchases,” the purchase rate fell to 55%. The objective options had not changed; the reminder made an otherwise implicit use of the money easier to represent.
 
 A later meta-analysis of 39 experiments, mainly involving hypothetical choices, found a robust but considerably smaller average effect than the original studies reported (Maguire et al., 2023). Making a forgone alternative salient can improve awareness of the trade-off and change choice. Decision quality depends on how feasible and valuable that alternative is.
 
@@ -167,13 +167,12 @@ The student should explain what “learning” means before assigning it a weigh
 
 The student can now fill in the comparison she started on her laptop. In @tbl-prediction-value, read across each row. Which claims could an employer help her check, and which questions must she answer for herself?
 
-| Alternative | Prediction: consequences, evidence, and uncertainty | Valuation, thresholds, and safeguards |
+| Option | What can I check? | What matters to me? |
 | --- | --- | --- |
-| Accept consulting | The firm promises structured training. Ask how much time recent hires spent in training and what a typical week looked like. | How much would dependable training be worth if she had less say over her early assignments? |
-| Accept the start-up | Early responsibility could accelerate learning if someone has time to supervise. Who would guide her first project? | She values work on sustainability. What workload would make the job untenable even if the work were meaningful? |
-| Request more time before deciding | An extension could allow a conversation with future colleagues. Will the offers remain open, and until when? | Would the information gained be worth the risk of losing an offer? |
-
-: A prediction–value table for comparing alternatives {#tbl-prediction-value}
+| Consulting | How much training did recent hires get in a typical week? | Would I give up some control over early assignments for dependable training? |
+| Start-up | Who would supervise my first project, and how much time could they spare? | How many late evenings a week would make me turn down work I care about? |
+| Ask for more time | Will both offers stay open long enough to talk to future colleagues? | Is what I might learn worth the risk of losing an offer? |
+: Predictions and priorities in a job decision {#tbl-prediction-value}
 
 The table should preserve uncertainty rather than hiding it. If one option looks best only because every uncertain input has been entered at its most favorable value, the apparent precision is misleading.
 
@@ -187,30 +186,23 @@ A **robust recommendation** remains preferred across specified, plausible change
 
 Once the student knows which assumption could reverse her choice, she can decide whether to spend part of the time before Friday checking it. Who would supervise her first project is one such question. What if the only available report concerns something else?
 
-Information has instrumental value when it can improve action enough to justify its costs. Those costs include money, delay, attention, privacy, processing, false reassurance, and strategic exposure.
+The **instrumental value of information** is the expected gain from being able to act on what you learn. A report that is sometimes wrong may still help the student choose, though less than an equally timely, perfectly reliable report. Once she has allowed for that uncertainty in estimating the gain, she can compare it with the costs of asking, such as time, effort, delay, and what she may have to disclose.
 
 The pursuit itself can also change how much weight a detail receives. Bastardi and Shafir (1998) asked participants to act as loan officers considering a mortgage applicant. When an otherwise qualified applicant's overdue credit-card debt was stated as $5,000, 29% approved. Another group was told the debt might be $5,000 or $25,000 and could wait for clarification; 75% chose to wait. After the uncertainty was resolved at $5,000, the overall approval rate in that group was 56%, including those who had decided earlier. The same final debt now looked reassuring against the larger amount it might have been.
 
 This hypothetical decision does not show that checking debt is generally wasteful. It shows why wanting an answer is not sufficient evidence of its decision value: searching for a detail can change the comparison against which it is judged. A useful safeguard is to specify how each possible answer would affect the choice before pursuing it.
 
-To assess a proposed question or test, list its plausible answers and the action that would follow each. Then compare the expected benefit of acting on the answer with the cost of obtaining and using it. In @tbl-information-decision-branches, the pilot and timing question can redirect action; the diagnostic test, as specified, cannot.
+[]{#tbl-information-decision-branches}
 
-If every plausible result leaves action unchanged, the inquiry may still serve curiosity, reassurance, or documentation. It has little instrumental value for that particular decision.
+To assess a proposed question or test, list its plausible answers and the action you would take after each. Then compare the expected benefit of acting on the answer with the cost of obtaining and using it.
 
-| Question or test | Result that could change action | Likely decision value |
-| --- | --- | --- |
-| Reference check on role-critical behavior | Credible evidence changes the ranking, safeguards, or contract terms. | Potentially high when the choice is close and the source is informative. |
-| Small pilot before an irreversible launch | A pre-stated threshold triggers scale-up, revision, delay, or stopping. | Often high when the pilot is cheap, representative, and tied to a decision rule. |
-| Diagnostic test when treatment would be identical either way | No plausible result changes treatment. | Low for this treatment decision. |
-| Negotiation question about timing | A real difference reveals a feasible trade or package. | Potentially high when the answer is credible and contractible. |
+Suppose the student calls the start-up on Wednesday. If the employer names a supervisor and offers a regular meeting, she can check the arrangement with that person. If the answer is “Everyone here helps out,” she can ask a recent hire who helped when the team was busy. If nobody can supervise the project, she will favor consulting. She still needs to ask both employers how often recent hires worked evenings. An offer can meet her need for guidance and still demand more time than she is willing to give.
 
-: A decision-branch test for information {#tbl-information-decision-branches}
-
-The [technical appendix](../appendices/appendix-a-rational-choice-and-decision-analysis.qmd#rational-choice-and-decision-analysis) formalizes the expected value of information. For now, the student can ask the employers about ordinary working hours and decide in advance which answers would change the offer she accepts or the terms she requests.
+Now consider a diagnostic test. If every plausible result leads to the same treatment, the test has little instrumental value for that treatment decision. It may still serve another purpose, such as reassurance or documentation.
 
 ## Match analysis to the decision {#use-proportionate-analysis}
 
-The offer deadline still approaches. The student could keep interviewing employees and adjusting scores, but further analysis has a cost. **Bounded rationality** recognizes that search, attention, time, memory, and computation are scarce (Simon, 1955, 1956). People often **satisfice**: they search until an alternative meets an aspiration level rather than proving that it is the best possible option. That can be reasonable when further search costs more than it is likely to improve the decision.
+The offer deadline still approaches. The student could keep interviewing employees and adjusting scores, but further analysis has a cost. **Bounded rationality** recognizes that attention, time, memory, and the capacity to process information are limited (Simon, 1955, 1956). Simon (1978) describes how people **satisfice** by searching until they find an alternative that meets an aspiration level. That can be reasonable when further search costs more than it is likely to improve the decision.
 
 []{#tbl-proportionate-analysis}
 
@@ -220,7 +212,7 @@ A familiar, inexpensive, reversible choice usually needs less analysis than a co
 
 By Friday, the student can make a conditional recommendation. She favors the start-up if someone can guide her first project and the working week is sustainable. If supervision is unavailable, the consulting firm's training may matter more. If the workload is the obstacle, she can ask whether the terms could change before declining. Her record now connects each unanswered question to a decision she can still make.
 
-[Appendix A](../appendices/appendix-a-rational-choice-and-decision-analysis.qmd#value-of-information) works through the value of that question. If interview preparation becomes a reason to sign even after the forecast changes, [Chapter 7](07-rationalization.qmd#organizational-rationalization-and-escalation) explains why an earlier commitment can become difficult to reconsider.
+[Appendix A](../appendices/appendix-a-rational-choice-and-decision-analysis.qmd#value-of-information) compares the value of a perfectly reliable answer about supervision with the value of an answer that can be wrong. If interview preparation becomes a reason to sign even after the forecast changes, [Chapter 7](07-rationalization.qmd#organizational-rationalization-and-escalation) explains why an earlier commitment can become difficult to reconsider.
 
 ## Practice Lab
 

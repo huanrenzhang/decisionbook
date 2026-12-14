@@ -131,9 +131,11 @@ For commonly fitted parameter values below one, the curve is inverse-S shaped: s
 :::
 ::::
 
-![Illustrative prospect value and probability weighting. The reference point marks where a change becomes a gain or a loss.](../figures/prospect-value-and-weight.svg){#fig-prospect-theory-map fig-alt="The first panel shows a concave gain curve and a steeper loss curve that is convex. Both meet at a reference change of zero. The second panel compares a possible gain’s decision weight with its objective probability. The model assigns relatively more weight to sufficiently small probabilities and less to moderate and high ones." .phone-fit}
+![Value around a reference point and probability weighting for gains.](../figures/prospect-value-and-weight.svg){#fig-prospect-theory-map fig-alt="The upper panel shows a concave gain curve and a steeper convex loss curve meeting at zero. In the lower panel the weighting curve for gains lies above the equal-weight diagonal at small probabilities and below it at moderate and high probabilities." .phone-fit}
 
-In @fig-prospect-theory-map, first locate the reference point and see which part of the value curve the outcome occupies. Then compare the decision weight with the objective probability. For a tiny chance of a prize, diminishing sensitivity reduces the appeal of a very large gain, while extra weight on the chance of winning can make the gamble attractive. Which influence prevails?
+In the upper panel of @fig-prospect-theory-map, locate the reference point. Which part of the curve describes a prize? Now read the lower panel for **gains**. At a probability of 0.50 the diagonal gives a weight of 0.50, while the illustrated curve gives about 0.42. Try 0.25. Which line is higher now?
+
+For a small chance of a prize, diminishing sensitivity reduces the appeal of a very large gain, while extra weight on the chance of winning can make the gamble attractive. Which influence prevails?
 
 ### Certainty, possibility, and risk attitudes {#certainty-and-possibility-are-psychological-boundaries}
 
@@ -217,7 +219,9 @@ An employer automatically enrolls workers in a retirement plan. Staying may refl
 
 ## Practice Lab
 
-Take one live purchase, policy, investment, or negotiation. Produce a three-column comparison showing the choice as final states, gains, and losses while preserving probabilities and time horizons. Mark the reference point, locate the case in the fourfold pattern, and specify one competing mechanism and one observation that would distinguish it. Finish with a transparent redesign and a meaningful exit route.
+Would you pay €10 for full protection against a 1% chance of losing €1,000? Assume you face no other cost and take your current resources as the reference point. Find the relevant cell in @tbl-prospect-fourfold. Which choice does it predict? What else might explain a decision to buy the protection?
+
+Now take a purchase, policy, investment, or negotiation you face. Show the final states and the gains or losses relative to a stated reference point. Keep the probabilities and time horizon fixed. Does a single cell describe this choice? A mix of gains and losses, several possible outcomes with different probabilities, or uncertainty about the reference point may keep you from assigning one. Explain what you would need to know. Suggest one observation that would distinguish competing explanations for the choice and one way to present the options fairly, including a way to decline.
 
 ## Take it forward
 
@@ -234,7 +238,7 @@ A mug can serve the same purpose before and after it becomes yours. Yet ownershi
 
 Loss aversion offers one explanation: giving up an owned mug is coded as a loss. But a willingness-to-accept/willingness-to-pay gap can also reflect transaction costs, income effects, misunderstanding, strategic answers, attachment, or different information and attention among buyers and sellers. The gap is not a direct measure of the loss-aversion parameter.
 
-Plott and Zeiler (2005) found no WTA–WTP gap in their mug and lottery experiments when they used extensive training, incentive-compatible procedures, anonymity, and controls aimed at misconceptions. List (2003) found that the anomaly diminished with market experience in field and experimental evidence. Morewedge and Giblin (2015) review evidence for several cognitive and strategic accounts.
+Plott and Zeiler (2005) found no gap between sellers’ asking prices and buyers’ offers in their mug and lottery experiments when they used extensive training, incentive-compatible procedures, anonymity, and controls aimed at misconceptions. List (2003) found that the anomaly diminished with market experience in field and experimental evidence. Morewedge and Giblin (2015) review evidence for several cognitive and strategic accounts.
 
 []{#a-practical-ownership-test}
 

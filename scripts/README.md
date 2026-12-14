@@ -50,6 +50,8 @@ NODE_PATH=/path/to/node_modules node scripts/render_svg_png_fallbacks.cjs figure
 
 `build_reading_figures.py` regenerates the compact conceptual diagrams it owns. Chapter 1’s `decision-loop.svg` and `decision-making-according-to-behavioral-evidence.svg` are preserved illustrations and are not regenerated here. Figure 2.1 (`option-information-portrait.svg`) is maintained by this generator. Its SVGs carry `data-layout="compact"` and are excluded from the text-normalizer’s default sweep. Add `.phone-fit` to a QMD figure only after checking its labels and connectors at a 390-pixel viewport. Other wide diagrams keep a contained scroll pane; changing that class alone does not make a dense drawing readable.
 
+Use `python3 -B scripts/build_column_figures.py` for the December reading-column figures and `python3 -B scripts/build_finance_reading.py` for both finance derivatives. These write separate SVGs. Keep the underlying illustrations, simulation CSV and digitized paths in place. Regenerate the PNGs from the book root with the renderer above, passing `figures/*-reading.svg figures/offer-ranges.svg`. The finance generator accepts `--check` for a read-only comparison. The release checks and layout review are documented in [the implementation report](../audits/visual-implementation-20261213/README.md).
+
 The renderer requires Playwright and a local Chrome or Chromium executable. It uses the SVG's declared canvas and an opaque light background so the fallback does not acquire extra whitespace or disappear in dark readers.
 
 For a labeled visual-review set covering every configured book figure, use the bundled artifact Python runtime (or any Python with Pillow):

@@ -5,7 +5,7 @@
 <p id="quiz-c15-instructions">Choose one answer for each of the 5 questions. Complete the set, then select <strong>Check answers</strong> to see your score and explanations. Each question is worth one point.</p>
 <noscript><p>For a self-check without JavaScript, record your choices, then open the answer key below.</p></noscript>
 <fieldset class="practice-question" id="c15-01" aria-describedby="quiz-c15-instructions">
-<legend><span class="practice-number">1.</span> A fair coin has landed heads four times. What is the probability of heads on the next toss?</legend>
+<legend><span class="practice-number">1.</span> A fair coin is tossed independently each time. The first four tosses were heads. What is the probability of heads on the next toss?</legend>
 <label class="practice-option" for="c15-01-a"><input type="radio" id="c15-01-a" name="c15-01" value="0"><span><strong>A.</strong> 1/16</span></label>
 <label class="practice-option" for="c15-01-b"><input type="radio" id="c15-01-b" name="c15-01" value="1"><span><strong>B.</strong> 1/2</span></label>
 <label class="practice-option" for="c15-01-c"><input type="radio" id="c15-01-c" name="c15-01" value="2"><span><strong>C.</strong> 1/32</span></label>
@@ -93,7 +93,7 @@
 Choose one answer (A–E) for each of the 5 questions. Record all your choices before following the link to the answer key. Each question is worth one point.
 
 ::: {#c15-01 .practice-question}
-**Question 1.** A fair coin has landed heads four times. What is the probability of heads on the next toss?
+**Question 1.** A fair coin is tossed independently each time. The first four tosses were heads. What is the probability of heads on the next toss?
 
 A) 1/16
 B) 1/2

@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-40922f3b5b0b78c61d0289916be30c13.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2f0b64520798c070da39532f3aaa21d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -685,14 +685,14 @@ window.Quarto = {
 <h2 data-anchor-id="worked-update-the-same-screen-in-two-applicant-pools">A test result depends on the starting population</h2>
 <p>A validated screen may look like a portable measure of candidate quality. Yet the same positive result can mean different things in different applicant pools. To see why, return to the hiring screen.</p>
 <p>Suppose the screen passes 80% of applicants who would meet the standard and 30% of applicants who would fall short. Compare two pools of 10,000. One includes 20% who would meet the standard. A preselected pool includes 50%. Assume the screen works at the same rates in both.</p>
-<p><strong>Predict first.</strong> In each pool, which group supplies more positive screens? Read the positive counts in <a href="#fig-probability-judgment-map" class="quarto-xref">Figure&nbsp;<span>14.1</span></a> and add the two routes before dividing.</p>
-<div id="fig-probability-judgment-map" class="phone-fit quarto-float quarto-figure quarto-figure-center" alt="The broad pool has 1,600 true positives and 2,400 false positives, so 40 percent of 4,000 positives would meet the standard. The preselected pool has 4,000 true positives and 1,500 false positives, so about 72.7 percent of 5,500 positives would meet it.">
+<p><strong>Predict first.</strong> Of the applicants who pass the screen, what share would meet the standard in each pool? Use the totals at the ends of the bars in <a href="#fig-probability-judgment-map" class="quarto-xref">Figure&nbsp;<span>14.1</span></a>. Write down the numerator and denominator for each answer before dividing.</p>
+<div id="fig-probability-judgment-map" class="phone-fit reading-chart quarto-float quarto-figure quarto-figure-center" alt="In the broad pool, 4,000 applicants pass. Of these, 1,600 would meet the standard and 2,400 would fall short. In the preselected pool, 5,500 pass. Of these, 4,000 would meet the standard and 1,500 would fall short.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-probability-judgment-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="../figures/hiring-screen-positive-pools.svg" class="phone-fit img-fluid figure-img" alt="The broad pool has 1,600 true positives and 2,400 false positives, so 40 percent of 4,000 positives would meet the standard. The preselected pool has 4,000 true positives and 1,500 false positives, so about 72.7 percent of 5,500 positives would meet it.">
+<img src="../figures/hiring-screen-positive-pools-reading.svg" class="phone-fit reading-chart img-fluid figure-img" alt="In the broad pool, 4,000 applicants pass. Of these, 1,600 would meet the standard and 2,400 would fall short. In the preselected pool, 5,500 pass. Of these, 4,000 would meet the standard and 1,500 would fall short.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-probability-judgment-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;14.1: Two routes to a positive screen in each hypothetical pool of 10,000 applicants. True positives are measured against the full set of positive screens.
+Figure&nbsp;14.1: Applicants who pass the screen in two hypothetical pools of 10,000.
 </figcaption>
 </figure>
 </div>
@@ -806,20 +806,63 @@ P(A\mid B)=\frac{P(A\cap B)}{P(B)}.
 <p><span id="math-host-evidence"></span></p>
 <section id="monty-hall-two-host-rules-two-inferences" class="level3">
 <h3 data-anchor-id="monty-hall-two-host-rules-two-inferences">Monty Hall: two host rules, two inferences</h3>
-<p>In the <strong>Monty Hall problem</strong> (Selvin, 1975), a car is equally likely to be behind any of three doors. You select one. A host who knows the location must open an unchosen door containing a goat and must then offer a switch to the remaining closed door. Should you switch?</p>
-<p>In <a href="#fig-monty-hall-two-hosts" class="quarto-xref">Figure&nbsp;<span>14.2</span></a>, trace the rule for the host who knows where the car is. If there are two available goat doors, assume the host chooses between them at random.</p>
-<div id="fig-monty-hall-two-hosts" class="quarto-float quarto-figure quarto-figure-center" alt="Three stages show a Monty Hall problem. First, the chosen door receives one-third probability and the two unchosen doors receive two-thirds together. Second, a knowledgeable host opens an unchosen goat door under a constrained rule, choosing randomly when either goat door could be opened. Third, keeping retains one-third while switching receives two-thirds.">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-monty-hall-two-hosts-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="../figures/monty-hall-protocol.svg" class="img-fluid figure-img" style="width:100.0%" alt="Three stages show a Monty Hall problem. First, the chosen door receives one-third probability and the two unchosen doors receive two-thirds together. Second, a knowledgeable host opens an unchosen goat door under a constrained rule, choosing randomly when either goat door could be opened. Third, keeping retains one-third while switching receives two-thirds.">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-monty-hall-two-hosts-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;14.2: The standard Monty Hall protocol keeps the information-generating rule visible. The initial choice has probability one-third, the two unchosen doors carry two-thirds together, and a knowledgeable host must reveal a goat before offering a switch, using a random tie-break when either goat door is available. The remaining unchosen door retains the two-thirds branch.
+<p>In the <strong>Monty Hall problem</strong> (Selvin, 1975), a car is equally likely to be behind any of three doors. Each other door hides a goat. Pick Door 1 and keep that first choice fixed. The host opens an unchosen door and reveals a goat. You can keep Door 1 or switch to the remaining closed door. Should you switch?</p>
+<p><span id="fig-monty-hall-two-hosts"></span></p>
+<p>An <strong>informed host</strong> must reveal a goat and offer a switch. If both unchosen doors hide goats, the host flips a fair coin to decide which to open. An <strong>uninformed host</strong> always flips that coin and sometimes reveals the car. If the uninformed host reveals a goat, a switch is always offered. Count only games with a goat reveal behind <strong>either</strong> unchosen door.</p>
+<p>To count the possibilities, give each car location two equally likely coin outcomes. When the informed host has only one possible goat door, both coin outcomes lead to that door. In <a href="#tbl-monty-hall-rules" class="quarto-xref">Table&nbsp;<span>14.1</span></a>, each entry counts how many of the two outcomes leave a game in play.</p>
+<div id="tbl-monty-hall-rules" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-monty-hall-rules-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;14.1: Cases with a goat reveal out of two per car location
 </figcaption>
+<div aria-describedby="tbl-monty-hall-rules-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Car location</th>
+<th style="text-align: right;">Informed host</th>
+<th style="text-align: right;">Uninformed host</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Door 1, your pick</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td>Door 2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>Door 3</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+</div>
 </figure>
 </div>
-<p>Your initial selection has a one-third chance of containing the car. If it was correct, switching loses. If it was wrong, which happens with probability two-thirds, the host must remove the other goat, so switching wins. The always-switch strategy therefore wins two-thirds of games under these rules. The opened door is selected using information about the prize; it is not an independent random loss of one possibility.</p>
-<p>Change the procedure and the inference changes. Suppose an uninformed host opens one of the unchosen doors at random, and we consider only games where it reveals a goat. Among those retained games, the initial choice contains the car half the time. A goat is certain when the initial choice was right, but only half as likely when it was wrong: the retained weights are <span class="math inline">\(1/3\)</span> and <span class="math inline">\((2/3)(1/2)=1/3\)</span>. Switching now wins half the time.</p>
+<p>Add each column. Switching wins in the last two rows. What fraction of the retained games does switching win under each rule?</p>
+<div class="callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Check the two rates
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>With the informed host all six cases remain. Switching wins four of six, or <strong>two-thirds</strong>. Whenever your first choice missed the car, the host had to open the other goat door.</p>
+<p>With the uninformed host only four cases remain. Both cases in which your first choice was right survive, but only half the cases in which you were wrong survive. Switching wins two of four, or <strong>one-half</strong>.</p>
+</div>
+</div>
+</div>
 <p>This comparison is why the sampling rule belongs in a probability model (Gill, 2011). When someone shows you a favorable case, ask how they selected it from the cases they could have shown.</p>
 </section>
 </section>
@@ -867,7 +910,9 @@ Figure&nbsp;14.2: The standard Monty Hall protocol keeps the information-generat
 <h2 data-anchor-id="practice-lab">Practice Lab</h2>
 <details class="exercise-disclosure"><summary>Open exercise</summary>
 <div>
-<p>Take one positive test, screening result, warning signal, or performance indicator. Produce a one-page <strong>Bayesian audit</strong> using a population of 10,000. State the target conditional probability, choose and defend two plausible reference classes, show true positives and false positives under each, and identify one omitted alternative or measurement problem. The observable output is the two natural-frequency trees and a decision rule that states what action changes at which posterior range.</p>
+<p>Take one positive test, screening result, warning signal, or performance indicator. For a one-page <strong>Bayesian audit</strong>, state the conditional probability you need and defend two plausible reference classes. Draw a tree for 10,000 cases in each class. Show how many true and false positives each produces and identify one omitted alternative or measurement problem.</p>
+<p>Would you act on a positive result? Try a simple rule first. Suppose a false alarm costs two units, missing a real problem costs one, and correct decisions cost nothing. Imagine three cases, each with a two-thirds chance of a problem. Acting on all three gives you one false alarm on average, at an expected cost of two units. Doing nothing gives you two missed cases on average, also at an expected cost of two units. Acting has the lower expected cost once the probability of a problem exceeds <strong>two thirds</strong>.</p>
+<p>Which consequences matter in your own case, and who bears them? Give a cutoff you can defend or say what you still need to learn. <a href="../chapters/42-deciding-with-data-and-ai.html#one-rain-forecast-two-sensible-choices">Chapter 42</a> revisits how the cost of each mistake changes the action.</p>
 </div>
 </details>
 </section>

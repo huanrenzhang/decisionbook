@@ -63,7 +63,7 @@ The benchmark also exposes missing costs. A gamble that pays €100 with probabi
 ::: {.callout-note .research-lens .mathematical-analysis icon=false collapse=true}
 ## Mathematical analysis: expected monetary value
 
-For outcomes $x_1,\ldots,x_n$ with probabilities $p_1,\ldots,p_n$, expected monetary value is
+For outcomes $x_1,\ldots,x_n$ with probabilities $p_1,\ldots,p_n$, expected monetary value (EV) is
 
 $$
 EV(X)=\sum_{i=1}^{n}p_i x_i.
@@ -91,7 +91,7 @@ Curvature is local. A function can be concave over one wealth range and differen
 ::: {.callout-note .research-lens .mathematical-analysis icon=false collapse=true}
 ## Mathematical analysis: expected utility and curvature
 
-Expected utility theory evaluates a lottery over final wealth or consequences:
+The expected utility (EU) of a lottery over changes in wealth is
 
 $$
 EU(X)=\sum_{i=1}^{n}p_i u(W+x_i),
@@ -141,9 +141,9 @@ Because $\sqrt{25}=5$, the certainty-equivalent final wealth is 25. Expected fin
 :::
 ::::
 
-Start on the chord at average wealth 50 in @fig-risky-decision-map. The expected utility there is 5. Moving horizontally to the utility curve reaches the sure wealth that gives the same utility. That comparison distinguishes expected utility from utility evaluated at average wealth.
+In @fig-risky-decision-map, start at the midpoint of the straight line joining the two lottery outcomes. The lottery’s average wealth is 50 and its average utility is 5. Move horizontally from that point to the curve. Which sure amount gives utility 5? The bracket shows how much expected wealth the decision-maker would give up for that certainty.
 
-![Expected utility and the certainty equivalent for a 50–50 lottery over illustrative final wealth of 0 or 100.](../figures/expected-utility-wealth.svg){#fig-risky-decision-map fig-alt="For the square-root utility example, the midpoint of the chord gives expected utility 5 at mean wealth 50. Utility 5 meets the utility curve at wealth 25, the certainty equivalent. The risk premium is the distance from 25 to 50." .phone-fit}
+![Expected utility and the certainty equivalent for a 50–50 lottery over final wealth of 0 or 100.](../figures/expected-utility-wealth-reading.svg){#fig-risky-decision-map fig-alt="With square-root utility, the midpoint of the chord gives expected utility 5 at mean wealth 50. At the same height the curve gives sure wealth 25. The gap between 25 and 50 is a risk premium of 25." .phone-fit .reading-chart}
 
 If the outcomes are changes around wealth, then wealth must enter the calculation. With €10,000 in initial wealth and the same square-root utility, a 50–50 chance of gaining €0 or €100 has a certainty-equivalent payoff of about €49.94: its risk premium is only about €0.06. The same payoff lottery and utility function look very different when the starting resources change. [Prospect Theory](17-prospect-theory.qmd#chapter-17-start) asks what happens when people instead evaluate changes around a reference point.
 
@@ -204,7 +204,7 @@ Collapsing all four into one probability hides the reason for caution.
 ::: {.callout-note .research-lens icon=false collapse=true}
 ## Research Lens: ambiguity and brain signals
 
-Knowing that a gamble pays half the time differs from having too little information to assess its chances. Hsu and colleagues (2005) found that greater ambiguity was associated with stronger fMRI responses in the amygdala and orbitofrontal cortex and weaker responses in the striatum. This shows that missing probability information can change how a choice is processed; it does not directly measure dopamine or establish that ambiguity “switches off” reward signaling.
+Knowing that a gamble pays half the time differs from having too little information to assess its chances. Hsu and colleagues (2005) found that greater ambiguity was associated with stronger responses measured by functional magnetic resonance imaging (fMRI) in the amygdala and orbitofrontal cortex and weaker responses in the striatum. This shows that missing probability information can change how a choice is processed; it does not directly measure dopamine or establish that ambiguity “switches off” reward signaling.
 
 The [uncertain-reward discussion in Chapter 21](21-habits-wanting-and-self-control.qmd#uncertain-rewards-and-near-misses) concerns a different question: how anticipation and apparent progress can sustain pursuit even when many attempts bring no reward.
 :::
@@ -241,7 +241,13 @@ Natural frequencies and icon arrays can make rare outcomes more legible (Gigeren
 
 ## Match risk exposure to the capacity to bear it {#worked-application-should-we-insure-this-exposure}
 
-Return to the insurance quote. Declining it saves money the team can use elsewhere, but accepting an unaffordable loss could interrupt the very service that money supports. The team needs to identify which exposure it can carry and which protection the contract actually buys. Four questions organize that comparison:
+Return to the insurance quote. Suppose, for illustration, that the organization starts with 100 units of resources and faces a 10% chance of losing all 100. For a premium of 12, the insurer would reimburse the full loss immediately. Would you pay 12 to cover an expected loss of 10?
+
+Without cover, the organization ends with 100 units nine times in ten and zero the rest of the time. Its expected resources are **90**. With cover it ends with **88** in either case. If the team values each additional unit equally, which option would it choose?
+
+Now try the square-root utility function from the lottery. Without cover, utility is 10 when nothing happens and zero after a loss, so expected utility is **9**. With cover, utility is the square root of 88, about **9.38**, for certain. Paying the premium lowers expected resources but raises expected utility under this assumption.
+
+With linear utility the team would decline the policy. How well does either utility function capture the priorities of this organization? The finance team can give a more concrete account by asking what happens to payroll and client services if resources run out. Four questions help it judge the actual quote.
 
 1. **Exposure:** list final consequences—restoration cost, interrupted service, legal liability, reputation, and possible ruin—not only the insurer's payout.
 2. **Probability:** use base rates for comparable organizations, internal controls, and uncertainty ranges. Separate known event frequency from model uncertainty.
@@ -362,14 +368,14 @@ Finite wealth, bounded liability, mistrust, transaction costs, and a limit on to
 
 A risk-preference measure seems useful because it could help predict choices beyond the task. Yet changing the task can change a person’s classification. Before using that label in another setting, we need to identify what the task measured. @tbl-risk-elicitation pairs each task with what it can reveal and what complicates the inference. A model maps choices back to a parameter, but comprehension, probability format, reference point, response mode, and noise can also affect the result.
 
-| Method | What the participant does | What it can reveal | Main identification limits |
-| --- | --- | --- | --- |
-| Certainty-equivalent elicitation | States or selects a sure amount equally attractive to a lottery | A point or interval of indifference | Open responses invite rounding, anchoring, strategic answers, and misunderstanding |
-| Multiple price list | Chooses between safer and riskier lotteries as probabilities or payoffs change | A switching interval for curvature under a model | Multiple switching, row-order effects, compound lotteries, and assumed functional form |
-| Ordered lotteries | Chooses one lottery from a menu with changing mean and variance | Coarse ranking of risk taking | Mean and variance change together; few categories; loss and probability weighting remain confounded |
-| Investment task | Allocates an endowment between a safe and risky asset | Continuous risky share | Portfolio framing, endowment, beliefs, and scale affect the share |
-| Bomb risk elicitation task | Chooses how many reward-bearing boxes to collect while one hidden box destroys earnings | A discrete risk-taking threshold: the number of boxes selected | Interface, loss salience, probability knowledge, and task-specific emotion |
-: Common risk-elicitation methods and what travels with them {#tbl-risk-elicitation}
+| Method and choice | What it can reveal | What complicates the inference |
+| --- | --- | --- |
+| **Certainty equivalent**<br />Match a sure amount to a lottery. | Point or range of indifference | Rounding, anchors, misunderstanding or strategic answers |
+| **Multiple price list**<br />Choose between lotteries as payoffs or probabilities vary. | Switching interval for utility curvature under the assumed model | Repeated switches, row order, compound lotteries and model assumptions |
+| **Ordered lotteries**<br />Pick from a menu of gambles. | Coarse ranking of risk taking | Mean and variance change together. Loss and probability weights can matter. |
+| **Investment task**<br />Divide an endowment between safe and risky assets. | Share invested in risk | Framing, scale, endowment and beliefs |
+| **Bomb risk elicitation task**<br />Choose how many paying boxes to collect. One hidden bomb wipes out earnings. | Number of boxes chosen | Interface, loss salience, knowledge of the odds and emotion |
+: What five risk tasks measure {#tbl-risk-elicitation}
 
 Holt and Laury's (2002) multiple-price-list design, Eckel and Grossman's (2008) ordered gambles, and the bomb task of Crosetto and Filippin (2013) are all useful. They are not interchangeable rulers. Reviews and direct comparisons find that classifications can vary substantially across elicitation methods (Charness et al., 2013; Pedroni et al., 2017).
 

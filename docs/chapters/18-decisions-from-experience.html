@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-40922f3b5b0b78c61d0289916be30c13.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2f0b64520798c070da39532f3aaa21d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -627,7 +627,7 @@ window.Quarto = {
   </ul></li>
   <li><a href="#learning-from-outcomes-without-being-fooled-by-luck" id="toc-learning-from-outcomes-without-being-fooled-by-luck" class="nav-link" data-scroll-target="#learning-from-outcomes-without-being-fooled-by-luck">Learning from outcomes without being fooled by luck</a></li>
   <li><a href="#exploration-exploitation-and-feedback-design" id="toc-exploration-exploitation-and-feedback-design" class="nav-link" data-scroll-target="#exploration-exploitation-and-feedback-design">Exploration, exploitation, and feedback design</a></li>
-  <li><a href="#communicating-risk-combine-numbers-and-experience" id="toc-communicating-risk-combine-numbers-and-experience" class="nav-link" data-scroll-target="#communicating-risk-combine-numbers-and-experience">Communicating risk: combine numbers and experience</a></li>
+  <li><a href="#communicating-risk-combine-numbers-and-experience" id="toc-communicating-risk-combine-numbers-and-experience" class="nav-link" data-scroll-target="#communicating-risk-combine-numbers-and-experience">Communicating risk with numbers and experience</a></li>
   <li><a href="#worked-application-a-supplier-has-never-failed-us" id="toc-worked-application-a-supplier-has-never-failed-us" class="nav-link" data-scroll-target="#worked-application-a-supplier-has-never-failed-us">Audit the experience behind a decision</a></li>
   <li><a href="#practice-lab" id="toc-practice-lab" class="nav-link" data-scroll-target="#practice-lab">Practice Lab</a></li>
   <li><a href="#take-it-forward" id="toc-take-it-forward" class="nav-link" data-scroll-target="#take-it-forward">Take it forward</a></li>
@@ -698,52 +698,36 @@ window.Quarto = {
 <p>Many decisions combine a statistical description and personal experience. A physician can read trial evidence and remember patients, while a resident can see a flood map and remember years without flooding. In <a href="#tbl-experience-states" class="quarto-xref">Table&nbsp;<span>18.1</span></a>, check which source is available and how it was formed. If they conflict, investigate whether they cover the same outcomes and conditions.</p>
 <p><span id="fig-decision-experience-states"></span></p>
 <p><span id="four-epistemic-states"></span></p>
-<p>Hertwig and Wulff (2022) organize risk situations by asking whether description and experience are present or absent. The responses in <a href="#tbl-experience-states" class="quarto-xref">Table&nbsp;<span>18.1</span></a> follow from what is missing: a selective history calls for broader evidence, while a described distribution may need a clearer, more usable presentation.</p>
+<p>Hertwig and Wulff (2022) organize risk situations by asking whether description and experience are present or absent. Start with what the chooser has in <a href="#tbl-experience-states" class="quarto-xref">Table&nbsp;<span>18.1</span></a>. What could go wrong, and what would help?</p>
 <div id="tbl-experience-states" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-experience-states-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;18.1: Four information states require different diagnoses
+Table&nbsp;18.1: Four combinations of description and experience
 </figcaption>
 <div aria-describedby="tbl-experience-states-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
 </colgroup>
 <thead>
 <tr class="header">
-<th>Information state</th>
-<th>What the chooser has</th>
-<th>Central danger</th>
-<th>Useful response</th>
+<th>Information</th>
+<th>No experience</th>
+<th>Some experience</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Neither</td>
-<td>No credible description and little relevant personal experience</td>
-<td>Missing information can be mistaken for zero risk</td>
-<td>Seek information, use scenarios, preserve reversibility, and state what is unknown</td>
+<td><strong>No description</strong></td>
+<td>Ignorance can feel like safety. Explore scenarios and keep choices reversible.</td>
+<td>A short or selective history can hide rare events. Seek a broader sample and base rates.</td>
 </tr>
 <tr class="even">
-<td>Description only</td>
-<td>Outcomes and probabilities, but no lived feedback</td>
-<td>Rare outcomes can be unusually salient, misunderstood, or detached from action</td>
-<td>Use natural frequencies, absolute risks, denominators, and comparisons</td>
-</tr>
-<tr class="odd">
-<td>Experience only</td>
-<td>A sequence of observed outcomes, but no explicit distribution</td>
-<td>Small or selective samples can miss rare events and conceal the generating process</td>
-<td>Enlarge the sample, examine selection, and add base rates</td>
-</tr>
-<tr class="even">
-<td>Both</td>
-<td>Statistical description and personal or simulated experience</td>
-<td>Vivid experience can contradict representative evidence, or abstract numbers can fail to become usable</td>
-<td>Reconcile the sources; explain why they differ and what each can identify</td>
+<td><strong>Description available</strong></td>
+<td>A small probability can be hard to interpret. Compare event counts with the same denominator.</td>
+<td>A vivid episode can outweigh the full record. Check which cases each source covers.</td>
 </tr>
 </tbody>
 </table>
@@ -755,7 +739,7 @@ Table&nbsp;18.1: Four information states require different diagnoses
 <section id="the-descriptionexperience-gap" class="level2">
 <h2 data-anchor-id="the-descriptionexperience-gap">The description–experience gap</h2>
 <p>Early experiments found that choices based on sampled outcomes often differ from choices based on explicitly described lotteries (Barron &amp; Erev, 2003; Hertwig et al., 2004). In many description tasks, small-probability outcomes receive more decision weight than their objective probability. An unlikely gain can make a lottery attractive; an unlikely loss can make insurance attractive. This is one part of the <a href="../chapters/17-prospect-theory.html#the-fourfold-pattern-of-risk-attitudes">fourfold pattern in Prospect Theory</a>.</p>
-<p>In many experience tasks, rare outcomes have less impact. If the rare outcome is not sampled—or appears less often than its population probability—it cannot strongly affect choice. A person may therefore select the option with an unlikely severe loss more often after sampling than after reading the same loss probability.</p>
+<p>In many experience tasks, rare outcomes have less impact. People who never encounter a severe loss in their sample may choose the risky option more often than people who read about the chance of losing. Yet even one loss can have a lasting effect if it persuades the learner to stop trying that option.</p>
 <p>Hertwig and Erev (2009) call this contrast the <strong>description–experience gap</strong>.</p>
 <p>Wulff, Mergenthaler-Canseco, and Hertwig’s (2018) meta-analysis found a robust aggregate description–experience gap whose size and behavioral expression depended on the structure of the problem and the learning procedure. Sometimes the sample is unrepresentative; sometimes memory or learning changes the use of observed outcomes; sometimes a single severe event produces lasting avoidance.</p>
 <p><span id="prospect-theory-does-not-absorb-the-experience-problem"></span></p>
@@ -767,18 +751,18 @@ Table&nbsp;18.1: Four information states require different diagnoses
 <h2 data-anchor-id="why-the-gap-emerges">Why the gap emerges</h2>
 <section id="small-samples-can-erase-rare-events" class="level3">
 <h3 data-anchor-id="small-samples-can-erase-rare-events">Small samples can erase rare events</h3>
-<p>In Hertwig and colleagues’ (2004) experiment, participants made a median of only fifteen draws per problem across the two options before choosing. A sample of that size can easily omit a 1% or 5% event. It can also overrepresent it. Sampling error therefore creates heterogeneity across learners before psychological weighting begins.</p>
-<div id="fig-experience-rare-event-sampling" class="quarto-float quarto-figure quarto-figure-center" alt="Line chart showing the probability that a rare event has not appeared after up to one hundred independent observations. The one-percent-event curve falls slowly and the five-percent-event curve falls more quickly. A band marks sample sizes eleven to nineteen. At fifteen observations, the curves imply absence probabilities of about eighty-six percent for a one-percent event and forty-six percent for a five-percent event.">
+<p>In Hertwig and colleagues’ (2004) experiment, the median number of draws before choosing was fifteen per problem <strong>across the two options</strong>. Suppose only one option carries a 5% chance of a loss. If you draw from that option seven times and the other eight times, how many chances have you had to see the loss?</p>
+<div id="fig-experience-rare-event-sampling" class="phone-fit reading-chart quarto-float quarto-figure quarto-figure-center" alt="Two curves show the probability of seeing no event as the number of independent draws increases. For a 5% event it is about 70% after seven draws and 46% after fifteen. For a 1% event it is about 86% after fifteen draws.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-experience-rare-event-sampling-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="../figures/experience-rare-event-sampling.svg" class="img-fluid figure-img" style="width:100.0%" alt="Line chart showing the probability that a rare event has not appeared after up to one hundred independent observations. The one-percent-event curve falls slowly and the five-percent-event curve falls more quickly. A band marks sample sizes eleven to nineteen. At fifteen observations, the curves imply absence probabilities of about eighty-six percent for a one-percent event and forty-six percent for a five-percent event.">
+<img src="../figures/experience-rare-event-sampling-reading.svg" class="phone-fit reading-chart img-fluid figure-img" alt="Two curves show the probability of seeing no event as the number of independent draws increases. For a 5% event it is about 70% after seven draws and 46% after fifteen. For a 1% event it is about 86% after fifteen draws.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-experience-rare-event-sampling-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;18.1: An independently occurring rare event can remain absent from a small experience sample. With 15 observations, a 1% event remains unseen about 86% of the time and a 5% event about 46% of the time.
+Figure&nbsp;18.1: The chance of missing a rare event in independent draws from the risky option.
 </figcaption>
 </figure>
 </div>
-<p>The slowly falling one-percent curve in <a href="#fig-experience-rare-event-sampling" class="quarto-xref">Figure&nbsp;<span>18.1</span></a> shows why an uneventful sample can coexist with a real rare-event risk.</p>
+<p>Only <strong>seven</strong> draws gave you a chance to see the loss. Find seven on the 5% curve in <a href="#fig-experience-rare-event-sampling" class="quarto-xref">Figure&nbsp;<span>18.1</span></a>. The chance of missing the loss is about <strong>70%</strong>. Move to fifteen draws <strong>from the risky option itself</strong>. Even then, a 5% event stays hidden about 46% of the time and a 1% event about 86% of the time. Two people sampling the same option can learn quite different things about it.</p>
 <p>Larger forced samples reduce this source of the gap, but do not always eliminate the gap (Hau et al., 2008, 2010; Wulff et al., 2018). That residual matters. If exposure were the entire explanation, choices should converge once experienced frequencies are controlled. Remaining differences direct attention to memory, recency, learning, format, and choice rules.</p>
 <div id="math-unseen-rare-events">
 <div class="research-lens mathematical-analysis callout callout-style-default callout-note no-icon callout-titled">
@@ -797,7 +781,7 @@ Figure&nbsp;18.1: An independently occurring rare event can remain absent from a
 <p><span class="math display">\[
 P(\text{unseen in }n\text{ observations})=(1-p)^n.
 \]</span></p>
-<p>With fifteen observations, <span class="math inline">\((1-0.01)^{15}\approx0.86\)</span> for a 1% event and <span class="math inline">\((1-0.05)^{15}\approx0.46\)</span> for a 5% event.</p>
+<p>With fifteen independent opportunities to observe the event, <span class="math inline">\((1-0.01)^{15}\approx0.86\)</span> for a 1% event and <span class="math inline">\((1-0.05)^{15}\approx0.46\)</span> for a 5% event.</p>
 </div>
 </div>
 </div>
@@ -827,7 +811,7 @@ P(\text{unseen in }n\text{ observations})=(1-p)^n.
 <section id="the-hot-stove-effect" class="level3">
 <h3 data-anchor-id="the-hot-stove-effect">The hot-stove effect</h3>
 <p>After one painful encounter with a hot stove, avoiding it is sensible. The same learning rule can mislead a team that abandons a promising but variable strategy after one unlucky trial. Denrell and March (2001) show why adaptive sampling can create this pattern: actions with uncertain outcomes are sampled less after bad experiences, so the learner receives fewer opportunities to discover their higher mean.</p>
-<p>This is “as-if” overweighting of a rare adverse outcome. It does not require a stable probability-weighting preference. Because the bad outcome reduces future exposure, the learner may never encounter the evidence that would correct the initial impression.</p>
+<p><strong>Who gets another observation?</strong> The team that sees a good early result may keep trying the strategy. The team that sees a bad one may never give the strategy another chance. The loss can then look as if it received extra weight in the decision, even if both teams use probabilities in exactly the same way.</p>
 <p>Exploration therefore has value. But exploration is not automatically wise. A hospital should not repeatedly sample a treatment suspected of severe harm merely to learn its distribution. The value of information must be weighed against the cost and reversibility of experimentation.</p>
 </section>
 <section id="personal-history-becomes-a-reference-class" class="level3">
@@ -845,43 +829,9 @@ P(\text{unseen in }n\text{ observations})=(1-p)^n.
 </section>
 <section id="learning-from-outcomes-without-being-fooled-by-luck" class="level2">
 <h2 data-anchor-id="learning-from-outcomes-without-being-fooled-by-luck">Learning from outcomes without being fooled by luck</h2>
-<p>An outcome teaches us something, but it does not reveal all the paths a choice could have taken. The <a href="../chapters/01-understanding-decision-making.html#outcome-is-not-process">process–outcome distinction</a> therefore matters especially when learning from a selective record: a lucky success can reinforce an unreliable rule, while a rare harm remains unseen.</p>
-<div id="tbl-process-outcome" class="quarto-float quarto-figure quarto-figure-center">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-process-outcome-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;18.2: Process quality and outcome quality must be reviewed separately
-</figcaption>
-<div aria-describedby="tbl-process-outcome-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th></th>
-<th>Good outcome</th>
-<th>Bad outcome</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Good process</strong></td>
-<td>Preserve the process; do not assume success proves every assumption</td>
-<td>Preserve what was sound; identify which uncertainty realized</td>
-</tr>
-<tr class="even">
-<td><strong>Bad process</strong></td>
-<td>Treat success as a warning: luck can reinforce a fragile rule</td>
-<td>Diagnose the process without pretending the bad outcome was inevitable</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
-<p>Reviewing the four cells in <a href="#tbl-process-outcome" class="quarto-xref">Table&nbsp;<span>18.2</span></a> prevents a successful result from excusing a poor process or a bad result from condemning a sound one. Hindsight, self-serving attribution, and rationalization make this separation difficult. People can sincerely explain choices whose causes they did not notice (Nisbett &amp; Wilson, 1977; Johansson et al., 2005), so a retrospective account needs something firmer than memory to compare with.</p>
+<p><span id="tbl-process-outcome"></span></p>
+<p>Recall the <a href="../chapters/07-rationalization.html#tbl-process-outcome-review">four combinations of process and outcome in Chapter 7</a>. What do eight years of reliable deliveries tell the team if the supplier never faced the disruption that worries them? A good result can reinforce a fragile rule when the conditions that would expose its weaknesses never arise.</p>
+<p>Hindsight, self-serving attribution and rationalization make the review harder. People can sincerely explain choices whose causes they did not notice (Nisbett &amp; Wilson, 1977b; Johansson et al., 2005), so a retrospective account needs something firmer than memory to compare with.</p>
 <p><span id="a-decision-record-for-experiential-learning"></span></p>
 <p>Before choosing, preserve the alternatives, evidence, predictions, trade-offs, unknowns, and review rule. Afterward, compare the outcome with those predictions and identify which assumption gained or lost support. Add the question distinctive to learning from experience: <strong>Did our choice determine what we could observe?</strong> A successful supplier audit is less reassuring if it never tests the conditions most likely to cause failure.</p>
 </section>
@@ -902,17 +852,17 @@ Table&nbsp;18.2: Process quality and outcome quality must be reviewed separately
 <p>Platforms often optimize feedback for engagement rather than calibration. A trading app can make each gain vivid while keeping portfolio risk and forgone alternatives obscure. A workplace dashboard can display easily measured short-run output while concealing quality and learning. Ethical feedback makes outcome variability, denominators, counterfactuals, and time horizons recoverable.</p>
 </section>
 <section id="communicating-risk-combine-numbers-and-experience" class="level2">
-<h2 data-anchor-id="communicating-risk-combine-numbers-and-experience">Communicating risk: combine numbers and experience</h2>
+<h2 data-anchor-id="communicating-risk-combine-numbers-and-experience">Communicating risk with numbers and experience</h2>
 <p>A clear risk table can state every outcome while leaving a reader unable to imagine the variability. A simulation makes a sequence tangible, but the particular draws may leave a rare loss unseen. Risk communication needs to make the distribution both understandable and available for judgment. Which parts of each presentation help readers use the risk information?</p>
 <p><span id="format-changes-what-can-be-understood"></span></p>
 <p>Descriptions often use percentages or one-event probabilities. Experience naturally produces counts: three failures in one hundred trials. Natural frequencies can support better Bayesian reasoning than normalized probabilities in some tasks (Gigerenzer &amp; Hoffrage, 1995). A description can also be written as frequencies, and a simulation can obscure denominators.</p>
 <p>The useful comparison holds the information constant. Show absolute risks with the same denominator, state the reference class and time horizon, and make both benefits and harms visible. Then ask whether sequential experience adds learning beyond a clear description.</p>
 <p>Kaufmann, Weber, and Haisley (2013) compared investment-risk presentations, including experience-sampling displays of return distributions. Experience-like tools increased risky allocation in their setting and helped participants recall features such as expected return and loss probability. The tool changed what participants could encounter and retrieve.</p>
 <p>Wegwarth and colleagues (2022) randomly assigned 300 German patients with chronic noncancer pain to a descriptive fact box or an interactive simulated-experience format about long-term strong-opioid use. Both formats improved objective risk perception. The fact box produced more accurate estimates for some outcomes, while the simulation group showed a larger reduction or termination of opioid use and greater uptake of alternative therapies.<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p>
-<p>A strong risk display therefore combines:</p>
+<p>The patients saw one format or the other. Would adding a simulation to a clear fact box help them make a more informed choice? To find out, compare the fact box alone with a version that adds the simulation. Check what people understand about benefits and harms and whether their choices reflect what they value. I would build the comparison around five features.</p>
 <ol type="1">
 <li><strong>Calibrated description:</strong> absolute risks and benefits, common denominators, time horizon, reference class, and uncertainty.</li>
-<li><strong>Representative experience:</strong> enough simulated draws to reveal ordinary variability and rare tails without allowing selective stopping to manufacture a story.</li>
+<li><strong>Simulated experience:</strong> show how draws vary, keep the full distribution visible, and flag rare outcomes that the sample missed.</li>
 <li><strong>Comparison:</strong> the same scale for every option, including no action.</li>
 <li><strong>Reflection:</strong> a prompt to state what was learned and which outcomes were not encountered.</li>
 <li><strong>Agency:</strong> time to decide, access to advice, and freedom to refuse.</li>
@@ -927,15 +877,15 @@ Table&nbsp;18.2: Process quality and outcome quality must be reviewed separately
 <p>A team rejects dual sourcing because its supplier has delivered reliably for eight years. Paying to qualify another supplier seems to buy protection against a problem the team has never faced. Yet relying on the existing supplier leaves the team exposed if those years omitted the disruption that would stop production. The decision turns on what the record actually covers:</p>
 <p><strong>Experience audit.</strong> How many relevant disruptions occurred in the wider industry? Did the eight years include the geopolitical, climate, logistics, and financial states that matter now? Did earlier screening remove fragile suppliers, making the observed history conditional on a successful policy?</p>
 <p><strong>Description audit.</strong> What do base rates, financial indicators, network dependencies, and scenario models imply? Are reported probabilities traceable, or are they precise-looking guesses?</p>
-<p><strong>Choice audit.</strong> Dual sourcing has a visible current cost; disruption has an uncertain tail cost. What resilience threshold would justify a pilot rather than a full switch?</p>
-<p><strong>Learning design.</strong> Run a limited second-source qualification, stress-test a delay, record predicted recovery times, and review near misses. The pilot generates information while preserving production.</p>
-<p>The pilot and stress test address a gap the eight-year record cannot fill. They let the team investigate resilience without assuming that failure is imminent.</p>
+<p><strong>Choice audit.</strong> What would it cost to keep an alternative genuinely available? A second supplier might require regular orders to maintain capacity or a fee to reserve it. Would it still be able to deliver during a disruption that also affects the first supplier?</p>
+<p><strong>Learning design.</strong> A limited trial order can test whether the second supplier meets the quality standard. A simulated delay can help the team estimate how quickly it could switch. Record the team’s predictions before each test and compare them with the results.</p>
+<p>A successful trial tells the team something about a supplier’s ability to deliver today. Whether the supplier will have capacity when the next disruption hits is a separate question.</p>
 </section>
 <section id="practice-lab" class="level2">
 <h2 data-anchor-id="practice-lab">Practice Lab</h2>
 <details class="exercise-disclosure"><summary>Open exercise</summary>
 <div>
-<p>Audit a supplier judged “reliable because it has never failed us.” Produce a sampling map with the observation window, number of exposures, near misses, avoided situations, unreported failures, relevant base rate, and stopping rule. Add one controlled stress test or simulation, then state what finding would change the sourcing decision. Show which conditions the record covers and which remain untested, then explain how that gap affects your recommendation.</p>
+<p>Audit a supplier judged “reliable because it has never failed us.” Map the observation window, exposures, near misses, avoided situations, unreported failures, relevant base rate, and stopping rule. Propose a stress test and state what result would change your recommendation. If you would qualify a second supplier, say what you would pay to keep it available and why. If you would stay with one, what would prompt you to reopen the decision?</p>
 </div>
 </details>
 </section>
@@ -1126,7 +1076,7 @@ Table&nbsp;18.2: Process quality and outcome quality must be reviewed separately
 <p>Mileti, D. S., &amp; O’Brien, P. W. (1992). Warnings during disaster: Normalizing communicated risk. Social Problems, 39(1), 40–57. https://doi.org/10.2307/3096912</p>
 </div>
 <div class="reference">
-<p>Nisbett, R. E., &amp; Wilson, T. D. (1977). Telling more than we can know: Verbal reports on mental processes. <em>Psychological Review, 84</em>(3), 231–259.</p>
+<p>Nisbett, R. E., &amp; Wilson, T. D. (1977b). Telling more than we can know: Verbal reports on mental processes. <em>Psychological Review, 84</em>(3), 231–259.</p>
 </div>
 <div class="reference">
 <p>Sutton, R. S., &amp; Barto, A. G. (2018). <em>Reinforcement learning: An introduction</em> (2nd ed.). MIT Press.</p>

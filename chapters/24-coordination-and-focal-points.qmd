@@ -78,19 +78,13 @@ The meeting game therefore has two pure-strategy equilibria and a mixed-strategy
 
 []{#fig-strategic-situation-diagnostic}
 
-The departments face the same selection problem. Suppose either common standard is preferable to incompatible systems, even though each department has a favorite. Both adopting A and both adopting B are then Nash equilibria: at either matched outcome, one department would lose by switching alone. The meeting matrix's two successful destinations become two compatible standards.
+The departments face the same selection problem. Suppose either common standard is preferable to incompatible systems, even though each department has a favorite. Choosing A together and choosing B together are both Nash equilibria. At each of these outcomes, either department would lose by switching alone. The meeting matrix's two successful destinations become two compatible standards.
 
 If A expects B to adopt standard A, choosing A makes sense. If both expect standard B, their choices can sustain that outcome instead. Everyone can respond sensibly to what they expect and still end up at a convention that nobody selected through a joint comparison of the alternatives.
 
-Both standards can pass the equilibrium test while the departments are still arguing about which one to use. @tbl-equilibrium-boundary separates what the payoff matrix settles from what we still need to learn about the people choosing.
+[]{#tbl-equilibrium-boundary}
 
-| Equilibrium can clarify | Equilibrium alone cannot establish |
-| --- | --- |
-| Whether each strategy is a best response to the others. | Whether players understand the game or hold those expectations. |
-| Whether anyone gains by changing their strategy alone. | Whether the outcome is fair or best for the people affected. |
-| Which strategy combinations remain stable under specified rules. | Which equilibrium people select when several exist. |
-| How changing incentives alters that stability. | Whether the proposed payoffs capture actual motives. |
-: Questions answered by equilibrium analysis and questions requiring further evidence {#tbl-equilibrium-boundary}
+Both standards can pass the equilibrium test. Given the specified payoffs and the other department’s choice, neither department gains by switching alone. Which standard will the departments actually select? Whose interests does it serve? Before relying on the analysis, check whether both departments understand the choices, expect the same outcome and agree that the assumed payoffs capture what matters to them.
 
 ## When everyone knows—but no one knows that everyone knows {#private-mutual-common-knowledge}
 
@@ -207,7 +201,9 @@ At $p=8/13$, the player is indifferent; below that threshold, Hare gives the hig
 :::
 ::::
 
-This is **strategic uncertainty**: uncertainty about what others will do. A pilot, staged adoption, or compatibility guarantee could make the departmental switch more attractive by increasing confidence in the partner's action or reducing the loss from being left alone. Improving the promised system matters less if the unresolved obstacle is whether anybody else will use it.
+The departments face **strategic uncertainty** because each is unsure what the other will do. Consider two ways to help, using the numbers from the hunt. Suppose a compatibility guarantee raises the payoff for choosing Stag alone from 2 to 7, leaving all other payoffs unchanged. At a fifty–fifty belief, Stag now yields 11 on average. The confidence needed to break even falls from 8/13 to **3/8**, or 37.5%. The player needs to gain 3 to reach 10, and successful coordination adds 8 to the guaranteed 7.
+
+Now remove the guarantee. Suppose a public announcement convinces a player that the partner will choose Stag with 70% probability. Would that player choose Stag? Which changed in @fig-stag-hunt-belief-payoffs, the point where the lines cross or the player’s position along the horizontal axis? A credible announcement can move the belief past the original threshold. The guarantee changes the threshold itself.
 
 Van Huyck, Battalio, and Beil (1990) tested a related problem with groups choosing effort levels from 1 to 7. Each person's payoff increased with the group's lowest effort, but choosing more effort than the minimum incurred an extra cost. Everyone would earn more if everyone chose the highest level. Yet in seven large-group experiments, the minimum effort reached 1 within four rounds.
 
@@ -271,16 +267,16 @@ Commitment has a cost: the flexibility surrendered. A public promise to use one 
 
 ## Diagnose the obstacle before choosing the tool {#application-diagnose-the-obstacle-before-choosing-the-tool}
 
-The reporting dispute can now be separated into actionable problems. The rows of @tbl-strategic-structures identify obstacles that can coexist; each suggests a different first intervention.
+What is holding up the reporting change? Use @tbl-strategic-structures to decide what to ask each department. Several obstacles can coexist.
 
-| Obstacle | Evidence to look for | Possible response |
+| Obstacle | Evidence in the reporting dispute | First response |
 | --- | --- | --- |
-| Different expectations about the common choice | Each department assumes its own standard is the obvious answer. | Choose one standard explicitly and confirm that both understand the choice. |
-| Uncertainty about what others know | Both have received the plan, but neither knows whether the other received and understood it. | Review the plan together and make each team's acknowledgement visible to the other. |
-| Fear of acting alone | Both prefer the joint switch but doubt the other's readiness. | Set a shared launch condition or reduce the cost of a failed transition. |
-| Disagreement over benefits and burdens | Both want compatibility, but one bears more training or conversion costs. | Compare total gains and agree how to share transition costs. |
-| Unassigned or conflicting roles | Each waits for the other to act, or both claim the same decision right. | Name responsibilities and agree on a tie-breaker. |
-: Different coordination obstacles call for different responses {#tbl-strategic-structures}
+| Expectations | Each team assumes its own standard will prevail. | Choose one standard explicitly. |
+| Acknowledgment | Both received the plan. Neither knows if the other understood it. | Have each confirm the plan in front of the other. |
+| Readiness | Both prefer the switch but fear moving alone. | Agree on a joint launch condition. |
+| Costs | One team bears most of the conversion work. | Negotiate how to share training and conversion costs. |
+| Roles | Each waits for the other to transfer the records. | Assign the task and agree who resolves disputes. |
+: Five obstacles to a common reporting standard {#tbl-strategic-structures}
 
 Begin with a joint pilot that uses the same evaluation criteria and records costs for both departments. Agree on the decision rule before results are available, then specify who transfers the records, who trains staff, and what must be ready before launch. A review date creates a way to respond to evidence without making every temporary difficulty a reason to abandon the common plan. The rule should also remain understandable and open to challenge by the people expected to follow it.
 
@@ -300,23 +296,29 @@ At the next stalled meeting, separate three questions: “Which plan would work?
 
 []{#research-lens-dependence-without-a-changing-best-response}
 
-::: {.callout-note .research-lens icon=false collapse=true}
+:::: {.callout-note .research-lens icon=false collapse=true}
 ## Research Lens: dependence without a changing best response
 
-In the meeting game, your best response changes with the other person's choice. Strategic dependence can also exist when one action is best regardless of what the other player does. A **strictly dominant strategy** yields a higher payoff than every alternative against every strategy combination of the others.
+In the meeting game, your best response changes with the other person’s choice. Strategic dependence can also exist when one action is best regardless of what the other player does. A **strictly dominant strategy** yields a higher payoff than every alternative against every strategy combination of the others.
 
-The illustrative price-war matrix in @tbl-price-war shows the distinction. Its numbers represent profit units and omit many features of an actual market. Rao and colleagues (2000) examine how responses to price competition depend on such details of the competitive setting.
+Try a pricing game. Each firm earns 10 profit units if both charge a high price and 5 if both charge a low price. When prices differ, the low-price firm earns 15 and the high-price firm earns 2. Draw the four cells, putting Firm 1’s decisions in rows and its profit first in each pair. Mark each firm’s best response to each price its rival might choose.
+
+::: {.callout-tip icon=false collapse=true}
+## Check the pricing game
+
+Compare your entries with @tbl-price-war. These illustrative profits omit many features of actual markets. Rao and colleagues (2000) examine how responses to price competition depend on details of the setting.
 
 | Firm 1 \\ Firm 2 | High price | Low price |
 | --- | ---: | ---: |
 | **High price** | 10, 10 | 2, 15 |
 | **Low price** | 15, 2 | 5, 5 |
-: Illustrative price-war payoff matrix; Firm 1's payoff appears first {#tbl-price-war}
+: Profit pairs with Firm 1’s profit first {#tbl-price-war}
 
 Against a high price, Firm 1 earns 15 by choosing low rather than 10 by choosing high. Against a low price, it earns 5 rather than 2. Low strictly dominates high for both firms. Low–low is the unique Nash equilibrium, even though each firm's profit remains affected by its rival's action.
 
 Both firms would earn more at high–high, but an agreement to charge high prices would harm customers and may be unlawful. The firms' joint profit is not a measure of social welfare. [Chapter 25](25-cooperation-and-social-preferences.qmd#chapter-25-start) develops the incentive conflict in a Prisoner's Dilemma and examines what can sustain cooperation.
 :::
+::::
 
 [^ch24-knowledge-terminology]: Terminology varies across fields. Here, *mutual knowledge* means that every member of a specified group knows *X*; statements about what others know add higher-order levels. *Shared knowledge* sometimes names the same first-order condition (Herzig & Perrotin, 2020), but psychological research also uses it for a finite number of higher-order levels that fall short of common knowledge (De Freitas et al., 2019). *Public knowledge* often means that information is widely known or publicly available. Availability alone does not establish that everyone knows it. In formal models, a truthful public announcement can generate common knowledge when its reception and meaning are themselves commonly recognized. These terms should therefore be read according to the author's definitions, rather than treated as interchangeable labels.
 

@@ -122,7 +122,7 @@ Wanting also differs from habit. Feeling drawn to see another post describes a m
 
 ### The neural foundations of wanting and liking
 
-Berridge and Robinson (1998) reported that severe dopamine depletion disrupted rats' spontaneous feeding, yet positive reactions to sucrose delivered into the mouth remained. Their **taste-reactivity** measure recorded characteristic facial and mouth movements. These findings separate the motivation to obtain a reward from its hedonic impact. Mesolimbic dopamine pathways, which connect the midbrain with regions including the nucleus accumbens, contribute to reward pursuit.
+Dopamine is a chemical messenger that helps nerve cells communicate. Berridge and Robinson (1998) reported that severely reducing dopamine disrupted rats’ spontaneous feeding. Yet when the researchers delivered sucrose into the mouth, the rats still showed positive reactions. The researchers recorded characteristic facial and mouth movements, a measure called **taste reactivity**. How much the animals did to obtain food and how they responded to its taste could come apart.
 
 For the bedtime case, the distinction suggests two observations: how readily the student reaches for the next post and how enjoyable that post turns out to be. In @tbl-wanting-liking, compare the measures on those two sides. Effort spent obtaining a reward and pleasure when it arrives can give different answers.
 
@@ -132,9 +132,6 @@ For the bedtime case, the distinction suggests two observations: how readily the
 | :------- | :--------- | :--------- |
 | **Question** | How strongly am I drawn to pursue it? | How enjoyable is the experience? |
 | **Measures** | Approach, seeking, effort, and reported urges. | Pleasure ratings; positive taste reactions in animals. |
-| **Dopamine** | Supports the pull of reward cues and effort to obtain rewards. | Positive taste reactions can survive severe dopamine depletion. |
-| **Brain circuitry** | Distributed motivation networks, including mesolimbic pathways to the nucleus accumbens. | Hedonic hotspots in the accumbens shell and posterior ventral pallidum. |
-| **Opioids and endocannabinoids** | Can increase food intake and reward pursuit. | Can amplify positive taste reactions in particular hotspots. |
 | **Bedtime example** | “I want another post.” | “I am barely enjoying this.” |
 : Wanting and liking {#tbl-wanting-liking}
 
@@ -144,17 +141,17 @@ How can a phone draw the student’s attention before a single post appears? An 
 
 **Learning can bring reward pursuit forward in time.** Initially, the reward itself supplies the surprising news. With experience, its predictive cue supplies that news earlier, changing what the learner expects before the reward arrives. A cue can then draw attention to an approaching opportunity and motivate a learned response. For our student, the sight of the phone can make entertaining posts seem worth pursuing before the feed is opened. Where action matters, anticipating a reward allows preparation and timely effort; a cue that merely predicts an outcome provides no guarantee that the learner can control it.
 
-Panels A–C of @fig-reward-prediction-error-shift show these three patterns. Panel D adds an unexpected delay: firing falls when the reward fails to arrive on time, then rises when it finally appears (Hollerman & Schultz, 1998). The dip reflects a violated expectation about timing. A delay known in advance creates a different expectation. Zero on these curves represents baseline firing, so a flat line at reward delivery can accompany enjoyment of a fully expected reward.
+Read down the panels of @fig-reward-prediction-error-shift. In A the reward is a surprise. In B the learned cue predicts it. In C and D look at the same moment, when the reward was due. Firing dips in both cases. In D the reward then arrives late and firing rises (Hollerman & Schultz, 1998). The dip reflects a violated expectation about timing. A delay known in advance creates a different expectation. A flat line at the expected delivery time can accompany enjoyment of a fully predicted reward.
 
-![Reward prediction error: schematic changes in dopamine-neuron firing. Zero represents baseline dopamine-neuron firing (Schultz et al., 1997; Hollerman & Schultz, 1998).](../figures/reward-prediction-error-abcd.svg){#fig-reward-prediction-error-shift fig-alt="Four panels show schematic changes in dopamine-neuron firing over time. A stays at baseline after a cue that does not yet predict reward, then rises at the unexpected reward. B rises at the learned cue and shows little additional response at reward. C rises at the cue and falls below baseline when reward is omitted. D rises at the cue, dips when reward was due, and rises again when the delayed reward arrives. Baseline does not mean no dopamine." .phone-fit width=98%}
+![Schematic changes in dopamine-neuron firing relative to baseline, marked zero (Schultz et al., 1997; Hollerman & Schultz, 1998).](../figures/reward-prediction-error-abcd-reading.svg){#fig-reward-prediction-error-shift fig-alt="In A firing rises at an unexpected reward. In B it rises at the learned cue and changes little at reward. In C and D it rises at the cue and dips at the same expected delivery time. In C the reward never arrives. In D firing rises again when the delayed reward arrives. Zero means baseline firing." .phone-fit .reading-chart}
 
-A brief dip can help revise a learned prediction. Chang and colleagues (2016) briefly inhibited dopamine neurons in rats when a reward arrived; the animals subsequently responded less to the cue predicting it. This supports a learning role for decreases in dopamine-neuron activity: they can help weaken an expectation and influence later behavior, without necessarily motivating a harder search for the missing reward or specifying which alternative action to take.
+A brief dip can help revise a learned prediction. The [research lens on changing expectations](#reward-learning-evidence) describes how researchers tested this possibility.
 
 []{#learning-actions-that-earn-rewards}
 
-These signals help answer a practical question: how do we learn what to do to obtain a reward again? An outcome that is better than expected can increase the learned value of the action that preceded it. Across repeated choices, this updating can favor actions that more reliably produce rewarding outcomes. In a human experiment, Pessiglione and colleagues (2006) asked participants to choose between symbols associated with different chances of monetary gains or losses. Participants given L-DOPA, which enhances dopamine function, chose the more rewarding option more often than participants given haloperidol, which blocks dopamine receptors. The difference concerned obtaining gains rather than avoiding losses. Better reward-guided choices were not accompanied by a significant difference in reported mood.
+These signals help answer a practical question: how do we learn what to do to obtain a reward again? An outcome that is better than expected can increase the learned value of the action that preceded it. Across repeated choices, this updating can favor actions that more reliably produce rewarding outcomes. In a human experiment, Pessiglione and colleagues (2006) asked participants to choose between symbols associated with different chances of monetary gains or losses. Participants given levodopa, which enhances dopamine function, chose the more rewarding option more often than participants given haloperidol, which blocks dopamine receptors. The difference concerned obtaining gains rather than avoiding losses. Better reward-guided choices were not accompanied by a significant difference in reported mood.
 
-Learning which action pays off and becoming willing to perform it are related tasks. In rats, Hamid and colleagues (2016) found that experimentally changing dopamine signals affected both willingness to work for rewards and subsequent action choices. Dopamine can therefore contribute to pursuing a valued outcome and learning how to reach it. Such learning can occur through repeated experience without consciously working out a strategy. Deliberate comparison can also help a person distinguish a useful action from something that merely happened before a good outcome.
+A student can learn to repeat an action without knowing which part of the routine made the difference. How could the student find out?
 
 Consider the student who puts the phone away, reads a few pages, and discovers that the evening feels more restful. Noticing that benefit gives the alternative something to offer at the next bedtime. The student can also examine what helped: the book, the phone's location, or beginning earlier. **A rewarding result gives a reason to return; examining the sequence helps identify what to repeat.** [Chapter 39](39-behavior-design.qmd#celebrate-small-progress) considers immediate recognition as a practical way to acknowledge a small beginning. Whether that practice helps repetition is a question about behavior; it cannot be inferred from dopamine research alone.
 
@@ -176,7 +173,7 @@ In a skill task, getting closer to a target may provide useful feedback. On a sl
 
 Learning what predicts a reward is only part of the story: obtaining it may require work. Salamone and colleagues (1991) gave rats a choice between pressing a lever for preferred food and eating less-preferred chow freely available nearby. Reducing dopamine signaling in the **nucleus accumbens** shifted behavior toward the freely available chow. The rats still sought and ate food, but allocated less behavior to the more demanding route. Here, reduced dopamine signaling changed willingness to work; the brief prediction-error dip discussed earlier can instead help revise what a cue predicts. The timing and location of the change matter for its behavioral effect.
 
-Dopamine therefore contributes both to learning about rewards and to mobilizing effort to obtain them. These functions need not share one signal: Mohebi and colleagues (2019) found that dopamine release in the accumbens tracked changing reward expectations even when the firing of the recorded dopamine cells did not change correspondingly. Calling dopamine the “happiness of pursuit” would still confuse motivation with pleasure; an insistent urge can be unpleasant.
+What someone has learned about a reward, how hard they will work to get it, and how much they enjoy it are three different questions. An insistent urge can itself be unpleasant.
 
 The [research lens on delay and effort](#research-delay-progress-effort) separates waiting longer from getting closer to a reward, and explains why a rising dopamine signal is not evidence that delay itself is motivating.
 
@@ -232,7 +229,7 @@ Access makes a difference. At home, when cola is not readily available, the urge
 I could also use drowsiness as a prompt to begin a small exercise habit: “When I feel drowsy at home, I will do one push-up.” But the setting matters. One push-up is a small physical task, yet doing it in a restaurant would feel awkward. There, ordering sparkling water is a much easier response. A replacement needs to fit the place in which the cue occurs, as well as the behavior I want to change.
 :::
 
-An episode already underway needs a different plan. The student might decide: **“If I notice ‘one more’ after my planned stopping point, I close the feed and put the phone at its charging place.”** This interrupts scrolling once it has started. The bedtime plan rehearses a new beginning. In either case, the replacement action can be carried out while the wish to see another post is still present; the BRAIN practice below can help create that pause.
+An episode already underway needs a different plan. The student might decide: **“If I notice ‘one more’ after my planned stopping point, I close the feed and put the phone at its charging place.”** This interrupts scrolling once it has started. The bedtime plan rehearses a new beginning. In either case, the replacement action can be carried out while the wish to see another post is still present. The [brief practice below](#observing-an-urge-with-brain) can help create that pause.
 
 The same approach applies to interaction. A manager whose defensive replies follow a colleague's questioning tone might rehearse asking for one concrete example before explaining. The cue becomes an opportunity to practice curiosity. [Chapter 39](39-behavior-design.qmd#implementation-intentions) develops these plans into a broader method for testing and maintaining behavior change.
 
@@ -258,24 +255,23 @@ Ancient Chinese tradition offers a memorable image. In the *Book of Documents*, 
 
 The contrast invites a different question: where can this go? Applied to an urge, the move is to give sensations room to change while guiding the next action. The “channel” is a sequence of noticing, allowing, and choosing; it need not run through the behavior the urge proposes. **You can allow the urge and redirect the action.** The sensations can change while you continue with something you have chosen to do.
 
-This also matters in communication. When another person is upset, listening and checking that you can accurately restate their concern can make a difficult issue easier to discuss. [Connection](34-connection.qmd#replace-mind-reading-with-verified-understanding) develops that approach. Here, BRAIN gives the individual a practical way to make room for their own experience.
+This also matters in communication. When another person is upset, listening and checking that you can accurately restate their concern can make a difficult issue easier to discuss. [Connection](34-connection.qmd#replace-mind-reading-with-verified-understanding) develops that approach. The same willingness to listen can help when the difficult feeling is your own.
 
 ### Observe an urge with BRAIN {#observing-an-urge-with-brain}
 
 []{#optional-practice-observing-an-urge-with-brain}
 
-The classroom practice **BRAIN** gives the pause a simple structure: **Breathe, Recognize, Allow, Investigate, and Non-identify**.[^ch21-brain] Try it with a mild everyday urge, such as the student's wish for one more post. The prompts in @tbl-20-brain move from noticing the impulse to choosing a response.
+[]{#tbl-20-brain}
 
-| Step | Prompt |
-| --- | --- |
-| **B — Breathe** | Take one breath before acting. |
-| **R — Recognize** | Name the feeling or impulse you notice. |
-| **A — Allow** | Let it be present without obeying it or forcing it away. |
-| **I — Investigate** | Briefly notice the sensations and what the action seems to offer. |
-| **N — Non-identify** | “This urge does not define me.” Choose your next action. |
-: Prompts for observing an urge {#tbl-20-brain}
+Try the classroom exercise **BRAIN** with a mild everyday urge, such as the student’s wish to read one more post.[^ch21-brain]
 
-Keep the investigation brief. The student notices the reaching hand, names the urge, then puts the phone at its charging place and picks up the prepared book. The exercise leads into a chosen action. If the urge remains, that is information about the experience, rather than evidence that the exercise must be repeated until the feeling disappears.
+- **B**reathe. Take one breath before acting.
+- **R**ecognize. Name the impulse.
+- **A**llow. Let the feeling be present without obeying it or forcing it away.
+- **I**nvestigate. Briefly notice the sensations and what the action seems to offer.
+- **N**on-identify. “This urge does not define me.” Choose your next action.
+
+The student notices the reaching hand and names the urge. The feeling may linger. The student can still put the phone at its charging place and pick up the book set out for bedtime.
 
 Try keeping one short record. Write the time and what you notice now. At the next change, record whether the urge intensified, eased, stayed steady, or returned, and which action you chose. An urge can persist while you make a decision about what to do.
 
@@ -298,12 +294,14 @@ One lapse also need not erase earlier learning. Lally and colleagues (2010) foun
 ::: {.callout-note .loop-location icon=false}
 ## Where this chapter enters the loop
 
-Past learning can make a familiar setting retrieve an action with little fresh comparison of its consequences. The decision map helps us ask how that learned response interacts with what we predict, value, and choose. Changing the setting, rehearsing a response, and observing its consequences can help build a different pattern for the next encounter.
+Past learning can make a familiar setting retrieve an action with little fresh comparison of its consequences. How does that learned response interact with what we predict, value, and choose? Changing the setting, rehearsing a response, and observing its consequences can help build a different pattern for the next encounter.
 :::
 
 ## Practice Lab
 
-Return to the mild, everyday behavior you recalled at the beginning. Build an observation record for two or three episodes; alternatively, compare opening a feed to find a specific update with opening it on getting into bed and then continuing to scroll.
+Return to the mild, everyday behavior you recalled at the beginning, or use the bedtime case. Before recording two or three episodes, choose what you most want to change.
+
+For the student, count **feed openings per bedtime**, including nights with none. To see whether the student stops sooner, record **minutes of scrolling per opening** on nights when the feed opens. To find out whether the student **sleeps longer**, record sleep separately. Which measure would you choose? The student might open the feed half as often but scroll twice as long each time. Even an evening free of scrolling can end in a late night.
 
 1. **Reconstruct the sequence.** What happened just before the action, what did the person do, and what changed immediately afterward?
 2. **Separate attraction from pleasure.** What did the action seem to offer, and what did it actually provide? Record an urge only if one was noticed.
@@ -313,7 +311,7 @@ Return to the mild, everyday behavior you recalled at the beginning. Build an ob
 6. **Practice at the next opportunity.** Carry out the replacement when the cue occurs. If a mild urge intervenes, use BRAIN briefly, then choose your response. Record what you did and whether it served your goal, even if some wanting remained.
 7. **Recover after a lapse.** Describe the action and its consequence without judging your character. Identify the cue or need involved, make one concrete adjustment, and resume at the next workable opportunity.
 
-Conclude with one explanation the observations support and one alternative they cannot yet exclude. Bring the cue and response you observed to [the change plan in Chapter 39](39-behavior-design.qmd#one-primary-workflow).
+Compare what happened on your chosen measure with what you expected. Give one explanation the observations support and one alternative they leave open. Bring your cue, response, and measure to [the change plan in Chapter 39](39-behavior-design.qmd#one-primary-workflow).
 
 ## Take it forward
 
@@ -338,13 +336,19 @@ Optional viewing: [B. F. Skinner Foundation operant-conditioning clip](https://w
 ::: {.callout-note .research-lens icon=false collapse=true}
 ## Research Lens: when the same reward delivers different news
 
+[]{#reward-learning-evidence}
+
 To make the principle concrete, imagine a monkey that expects one raisin after pressing a lever but suddenly receives two. The extra raisin is better than expected, producing a positive prediction error. If two raisins become the regular reward, the brief dopamine-neuron response at delivery diminishes as the new amount becomes expected. Returning to one raisin now produces a negative prediction error: the outcome is worse than the updated expectation. The same amount of food can therefore signal different news as expectations change. This updating of expectations differs from habituation to a repeated stimulus.
+
+Can a brief dip in activity help weaken a prediction? Chang and colleagues (2016) briefly inhibited dopamine neurons in rats when a reward arrived. The animals subsequently responded less to the cue predicting the reward. A decrease in activity can contribute to learning without telling the animal which alternative action to take.
 
 The scale of the signal can adjust too. Tobler, Fiorillo, and Schultz (2005) found that dopamine-neuron responses adapted to both the expected reward and the variability of possible rewards. Neural sensitivity to a reward difference was greater within a narrow range than within a wide one. This **adaptive coding** helps preserve sensitivity across different reward ranges.
 :::
 
 ::: {.callout-note .research-lens icon=false collapse=true}
 ## Research Lens: where stimulation increases eating or pleasure
+
+Mesolimbic dopamine pathways connect the midbrain with regions including the nucleus accumbens and contribute to reward pursuit (Berridge & Robinson, 1998). What changes when researchers look specifically at pleasure?
 
 Rat studies have also identified **hedonic hotspots**: small brain regions where particular forms of stimulation amplify positive reactions to a pleasant stimulus. Hotspots in the nucleus accumbens shell and posterior ventral pallidum interact in the enhancement of sweet liking through mu-opioid signaling (Smith & Berridge, 2007). Anandamide, an endocannabinoid made by the body, can enhance positive taste reactions in an accumbens hotspot (Mahler et al., 2007).
 
@@ -395,7 +399,7 @@ For the bedtime example, the useful question is what keeps the next swipe attrac
 ::: {.callout-note .research-lens icon=false collapse=true}
 ## Research Lens: what near-miss studies actually measure
 
-In an fMRI study of 22 people, Habib and Dixon (2010) found greater overlap between responses to near misses and wins in the group classified as pathological gamblers. That is evidence about a blood-oxygenation signal associated with brain activity, not a direct measurement of dopamine release. Near-miss responses also occur in people without gambling disorder (Clark et al., 2009).
+In a study using functional magnetic resonance imaging (fMRI) with 22 people, Habib and Dixon (2010) found greater overlap between responses to near misses and wins in the group classified as pathological gamblers. That is evidence about a blood-oxygenation signal associated with brain activity, not a direct measurement of dopamine release. Near-miss responses also occur in people without gambling disorder (Clark et al., 2009).
 
 Sescousse and colleagues (2016) found stronger striatal responses to near misses in 22 pathological gamblers than in 22 controls. However, their dopamine-receptor-blocking drug manipulation did not reliably alter those responses. This result leaves the specific dopamine mechanism unresolved.
 
@@ -418,7 +422,7 @@ These comparisons clarify the target of the BRAIN practice. As the Bowen and Mar
 
 [^ch21-stress-habits]: Schwabe and Wolf (2009) found that participants exposed to acute stress continued selecting an action whose food outcome had been devalued, consistent with reduced sensitivity to its current value. In two later experiments with 129 participants, Zwosta and colleagues (2025) found no evidence that acute stress strengthened habitual approach or avoidance responses. These studies manipulate stress, not self-blame, and do not establish a universal shift from goal-directed to habitual behavior.
 
-[^ch21-brain]: BRAIN here adapts the original RAIN sequence described by Brach (2021), with Breathe added and Non-identification shortened to Non-identify. It is a classroom exercise, not a validated treatment for addiction, withdrawal, or trauma.
+[^ch21-brain]: BRAIN here adapts the original RAIN sequence (Recognize, Allow, Investigate, and Non-identification) described by Brach (2021), with Breathe added and Non-identification shortened to Non-identify. It is a classroom exercise, not a validated treatment for addiction, withdrawal, or trauma.
 
 ## Chapter practice {#practice-c21}
 

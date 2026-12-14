@@ -4,11 +4,17 @@ comments: false
 
 # Part III Review {.unnumbered #part-3-review}
 
-An eight-year run of on-time deliveries is evidence a buyer can use. It also leaves open how rare a disruption might be and how costly it would be to go without a backup. Chapters 16–22 ask how to choose among consequences that differ in probability, timing, and importance to the people living with them.
+Would you take the secure job or join the venture? Chapters 16–22 follow that question from the risks you can describe today through the routines you would live with after choosing. A difference that barely shows up in an annual budget can recur every week.
 
 ## Transfer exercise
 
-A supplier has delivered on time for eight years. Identify one event that history may leave unseen and one outcome the team values enough to warrant a backup. State what further observation could change the decision.
+Now vary the offers. In this version the secure job and the new venture offer the same expected annual income. The venture could leave you without pay for three months and requires two evenings a week. Picture an ordinary Tuesday in each. What would you need to know about your cash reserve, your evenings and the chances of a delay? Identify one term you would ask to change and say what answer would reverse your choice.
+
+::: {.callout-tip icon=false collapse=true}
+## Check your reasoning
+
+A three-month gap may be manageable with savings until you allow for a rent deposit due next month. An evening may be easy to trade for a free morning, or it may be the only time you can care for a relative. A guaranteed first payment helps with one problem. A rotating schedule may help with the other. Explain which constraint matters in your case and check whether the other party can accommodate it. Equal expected income settles neither question.
+:::
 
 ## Practice questions {#practice-p03}
 

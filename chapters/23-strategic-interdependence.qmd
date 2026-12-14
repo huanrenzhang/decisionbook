@@ -79,7 +79,9 @@ To investigate a change of answer in the face task, record both the person's pri
 
 ## Anticipating how far others reason {#opening-puzzle-should-a-sophisticated-player-choose-zero}
 
-In a group of at least three people, everyone chooses a real number from 0 to 100. The person closest to two-thirds of the group's mean wins a fixed prize, shared equally in a tie. Choose your number before continuing.
+In a group of at least three people, everyone chooses a real number from 0 to 100. The person closest to two-thirds of the group’s mean wins a fixed prize, shared equally in a tie.
+
+**Write down your number privately.** What mean do you expect, and why? If you were playing first with a group of chief executives and then with a group of game theorists, would you change your choice? Record both predictions before reading on.
 
 The face task rewarded matching another person's answer. Here the target itself depends on everyone's answers, including yours. If the mean were 45, the target would be 30; if it were 30, the target would be 20. A number becomes a good choice through its relation to what the group chooses.
 
@@ -121,7 +123,9 @@ A **Nash equilibrium** is such a combination: each player's strategy is a best r
 
 In the meeting problem, suppose both people choose an accessible place and time where they can meet. Switching elsewhere alone would defeat their purpose. Many meeting arrangements could have this property, so identifying an equilibrium does not yet explain which one you and your new acquaintance will select. Likewise, several matching faces could satisfy the reward rule in the second exercise.
 
-The guessing game has a different endpoint. Under its specified rules, the unique Nash equilibrium is for everyone to choose zero (Nagel, 1995). If everyone else chooses zero, choosing zero shares the prize. Choosing a positive number raises the mean, but in a group of at least three it leaves the zero-choosers closer to the resulting target, so the deviation loses.
+In the guessing game, everyone choosing zero is a Nash equilibrium (Nagel, 1995). If everyone else chooses zero, choosing zero shares the prize. Choosing a positive number raises the mean, but in a group of at least three it leaves the zero-choosers closer to the resulting target. You would lose.
+
+This checks one combination. Could another set of fixed guesses also be an equilibrium? In a **pure-strategy equilibrium**, each player chooses a definite number and nobody can gain by switching alone. Under these rules, the only such equilibrium has everyone choosing zero. The [argument below](#guessing-game-uniqueness) shows why any other set leaves at least one player with a profitable change.
 
 []{#fig-level-k-reasoning-ladder}
 
@@ -163,7 +167,9 @@ For an exercise in model construction, watch the [strategic-interdependence scen
 
 ## Practice Lab
 
-Revisit the three examples in order. For the meeting problem, pair people who know little about one another and ask them to imagine being separated at a crowded event. Have each choose a place to wait independently, then compare the cues each expected the other to recognize. For the face task, give everyone the same set of labeled portraits, then compare private rankings with rewarded matching choices. For the guessing game, record an initial choice and prediction of the mean, then play five rounds with feedback.
+**On your own**, reopen the two predictions you made before seeing the group means. For each group, compare two-thirds of the observed mean with your intended choice. Which assumption about the players would you reconsider? Can you tell from the mean alone whether your number would have won if you had joined the game?
+
+**With a group**, revisit the three examples in order. For the meeting problem, pair people who know little about one another and ask them to imagine being separated at a crowded event. Have each choose a place to wait independently, then compare the cues each expected the other to recognize. For the face task, give everyone the same set of labeled portraits, then compare private rankings with rewarded matching choices. For the guessing game, record an initial choice and prediction of the mean, then play five rounds with feedback.
 
 Before revealing each result, ask participants what they expect others to do and why. Afterward, identify one change in behavior and develop two possible explanations. Propose a change in information or incentives that would make those explanations predict different choices. Knowing an equilibrium answer is less informative than being able to explain when it would help predict the people actually playing.
 
@@ -188,7 +194,7 @@ A numerical contrast makes the difference from a simple level-$k$ chain visible.
 
 @tbl-beauty-contest-groups reproduces selected guessing-game results from their Table II. The fitted $\tau$ values in this table were chosen to match the observed mean.
 
-| Participant pool | Sample size | Mean choice | Modal choice | Fitted $\tau$ |
+| Participants | *n* | Mean | Mode | Fitted τ |
 | --- | ---: | ---: | ---: | ---: |
 | Chief executives | 20 | 37.9 | 33 | 1.0 |
 | German students | 66 | 37.2 | 25 | 1.1 |
@@ -198,9 +204,18 @@ A numerical contrast makes the difference from a simple level-$k$ chain visible.
 | Caltech students | 42 | 23.0 | 35 | 3.0 |
 | Newspaper participants | 7,884 | 23.0 | 1 | 3.0 |
 | Game theorists | 136 | 19.1 | 0 | 3.7 |
-: Descriptive guessing-game results and fitted reasoning depths (Camerer et al., 2004, Table II) {#tbl-beauty-contest-groups}
+: Mean and modal choices and fitted reasoning depths by sample (Camerer et al., 2004, Table II) {#tbl-beauty-contest-groups}
 
 Substantial variation remains within these pools, and alternative beliefs can produce the same number. The close fitted means do not independently validate the model: they were the fitting target. A stronger test compares predictions against new choices or experimental changes on which rival explanations disagree.
+
+### Why no other set of fixed guesses works {#guessing-game-uniqueness}
+
+Suppose there are $n\geq3$ players, each choosing any real number from 0 to 100, with the closest players dividing the prize equally. Consider two possibilities.
+
+1. **Someone gets nothing.** Let $S$ be the sum of everyone else’s guesses. The player who lost can choose $x=2S/(3n-2)$. This number lies between 0 and 100 and hits the new target exactly, since $x=2(S+x)/(3n)$. Even a tie would give this player a share of the prize.
+2. **Everyone ties and the largest guess is positive.** The target is below the largest guess. Let $d$ be the distance from that guess to the target. Everyone else is also $d$ away. If one player with the largest guess moves down to the old target, the target moves down by just $2d/(3n)$, less than half of $d$. That player is now less than $d/2$ from the new target. Every other player is more than $d/2$ away from it. The player wins the whole prize.
+
+Only the all-zero tie survives both checks.
 
 The zero endpoint in the guessing game can also be approached through iterated elimination of weakly dominated high choices. The target cannot exceed $66\frac{2}{3}$; after excluding choices above that bound, the next upper bound is $44\frac{4}{9}$, then $29\frac{17}{27}$, and so on toward zero (Nagel, 1995). A weakly dominated choice never yields more than an alternative against the others' possible choices and yields less in at least some cases. This is a stronger assumption about what players rule out than simply saying that they want to win. [Chapter 24](24-coordination-and-focal-points.qmd#chapter-24-start) develops the comparison of strategies.
 
@@ -226,16 +241,16 @@ A high acquisition bid can also reflect a genuine strategic benefit. Suppose a t
 ::: {.callout-note .applied-module icon=false collapse=true}
 ## Applied module: market rules change the strategic game
 
-Buyers and sellers can stand to gain from trade yet fail to find acceptable terms. Compare @tbl-market-institutions: each rule changes who can act, what they observe, and how a price forms.
+Try a fish market with private buyer values and seller costs, extending the experimental-market tradition of Smith (1962). Use each rule in @tbl-market-institutions for one round with the same values and costs. Before trading, predict which rule will favor buyers, which will favor sellers and which will let more trades take place.
 
-| Institution | Basic rule | Strategic consequence to inspect |
+| Market | Who proposes a price? | When does a trade occur? |
 | --- | --- | --- |
-| Continuous double auction | Buyers and sellers submit and accept bids and asks during the trading period. | Rapid feedback can aid price discovery; timing and order visibility affect bargaining. |
-| Posted-offer market | Sellers post take-it-or-leave-it prices and buyers choose among them. | Search and substitutability affect sellers' pricing power. |
-| Call market | Orders are pooled and matched at a scheduled clearing time. | Pooling reduces continuous speed competition; clearing and rationing rules determine trades. |
-: Market institutions alter information, timing, and bargaining power {#tbl-market-institutions}
+| Continuous double auction | Buyers bid and sellers ask throughout the round. | A buyer accepts an ask or a seller accepts a bid. |
+| Posted offers | Sellers post take-it-or-leave-it prices. | A buyer accepts an available offer. |
+| Call market | Buyers and sellers submit orders before a deadline. | At the deadline, compatible orders are matched under an announced clearing and rationing rule. |
+: Three ways to trade the same fish {#tbl-market-institutions}
 
-A fish-market activity can assign private buyer values and seller costs, then vary supply across rounds, extending the experimental-market tradition of Smith (1962). Run the same underlying values under different trading rules. Compare prices, quantity, total surplus, and its division between buyers and sellers. Hold the economic environment as constant as possible so that differences can be traced to the rules under study.
+Compare prices, quantity, total surplus and its division between buyers and sellers. Which predictions held up? If everyone played the rounds in the same order, what might experience have changed?
 :::
 
 

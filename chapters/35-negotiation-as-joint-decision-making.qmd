@@ -15,9 +15,9 @@ aliases:
 > — Adam Smith, [*An Inquiry into the Nature and Causes of the Wealth of Nations*](https://www.gutenberg.org/files/3300/3300-h/3300-h.htm), 1776, Book I, ch. II
 :::
 
-[]{#a-supplier-says-no}A manufacturer asks a long-standing supplier to accept a large order at the current unit price and deliver it before a fixed production date. The supplier refuses. The buyer hears, “You do not value the relationship.” The supplier means, “At that date and batch size, accepting would displace higher-margin work and expose us to a penalty we cannot control.”
+[]{#a-supplier-says-no}A manufacturer asks a long-standing supplier to accept a large order at the current unit price and deliver it before a fixed production date. The supplier refuses.
 
-Pressing harder on price would leave the supplier’s capacity problem unresolved. Even a compromise price could produce an agreement the supplier cannot carry out on time. Before making another offer, the buyer needs to learn which parts of the request can change. Could a different batch size or delivery schedule give both sides a better outcome than walking away?
+What do you think the supplier is protecting? Write down your first explanation and the question you would ask before making another offer. What answer would change your mind?
 
 ::: {.callout-note .core-idea icon=false}
 ## Core Idea
@@ -34,7 +34,13 @@ Negotiation asks whether parties with different interests can construct an agree
 
 ## When a decision requires someone else's cooperation {#negotiation-and-interdependence}
 
-Negotiation begins when getting something you want requires a decision someone else is free to decline. The buyer can explain the production deadline, but only the supplier knows which other orders it would have to move. A question about capacity might change what the buyer can offer (Thompson et al., 2010). People negotiate salaries, household responsibilities, project resources, and supplier contracts. The parties have some reason to cooperate and some difference to resolve. A purchase can benefit both even though each additional euro of price benefits the seller at the buyer's expense.
+The buyer takes the refusal personally. After years of working together, shouldn’t this order be a priority? Imagine asking the supplier, “What would you have to move to deliver the whole order by Friday?”
+
+> We’d have to put another customer’s order on hold. We earn more on that work. And your penalty would apply even if the delay came from a shipment we don’t control.
+
+Now compare that reply with your first explanation. Paying more might compensate the supplier for some lost business. Would it give the supplier control over the incoming shipment? How much does the buyer actually need on Friday?
+
+Negotiation begins when getting something you want requires a decision someone else is free to decline. Learning what that person would give up can change what you propose (Thompson et al., 2010). In salary discussions, household decisions, project planning, and supply contracts, the parties can have good reasons both to cooperate and to disagree. A purchase can benefit both even though each extra euro of price benefits the seller at the buyer’s expense.
 
 Judge the result against what the parties could otherwise do. **Economic value** includes money, time, quality, risk, and opportunities. **Relational and reputational value** includes trust, willingness to work together again, and confidence that commitments will be honored. A favorable price can come with an unreliable promise; a pleasant conversation can end in an inferior deal. Evaluate these dimensions separately before deciding whether the negotiation succeeded.
 
@@ -54,35 +60,27 @@ Try the same distinction in a one-minute thumb-wrestling exercise. Each particip
 
 ## 1. Prepare the joint decision {#prepare-the-joint-decision}
 
-Suppose the supplier ends the call here. Could the buyer obtain enough stock elsewhere to keep production running? Could the supplier fill its capacity with other work? Both answers matter even if the two companies hope to stay together.
+Suppose the call ends here. Each party needs to know what it would do next. Its most attractive feasible course of action is its **best alternative to a negotiated agreement (BATNA)** (Fisher et al., 2011). Can the buyer obtain enough stock elsewhere to keep production running? Can the supplier fill its capacity with other work? In [Chapter 18](18-decisions-from-experience.qmd#worked-application-a-supplier-has-never-failed-us), another buyer had to decide whether to qualify a second source. The question here is whether a qualified supplier can actually deliver by Friday. A name on a list may offer little protection.
 
 ### What to find out before the next offer {#replace-performance-myths-with-design-questions}
 
 []{#fig-negotiation-architecture}
 
-Once each side has considered its alternatives, the buyer can prepare a different conversation. @tbl-bilateral-preparation separates what each side needs from what it could vary and what it still has to verify (Raiffa, 1982; Lax & Sebenius, 1986; Thompson, 2015).
+The supplier’s reply gives the buyer a reason to consider a split delivery. It leaves several questions open. Would moving half the order still displace the other customer? Who could authorize a change to the penalty? Use @tbl-bilateral-preparation to distinguish what the parties have said from what each still needs to check (Raiffa, 1982; Lax & Sebenius, 1986; Thompson, 2015).
 
-| Question | Buyer | Supplier |
+[]{#tbl-30-1}
+
+[]{#tbl-negotiation-gateway-map}
+
+| What do we know? | Buyer | Supplier |
 | --- | --- | --- |
-| What has to work? | Obtain enough supply on a date that protects production. | Make a commitment that available capacity can support. |
-| What could change? | Ask whether urgent quantities can be separated from the rest. | Consider splitting the delivery and pricing the urgent commitment separately. |
-| What must be checked before committing? | Check the actual production requirement and who can authorize a revised offer. | Check capacity, other commitments and who can approve the schedule. |
-: A preparation record for the buyer and supplier {#tbl-bilateral-preparation}
-
-
-The buyer can use @tbl-30-1 to check its preparation. For instance, if walking away now looks preferable to the proposed deal, treating agreement as the only successful outcome would give the buyer a reason to accept too little.
-
-| Myth | Hidden cost | Replacement question |
-| --- | --- | --- |
-| “Good negotiators are tough.” | Toughness can destroy information and value. | What process protects interests and learning? |
-| “The other side's gain is my loss.” | Compatible interests and useful trades go undiscovered. | Which issues really involve opposed interests? |
-| “Good negotiators are born.” | Experience is mistaken for a skill that cannot be developed. | Which behavior will I practice and obtain feedback on? |
-| “Intuition is enough.” | Confidence substitutes for checking alternatives and assumptions. | What evidence supports my target and my account of their interests? |
-| “Success means reaching agreement.” | A deal can be worse than walking away. | Is this agreement better than our best alternative? |
-| “Compromise is the ideal.” | Splitting positions can miss compatible interests. | What do the parties value differently? |
-| “Negotiation begins at the table.” | Alternatives, stakeholders, and standards are left undeveloped. | What can be improved before the conversation? |
-| “Signing ends the negotiation.” | Implementation and adaptation are ignored. | How will the agreement be governed, reviewed, and repaired? |
-: Negotiation myths and replacement questions {#tbl-30-1}
+| Stated terms and constraints | Wants the whole order by Friday at the current price. | Reports more profitable work would be displaced and a penalty could apply to delays beyond its control. |
+| Hypothesis to test | Would half the order keep production running? | Would a smaller first batch fit the schedule? |
+| Alternative to check | Verify stock and a second source’s price and date. | Confirm which work could be kept without the deal. |
+| Evidence to request | First-run requirements and extra freight costs | Capacity schedule and responsibility for delays |
+| Approval | Who can approve extra freight or a revised penalty? | Who can reserve capacity and commit to the new date? |
+| Follow-through | Who confirms receipt or reports a shortfall? | Who confirms dispatch or reports a delay? |
+: Preparing for the next conversation {#tbl-bilateral-preparation}
 
 ### Focus on interests, not positions {#soft-hard-principled-negotiation}
 
@@ -92,41 +90,19 @@ The buyer’s deadline and the supplier’s refusal look incompatible while each
 
 This practical approach is often called **principled negotiation**: separate the people from the problem, **focus on interests, not positions**, develop options for mutual gain, and evaluate proposals against defensible criteria (Fisher et al., 2011).
 
-The choice between being soft and being hard is misleading. A buyer who accepts an unworkable schedule to preserve the relationship has not solved the problem; neither has a buyer who threatens the supplier into promising the impossible. @tbl-negotiation-principled contrasts those approaches with negotiating on the merits.
+[]{#tbl-negotiation-principled}
 
-| Soft positional bargaining | Hard positional bargaining | Principled negotiation |
-| --- | --- | --- |
-| Participants are friends. | Participants are adversaries. | Participants are problem-solvers. |
-| The goal is agreement. | The goal is victory. | The goal is a wise outcome reached efficiently and amicably. |
-| Make concessions to cultivate the relationship. | Demand concessions as a condition of the relationship. | Separate the people from the problem. |
-| Be soft on the people and the problem. | Be hard on the people and the problem. | Be soft on the people, hard on the problem. |
-| Trust others. | Distrust others. | Proceed independently of trust. |
-| Change your position easily. | Dig into your position. | **Focus on interests, not positions.** |
-| Make offers. | Make threats. | Explore interests. |
-| Disclose your bottom line. | Mislead about your bottom line. | Avoid a rigid bottom line; assess proposals against your alternatives. |
-| Accept one-sided losses to reach agreement. | Demand one-sided gains as the price of agreement. | Invent options for mutual gain. |
-| Search for the single answer the other side will accept. | Search for the single answer you will accept. | Develop multiple options to choose from; decide later. |
-: Soft, hard, and principled negotiation, adapted from Fisher et al. (2011) {#tbl-negotiation-principled}
+A buyer who accepts an unworkable schedule to preserve the relationship has given up too much. A buyer who pressures the supplier into promising the impossible has the same delivery problem. Both could instead check the production plan and ask the supplier to price two feasible schedules. The comparison gives them a reason to choose one and a basis for declining both.
 
-The comparison's advice to avoid a rigid bottom line does not mean abandoning a walk-away threshold. A fixed price demand can obstruct discovery, while a carefully assessed alternative protects you from an agreement that leaves you worse off. Evaluate the whole package against that alternative and use defensible criteria to assess its terms. Chapter 36 develops that distinction.
+Suppose half the order can arrive later. Does the smaller rush order still displace profitable work? If it does, the supplier needs to compare what it earns on the revised order with what it would earn by keeping the other work. The buyer needs to compare the cost of both shipments, any extra time and the remaining risk of delay with the cost of its best available alternative. A split can reduce the rush and still leave one side better off walking away.
 
-Use @tbl-negotiation-gateway-map to turn preparation into decisions about what can be varied, which standards apply, and who can commit and implement the agreement:
-
-| Element | Supplier question |
-| --- | --- |
-| Alternatives | What will each party do without agreement? |
-| Interests | Why do price, date, capacity, and certainty matter? |
-| Issues | What can be varied, added, staged, or made contingent? |
-| Standards | Which market, cost, quality, or fairness criteria are relevant? |
-| Authority | Who can commit each organization? |
-| Implementation | What must happen after signature for value to exist? |
-: The gateway map for a negotiation {#tbl-negotiation-gateway-map}
+A firm limit on what the buyer can afford need not commit it to a fixed price demand. An offer that includes a delivery guarantee can be worth more than one that leaves the buyer bearing the cost of delay. [Chapter 36](36-distributive-negotiation.qmd#worked-reservation-values) asks how to value that difference.
 
 ## 2. Interact: learn, propose, and protect
 
 []{#claiming-and-creating-value}
 
-Suppose the buyer can accept half the order later, freeing the supplier from the costly rush. That change may improve the deal for both sides. **Creating value** means finding such changes by using differences in priorities, timing, forecasts, risk tolerance, or capabilities. The parties must still decide who receives the gains; **claiming value** concerns that division. The two tasks create a difficulty: disclosing that an early batch is essential could reveal a useful trade, but also invite a higher price. Lax and Sebenius (1986) call this the negotiator’s dilemma.
+If a split delivery frees the capacity the supplier needs and keeps the buyer’s line running, both may gain. **Creating value** means finding changes like this by using differences in priorities, timing, forecasts, risk tolerance, or capabilities. **Claiming value** concerns how the parties divide those gains. Telling the supplier which batch is essential could reveal the trade. It could also invite a higher price. Lax and Sebenius (1986) call this the negotiator’s dilemma.
 
 Do not solve that dilemma by revealing everything or nothing. Prepare alternatives and limits, then share interests and priorities reciprocally, in stages, and at the level needed to test a trade. [Distributive Negotiation](36-distributive-negotiation.qmd#chapter-36-start) develops alternatives and limits; [Integrative Negotiation](37-integrative-negotiation.qmd#chapter-37-start) develops discovery and package construction; [Designing Better Agreements](38-designing-better-agreements.qmd#chapter-38-start) turns the package into operating terms.
 
@@ -174,36 +150,26 @@ The buyer may treat the supplier’s silence as refusal and improve the offer, w
 
 Individualism emphasizes personal autonomy and individual goals; collectivism emphasizes obligations and goals connected to an ingroup. These orientations can change what a negotiator is trying to protect. An individually attractive offer may be unacceptable if it breaches an obligation to colleagues or relatives. Conversely, an appeal to team welfare may fail if the person's evaluation and rewards depend on individual performance. Culture research connects these orientations with negotiation goals and the exchange of information (Brett, 2000; Gunia et al., 2016).
 
-Use the contrasts in @tbl-negotiation-cultural-goals to identify questions about this counterpart. They describe possible orientations, not two mutually exclusive kinds of person. Ingroup cooperation can coexist with strong competition against outsiders, as discussed in [Culture, Personality, and Identity](29-culture-personality-and-identity.qmd#chapter-29-start).
+[]{#tbl-negotiation-cultural-goals}
 
-| Topic | Greater emphasis on individual autonomy | Greater emphasis on group obligations | Question for the negotiation |
-| --- | --- | --- | --- |
-| Goals and gains | Personal achievement and own outcomes | Outcomes for the family, team, or organization | Whose approval and benefit must this package secure? |
-| Expression and well-being | Personal preferences and self-expression | Effects of one's actions on other members | Can concerns be expressed directly or more effectively in private? |
-| Rewards | Individual contribution and accountability | Group achievement and shared responsibility | Who receives credit, payment, and blame? |
-| Rights and obligations | Individual entitlements are prominent in the justification | Collective obligations are prominent in the justification | Which actual legal rights and organizational duties apply? |
-| Conflict resolution | Explicit procedures and an independent decision-maker may be attractive | Relationship-based discussion or an insider may be attractive | Which procedure do both parties regard as legitimate? |
-| Trust | Personal assurances may be supplemented by impersonal safeguards | Membership, introductions, and relationship history may carry greater weight | What would provide a credible basis for trust here? |
-: Turning individualism–collectivism contrasts into negotiation questions {#tbl-negotiation-cultural-goals}
-
-Establish which legal protections, dispute procedures, and relationships the parties actually rely on. Ask what would make an unfamiliar counterpart trustworthy and whose interests the negotiator is authorized to represent.
+Ingroup cooperation can coexist with strong competition against outsiders. As [Chapter 29](29-culture-personality-and-identity.qmd#chapter-29-start) illustrates, a general cultural orientation leaves open whose interests this negotiator represents and what would make a promise credible to them.
 
 #### Power distance: who can speak and commit?
 
 Power distance concerns the acceptance of unequal authority and status. Egalitarian norms favor a more equal voice; hierarchical norms give greater weight to rank and role. The consequences appear in who may challenge a proposal, who attends the meeting, and whether the people discussing terms can approve them (Brett, 2000; Brett & Okumura, 1998).
 
-The practical contrasts in @tbl-negotiation-status-authority help prevent a promising discussion from being mistaken for an authorized agreement.
+Suppose a junior specialist knows whether the supplier can deliver on Friday and a senior sponsor can approve a revised contract. Use @tbl-negotiation-status-authority to decide whom to consult before treating a promising discussion as an agreement.
 
-| Process question | More egalitarian norm | More hierarchical norm |
-| --- | --- | --- |
-| Who may speak? | Participants can challenge proposals across ranks | Challenges may need to follow rank or be raised privately |
-| Where does bargaining power come from? | Alternatives, information, and expertise may be especially salient | Formal position and status may carry additional weight |
-| Who resolves disagreement? | Participants may be expected to work it out directly | A superior or designated authority may need to intervene |
-| Who should represent each side? | Different ranks may negotiate directly | Matching seniority or explicitly authorizing a representative may matter |
-| When is a decision final? | Delegated authority may allow commitment at the table | Several approval levels may remain after tentative agreement |
-: Status norms and the design of decision authority {#tbl-negotiation-status-authority}
+| What to establish | A question for the next conversation |
+| --- | --- |
+| Feasibility | Who can show us where the Friday batch fits in the schedule? |
+| Dissent | Could the specialist flag a conflict in this meeting, or would a private check help? |
+| Interests | Who benefits from a faster delivery, and who gets credit or bears the cost? |
+| Authority | Which terms can the sponsor approve, and whose further consent is needed? |
+| Dispute procedure | If the cause of a delay is disputed, which procedure would both parties trust? |
+: Checking knowledge, voice and authority in the supplier negotiation {#tbl-negotiation-status-authority}
 
-Neither set of norms guarantees how authority is delegated. Confirm names, roles, mandates, and remaining approvals. A junior specialist may know whether delivery is feasible while lacking authority to promise it; a senior sponsor may have authority while needing the specialist's knowledge. Design a process that brings both into the decision. Chapter 38 carries these questions into meeting protocol, contract meaning, and implementation.
+Confirm actual roles, legal protections and remaining approvals. A job title alone tells us little about the specialist’s freedom to object or the sponsor’s authority to commit.
 
 ## 3. Implement and learn
 
@@ -214,7 +180,7 @@ Preparation establishes what you can accept; searching across differences improv
 
 ## Practice Lab
 
-Prepare a one-page joint-decision map for the supplier case. List both parties, stated positions, plausible interests, negotiable issues, alternatives, standards, decision authority, information to ask for, information safe to reveal, possible value-creating differences, and implementation risks. Produce one opening question for each missing element and one condition under which walking away is better than agreement.
+Use @tbl-bilateral-preparation as a starting point for the supplier case. Mark what each side has said and what you have inferred. Choose one conjecture about the other side that could change the deal. Write a question to test it and a fact you could share in return. Compare a split delivery with the best available alternative for each party. If you lack the information to do so, say exactly what you would need to learn before accepting.
 
 Before comparing maps, each partner writes what success means for their role. Compare economic gains, the relationship, and obligations to people outside the room. Then rehearse one minute of the conversation: give a reason, ask a diagnostic question, and summarize the response. An observer records whether each reply supplied new information or merely repeated a position. Use that record to revise the next attempt.
 

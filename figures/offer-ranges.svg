@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="586" viewBox="0 0 360 293" data-layout="compact" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Opening offers relative to $100</title><desc id="desc">A $100 point, ranges of $80 to $100, $90 to $110 and $100 to $120, and a $120 point offer.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<line x1="136" y1="42" x2="136" y2="252" stroke="#d6e0e6" stroke-width="1.2" stroke-dasharray="none"/>
+<text x="136" y="29" font-size="14" fill="#17324d" text-anchor="middle" font-weight="400">$80</text>
+<line x1="184.5" y1="42" x2="184.5" y2="252" stroke="#d6e0e6" stroke-width="1.2" stroke-dasharray="none"/>
+<text x="184.5" y="29" font-size="14" fill="#17324d" text-anchor="middle" font-weight="400">$90</text>
+<line x1="233" y1="42" x2="233" y2="252" stroke="#405c71" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="233" y="29" font-size="14" fill="#17324d" text-anchor="middle" font-weight="700">$100</text>
+<line x1="281.5" y1="42" x2="281.5" y2="252" stroke="#d6e0e6" stroke-width="1.2" stroke-dasharray="none"/>
+<text x="281.5" y="29" font-size="14" fill="#17324d" text-anchor="middle" font-weight="400">$110</text>
+<line x1="330" y1="42" x2="330" y2="252" stroke="#d6e0e6" stroke-width="1.2" stroke-dasharray="none"/>
+<text x="330" y="29" font-size="14" fill="#17324d" text-anchor="middle" font-weight="400">$120</text>
+<text x="11" y="69" font-size="15" fill="#17324d" text-anchor="start" font-weight="400">Point offer</text>
+<line x1="233" y1="64" x2="233" y2="64" stroke="#176889" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="233" cy="64" r="6" fill="#b44b25" stroke="white" stroke-width="1"/>
+<text x="11" y="111" font-size="15" fill="#17324d" text-anchor="start" font-weight="400">Backdown</text>
+<line x1="136" y1="106" x2="233" y2="106" stroke="#176889" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="136" cy="106" r="6" fill="#176889" stroke="white" stroke-width="1"/>
+<circle cx="233" cy="106" r="6" fill="#176889" stroke="white" stroke-width="1"/>
+<text x="11" y="153" font-size="15" fill="#17324d" text-anchor="start" font-weight="400">Bracketing</text>
+<line x1="184.5" y1="148" x2="281.5" y2="148" stroke="#176889" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="184.5" cy="148" r="6" fill="#176889" stroke="white" stroke-width="1"/>
+<circle cx="281.5" cy="148" r="6" fill="#176889" stroke="white" stroke-width="1"/>
+<text x="11" y="195" font-size="15" fill="#17324d" text-anchor="start" font-weight="400">Bolstering</text>
+<line x1="233" y1="190" x2="330" y2="190" stroke="#176889" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="330" cy="190" r="6" fill="#176889" stroke="white" stroke-width="1"/>
+<circle cx="233" cy="190" r="6" fill="#176889" stroke="white" stroke-width="1"/>
+<text x="11" y="237" font-size="15" fill="#17324d" text-anchor="start" font-weight="400">Higher point</text>
+<line x1="330" y1="232" x2="330" y2="232" stroke="#176889" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="330" cy="232" r="6" fill="#b44b25" stroke="white" stroke-width="1"/>
+<text x="233" y="277" font-size="15" fill="#17324d" text-anchor="middle" font-weight="700">Offer per person</text>
+</svg>

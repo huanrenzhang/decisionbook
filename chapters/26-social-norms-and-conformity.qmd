@@ -16,7 +16,15 @@ aliases:
 > — Ralph Waldo Emerson, [“Self-Reliance”](https://www.gutenberg.org/cache/epub/16643/pg16643-images.html), 1841
 :::
 
-At the company that made your friend’s folding e-bike, the head of sales opens a meeting with the news you heard at lunch. “The first batch sold out in a day. I think we should give it a production line.” That line currently makes the company’s dependable commuter bike. The factory manager knows how small the first batch was. The colleague who handles preorders can see how many people have paid a deposit for the next one. Before either of them speaks, heads start to nod.
+[]{#private-production-forecast}
+
+At lunch you were considering buying shares in the company that made your friend’s folding e-bike. The first batch sold out in a day. Now imagine it’s Monday morning and you’re a member of the company’s production team. You have a say in what the factory makes next.
+
+For this exercise, suppose the company can fill up to 80 firm orders for folding bikes by the advertised delivery date. Giving the commuter bike line to folding bikes for the next run would allow earlier shipments and free up capacity next month. It would also delay 12 commuter bikes the company has promised to deliver.
+
+**Before anyone speaks**, date a private note. How many firm orders for folding bikes do you expect by Friday at the current price and advertised delivery date? Would you keep the commuter schedule or switch the line? If you need more information to answer either question, write down what you need. “I need the size of the first batch” is a useful start.
+
+The head of sales opens the meeting. “The first batch sold out in a day. I think we should give it a production line.” The factory manager knows how small the first batch was. The colleague who handles preorders can see how many people have paid a deposit for the next one. Before either of them speaks, heads start to nod.
 
 One person at the table takes those nods as a sign that colleagues have seen strong orders. Another has doubts and lets the proposal pass without a word. From the head of the table, those responses look much the same. What could the team learn by asking each person separately?
 
@@ -30,7 +38,7 @@ Other people can provide information we could not obtain alone. Their agreement 
 
 - Explain how informational and normative influence shape conformity, and distinguish changes in private belief from public compliance.
 - Separate information about what people do from what they approve, and explain how public behavior can conceal private beliefs or amplify an early judgment.
-- Redesign one meeting or norm message so private evidence is elicited before public influence begins.
+- Redesign a meeting to preserve independent judgments and assess how a norm message might affect its intended audience.
 
 ## Learning from other people's choices {#other-people-as-living-data}
 
@@ -49,23 +57,25 @@ People often learn selectively from prestigious, successful, similar, or numerou
 
 Sherif's autokinetic studies asked people to estimate the apparent movement of a stationary light in darkness. Individual estimates varied; group estimates converged (Sherif, 1936). Under ambiguity, other judgments provided information and a shared norm emerged.
 
-Asch’s line-judgment studies made the answer much easier to see. Try the task in @fig-asch-line-comparison. Which line matches the target? Now imagine hearing everyone before you answer B. Would you change your judgment, your public answer, or both?
+Asch’s line-judgment studies made the answer much easier to see. Try the task in @fig-asch-line-comparison. Which line matches the target? Write down your choice before reading on.
 
-![An Asch-style line comparison: which comparison line matches the target? Choose before imagining a unanimous group answering B.](../figures/asch-line-comparison.svg){#fig-asch-line-comparison fig-alt="A target vertical line appears beside comparison lines A, B, and C. A is shorter than the target, B is longer, and C has the same length." width=100%}
+![An Asch-style line comparison.](../figures/asch-line-comparison-reading.svg){#fig-asch-line-comparison fig-alt="A target line stands beside three vertical lines. On a common scale the target measures 85 units, A measures 65, B measures 100 and C measures 85." .phone-fit .reading-chart}
+
+Now imagine that every person who answers before you says B. Would you change your judgment, your public answer or both?
 
 In Asch’s experiment, a participant heard the other people’s choices before giving an answer. Those people were working with the experimenter and deliberately agreed on a wrong line in twelve critical trials. Across 123 male college students, **36.8% of critical responses** followed the wrong majority; a separate group of 37 judging independently made errors on **0.7%** of those comparisons (Asch, 1956).
 
 Unanimity mattered. In the supporting-partner conditions summarized by Asch (1955), a truthful ally reduced erroneous answers to roughly one quarter of the frequency under a unanimous majority. The lines had not become clearer; the social situation had changed. Deutsch and Gerard (1955) distinguished **informational influence**, following others to be correct, from **normative influence**, following to avoid disapproval or visible deviance. Real situations mix them.
 
-The nods at the bike company illustrate the distinction in @tbl-social-alignment-mechanisms. A colleague can revise a forecast in light of someone else’s information. A colleague who still expects weak demand can nod to avoid being the one who delays production.
+At the bike company, five people nod when the head of sales proposes moving the production line. What would help you interpret those five nods? Use @tbl-social-alignment-mechanisms to choose a question before treating the nods as evidence about demand.
 
-| Observation | Candidate process | What not to infer |
+| Possible explanation | What to ask | What remains open |
 | --- | --- | --- |
-| Others appear better informed, and private belief changes. | Informational influence or social learning | That the evidence is independent or accurate, or that popularity began with quality. |
-| Public action changes because approval, exclusion, or sanction is expected. | Normative influence | That private belief changed. |
-| People choose the same side, platform, queue, or convention. | Coordination | That they think the option is intrinsically best. |
-| Behavior expresses membership or local meaning. | Identity or cultural signaling | That outsiders attach the same meaning. |
-: Similar public alignment can have different causes {#tbl-social-alignment-mechanisms}
+| Informational influence | Whose private forecast changed, and on what evidence? | Several people may have heard the same inaccurate report. |
+| Normative influence | What would it cost to object in public? | A colleague may still expect weak demand. |
+| Coordination | How much does agreeing on one schedule matter? | Another schedule might work just as well. |
+| Identity | What would a loyal teammate do here? | Colleagues can differ over what loyalty requires. |
+: Four possible reasons for the same public agreement {#tbl-social-alignment-mechanisms}
 
 Conformity is not inherently defective. Shared conventions make traffic, queues, meetings, and safety routines possible. The danger is that public agreement does not reveal private belief. The degree of conformity in Asch-style tasks varies across periods, cultures, and response conditions (Bond & Smith, 1996). Who spoke first, whether responding was public, and whether anyone dissented all matter when interpreting a committee’s apparent agreement. The organizational question is therefore: **What would someone hesitate to say here, even if it were true?**
 
@@ -126,7 +136,7 @@ Imagine two versions of the bike company’s meeting. In both, five people publi
 | Private recommendations afterward | All five favor moving it. | Only the original two favor moving it. |
 : Two hypothetical production meetings with the same public agreement {#tbl-private-public-judgments}
 
-In meeting A, private judgments changed. Ask what people heard and whether it gave them new evidence about future orders. In meeting B, people kept their judgments but changed what they said publicly. Ask what speaking up would have cost and how they could raise a concern safely. Both learning and pressure can operate in one meeting.
+In meeting A, three people changed their private recommendations. Did they hear evidence that persuaded them to raise their order forecasts? Or did they come to see a greater benefit in freeing up capacity, even at the same forecast? In meeting B, three publicly supported a switch they privately opposed. Ask what speaking up would have cost. Both learning and pressure can operate in one meeting.
 
 Digital counts make the dual role visible. Ratings, likes, downloads, and bestseller labels report earlier choices and influence later choices. In Salganik et al.'s (2006) Music Lab experiments, participants could listen to, rate, and download the same 48 songs. Random assignment placed them in an independent condition, with no popularity information, or in one of eight social worlds, each displaying only its own download counts.
 
@@ -140,13 +150,15 @@ In both experiments, visible popularity made success more unequal and more varia
 
 Digital influence also raises questions about informed consent and opportunities to opt out.[^ch26-feed-ethics]
 
-## Independence before discussion
+## Independence before discussion {#independence-before-discussion}
 
 []{#four-conditions-make-social-evidence-more-diagnostic}
 
 Across these studies, agreement has different meanings. In Sherif's uncertain task, it helped establish a shared judgment; in Asch's clear task, a unanimous group could pull answers away from visible evidence; in the music market, popularity helped generate later popularity. Before treating agreement as evidence, ask about **relevant experience**, **independent sources**, **different perspectives**, and **how judgments were combined**. Ten people repeating one report do not supply ten independent observations. Different job roles can supply new information, but only if their observations enter the discussion.
 
-At the bike company, the head of sales could collect initial estimates of next month’s orders before making a recommendation. The discussion then has a starting point for tracing whose information changed a view. A team can adapt the sequence to its own decision.
+Go back to your Monday note. Suppose the discussion ends with everyone nodding and neither colleague has shared a number. Record your forecast for Friday and your recommendation again, privately. What, if anything, changed? Which question would you put to the factory manager or the colleague handling preorders before voting in public? Keep both entries for [Chapter 41](41-decision-hygiene.qmd#production-decision-record).
+
+The head of sales could collect those first forecasts and recommendations before making a case for the switch. Here is how a team could organize such a meeting.
 
 1. Elicit initial judgments, forecasts, or concerns privately.
 2. Preserve reasons and confidence, not only a vote.
@@ -156,24 +168,17 @@ At the bike company, the head of sales could collect initial estimates of next m
 
 Discussion still matters. The sequence preserves the evidence needed to tell whether agreement followed learning or merely followed the first speaker.
 
-Use @tbl-22-1 to audit the cue behind an apparent consensus before treating the consensus as additional evidence.
+[]{#tbl-22-1}
 
-::: {.callout-note icon=false}
-## A reference table for social cues
-
-| Social cue | Why it can be useful | Failure mode | Test |
-| --- | --- | --- | --- |
-| Prestige | May summarize recognized expertise. | Status spills across domains. | What relevant performance earned the prestige? |
-| Majority behavior | Can aggregate independent experience. | People may be copying the same source. | How independent are the judgments? |
-| Similarity | Similar people may face similar constraints. | Shared identity can share the same blind spot. | Which similarities are decision-relevant? |
-: Auditing social evidence {#tbl-22-1}
-:::
+Suppose the five order forecasts now match. How many independent sources lie behind them? [Chapter 28](28-social-influence.qmd#tbl-25-influence-signals) asks when a person’s prestige or similarity to you should give their judgment more weight.
 
 []{#ch26-research-findings}
 
 ## Practice Lab
 
-Redesign one hiring, investment, safety, or project meeting. Produce a before-and-after process map showing when private signals are collected, what social information is displayed, whose judgments may be correlated, how one dissenter receives an ally, and how revisions are recorded. Add one descriptive norm message, one injunctive version, and—only if the trend is verified—one dynamic version. Name the reference group and state the backfire risk of each.
+**The meeting.** Redesign one hiring, investment, safety, or project meeting. Sketch the order in which people now speak and the order you would try. When will people record their own judgments? Which colleagues might draw on the same source? Give a dissenter an ally and show how you will compare private revisions with the public decision.
+
+**The message.** Imagine your colleagues want to reduce pressure to reply to late-night emails. Draft one message about what colleagues do and another about what they approve of. Whose behavior or approval would matter to a new employee? What evidence would you need before sending either message? If you can verify a trend, try a version that describes the change. Which message might make the pressure worse, and why?
 
 ## Take it forward
 
@@ -210,24 +215,24 @@ At first glance, the chimpanzee looks more rational. It extracts the causal stru
 
 Human copying is sensitive to intention, pedagogy, group membership, convention, and context. It can preserve needless bureaucracy as effectively as useful craft. An organization may continue a reporting ritual because "this is how it is done" even after the original risk has vanished.
 
-Return to the employee considering whether to skip a final check. Before removing a copied step, ask what function it might preserve and what evidence could test whether that function is still needed.
+Suppose a new employee at the bike company sees a colleague check the delivery list a second time before releasing the schedule. What errors could that check still catch? What evidence would you want before dropping it?
 
 ### Mimicry and synchrony
 
 People in conversation often align without noticing. Posture, facial movements, speech rhythm, word choice, and gestures can become more similar. Chartrand and Bargh (1999) called this the chameleon effect: nonconscious behavioral mimicry that can increase interpersonal smoothness and liking. Some experiments have also found more helping after participants were mimicked, while reviews show that the effect depends on the relationship and setting (van Baaren et al., 2004; Chartrand & Lakin, 2013).
 
-@fig-mimicry-study-redraw compares behavior under different partner conditions. The face-rubbing contrast was stronger than the foot-shaking contrast.
+Compare the two partner conditions for each action in @fig-mimicry-study-redraw. How much more often did participants perform the action their partner was performing?
 
+![Mean actions per minute in Chartrand and Bargh’s (1999) first experiment with 35 participants.](../figures/mimicry-study-redraw-reading.svg){#fig-mimicry-study-redraw fig-alt="Participants rubbed their faces 0.57 times per minute with a face-rubbing partner and 0.35 times with a foot-shaking partner. They shook their feet 0.73 times per minute with a foot-shaking partner and 0.45 times with a face-rubbing partner." .phone-fit .reading-chart}
 
-
-![Reported actions per minute in Chartrand and Bargh’s (1999) first experiment (N = 35). Participants rubbed their faces significantly more with a face-rubbing partner; the predicted foot-shaking contrast was only marginal, p = .06.](../figures/mimicry-study-redraw.svg){#fig-mimicry-study-redraw fig-alt="A zero-origin grouped bar chart reports actions per minute for 35 participants. Face rubbing is 0.57 with a face-rubbing partner and 0.35 with a foot-shaking partner, a statistically significant contrast. Foot shaking is 0.45 with a face-rubbing partner and 0.73 with a foot-shaking partner, a marginal contrast with p equal to point zero six."}
+Participants rubbed their faces 0.22 times more per minute with a face-rubbing partner and shook their feet 0.28 times more per minute with a foot-shaking partner. The face-rubbing comparison met the conventional 5% significance threshold. The foot-shaking comparison had a p-value of 0.06. The two separate tests cannot tell us whether the partner’s behavior had a stronger effect on one action than on the other.
 
 :::::: {.callout-note .personal-example icon=false}
 ## From my experience: matching postures
 
-The two figures in @fig-personal-mimicry-crossed-arms stand several metres apart with their arms crossed. The photograph shows what the two postures look like together.
+What catches my eye in this family photograph (@fig-personal-mimicry-crossed-arms) is that the two of them stand several meters apart with their arms crossed. Can you tell from the photograph who crossed their arms first, or whether either of them copied the other?
 
-![Matching postures in a family photograph illustrate behavioral similarity.](../figures/personal-mimicry-crossed-arms.jpg){#fig-personal-mimicry-crossed-arms fig-alt="A young child and an adult stand several metres apart on a cobblestone street with matching crossed-arm postures." width="34%"}
+![Matching postures in a family photograph illustrate behavioral similarity.](../figures/personal-mimicry-crossed-arms.jpg){#fig-personal-mimicry-crossed-arms fig-alt="A young child and an adult stand several meters apart on a cobblestone street with matching crossed-arm postures." width="280" style="width: 280px; max-width: 100%; height: auto;"}
 ::::::
 
 Mimicry effects vary with relationship, status, goals, awareness, and how conspicuous the copying becomes. An interaction may feel smoother when people adjust to one another’s tempo, while obvious imitation may feel mocking.
@@ -239,7 +244,7 @@ Social observation also requires causal explanation. When a colleague misses a d
 
 [^ch26-music-lab]: Experiment 1 included 7,149 participants (5,708 social; 1,441 independent); Experiment 2 included 7,192 (5,746 social; 1,446 independent). Cross-world unpredictability averaged differences across 28 world pairs and 48 songs; the independent benchmark used 1,000 random splits (Salganik et al., 2006, supporting materials).
 
-[^ch26-feed-ethics]: The Facebook News Feed experiment by Kramer, Guillory, and Hancock (2014) is a useful ethics case: researchers changed the emotional content users encountered and measured emotional-word use in subsequent posts. PNAS (2014) issued an editorial expression of concern about informed consent and opportunities to opt out. The case illustrates why control over a digital environment brings responsibilities toward the people whose exposure is being changed.
+[^ch26-feed-ethics]: The Facebook News Feed experiment by Kramer, Guillory, and Hancock (2014) is a useful ethics case: researchers changed the emotional content users encountered and measured emotional-word use in subsequent posts. The journal *Proceedings of the National Academy of Sciences* (PNAS, 2014) issued an editorial expression of concern about informed consent and opportunities to opt out. The case illustrates why control over a digital environment brings responsibilities toward the people whose exposure is being changed.
 
 ## Chapter practice {#practice-c26}
 

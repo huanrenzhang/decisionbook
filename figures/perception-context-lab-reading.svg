@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1364" viewBox="0 0 360 682" data-layout="compact" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Three visual comparisons</title><desc id="desc">Two red shafts have different fins. Blue circles have small or large neighbors. Gray rectangles appear on dark and light fields.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g transform="translate(-41 -248)"><line x1="121" y1="295" x2="321" y2="295" stroke="#c44e52" stroke-width="7" stroke-linecap="round"/>
+  <path d="M121 295 L151 265 M121 295 L151 325 M321 295 L291 265 M321 295 L291 325" fill="none" stroke="#314b61" stroke-width="5" stroke-linecap="round"/>
+  <line x1="121" y1="405" x2="321" y2="405" stroke="#c44e52" stroke-width="7" stroke-linecap="round"/>
+  <path d="M121 405 L91 375 M121 405 L91 435 M321 405 L351 375 M321 405 L351 435" fill="none" stroke="#314b61" stroke-width="5" stroke-linecap="round"/></g>
+<line x1="22" y1="206" x2="338" y2="206" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<g transform="translate(-420 -4)"><g fill="#d9e2e9" stroke="#70869a" stroke-width="2">
+    <circle cx="520" cy="262" r="12"/><circle cx="561" cy="285" r="12"/><circle cx="578" cy="327" r="12"/><circle cx="561" cy="369" r="12"/>
+    <circle cx="520" cy="392" r="12"/><circle cx="479" cy="369" r="12"/><circle cx="462" cy="327" r="12"/><circle cx="479" cy="285" r="12"/>
+  </g>
+  <circle cx="520" cy="327" r="34" fill="#2d7fab" stroke="#175b7e" stroke-width="3"/>
+  <g fill="#d9e2e9" stroke="#70869a" stroke-width="2">
+    <circle cx="680" cy="259" r="35"/><circle cx="739" cy="294" r="35"/><circle cx="739" cy="360" r="35"/>
+    <circle cx="680" cy="395" r="35"/><circle cx="621" cy="360" r="35"/><circle cx="621" cy="294" r="35"/>
+  </g>
+  <circle cx="680" cy="327" r="34" fill="#2d7fab" stroke="#175b7e" stroke-width="3"/></g>
+<line x1="22" y1="450" x2="338" y2="450" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<g transform="translate(-799 226)"><rect x="843" y="247" width="136" height="188" rx="12" fill="#24384d"/>
+  <rect x="979" y="247" width="136" height="188" rx="12" fill="#e4e9ed"/>
+  <rect x="883" y="301" width="56" height="80" rx="6" fill="#9aa4ad" stroke="#ffffff" stroke-opacity="0.25"/>
+  <rect x="1019" y="301" width="56" height="80" rx="6" fill="#9aa4ad" stroke="#314b61" stroke-opacity="0.25"/></g>
+</svg>

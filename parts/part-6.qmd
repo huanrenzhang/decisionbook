@@ -5,15 +5,15 @@ numbered: false
 
 # Part VI. Negotiating Joint Decisions {.unnumbered}
 
-A supplier wants a higher price, while the buyer insists on a lower one. Both want a workable deal, but bargaining over that single number can leave them deadlocked even when delivery timing, payment terms, volume, or reliability would permit a useful trade. They risk losing an agreement each would prefer to walking away. What do they need to learn about one another's priorities to find it?
+One buyer needs a large order by a fixed date. Another wants the exclusive right to buy an ingredient. Each hears the same answer from a supplier. “No.” Before offering more money, what would you ask each supplier? Imagine switching your questions. Would the answers still help?
 
-Try stripping the supplier problem down to one number. In Chapter 36’s used-car sale, every extra euro the seller receives comes from the buyer. An outside offer tells the seller when to stop. Now put a second issue back on the table. In Chapter 37 a supplier turns down a large order even after the buyer offers more money. What does the supplier need that a higher price would still leave unresolved?
+Price matters in both cases. In Chapter 36’s used-car sale, every extra euro the seller receives comes from the buyer. An outside offer tells the seller when to stop. When other terms can change, a buyer and seller may discover an agreement worth more to both. The difficulty is finding out which terms matter while each still has something to gain from a better price.
 
-An offer both sides like can still fail after they sign. The urgent delivery and the patent sale in Chapter 38 let you test an agreement by asking what each party has promised, who can check it, and what each will have reason to do tomorrow.
+An offer both sides like can also fail after they sign. The urgent delivery and the patent sale in Chapter 38 let you test an agreement by asking what each party has promised, who can check it, and what each will have reason to do tomorrow.
 
 []{#fig-part-6-route}
 
-Follow the [supplier’s refusal](../chapters/35-negotiation-as-joint-decision-making.qmd#chapter-35-start) into [package design](../chapters/37-integrative-negotiation.qmd#build-the-supplier-package), then ask what commitments can work when an [urgent batch](../chapters/38-designing-better-agreements.qmd#start-with-a-minimum-viable-agreement) is needed.
+Compare the [delivery request](../chapters/35-negotiation-as-joint-decision-making.qmd#chapter-35-start) with the [reported negotiation over exclusivity](../chapters/37-integrative-negotiation.qmd#chapter-37-start). Then test a hypothetical package when an [urgent batch](../chapters/38-designing-better-agreements.qmd#start-with-a-minimum-viable-agreement) is needed.
 
 ## Questions to carry forward
 

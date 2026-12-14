@@ -47,11 +47,11 @@ A reason can describe a consideration that preceded the choice, justify the choi
 
 Look at the card being explained in @fig-choice-blindness-swap. If a participant points to a detail on this face, what would that detail tell us about the earlier choice? In the trials where the substitution went undetected, people sometimes gave reasons for preferring the very face they had rejected (Johansson et al., 2005).
 
-![A choice-blindness switch: face A is selected, but face B is returned and presented for explanation. If the switch is unnoticed, reasons may be offered for the rejected face. The portraits are fictional illustrations, not the original experimental stimuli.](../figures/choice-blindness-swap.svg){#fig-choice-blindness-swap .phone-fit fig-alt="Three stages use two distinct illustrated faces. Face A, with long dark hair, is selected over face B, with short auburn hair. The cards are covertly exchanged. Face B is then returned with the question why did you choose this face." width=640}
+![After a covert switch, the participant is asked to explain a choice of B. The portraits are fictional illustrations.](../figures/choice-blindness-swap-reading.svg){#fig-choice-blindness-swap fig-alt="The participant chose A, a face with long dark hair. The face returned for explanation is B, with short auburn hair." .phone-fit .reading-chart}
 
 The effect is not confined to faces. In a marketplace study, participants tasted jam or smelled tea, received a covertly switched sample, and sometimes explained why they preferred the option they had not selected (Hall et al., 2010). In a self-transforming moral survey, some participants failed to notice that an item had been reversed and then argued for the position now displayed as their own (Hall et al., 2012). Once an outcome is represented as **my choice** or **my view**, its features supply material for an explanation. The account may express a current preference or value, but it cannot be assumed to recover the cause of the earlier selection.
 
-Nisbett and Wilson (1977) reviewed evidence that people sometimes report culturally plausible theories of why they responded rather than direct knowledge of the process. In the well-known stocking display, identical items were arranged from left to right. The rightmost item was chosen more frequently, yet participants explained their preferences in terms of fabric and workmanship and rejected position as a cause. Unnoticed influences can shape behavior while the mind produces a coherent account.
+Nisbett and Wilson (1977b) reviewed evidence that people sometimes report culturally plausible theories of why they responded rather than direct knowledge of the process. In the well-known stocking display, identical items were arranged from left to right. The rightmost item was chosen more frequently, yet participants explained their preferences in terms of fabric and workmanship and rejected position as a cause. Unnoticed influences can shape behavior while the mind produces a coherent account.
 
 []{#the-interpreter-and-confabulation}
 
@@ -77,9 +77,11 @@ Dissonance reduction can support commitment. Constantly reopening every decision
 
 After an hour of repetitive tasks, including turning pegs, participants in Festinger and Carlsmith's (1959) experiment were asked to tell a waiting person that the work was enjoyable. Some received **$1** for the endorsement, others **$20**. Asked later to rate how enjoyable the tasks actually were, the $1 group gave the more favorable answer: an average of **1.35**, compared with **−0.05** in the $20 group, on a scale from −5 to +5. A control group that made no endorsement rated the tasks **−0.45**. Each analyzed group contained twenty participants.[^ch07-forced-compliance-sample]
 
-The smaller payment accompanied the larger attitude shift. Dissonance theory interprets the result as coherence repair: $20 supplies an external explanation for praising dull work, while $1 leaves more tension between the endorsement and the experience. One way to resolve that tension is to judge the work more favorably.
+The group paid less reported greater enjoyment afterward. The researchers compared groups on this later rating. They did not measure how far each person's rating had moved. Why might the smaller payment make a difference?
 
-Self-perception theory offers a related but distinct mechanism. When internal signals are weak, people can infer an attitude by observing their own conduct much as an outsider would: “I advocated for it with little pressure, so perhaps I believe it” (Bem, 1972). Dissonance emphasizes discomfort from inconsistency; self-perception emphasizes inference from behavior. Both warn that action is not merely the output of a stable preference. Action can become input to the next preference.
+On a dissonance account, $20 gives me a ready explanation for praising dull work. For $1, I might feel uncomfortable about the gap between what I said and what I experienced. Judging the work more favorably could ease that discomfort.
+
+**Self-perception theory** offers another possibility. When my feelings are unclear, I can infer my attitude from my own conduct much as an observer would (Bem, 1972). “I told someone I liked it, and they hardly paid me anything. Perhaps I did like it.” This account requires no discomfort. The group averages alone leave both explanations open.
 
 This is why small commitments deserve attention. Repeatedly defending a project can make the defender feel more certain. A minor dishonest act can be redescribed as harmless and then become evidence that the boundary was never important. Behavior, explanation, and identity can form a loop.
 
@@ -115,7 +117,7 @@ Four features of such an account deserve attention:
 
 1. **It is told backward from a known outcome.** Once success is known, an uncertain experiment can become a decisive expression of vision. **Hindsight bias** makes an outcome seem more predictable after it occurs (Fischhoff, 1975). Ask what the founder expected at the time, which alternatives remained live, and what evidence could have led elsewhere. A later interpretation and an earlier forecast answer different questions.
 2. **The available storytellers are selected.** A celebrated founder has survived long enough to become visible and has agreed to tell the story. Ventures that failed, stopped quietly, or never attracted attention may be missing. Denrell (2003) shows how undersampling failure can make risky practices appear beneficial among survivors even when those practices have no performance advantage in the full population. Learning whether persistence helps therefore requires examining comparable attempts that ended differently.
-3. **The account addresses an audience with expectations.** Investors, prospective employees, customers, and students have different reasons to listen. A familiar account of an overlooked problem, a resourceful founder, and eventual growth can make a venture comprehensible and worthy of support. Martens and colleagues (2007) analyzed IPO prospectuses from three technology industries during 1996–2000. Features of the narratives were associated with capital acquisition and valuation measures after accounting for firm resources and other characteristics. This observational evidence connects storytelling to resource acquisition; it does not identify a causal effect of wording. A fundraising narrative is itself part of the effort to obtain resources.
+3. **The account addresses an audience with expectations.** Investors, prospective employees, customers, and students have different reasons to listen. A familiar account of an overlooked problem, a resourceful founder, and eventual growth can make a venture comprehensible and worthy of support. Martens and colleagues (2007) analyzed initial public offering prospectuses from three technology industries during 1996–2000. Features of the narratives were associated with capital acquisition and valuation measures after accounting for firm resources and other characteristics. This observational evidence connects storytelling to resource acquisition; it does not identify a causal effect of wording. A fundraising narrative is itself part of the effort to obtain resources.
 4. **The account leaves things out.** A story centered on the founder can give little space to family finance, colleagues' work, supplier credit, earlier attempts, favorable timing, or luck. Those omissions matter when they change the explanation. What made persistence affordable? Who supplied the connection or capability behind the turning point? Adding those contributions can turn an apparent lesson about individual determination into a more informative account of how people and circumstances worked together.
 
 These features help us use the story as evidence. Its wording and structure show which events and values the founder emphasizes and what the audience is being invited to believe. Its claims about the causes of success can be compared with early plans, customer records, financing documents, coworkers' accounts, and ventures that took similar risks. A narrative offered before an outcome can also help organize cooperation around an imagined future; the later origin story may reinterpret that process. Establish when each version was told and what work it was meant to do.
@@ -140,35 +142,26 @@ The same distinction applies to an organization's project review. To test “Cus
 
 A review conducted after the outcome has an information advantage and a memory problem: everyone now knows what happened. Asking for greater honesty cannot reconstruct the expectations that this knowledge has displaced.
 
-Ask what the reviewer can claim to have anticipated in @tbl-narrator-record. A decision journal preserves the original alternatives, assumptions, forecasts, values and reasons. An appended entry checks each against the outcome. The May finish does not establish that the original plan could have delivered it. [Chapter 41](41-decision-hygiene.qmd#what-a-decision-journal-is) develops the same record for an organization. [Appendix F](../appendices/appendix-c-portable-course-tools.qmd#one-page-decision-journal) provides the portable template.
+Read the original entry in @tbl-narrator-record first. What can the team claim to have anticipated? A decision journal preserves the alternatives, assumptions, forecasts, values and reasons available at the time. At review, append what happened and compare the entries.
 
-| Matched field | Before choosing | At the review |
+| Field | Before choosing | At review |
 | --- | --- | --- |
-| Reason for acting | I recommend testing the proposal at one site. Staff have time to run a small trial. | The test went ahead at the proposed site. |
-| Forecast and basis | I expect the current group to be able to complete the trial by June. | The trial finished in May after a second group provided staff. |
-| Assumption to revisit | The first group will have enough capacity. | The added staff changed the capacity assumption. An earlier finish was not recorded in advance. |
-: An illustrative decision-journal excerpt {#tbl-narrator-record}
+| Reason | Staff have time for a trial at one site. | The trial ran at the proposed site. |
+| Forecast | The current group can finish by June. | The trial finished in May. |
+| Staffing | The first group can do the work alone. | A second group supplied extra staff. |
+: An illustrative entry in a trial team’s journal {#tbl-narrator-record}
 
 []{#record-before-review-after}
 
-Suppose the trial team now says, “We always knew we could finish early.” The June forecast gives the reviewer a fair question to ask. Did the team foresee help from a second group, or did that help make an earlier finish possible? Keep the original entry and append what happened so that later readers can tell the difference.
+Suppose the team now says, “We always knew we could finish early.” Which reason for proceeding was on record beforehand? What might the team say if the trial had finished late? The May finish followed a change in staffing. It leaves open whether the original group could have finished that early on its own.
+
+[Chapter 41](41-decision-hygiene.qmd#what-a-decision-journal-is) develops a production record for the bike company. [Appendix F](../appendices/appendix-c-portable-course-tools.qmd#one-page-decision-journal) provides a template.
 
 []{#the-rationalization-detector}
 
-At that review, do not ask only whether the explanation sounds plausible. Ask whether it had to compete with alternatives.
+[]{#tbl-rationalization-detector}
 
-| Detector question | What it is designed to expose |
-| --- | --- |
-| Did I record this reason before the choice, or discover it after the outcome? | Hindsight and post-hoc reconstruction |
-| Would the same reason justify the option I rejected? | A reason flexible enough to defend either answer |
-| If the outcome had reversed, what story would I now tell? | Outcome bias and asymmetric attribution |
-| What fact would make this explanation less likely? | An explanation protected from disconfirmation |
-| Which comparable attempts are missing, and how did they turn out? | Selection of visible successes and missing failures |
-| Who benefits if this becomes the official account? | Identity, status, and organizational incentives |
-| What did I notice, believe, value, and sacrifice at the time? | Missing stages hidden by the final narrative |
-: A rationalization detector for personal and organizational stories {#tbl-rationalization-detector}
-
-Use @tbl-rationalization-detector to turn a story into claims that can be compared with evidence. A persuasive answer to every question is still a hypothesis; it earns support when it explains observations that plausible rivals do not.
+A plausible explanation earns support when it explains observations that its rivals cannot. Use the [retrospective audit in Appendix F](../appendices/appendix-c-portable-course-tools.qmd#tool-decision-audit-studio) to test a story against what was recorded and what another explanation would predict.
 
 The outcome/process problem was introduced in [*Understanding Decision Making*](01-understanding-decision-making.qmd#outcome-is-not-process). Here the added mechanism is narrative reconstruction: after the outcome, a plausible story can make both the result and the decision feel more inevitable than the original evidence warranted.
 
@@ -186,11 +179,19 @@ A useful record may still be ignored if admitting an error threatens the person 
 
 ## Practice Lab
 
-Retrieve one consequential decision and produce a two-page review. Page one uses any records made before the choice to identify options, the best alternative forgone, forecasts, uncertainty, values, and the decision rule. Clearly label details reconstructed from memory. Page two records the outcome, at least two rival explanations, and the evidence that would distinguish them. Finally, reverse the outcome in imagination and write the story you would have been tempted to tell.
+[]{#remember-before-reading}
+
+**Before opening the note you saved in [Chapter 1](01-understanding-decision-making.qmd#first-decision-note),** write down what you remember. Which option did you favor? What first drew your attention to it? What did you expect to happen, what mattered most to you, and what would have changed your recommendation?
+
+Now read the dated entry. Append today’s account. What matches? What, if anything, would you describe differently? A discrepancy alone cannot establish that you are justifying your choice. New information, changed priorities or gaps in either record might explain it. What have you learned since you wrote the first entry? If the outcome is still open, set a date to check the forecast.
+
+If you started here, try the same comparison with the team's claim, “We always knew we could finish early.” For this exercise, imagine finding a fictional planning note dated March 1. “I favor the one-site trial. The staff have an opening now, and finishing by June would leave time to revise the proposal. I would wait if we had to borrow staff.” What would you ask the team about the help it received?
+
+For a completed decision with enough records, extend the comparison to two pages. On the first, reconstruct the alternatives, forecasts, uncertainty, priorities and rule for choosing. Mark details supplied by memory. On the second, record the outcome, two rival explanations and evidence that could distinguish them. Imagine the opposite outcome. Which parts of your explanation would survive?
 
 ## Take it forward
 
-Imagine explaining tomorrow why you looked into the folding-bike shares. “I could see a market for that bike” might be entirely sincere. Today you still remember the moment your friend mentioned buying shares and how quickly last year’s missed opportunity came to mind. Which details would survive in tomorrow’s account? Before your next consequential choice, write down what drew you to it, why you are considering it, and what would change your mind. Read that entry when you come back to explain what happened.
+Imagine explaining tomorrow why you looked into the folding-bike shares. “I could see a market for that bike” might be entirely sincere. Today you still remember the moment your friend mentioned buying shares and how quickly last year’s missed opportunity came to mind. Which details would survive in tomorrow’s account? An entry made today gives you a way to find out.
 
 [^ch07-forced-compliance-sample]: The original study recruited 71 male introductory psychology students and excluded eleven for reasons including suspicion, refusal, or revealing the experimental arrangement. The reported comparisons therefore describe the retained groups (Festinger & Carlsmith, 1959).
 
@@ -269,7 +270,7 @@ Mercier, H., & Sperber, D. (2011). Why do humans reason? Arguments for an argume
 :::
 
 ::: {.reference}
-Nisbett, R. E., & Wilson, T. D. (1977). Telling more than we can know: Verbal reports on mental processes. *Psychological Review, 84*(3), 231–259.
+Nisbett, R. E., & Wilson, T. D. (1977b). Telling more than we can know: Verbal reports on mental processes. *Psychological Review, 84*(3), 231–259.
 :::
 
 ::: {.reference}

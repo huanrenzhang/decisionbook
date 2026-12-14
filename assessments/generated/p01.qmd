@@ -45,7 +45,7 @@
 <label class="practice-option" for="p01-05-e"><input type="radio" id="p01-05-e" name="p01-05" value="4"><span><strong>E.</strong> The outcome supplies a direct measure of innate ability alone.</span></label>
 <p class="practice-item-result" id="p01-05-result" hidden></p></fieldset>
 <fieldset class="practice-question" id="p01-06" aria-describedby="quiz-p01-instructions">
-<legend><span class="practice-number">6.</span> Customers give higher ratings to coffee sold at higher prices, but both the coffees and customers differ. Which follow-up best separates a price-induced expectation effect from a physical coffee difference?</legend>
+<legend><span class="practice-number">6.</span> Customers give higher ratings to coffee sold at higher prices, but both the coffees and customers differ. Which follow-up best isolates the effect of the displayed price on ratings?</legend>
 <label class="practice-option" for="p01-06-a"><input type="radio" id="p01-06-a" name="p01-06" value="0"><span><strong>A.</strong> Compare premium beans with cheaper beans at their usual prices.</span></label>
 <label class="practice-option" for="p01-06-b"><input type="radio" id="p01-06-b" name="p01-06" value="1"><span><strong>B.</strong> Replace tasting ratings with the retailer&#x27;s preferred price.</span></label>
 <label class="practice-option" for="p01-06-c"><input type="radio" id="p01-06-c" name="p01-06" value="2"><span><strong>C.</strong> Randomly assign price labels to tasters served the same coffee.</span></label>
@@ -127,7 +127,7 @@
 <li data-answer="2" data-question="p01-06"><h3>Question 6: C</h3><p class="practice-your-answer" hidden></p><dl>
 <dt>A. Compare premium beans with cheaper beans at their usual prices. <span class="practice-verdict">(Incorrect)</span></dt><dd>Physical quality and price then vary together.</dd>
 <dt>B. Replace tasting ratings with the retailer&#x27;s preferred price. <span class="practice-verdict">(Incorrect)</span></dt><dd>A preferred price does not measure the experience under study.</dd>
-<dt>C. Randomly assign price labels to tasters served the same coffee. <span class="practice-verdict">(Correct)</span></dt><dd>Identical coffee and random labels isolate the label manipulation.</dd>
+<dt>C. Randomly assign price labels to tasters served the same coffee. <span class="practice-verdict">(Correct)</span></dt><dd>Random assignment estimates the effect of the label for the same coffee. The label could change expectations, attention or what tasters think they should report.</dd>
 <dt>D. Change both the price and serving temperature. <span class="practice-verdict">(Incorrect)</span></dt><dd>Temperature becomes an additional explanation.</dd>
 <dt>E. Ask only participants who already prefer expensive coffee. <span class="practice-verdict">(Incorrect)</span></dt><dd>Selection limits the comparison and does not isolate the manipulation.</dd>
 </dl><p class="practice-source">Review: <a href="../chapters/04-predictive-mind.html">Chapter 4</a> · <a href="../chapters/06-valuation.html">Chapter 6</a>. <a href="#p01-06">Back to question 6</a></p></li>
@@ -223,7 +223,7 @@ E) The outcome supplies a direct measure of innate ability alone.
 :::
 
 ::: {#p01-06 .practice-question}
-**Question 6.** Customers give higher ratings to coffee sold at higher prices, but both the coffees and customers differ. Which follow-up best separates a price-induced expectation effect from a physical coffee difference?
+**Question 6.** Customers give higher ratings to coffee sold at higher prices, but both the coffees and customers differ. Which follow-up best isolates the effect of the displayed price on ratings?
 
 A) Compare premium beans with cheaper beans at their usual prices.
 B) Replace tasting ratings with the retailer's preferred price.
@@ -338,7 +338,7 @@ Review: [Chapter 4](../chapters/04-predictive-mind.qmd) · [Chapter 5](../chapte
 
 - **A. Compare premium beans with cheaper beans at their usual prices. (Incorrect)** Physical quality and price then vary together.
 - **B. Replace tasting ratings with the retailer's preferred price. (Incorrect)** A preferred price does not measure the experience under study.
-- **C. Randomly assign price labels to tasters served the same coffee. (Correct)** Identical coffee and random labels isolate the label manipulation.
+- **C. Randomly assign price labels to tasters served the same coffee. (Correct)** Random assignment estimates the effect of the label for the same coffee. The label could change expectations, attention or what tasters think they should report.
 - **D. Change both the price and serving temperature. (Incorrect)** Temperature becomes an additional explanation.
 - **E. Ask only participants who already prefer expensive coffee. (Incorrect)** Selection limits the comparison and does not isolate the manipulation.
 

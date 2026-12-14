@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="904" viewBox="0 0 360 452" data-layout="compact" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Speed estimates and later reports</title><desc id="desc">Mean mph by verb ranged from 31.8 to 40.8. Later reports of glass in a separate experiment were 32% for smashed, 14% for hit and 12% without a speed question.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="12" y="24" font-size="17" fill="#17324d" text-anchor="start" font-weight="700">1   How fast were the cars going?</text>
+<text x="12" y="46" font-size="15" fill="#405c71" text-anchor="start" font-weight="400">Mean speed in mph · 9 students per verb</text>
+<text x="12" y="270" font-size="17" fill="#17324d" text-anchor="start" font-weight="700">2   Did you see broken glass?</text>
+<text x="12" y="292" font-size="15" fill="#405c71" text-anchor="start" font-weight="400">Yes one week later · 50 students per group</text>
+<text x="104" y="79" font-size="15" fill="#17324d" text-anchor="end" font-weight="400">Smashed</text>
+<rect x="112" y="65" width="185.64" height="18" fill="#176889"/>
+<text x="304.64" y="79" font-size="15" fill="#17324d" text-anchor="start" font-weight="700">40.8</text>
+<text x="104" y="115" font-size="15" fill="#17324d" text-anchor="end" font-weight="400">Collided</text>
+<rect x="112" y="101" width="178.815" height="18" fill="#176889"/>
+<text x="297.815" y="115" font-size="15" fill="#17324d" text-anchor="start" font-weight="700">39.3</text>
+<text x="104" y="151" font-size="15" fill="#17324d" text-anchor="end" font-weight="400">Bumped</text>
+<rect x="112" y="137" width="173.355" height="18" fill="#176889"/>
+<text x="292.355" y="151" font-size="15" fill="#17324d" text-anchor="start" font-weight="700">38.1</text>
+<text x="104" y="187" font-size="15" fill="#17324d" text-anchor="end" font-weight="400">Hit</text>
+<rect x="112" y="173" width="154.7" height="18" fill="#176889"/>
+<text x="273.7" y="187" font-size="15" fill="#17324d" text-anchor="start" font-weight="700">34</text>
+<text x="104" y="223" font-size="15" fill="#17324d" text-anchor="end" font-weight="400">Contacted</text>
+<rect x="112" y="209" width="144.69" height="18" fill="#176889"/>
+<text x="263.69" y="223" font-size="15" fill="#17324d" text-anchor="start" font-weight="700">31.8</text>
+<line x1="112" y1="58" x2="112" y2="234" stroke="#17324d" stroke-width="1" stroke-dasharray="none"/>
+<text x="104" y="326" font-size="15" fill="#17324d" text-anchor="end" font-weight="400">Smashed</text>
+<rect x="112" y="312" width="180.8" height="18" fill="#176889"/>
+<text x="299.8" y="326" font-size="15" fill="#17324d" text-anchor="start" font-weight="700">32%</text>
+<text x="104" y="362" font-size="15" fill="#17324d" text-anchor="end" font-weight="400">Hit</text>
+<rect x="112" y="348" width="79.1" height="18" fill="#176889"/>
+<text x="198.1" y="362" font-size="15" fill="#17324d" text-anchor="start" font-weight="700">14%</text>
+<text x="104" y="390" font-size="15" fill="#17324d" text-anchor="end" font-weight="400">No speed</text>
+<text x="104" y="406" font-size="15" fill="#17324d" text-anchor="end" font-weight="400">question</text>
+<rect x="112" y="384" width="67.8" height="18" fill="#647784"/>
+<text x="186.8" y="398" font-size="15" fill="#17324d" text-anchor="start" font-weight="700">12%</text>
+<line x1="112" y1="305" x2="112" y2="409" stroke="#17324d" stroke-width="1" stroke-dasharray="none"/>
+<line x1="12" y1="242" x2="348" y2="242" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="12" y="435" font-size="15" fill="#17324d" text-anchor="start" font-weight="700">The film showed no broken glass.</text>
+</svg>

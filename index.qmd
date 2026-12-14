@@ -11,27 +11,29 @@ You open the company’s share-price chart. It has been climbing for six months.
 
 At breakfast, you had no plans to buy a stock. What changed by lunch?
 
-Suppose someone asks why you’re considering buying shares. You might point to the bike’s design or how quickly the first batch sold. Those are reasons to investigate the company. They leave out something that mattered to this particular decision, though. Had your friend sent the photo and offered you a ride, would you have looked up the stock? And would buying feel quite so urgent if you had forgotten last year’s missed opportunity?
+Suppose someone asks why you’re considering buying shares. You might point to the bike’s design or how quickly the first batch sold. Those are reasons to investigate the company. They leave out something that mattered to this particular decision, though. If your friend’s message had ended with “Come try it,” would you have opened the share-price chart? And would buying feel quite so urgent if you had forgotten last year’s missed opportunity?
 
 Explaining why a choice might be worthwhile and explaining how it came to appeal to us are different tasks. Both matter if we want to choose well. The distinction leads to the central question of this book. **What shapes a choice before it is made, and how can we use that understanding to choose better?**
 
 ## Follow the decision upstream
 
-Your friend can tell you whether the bike fits under a desk. A different question matters to a prospective shareholder. How well would the company have to do for the shares to be worth buying at today’s price? Knowing how many bikes were in that first batch could change your view of the sellout. Knowing that you may need the money for a move this summer could change your choice even if your forecast for the company stays exactly the same.
+Your friend can tell you whether the bike fits under a desk. A different question matters to a prospective shareholder. How well would the company have to do for the shares to be worth buying at today’s price?
 
 Even the words “Am I too late?” narrow the decision. They make it sound as if the choice is between buying now and missing out. A few minutes earlier, you had other uses for the money. You can still compare those uses, keep the money available, or wait until you know more.
 
-The decision map in @fig-master-loop brings these questions together. It follows how we notice and interpret information, construct options, anticipate consequences, and judge how much those consequences matter. Once we choose and commit, the resulting outcomes give us an opportunity to learn.
+[]{#fig-master-loop}
 
-![A map for following how a choice takes shape. The steps can overlap or repeat.](figures/master-loop.svg){#fig-master-loop fig-alt="Context and information shape what people notice, the options they consider, what they predict and value, and what they choose. Learning from an outcome can lead them to revisit any of those questions. People, institutions and design can influence each step." .phone-fit}
+Suppose your friend checks the news story again. The first batch sold out, but it contained just twenty bikes. What would you now expect the company to sell next year?
 
-Where a judgment took shape helps determine what to do next. Counting customers could improve a forecast. Looking at your moving expenses could clarify how much a loss would matter. Spending another hour with the share-price chart might do little for either question. The early chapters examine how judgments like these form and how we can check them.
+Now suppose the size of the batch is exactly what you expected. Instead, your landlord calls. The deposit on your next apartment is due a month earlier than you thought. Would you still buy the shares? Your forecast for the company could stay exactly the same while your answer changes.
+
+The first discovery gives you a reason to check demand. The second gives you a reason to check your moving budget. Another hour with the share-price chart might do little for either question. The early chapters examine how judgments like these form and how we can check them.
 
 ## Decide together
 
-“Sold out in a day” sounds rather different to the person who has to find a way to make more bikes. The company could give the folding model a line that currently makes its regular commuter bike. The head of sales wants the change. Before the people who run the line commit to it, what do they need to hear, and from whom?
+“Sold out in a day” sounds rather different to the person who has to find a way to make more bikes. The company could give the folding model a line that currently makes its regular commuter bike. Before the people who run the line commit to it, what do they need to hear, and from whom?
 
-Someone taking part in that meeting might go along because she trusts the head of sales to know the customers. She might also go along because everyone seems keen to move ahead and she would rather keep her reservations to herself. The team would hear agreement in either case. Only one of those responses tells us what she believes.
+Imagine a colleague who nods when the head of sales recommends a schedule. She may trust the head of sales to know the customers. She may also feel that everyone else has made up their mind and prefer to keep her reservations to herself. The team would hear agreement in either case. What might she write down if everyone gave a private forecast before hearing the head of sales? Would her forecast alone tell us which schedule she favors?
 
 Connection matters because people need room to voice those reservations. A colleague who feels heard can explain what worries her about a delivery promise. Someone who disagrees can ask what would help her keep it. That exchange can change the plan even when neither person changes their mind about how popular the bike will be.
 
@@ -53,10 +55,10 @@ Assessing a decision requires care, because even the best choice given the infor
 
 The studies at the center of this book let us examine how decisions take shape. What did researchers compare, what happened, and why does the result challenge what we expected? We will follow those questions before drawing practical lessons, using later research to judge which explanations hold up and where the findings apply.
 
-These questions also guide our use of data and AI. A tool may organize information or improve a prediction, while people still need to decide what counts as success and how the prediction should guide action. The [final chapter](chapters/42-deciding-with-data-and-ai.qmd#why-this-final-chapter) examines how these tools can contribute to decisions we can explain, evaluate, and improve.
+These questions also guide our use of data and artificial intelligence (AI). A tool may organize information or improve a prediction, while people still need to decide what counts as success and how the prediction should guide action. The [final chapter](chapters/42-deciding-with-data-and-ai.qmd#why-this-final-chapter) examines how these tools can contribute to decisions we can explain, evaluate, and improve.
 
 This book grew from teaching behavioral economics and decision making, persuasion, and negotiation. Students wanted to understand why sensible recommendations could fail, well-intended conversations could create distance, and useful agreements could remain out of reach. They also wanted to know what they could do differently next time. The activities throughout the book serve that purpose: you will make predictions, examine cases, compare explanations, and try changes whose consequences you can observe.
 
-Think of a decision you are about to make. Before committing, consider how you came to favor one option and whether your reasons deserve the weight you have given them. There may still be time to question an assumption, hear another perspective, or discover a better possibility.
+Think of a decision you are about to make. Before committing, consider how you came to favor one option and whether your reasons deserve the weight you have given them. There may still be time to question an assumption, hear another perspective, or discover a better possibility. In [Chapter 1](chapters/01-understanding-decision-making.qmd#first-decision-note), you will make a short record of the choice as you see it today. What will you remember when you come back to it?
 
 We should pay attention to our decisions while they are still *in the making*.

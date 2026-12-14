@@ -28,7 +28,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-agenda-setting}**Agenda-setting.** How news emphasis shapes perceived issue importance and standards of judgment: [Ch. 3](chapters/03-limited-attention.qmd#agenda-setting-and-judgment).
 
-[]{#concept-aggregation-of-judgments}**Aggregation of judgments.** Main treatment: [Ch. 41](chapters/41-decision-hygiene.qmd#chapter-41-start). Related: independence before social discussion in [Ch. 26](chapters/26-social-norms-and-conformity.qmd#chapter-26-start). *See also:* [Noise](#concept-noise); [Independent judgment](#concept-independent-judgment).
+[]{#concept-aggregation-of-judgments}**Aggregation of judgments.** Main treatment: [Ch. 41](chapters/41-decision-hygiene.qmd#preserve-independence-then-aggregate). Related: independence before social discussion in [Ch. 26](chapters/26-social-norms-and-conformity.qmd#independence-before-discussion). *See also:* [Noise](#concept-noise); [Independent judgment](#concept-independent-judgment).
 
 []{#concept-agreement-design}**Agreement design.** Main treatment: [Ch. 38](chapters/38-designing-better-agreements.qmd#chapter-38-start). *See also:* [Contingent contract](#concept-contingent-contract); [MESO (multiple equivalent simultaneous offers)](#concept-meso-multiple-equivalent-simultaneous-offers); [Negotiation process](#concept-negotiation-process); [Staged disclosure](#concept-staged-disclosure).
 
@@ -146,7 +146,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 ## C
 
-[]{#concept-calibration}**Calibration.** Main treatment: [Ch. 15](chapters/15-randomness-and-overconfidence.qmd#chapter-15-start). Predictive foundation: [Ch. 4](chapters/04-predictive-mind.qmd#chapter-04-start). Organizational application: [Ch. 41](chapters/41-decision-hygiene.qmd#chapter-41-start). AI workflow evaluation: [Ch. 42](chapters/42-deciding-with-data-and-ai.qmd#test-the-whole-decision). *See also:* [Brier score](#concept-brier-score); [Overconfidence](#concept-overconfidence); [Prediction](#concept-prediction).
+[]{#concept-calibration}**Calibration.** Main treatment: [Ch. 15](chapters/15-randomness-and-overconfidence.qmd#calibration-makes-confidence-answerable). Organizational application: [Ch. 41](chapters/41-decision-hygiene.qmd#chapter-41-start). AI workflow evaluation: [Ch. 42](chapters/42-deciding-with-data-and-ai.qmd#test-the-whole-decision). *See also:* [Brier score](#concept-brier-score); [Overconfidence](#concept-overconfidence); [Prediction](#concept-prediction).
 
 []{#concept-cardinal-value}**Cardinal value.** Scale requirements and limits: [Appendix A, Preferences and the choice correspondence](appendices/appendix-a-rational-choice-and-decision-analysis.qmd#preferences-and-choice-correspondence). *See also:* [Ordinal utility](#concept-ordinal-utility); [Multiattribute value](#concept-multiattribute-value); [Valuation](#concept-valuation).
 
@@ -274,7 +274,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-deception}**Deception.** Limits of judging honesty from behavior: [Ch. 33, Why demeanor is a poor guide to lying](chapters/33-communication.qmd#lie-detection). Strategic disclosure and claim verification: [Ch. 38, Verify consequential claims](chapters/38-designing-better-agreements.qmd#replace-lie-detection-with-claim-verification). Orientation: [Ch. 35](chapters/35-negotiation-as-joint-decision-making.qmd#chapter-35-start). *See also:* [Information verification](#concept-information-verification); [Lie detection](#concept-lie-detection); [Staged disclosure](#concept-staged-disclosure).
 
-[]{#concept-decision-audit}**Decision audit.** Main treatment: [Ch. 41](chapters/41-decision-hygiene.qmd#chapter-41-start). Portable tool: [Appendix F](appendices/appendix-c-portable-course-tools.qmd). *See also:* [Decision hygiene](#concept-decision-hygiene); [Decision record](#concept-decision-record).
+[]{#concept-decision-audit}**Decision audit.** Main treatment: [Ch. 41](chapters/41-decision-hygiene.qmd#the-decision-audit-from-a-smooth-story-to-an-inspectable-process). Portable tool: [Appendix F](appendices/appendix-c-portable-course-tools.qmd#tool-decision-audit-studio). *See also:* [Decision hygiene](#concept-decision-hygiene); [Decision record](#concept-decision-record).
 
 []{#concept-decision-hygiene}**Decision hygiene.** Main treatment: [Ch. 41](chapters/41-decision-hygiene.qmd#chapter-41-start). Foundations: [Ch. 1](chapters/01-understanding-decision-making.qmd#chapter-01-start). *See also:* [Noise](#concept-noise); [Structured judgment](#concept-structured-judgment); [Process–outcome distinction](#concept-process-outcome-distinction).
 
@@ -454,7 +454,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-foot-in-the-door}**Foot-in-the-door.** A small initial commitment followed by a larger request. [Ch. 28](chapters/28-social-influence.qmd#commitment-and-compliance).
 
-[]{#concept-forecast}**Forecast.** Statistical prediction and calibration: [Ch. 15](chapters/15-randomness-and-overconfidence.qmd#chapter-15-start). Boundary with perceptual prediction: [Ch. 4, Two meanings of prediction](chapters/04-predictive-mind.qmd#two-meanings-of-prediction). Structured use: [Ch. 41](chapters/41-decision-hygiene.qmd#chapter-41-start). *See also:* [Prediction](#concept-prediction); [Predictive judgment](#concept-predictive-judgment).
+[]{#concept-forecast}**Forecast.** Statistical prediction and calibration: [Ch. 15](chapters/15-randomness-and-overconfidence.qmd#calibration-makes-confidence-answerable). Boundary with perceptual prediction: [Ch. 4, Two meanings of prediction](chapters/04-predictive-mind.qmd#two-meanings-of-prediction). Structured use: [Ch. 41](chapters/41-decision-hygiene.qmd#chapter-41-start). *See also:* [Prediction](#concept-prediction); [Predictive judgment](#concept-predictive-judgment).
 
 []{#concept-forecast-scoring}**Forecast scoring.** Main treatment: [Ch. 15, Calibration makes confidence answerable](chapters/15-randomness-and-overconfidence.qmd#calibration-makes-confidence-answerable). *See also:* [Brier score](#concept-brier-score); [Calibration](#concept-calibration); [Prediction](#concept-prediction).
 
@@ -576,7 +576,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-incentive-thresholds}**Incentive thresholds.** A change in the rate on the entire amount can create a downward payment jump: [Ch. 38, Adviser’s success fee](chapters/38-designing-better-agreements.qmd#fee-threshold-incentives).
 
-[]{#concept-independent-judgment}**Independent judgment.** Main process treatment: [Ch. 41](chapters/41-decision-hygiene.qmd#chapter-41-start). Social-learning application: [Ch. 26](chapters/26-social-norms-and-conformity.qmd#chapter-26-start). *See also:* [Aggregation of judgments](#concept-aggregation-of-judgments); [Conformity](#concept-conformity); [Noise](#concept-noise).
+[]{#concept-independent-judgment}**Independent judgment.** Main process treatment: [Ch. 41](chapters/41-decision-hygiene.qmd#preserve-independence-then-aggregate). Social-learning application: [Ch. 26](chapters/26-social-norms-and-conformity.qmd#independence-before-discussion). *See also:* [Aggregation of judgments](#concept-aggregation-of-judgments); [Conformity](#concept-conformity); [Noise](#concept-noise).
 
 []{#concept-individualism}**Individualism.** Cultural emphasis on autonomy and personal goals, distinguished from individual self-construal. [Ch. 29](chapters/29-culture-personality-and-identity.qmd#lens-1-which-self-or-identity-enters-the-decision).
 
@@ -752,9 +752,9 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-newsvendor-problem}**Newsvendor problem.** Order quantities depend on the demand distribution and the unequal costs of shortages and leftovers: [Ch. 16, Wetsuit calculation](chapters/16-risk-and-uncertainty.qmd#newsvendor-worked-example).
 
-[]{#concept-noise}**Noise.** Main treatment: [Ch. 41](chapters/41-decision-hygiene.qmd#chapter-41-start). *See also:* [Bias](#concept-bias); [Independent judgment](#concept-independent-judgment); [Noise audit](#concept-noise-audit).
+[]{#concept-noise}**Noise.** Main treatment: [Ch. 41](chapters/41-decision-hygiene.qmd#why-judgment-systems-fail-bias-noise-and-misplaced-intuition). *See also:* [Bias](#concept-bias); [Independent judgment](#concept-independent-judgment); [Noise audit](#concept-noise-audit).
 
-[]{#concept-noise-audit}**Noise audit.** Main method: [Ch. 41](chapters/41-decision-hygiene.qmd#chapter-41-start). Portable tool: [Appendix F](appendices/appendix-c-portable-course-tools.qmd). *See also:* [Noise](#concept-noise); [Structured judgment](#concept-structured-judgment).
+[]{#concept-noise-audit}**Noise audit.** Main method: [Ch. 41](chapters/41-decision-hygiene.qmd#diagnose-before-redesigning-run-a-noise-audit). Portable tool: [Appendix F](appendices/appendix-c-portable-course-tools.qmd). *See also:* [Noise](#concept-noise); [Structured judgment](#concept-structured-judgment).
 
 []{#concept-noncompliance}**Noncompliance.** Assignment, treatment receipt, and a worked school-meal calculation: [Appendix D](appendices/appendix-e-how-behavioral-evidence-is-built.qmd#school-meals-noncompliance-calculation). *See also:* [Attrition](#concept-attrition); [Treatment fidelity](#concept-treatment-fidelity).
 
@@ -784,7 +784,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-outcome-bias}**Outcome bias.** Process distinction: [Ch. 1](chapters/01-understanding-decision-making.qmd#chapter-01-start). Risk application: [Ch. 16](chapters/16-risk-and-uncertainty.qmd#chapter-16-start). Experience application: [Ch. 18](chapters/18-decisions-from-experience.qmd#chapter-18-start). Safeguard: [Ch. 41](chapters/41-decision-hygiene.qmd#chapter-41-start). *See also:* [Hindsight bias](#concept-hindsight-bias); [Process–outcome distinction](#concept-process-outcome-distinction).
 
-[]{#concept-outside-view}**Outside view.** Main treatment: [Ch. 41](chapters/41-decision-hygiene.qmd#chapter-41-start). Statistical foundation: [Ch. 15](chapters/15-randomness-and-overconfidence.qmd#chapter-15-start). *See also:* [Planning fallacy](#concept-planning-fallacy); [Reference class](#concept-reference-class).
+[]{#concept-outside-view}**Outside view.** Main treatment: [Ch. 41](chapters/41-decision-hygiene.qmd#ground-forecasts-in-the-outside-view). Statistical foundation: [Ch. 15](chapters/15-randomness-and-overconfidence.qmd#chapter-15-start). *See also:* [Planning fallacy](#concept-planning-fallacy); [Reference class](#concept-reference-class).
 
 []{#concept-overchoice}**Overchoice.** See [Choice overload](#concept-choice-overload).
 
@@ -1110,7 +1110,7 @@ Start with a concept’s main explanation, then follow the selected applications
 
 []{#concept-structural-holes}**Structural holes.** Gaps between social groups that a bridging relationship can connect: [Ch. 34](chapters/34-connection.qmd#networks-and-opportunity).
 
-[]{#concept-structured-judgment}**Structured judgment.** Main treatment: [Ch. 41](chapters/41-decision-hygiene.qmd#chapter-41-start). Portable pipeline: [Appendix F](appendices/appendix-c-portable-course-tools.qmd). *See also:* [Aggregation of judgments](#concept-aggregation-of-judgments); [Decomposition](#concept-decomposition); [Independent judgment](#concept-independent-judgment).
+[]{#concept-structured-judgment}**Structured judgment.** Main treatment: [Ch. 41](chapters/41-decision-hygiene.qmd#the-structured-judgment-pipeline). Portable pipeline: [Appendix F](appendices/appendix-c-portable-course-tools.qmd#tool-structured-judgment-pipeline). *See also:* [Aggregation of judgments](#concept-aggregation-of-judgments); [Decomposition](#concept-decomposition); [Independent judgment](#concept-independent-judgment).
 
 []{#concept-subjective-value}**Subjective value.** Main treatment: [Ch. 6](chapters/06-valuation.qmd#chapter-06-start). *See also:* [Valuation](#concept-valuation).
 

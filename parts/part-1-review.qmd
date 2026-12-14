@@ -8,7 +8,13 @@ Imagine hearing two comments about the bike company. “I think the next batch w
 
 ## Transfer exercise
 
-Put yourself back at lunch. Write one prediction you would be willing to check later and one sentence about what you need from this money. What would help you reconsider each? Circle the part of your answer that would be easiest to rewrite from memory after seeing what the shares did.
+Return to your [first note](../chapters/01-understanding-decision-making.qmd#first-decision-note), or use the lunchtime message. Suppose the only evidence a broker sees is an order for ten shares. Write two reasons that could produce that order. Which question would help distinguish them? Now hold your sales forecast fixed and change one fact about what you need the money for. Would you still place the order?
+
+::: {.callout-tip icon=false collapse=true}
+## Check your reasoning
+
+A buyer might have studied the order book or might dread missing a second price rise. The trade alone reveals neither reason. Ask what the buyer expected **before** hearing about the friend’s investment, then compare that account with any dated record. If the money is needed for a deposit on a flat next month, even someone optimistic about next year’s sales may keep it available. An answer that only changes expected sales misses this second possibility.
+:::
 
 ## Practice questions {#practice-p01}
 

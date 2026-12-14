@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-40922f3b5b0b78c61d0289916be30c13.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2f0b64520798c070da39532f3aaa21d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -620,7 +620,6 @@ window.Quarto = {
   <li><a href="#one-rain-forecast-two-sensible-choices" id="toc-one-rain-forecast-two-sensible-choices" class="nav-link" data-scroll-target="#one-rain-forecast-two-sensible-choices">How consequences set an action threshold</a></li>
   </ul></li>
   <li><a href="#risk-is-not-treatment-benefit" id="toc-risk-is-not-treatment-benefit" class="nav-link" data-scroll-target="#risk-is-not-treatment-benefit">Predicting risk and estimating intervention benefits</a></li>
-  <li><a href="#data-and-computation" id="toc-data-and-computation" class="nav-link" data-scroll-target="#data-and-computation">More data and cheaper computation</a></li>
   <li><a href="#cheap-prediction" id="toc-cheap-prediction" class="nav-link" data-scroll-target="#cheap-prediction">What becomes possible when prediction becomes cheap?</a></li>
   <li><a href="#ai-workbench" id="toc-ai-workbench" class="nav-link" data-scroll-target="#ai-workbench">Choose tools by the work they must do</a></li>
   <li><a href="#trust-and-responsibility" id="toc-trust-and-responsibility" class="nav-link" data-scroll-target="#trust-and-responsibility">Trust, valuation, and responsibility</a></li>
@@ -664,7 +663,7 @@ window.Quarto = {
 </div>
 <p><span id="opening-puzzle-where-should-the-city-dig"></span>Flint, Michigan, needed to find and replace hazardous water-service lines. The pipes were underground, the records were incomplete, and excavation was expensive. Every crew sent to uncover a copper line that did not need replacement was a crew unavailable to replace a dangerous one. Machine learning offered a way to direct the search: combine property records and inspection results to predict where lead or galvanized lines were most likely to be found (Abernethy et al., 2018; Webb et al., 2020).</p>
 <p>A method that helped crews find more dangerous pipes might seem easy to welcome. <strong>Yet the machine-learning-guided priorities met angry opposition from some residents.</strong> Homes judged more likely to have hazardous lines were inspected sooner, while other households waited. Agrawal and colleagues describe anxious residents in streets left out of the immediate search, including wealthier residents angry that their pipes were not being checked. They wanted an inspection of their own connection; a low predicted risk did not provide the reassurance they sought (Agrawal et al., 2022a, chapter 15).</p>
-<p>The conflict changed the programme. The city brought in a new contractor and directed excavation across its wards without following the model’s risk priorities. More residents could see work taking place in their area, but crews increasingly dug up lines that did not need replacement. <strong>The share of excavations finding hazardous pipes fell from about 80 percent under model-guided targeting to just 15 percent in 2018 under the new priorities</strong> (Agrawal et al., 2022a; Webb et al., 2020).</p>
+<p>The conflict changed the programme. The city brought in a new contractor and directed excavation across its wards without following the model’s risk priorities. More residents could see work taking place in their area, but crews increasingly dug up lines that did not need replacement. <strong>The share of excavations finding hazardous pipes fell from about 80 percent under model-guided targeting to just 15 percent in 2018 under the new priorities</strong> (Agrawal et al., 2022a; Webb et al., 2020). The crews were digging in different places and the stock of pipes still in the ground was changing. The comparison tells us how often crews found hazardous pipes in each period. It cannot isolate how much of the change the new policy caused.</p>
 <p>Concentrating work where dangerous pipes are most likely can remove more of them with limited money and crews. Spreading inspections more widely can answer residents who fear being overlooked. Those aims can pull the next excavation in different directions. <strong>How should the city use these predictions when residents contest the priorities built around them—and who has authority to decide whose claim comes first?</strong></p>
 <p>The <a href="../chapters/41-decision-hygiene.html#ai-accountable-judgment">previous chapter</a> separated forecasts from the priorities and authority that turn them into a choice. Flint shows why that separation matters: residents could dispute the excavation policy without resolving their dispute by improving the pipe estimates. Put yourself at the meeting where tomorrow’s excavation sites will be chosen. A resident wants to know why her street has been passed over. What can the city answer by consulting the records, and what must it defend as a choice about its priorities?</p>
 <div class="core-idea callout callout-style-default callout-note no-icon callout-titled">
@@ -677,7 +676,7 @@ window.Quarto = {
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>More recorded data and cheaper computation make it feasible to inform many more decisions with evidence. Start with the question: describe what happened, investigate why, predict what is unknown, or compare actions. Use the simplest adequate analysis, including validated AI where it helps. People remain responsible for what matters, whose interests count, and which actions are authorized. Test the whole arrangement, because inexpensive analysis creates value when it improves an actual decision.</p>
+<p>More recorded data and cheaper computation make it feasible to inform many more decisions with evidence. Start with the question: describe what happened, investigate why, predict what is unknown, or compare actions. Use the simplest analysis that answers the question. A system using artificial intelligence (AI) earns a role when it improves a specific part of that work. People remain responsible for what matters, whose interests count, and which actions are authorized. Test the whole arrangement, because inexpensive analysis creates value when it improves an actual decision.</p>
 </div>
 </div>
 <section id="learning-goals" class="level2">
@@ -693,109 +692,23 @@ window.Quarto = {
 </section>
 <section id="four-uses-of-data" class="level2">
 <h2 data-anchor-id="four-uses-of-data">Four questions data analysis can answer</h2>
-<p>Data analysis is the systematic use of observations to answer a question. <strong>Descriptive, diagnostic, predictive, and prescriptive analytics</strong> distinguish four purposes, not four products or mutually exclusive techniques (INFORMS, n.d.). The same records can serve several purposes. In <a href="#tbl-four-uses-of-data" class="quarto-xref">Table&nbsp;<span>42.1</span></a>, Flint provides a common setting so that the change in question is easy to see.</p>
-<div id="tbl-four-uses-of-data" class="quarto-float quarto-figure quarto-figure-center">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-four-uses-of-data-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;42.1: Four uses of data, illustrated within one decision
-</figcaption>
-<div aria-describedby="tbl-four-uses-of-data-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Purpose</th>
-<th>Main question</th>
-<th>Application to the pipe-replacement decision</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Descriptive</strong></td>
-<td>What happened, or what is happening?</td>
-<td>Count inspections and hazardous pipes found; report hit rates, costs, waiting times, and coverage.</td>
-</tr>
-<tr class="even">
-<td><strong>Diagnostic</strong></td>
-<td>Why did this pattern occur?</td>
-<td>Investigate whether a falling hit rate reflects changes in inspected properties, records, procedures, or the targeting policy.</td>
-</tr>
-<tr class="odd">
-<td><strong>Predictive</strong></td>
-<td>What is likely, including what we cannot yet observe?</td>
-<td>Estimate the probability that an uninspected property has a hazardous service line.</td>
-</tr>
-<tr class="even">
-<td><strong>Prescriptive</strong></td>
-<td>What should we do, given our objectives and constraints?</td>
-<td>Compare excavation schedules using risk estimates, crew capacity, costs, access, and agreed allocation priorities.</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
-<p><strong>Description establishes the pattern that needs attention.</strong> A hit rate requires both a numerator and a denominator: hazardous lines found divided by lines inspected. A count of successful replacements alone cannot tell us whether targeting improved, because the city may simply have excavated more properties. Descriptive work also makes missing coverage visible and supplies the baseline for judging change.</p>
-<p><strong>Diagnosis investigates explanations.</strong> Breaking results down by neighborhood, property age, or contractor can reveal where a pattern originates and suggest mechanisms to test. Such comparisons do not automatically identify a cause: the groups may differ in several ways, and the inspection policy determines which properties enter the data. A causal answer to “Why did this happen?” needs a research design and assumptions that distinguish the proposed explanation from alternatives (Cunningham, 2021).</p>
-<p><strong>Prediction fills an information gap.</strong> Forecasting next month’s demand is one example; estimating the material of a pipe that already exists is another. A useful predictor can exploit an association without explaining why that association exists. Whether the model predicts well for new cases is an empirical question, and it is different from whether changing one of its inputs would change the outcome.</p>
-<p><strong>Prescription compares feasible actions.</strong> It combines information with an objective, constraints, and consequences. An optimizer can recommend an excavation schedule that performs best under its stated assumptions, but the objective and acceptable trade-offs must come from somewhere. Research on prescriptive analytics formalizes this connection between prediction and constrained decision making (Bertsimas &amp; Kallus, 2020). When an action changes the outcome being predicted, credible evidence of its effect is an additional input; a risk score alone is insufficient.</p>
-<p>These purposes connect <strong>hindsight, insight, and foresight</strong> to action. They do not form a universal ladder of increasing value or difficulty. A reliable count revealing an overlooked street can be more useful than a sophisticated forecast of the wrong target. In practice, the questions recur: an action produces outcomes to describe, unexpected results prompt diagnosis, and new evidence changes predictions and plans. The method should follow the question.</p>
+<p><span id="tbl-four-uses-of-data"></span></p>
+<p>Data analysis is the systematic use of observations to answer a question. <strong>Descriptive, diagnostic, predictive, and prescriptive analytics</strong> distinguish four purposes (INFORMS, n.d.). The same records from Flint can help with all four.</p>
+<p><strong>What share of excavations uncovered hazardous lines?</strong> Description starts with the hit rate, the number of hazardous lines found divided by the number of lines inspected. The count of replacements alone can rise simply because crews excavated more properties. Reporting waiting times, costs and coverage also shows which streets have yet to be visited.</p>
+<p><strong>Why did the hit rate fall?</strong> Diagnosis begins by checking changes in the properties inspected, the records, the contractors or the targeting policy. Breaking the results down by neighborhood or property age can suggest explanations. The policy itself affects which properties enter the data. A causal answer requires a design and assumptions that distinguish the proposed explanation from alternatives (Cunningham, 2021).</p>
+<p><strong>How likely is an uninspected property to have a hazardous line?</strong> Prediction can fill a gap in our knowledge of something that already exists as well as forecast a future event. A model can exploit an association without explaining why it holds. Testing how well it predicts new cases answers a different question from asking what would happen if someone changed one of its inputs.</p>
+<p><strong>Where should crews excavate next?</strong> Prescription compares feasible actions. An optimizer can use risk estimates, crew capacity, costs and access to recommend a schedule under an agreed objective (Bertsimas &amp; Kallus, 2020). Someone must decide which priorities that objective should reflect. When an action changes the outcome being predicted, the comparison also needs credible evidence of its effect.</p>
+<p>For a resident whose street has been overlooked, a count of inspections by street may be the most useful analysis the city can provide. What could that resident do if the record were wrong? A map needs a way for residents to submit corrections and for someone with authority to review them.</p>
 </section>
 <section id="flint-lead-pipes" class="level2">
 <h2 data-anchor-id="flint-lead-pipes">Turn predictions into an allocation policy</h2>
 <p>Using predictions to allocate scarce resources requires a policy: which cases take priority, how limited capacity is used, and who can revise the rule. Flint’s contested excavation plan shows why that policy cannot be read directly from the probability map. Agrawal and colleagues develop this conflict in chapter 15 of <em>Power and Prediction</em>, “The New Judges” (Agrawal et al., 2022a). The technical task was a form of <strong>supervised learning</strong>: use properties with observed service-line materials to learn relationships that help estimate materials at other properties. Features included information about parcels and buildings, historical records, and inspection findings. The work used predictive models including gradient-boosted decision trees, alongside methods for deciding where additional inspection would be informative (Abernethy et al., 2018; Webb et al., 2020).</p>
 <p>A <strong>decision tree</strong> divides cases through a sequence of feature-based splits. A tree ensemble combines many trees; in boosting, successive trees help improve the model’s predictions under a specified loss function. The resulting score can express an estimated probability of a class, rather than only a yes-or-no label (James et al., 2023). Here the target was the material of the service line.</p>
-<p>How did the change in priorities play out? Model-guided targeting found hazardous pipes in about <strong>80 percent</strong> of excavations. When the new contractor largely bypassed high-risk areas in <strong>2018</strong>, the hit rate fell to <strong>15 percent</strong>. A <strong>2019</strong> legal settlement required the city to return to model-guided prioritization, after which the hit rate recovered to about <strong>70 percent</strong> (Agrawal et al., 2022a, chapter 15; Webb et al., 2020).<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
+<p>How did the change in priorities play out? Model-guided targeting found hazardous pipes in about <strong>80 percent</strong> of excavations. When the new contractor largely bypassed high-risk areas in <strong>2018</strong>, the hit rate fell to <strong>15 percent</strong>. A <a href="https://www.nrdc.org/sites/default/files/notice-modified-settlement-agreement-flint-20190212.pdf#page=3">2019 modification of the settlement</a> specified excavation priorities that again used model estimates. The hit rate later recovered to about <strong>70 percent</strong> (Agrawal et al., 2022a, chapter 15; Webb et al., 2020).<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
 <p>The earlier technical paper asked a further question: could the search become more efficient still? It compared an actual unnecessary-visit rate of 18.8 percent with 2.0 percent under a proposed procedure in a <strong>backtesting simulation</strong> (Abernethy et al., 2018).</p>
 <p>The residents’ objections exposed a question that the probability map could not answer: how much weight should the city give to reassurance and visible coverage across neighborhoods relative to finding hazardous pipes quickly? The settlement changed who could settle that trade-off and which priorities the programme had to follow. In Agrawal and colleagues’ account, better prediction became a struggle over decision authority (Agrawal et al., 2022a).</p>
-<p>The distinctions in <a href="#tbl-ai-flint-decision" class="quarto-xref">Table&nbsp;<span>42.2</span></a> show what turns the probability map into a programme: an objective, feasible actions, operating constraints, and authority to decide and review.</p>
-<div id="tbl-ai-flint-decision" class="quarto-float quarto-figure quarto-figure-center">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ai-flint-decision-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;42.2: Decisions in a pipe-replacement program
-</figcaption>
-<div aria-describedby="tbl-ai-flint-decision-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Decision component</th>
-<th>In a pipe-replacement program</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Prediction target</td>
-<td>Which service-line materials are likely at this property, and how uncertain is the estimate?</td>
-</tr>
-<tr class="even">
-<td>Public objective</td>
-<td>How should exposure, access, fairness, disruption, and replacement progress count?</td>
-</tr>
-<tr class="odd">
-<td>Feasible action</td>
-<td>Inspect, excavate, replace, gather records, or investigate an uncertain area.</td>
-</tr>
-<tr class="even">
-<td>Operational constraints</td>
-<td>Crew time, access, street works, budgets, and the ability to respond to findings.</td>
-</tr>
-<tr class="odd">
-<td>Authority and review</td>
-<td>Who approves the plan, explains exceptions, hears challenges, and changes it when evidence warrants?</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
+<p><span id="tbl-ai-flint-decision"></span></p>
+<p>Imagine one crew has time for one more inspection. A property with good records has a high estimated risk. On a street with few records, a lower estimate rests on much less evidence. Which property would you inspect? Would your answer change if the city could reach the first property again tomorrow but had only one chance this month to enter the second? Weigh the chance of finding a hazardous line against the disruption to residents, fair access to inspections and what the crew could learn. Who could authorize an exception to the schedule and hear a resident’s challenge?</p>
 <p>Today’s allocation also shapes what the city can learn tomorrow. If crews inspect only properties with high scores, the next dataset contains more information about those properties and less about the rest. A low score in a poorly documented neighborhood may be unreliable; the estimated risk and the amount of evidence behind it are different things. Spending some inspection capacity to learn can improve later decisions, although it may reduce the immediate number of hazardous lines found. <strong>Active learning</strong> studies the selection of informative observations; choosing how much present capacity to devote to future learning remains a decision about costs and benefits.</p>
 <p>This is one reason a map should distinguish predicted risk from uncertainty and missing information. An uninspected property should not look as though it has been verified safe. A color-coded display can otherwise give incomplete records the authority of physical inspection.</p>
 </section>
@@ -807,64 +720,51 @@ Table&nbsp;42.2: Decisions in a pipe-replacement program
 <p>Agrawal and colleagues use <em>judgment</em> in a narrower sense for assigning payoffs to consequences. Here we retain the book’s term <em>valuation</em>, so that <em>judgment</em> can continue to describe forming beliefs and assessments more broadly (Agrawal et al., 2019).</p>
 <section id="one-rain-forecast-two-sensible-choices" class="level3">
 <h3 data-anchor-id="one-rain-forecast-two-sensible-choices">How consequences set an action threshold</h3>
-<p>Two organizers receive the same forecast: a 30 percent probability of rain during an outdoor event. One moves indoors; the other stays outside. They agree about the weather, yet choose opposite actions. Rain would badly damage the first event, while moving inside would sacrifice much of the second event’s appeal. How can the same forecast support both choices?</p>
-<p>To see the logic clearly, use an <strong>error-loss model</strong>. A false alarm means moving indoors when the weather would have been dry. A miss means staying outdoors when it rains. Assign zero incremental loss to the two correct matches: outdoors when dry and indoors when rainy. The figures below are hypothetical loss points.</p>
+<p>Two organizers each hear that there is a 30 percent chance of rain during an outdoor event. Rain would badly damage organizer A’s event. Moving indoors would sacrifice much of the appeal of organizer B’s event. How can the same forecast support opposite choices?</p>
+<p>In an <strong>error-loss model</strong>, a false alarm means moving indoors on a dry day. A miss means staying outside in the rain. Assign zero incremental loss to either correct match. For each organizer in <a href="#tbl-ai-rain-losses" class="quarto-xref">Table&nbsp;<span>42.1</span></a>, multiply the probability of each error by its cost in hypothetical loss points. Which action has the smaller expected loss?</p>
 <div id="tbl-ai-rain-losses" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ai-rain-losses-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;42.3: The same forecast can imply different actions under different values
+Table&nbsp;42.1: Expected loss in points at a 30% chance of rain and a 70% chance of dry weather
 </figcaption>
 <div aria-describedby="tbl-ai-rain-losses-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
-<colgroup>
-<col style="width: 15%">
-<col style="width: 21%">
-<col style="width: 21%">
-<col style="width: 21%">
-<col style="width: 21%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Organizer</th>
-<th style="text-align: right;">Loss from an unnecessary move indoors</th>
-<th style="text-align: right;">Loss from staying outdoors in rain</th>
-<th style="text-align: right;">Expected loss if moving indoors</th>
-<th style="text-align: right;">Expected loss if staying outdoors</th>
+<th style="text-align: right;">Expected loss indoors</th>
+<th style="text-align: right;">Expected loss outdoors</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Rain would be especially damaging</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">1.4</td>
-<td style="text-align: right;">2.4</td>
+<td>A</td>
+<td style="text-align: right;">0.70 × 2 = 1.4</td>
+<td style="text-align: right;">0.30 × 8 = 2.4</td>
 </tr>
 <tr class="even">
-<td>Moving indoors would sacrifice much of the event</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">4.2</td>
-<td style="text-align: right;">1.2</td>
+<td>B</td>
+<td style="text-align: right;">0.70 × 6 = 4.2</td>
+<td style="text-align: right;">0.30 × 4 = 1.2</td>
 </tr>
 </tbody>
 </table>
 </div>
 </figure>
 </div>
-<p>Expected loss weights each possible error by its probability: 70% for dry weather and 30% for rain. The comparison in <a href="#tbl-ai-rain-losses" class="quarto-xref">Table&nbsp;<span>42.3</span></a> favors moving indoors for the first organizer and remaining outdoors for the second. Neither needs a different weather forecast. They face different consequences.</p>
-<p>The more costly it would be to miss rain, relative to making an unnecessary move, the less confidence in rain is needed to justify moving indoors.</p>
-<p>With these hypothetical losses, the thresholds in <a href="#fig-ai-same-forecast-different-values" class="quarto-xref">Figure&nbsp;<span>42.1</span></a> are 20 percent and 60 percent, placing the same 30 percent forecast on opposite sides of the action threshold. At equality, the model leaves the organizer indifferent. A threshold of 50 percent would be appropriate only for equal error losses under these assumptions.</p>
-<div id="fig-ai-same-forecast-different-values" class="phone-fit quarto-float quarto-figure quarto-figure-center" alt="Both organizers face a 30 percent rain probability. With false-alarm loss 2 and missed-rain loss 8, the threshold is 20 percent and moving indoors minimizes expected loss. With losses 6 and 4, the threshold is 60 percent and remaining outdoors minimizes expected loss.">
+<p>At a 30% chance of rain, A minimizes expected loss by moving indoors and B by staying outside. The more costly it would be to miss rain relative to making an unnecessary move, the lower the probability at which moving indoors becomes worthwhile.</p>
+<p>In <a href="#fig-ai-same-forecast-different-values" class="quarto-xref">Figure&nbsp;<span>42.1</span></a>, imagine moving the forecast dot along the scale. At 10%, who would move indoors? What about 45% or 70%? What happens if the forecast falls exactly on one organizer’s threshold?</p>
+<div id="fig-ai-same-forecast-different-values" class="phone-fit reading-chart quarto-float quarto-figure quarto-figure-center" alt="On one probability scale, A’s threshold is 20 percent, the forecast is 30 percent and B’s threshold is 60 percent. Only A would move indoors at that forecast.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-ai-same-forecast-different-values-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="../figures/ai-same-forecast-different-values.svg" class="phone-fit img-fluid figure-img" style="width:100.0%" alt="Both organizers face a 30 percent rain probability. With false-alarm loss 2 and missed-rain loss 8, the threshold is 20 percent and moving indoors minimizes expected loss. With losses 6 and 4, the threshold is 60 percent and remaining outdoors minimizes expected loss.">
+<img src="../figures/ai-same-forecast-different-values-reading.svg" class="phone-fit reading-chart img-fluid figure-img" alt="On one probability scale, A’s threshold is 20 percent, the forecast is 30 percent and B’s threshold is 60 percent. Only A would move indoors at that forecast.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-ai-same-forecast-different-values-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;42.1: A 30% rain forecast exceeds one organizer’s 20% action threshold but falls below another’s 60% threshold. The thresholds follow from the hypothetical error losses, with zero incremental loss for correct matches.
+Figure&nbsp;42.1: A forecast above an organizer’s threshold favors moving indoors. A forecast below it favors staying outside.
 </figcaption>
 </figure>
 </div>
+<p>At 10% both stay outside. At 45% only A moves indoors. At 70% both move indoors. A is indifferent at 20% and B at 60%. A threshold of 50% would be appropriate only for equal error losses under these assumptions.</p>
 <div id="math-rain-decision-threshold">
 <div class="research-lens mathematical-analysis callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
@@ -920,29 +820,40 @@ Figure&nbsp;42.2: Hypothetical group-average dropout rates show how baseline ris
 <p>The same distinction is useful in business. A customer with a high purchase probability may buy without a discount. An offer can then reduce revenue on a purchase that would have happened anyway. Predicting purchase propensity and estimating the <strong>incremental effect</strong> of an offer answer different questions. A randomized offer test, where appropriate, helps distinguish them.</p>
 <p>Even a credible benefit estimate does not finish the allocation decision. A university may protect a minimum level of access, prioritize people facing severe disadvantage, or provide a different intervention where outreach is insufficient. Those commitments should be explicit. The figure makes the causal input visible alongside those allocation priorities.</p>
 <p>Discovering which students benefit most introduces a further challenge: searching many possible groups can uncover apparently large effects by chance. One approach uses separate data to discover group definitions and to estimate their effects. The <a href="../appendices/appendix-e-how-behavioral-evidence-is-built.html#discovering-who-benefits">research note on discovering who benefits</a> explains this separation and its limits. A flexible model can help investigate differences in benefit, provided the underlying comparison supports a causal interpretation.</p>
-</section>
-<section id="data-and-computation" class="level2">
-<h2 data-anchor-id="data-and-computation">More data and cheaper computation</h2>
-<p><strong>Data-driven decision making</strong> uses observations and analysis to inform choices and learn from their results. A decision once informed by memory and occasional reports may now leave a continuous digital record. Payments record purchases, booking systems record demand, sensors record equipment conditions, and inspections update information about properties. Documents, photographs, and messages add evidence that does not begin as a tidy spreadsheet. Much of this information is produced while people carry out ordinary work. Reusing appropriate records can make learning less expensive than collecting every observation afresh.</p>
-<p>The scale of recorded activity has grown rapidly. In 2014, IDC estimated that the data created and copied worldwide during 2013 amounted to <strong>4.4 zettabytes</strong> and projected <strong>44 zettabytes for 2020</strong>—ten times as much. A zettabyte is a trillion gigabytes. The estimate included copies and transient data (IDC, 2014). The practical opportunity is the growing range of activities that can be observed, compared, and learned from.</p>
-<p>Availability has several meanings. Data may exist somewhere without being accessible, lawful to use for this purpose, or relevant to this decision. A city’s property database can contain millions of entries and still omit the pipe material needed for a particular house. More rows can improve precision when the observations are informative, but they do not automatically correct selective coverage, inaccurate labels, or a poorly chosen outcome.</p>
-<p>At the same time, better hardware, more efficient methods, and reusable software have reduced the cost of many analytical tasks. Spreadsheets, databases, and statistical tools let small organizations summarize records, compare groups, and update estimates without building a computing system from scratch. Cloud services can make computing capacity available when needed. What matters economically is the cost of obtaining a useful result at the required scale and quality, rather than the number of calculations alone.</p>
-<p>A recent example concerns the cost of using an already trained AI model. Stanford’s 2025 AI Index reports that the inference price of achieving approximately GPT-3.5-level performance on the MMLU benchmark fell from <strong>US$20 per million tokens in November 2022 to US$0.07 in October 2024</strong>—a reduction of more than 280-fold. Tokens are the pieces of text a language model processes. The same report documents falling hardware costs and improving energy efficiency (Stanford Institute for Human-Centered Artificial Intelligence, 2025).</p>
-<p>The combination matters: more useful observations can improve an analysis, while cheaper processing can make it worth repeating frequently and for smaller decisions. A bakery can examine sales by product and hour; a maintenance team can update inspection priorities after each new finding. Data-informed decision making becomes practical in places where a bespoke analysis for every choice would once have cost too much.</p>
-<p>The complete process still includes collecting and cleaning records, checking results, changing work, and monitoring consequences. Training a new model can also be expensive even when using an existing one is cheap. The opportunity is therefore to lower the cost of useful evidence and bring it closer to action. The practical question is which decisions we can afford to revisit when the evidence becomes cheaper.</p>
+<p><span id="data-and-computation"></span></p>
+<p><strong>Data-driven decision making</strong> uses observations and analysis to inform choices and learn from their results. Consider a booking system. It records reservations. Unless it also logs unsuccessful attempts, a fully booked evening can look exactly the same whether one person or fifty tried to reserve the last table after it was gone. Buying more computing power cannot recover information the system never collected.</p>
+<p>Spreadsheets, databases and software that can be used repeatedly have made it cheaper to analyze many ordinary records. Before reusing them, establish who can authorize access, where entries are missing and whether the recorded event answers the question. A city can have extensive property records and still lack the material of the pipe serving a particular house.</p>
+<div class="research-lens callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Research Lens: the cost of obtaining an estimate
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>In 2014, International Data Corporation (IDC) estimated that the data created and copied worldwide during 2013 amounted to <strong>4.4 zettabytes</strong> and projected <strong>44 zettabytes for 2020</strong> (IDC, 2014). A zettabyte is a trillion gigabytes. The estimate included copies and transient data. A tenfold increase in this measure could occur without a tenfold increase in independent observations.</p>
+<p>The price of using an already trained model has a different denominator. Stanford’s 2025 AI Index reports that the price of reaching roughly GPT-3.5 performance on the Massive Multitask Language Understanding benchmark fell from <strong>20 US dollars per million tokens in November 2022 to 7 cents in October 2024</strong>, a decline by a factor of more than 280 (Stanford Institute for Human-Centered Artificial Intelligence, 2025). Tokens are the pieces of text a language model processes.</p>
+<p>A team deciding whether to repeat an analysis must also count the time spent obtaining permission, cleaning records, checking results, changing the schedule and monitoring what happens. Which of those costs would a lower price per token change?</p>
+</div>
+</div>
+</div>
 </section>
 <section id="cheap-prediction" class="level2">
 <h2 data-anchor-id="cheap-prediction">What becomes possible when prediction becomes cheap?</h2>
 <p>A bakery wants every customer to find fresh bread, yet producing enough for an unexpectedly busy day can leave shelves full at closing. Baking less cuts waste but risks losing customers. A better demand forecast helps with both pressures. What changes when producing that forecast becomes cheap enough to do repeatedly, by product and time of day?</p>
 <p>In <em>Prediction Machines</em>, Agrawal, Gans, and Goldfarb frame the economic significance of AI as a fall in the cost of prediction (Agrawal et al., 2022b). Their use of <strong>prediction</strong> includes filling in missing information about the present: whether a transaction is fraudulent, what an image contains, or which material lies underground. It is broader than forecasting the future. <em>Power and Prediction</em> extends the argument from improving individual tasks to reorganizing the systems in which decisions depend on one another (Agrawal et al., 2022a).</p>
-<p>The earlier cost comparison explains why this matters for repeated decisions. When producing a useful estimate becomes inexpensive, a small organization may be able to classify more incoming requests, inspect more documents, or update forecasts more frequently. Problems once handled by one broad rule may support more differentiated responses.</p>
+<p>The bakery faces the <a href="../chapters/32-message-design.html#chapter-32-start">restaurant owner’s problem</a>. A shop that sells out at noon has recorded a lower bound on demand. Logging the time of the sellout and later requests would help. The <a href="../chapters/16-risk-and-uncertainty.html#chapter-16-start">wetsuit example</a> adds a second question. How much does an unsold loaf cost compared with a missed sale? If these costs differ, the most useful production quantity can differ from average predicted demand.</p>
 <p>The opportunity reaches beyond doing the same work faster. If a bakery can anticipate demand by product and time, it may change when batches are baked, how staff are scheduled, and when unsold stock is offered elsewhere. These are linked decisions. Improving a forecast without changing the production schedule may achieve little; redesigning the schedule without reliable forecasts may create new waste.</p>
 <p>The unit of change is often a task rather than a whole occupation. Acemoglu and Restrepo (2019) distinguish the displacement of workers from automated tasks from the creation of new tasks in which labor is useful. These forces can work in opposite directions, so a productivity gain alone does not settle what happens to employment. For a service team, automating routine replies might shift work toward unusual cases, verification, and customer recovery. The relevant decision is how to organize the resulting mix of work: which tasks disappear, which expand, and what skills and authority the remaining tasks require.</p>
 <p>Cheaper prediction can therefore increase the value of its <strong>complements</strong>: useful observations, clear objectives, good interventions, implementation capacity, and feedback. If the city cannot obtain access to a property, a better pipe-risk score cannot make the excavation happen. If nobody is authorized to adjust a production schedule, a better demand forecast may remain an attractive dashboard.</p>
 <p>Before selecting a tool, complete the connection: <strong>If we could estimate this more accurately, we would change this decision.</strong> If the intended action is unclear, the project may need work on its objective or options before another forecast.</p>
 <p><span id="ai-a-short-guide"></span></p>
 <div class="research-lens callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -951,7 +862,7 @@ Figure&nbsp;42.2: Hypothetical group-average dropout rates show how baseline ris
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The four purposes of analysis do not map onto four kinds of AI. A descriptive table may need only a database query; an allocation problem may be solved with conventional optimization. AI offers additional tools, particularly when the task involves complex patterns, language, or images. A pipe-risk model, a chatbot, and a chess-playing program can all be described as AI while doing different jobs. The following terms help identify what each tool contributes.</p>
 <p><strong>Artificial intelligence (AI)</strong> is the broad field of building computer systems that perform tasks associated with intelligence: recognizing patterns, working with language, reasoning, and planning. Such systems can use inputs such as records, text, images, or sound to produce predictions, recommendations, content, or actions (National Institute of Standards and Technology, 2023; OECD, 2024).</p>
@@ -968,70 +879,62 @@ Figure&nbsp;42.2: Hypothetical group-average dropout rates show how baseline ris
 </section>
 <section id="ai-workbench" class="level2">
 <h2 data-anchor-id="ai-workbench">Choose tools by the work they must do</h2>
-<p>Suppose the city asks a team to “use AI” to improve pipe replacement. One member proposes a risk model, another a chatbot to answer residents’ questions, and a third a scheduling tool for crews. Each addresses a different obstacle. The four analytical purposes help the team identify which obstacle matters before choosing a tool. The workbench in <a href="#tbl-ai-workbench" class="quarto-xref">Table&nbsp;<span>42.4</span></a> includes ordinary reporting and causal analysis alongside predictive models, language models, retrieval systems, and optimizers. A workflow can combine them, with a different check for each output.</p>
+<p>An <strong>algorithm</strong> is a procedure for performing a task. A crew schedule could follow an explicit rule, such as prioritizing streets with the longest waits. With <strong>machine learning</strong>, an algorithm uses examples to fit a model, such as one estimating pipe materials from records of inspected properties. AI also includes systems that use explicit rules or search among alternatives.</p>
+<p>Suppose the city asks a team to “use AI” to improve pipe replacement. One member proposes a risk model, another a chatbot to answer residents’ questions, and a third a scheduling tool for crews. Which problem would each solve? In <a href="#tbl-ai-workbench" class="quarto-xref">Table&nbsp;<span>42.2</span></a>, look for the check that could reveal whether the proposed tool does its job.</p>
 <div id="tbl-ai-workbench" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ai-workbench-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;42.4: Select methods for the work a decision needs; their uses overlap
+Table&nbsp;42.2: Selecting a tool and checking its contribution to a decision
 </figcaption>
 <div aria-describedby="tbl-ai-workbench-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
 </colgroup>
 <thead>
 <tr class="header">
-<th>Work inside the decision</th>
-<th>Possible tool</th>
-<th>Output to request</th>
-<th>Human check that matters</th>
+<th>Task</th>
+<th>Tool and output</th>
+<th>What to check</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Describe outcomes and coverage</td>
-<td>Spreadsheet, database query, statistical summary, chart</td>
-<td>Counts, rates, distributions, and missing cases</td>
-<td>Are units, denominators, definitions, and coverage correct?</td>
+<td>Describe coverage</td>
+<td>A database query returns counts, rates and missing cases.</td>
+<td>Who is in the denominator? Are the units and definitions consistent?</td>
 </tr>
 <tr class="even">
-<td>Estimate a quantity or probability</td>
-<td>Regression, tree ensembles, neural networks</td>
-<td>Demand range, failure risk, or class probability</td>
-<td>Is it validated for these cases and this time horizon?</td>
+<td>Predict an outcome</td>
+<td>A regression, tree ensemble or neural network estimates risk.</td>
+<td>How well does it predict new cases over this horizon?</td>
 </tr>
 <tr class="odd">
-<td>Find structure or unusual cases</td>
-<td>Clustering or anomaly detection</td>
-<td>Groups or flagged deviations</td>
-<td>Does the pattern have a useful interpretation, and could the flag be harmless?</td>
+<td>Find patterns</td>
+<td>Clustering or anomaly detection identifies groups or unusual cases.</td>
+<td>Is the grouping useful? Could a flagged case be harmless?</td>
 </tr>
 <tr class="even">
-<td>Estimate what an action changes</td>
-<td>Randomized comparison or a credible observational causal design, with suitable estimation</td>
-<td>Expected difference under alternative actions</td>
-<td>Does the design support that causal comparison, and for whom?</td>
+<td>Estimate an intervention’s effect</td>
+<td>A randomized comparison or credible observational design estimates a difference between actions.</td>
+<td>What supports that causal comparison, and for whom?</td>
 </tr>
 <tr class="odd">
-<td>Find and organize evidence</td>
-<td>Search, retrieval, document extraction, assisted summarization</td>
-<td>Relevant passages with traceable sources</td>
-<td>Does the source actually support the claim, and what was omitted?</td>
+<td>Find evidence</td>
+<td>A search tool retrieves passages with sources.</td>
+<td>Do the passages support the claim? What did the search miss?</td>
 </tr>
 <tr class="even">
-<td>Generate and compare language</td>
-<td>A large language model</td>
-<td>Drafts, alternative explanations, questions, or a comparison table</td>
-<td>Are facts, calculations, implications, and the option set sound?</td>
+<td>Draft a response</td>
+<td>A language model proposes wording or alternatives.</td>
+<td>Are the facts, calculations and implications sound? Is an option missing?</td>
 </tr>
 <tr class="odd">
-<td>Allocate resources under explicit rules</td>
-<td>Optimization, possibly using model estimates</td>
-<td>A feasible schedule or allocation</td>
-<td>Are the objective, constraints, and uncertainty acceptable?</td>
+<td>Allocate resources</td>
+<td>An optimizer proposes a feasible schedule.</td>
+<td>Whose objectives and constraints does it respect? How does it handle uncertainty?</td>
 </tr>
 </tbody>
 </table>
@@ -1040,7 +943,7 @@ Table&nbsp;42.4: Select methods for the work a decision needs; their uses overla
 </div>
 <p><span id="machine-learning-and-behavioral-discovery"></span></p>
 <div class="research-lens callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1049,7 +952,7 @@ Table&nbsp;42.4: Select methods for the work a decision needs; their uses overla
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>A bargaining record can contain more than the final agreement. The sequence of offers, the pauses between them, and the size of concessions may help predict whether negotiations will break down. Machine learning gives researchers a way to examine many such features and ask what they add to a simpler account based on the amount available for division.</p>
 <p>Camerer (2019) describes experiments in which two people negotiated by moving cursors along a number line. One knew the amount available; the other did not. Features of the cursor movements predicted disagreement about as well as the amount being divided. Combining the process records with that amount improved prediction on held-out data. How bargaining unfolded therefore contained information beyond what was at stake.</p>
@@ -1082,7 +985,7 @@ Table&nbsp;42.4: Select methods for the work a decision needs; their uses overla
 </section>
 <section id="test-the-whole-decision" class="level2">
 <h2 data-anchor-id="test-the-whole-decision">Test the whole decision, not just the model</h2>
-<p>Evaluation should match the analytical purpose. A descriptive report needs accurate definitions, denominators, and coverage. A diagnostic explanation must address competing accounts; a causal claim needs a defensible comparison. A prediction needs testing on relevant new cases. A prescription needs evaluation against the objective, constraints, costs, and consequences of the action. These checks build on the distinctions in <a href="#tbl-four-uses-of-data" class="quarto-xref">Table&nbsp;<span>42.1</span></a>.</p>
+<p>Match the test to the <a href="#four-uses-of-data">question the analysis is meant to answer</a>. A descriptive report needs accurate definitions, denominators and coverage. A diagnostic explanation must address competing accounts. A causal claim needs a defensible comparison. Test a prediction on relevant new cases. Evaluate a prescription against the objectives, constraints, costs and consequences of the action.</p>
 <p>Imagine receiving a report that a model is “95 percent accurate.” Before celebrating, ask what was predicted, which cases were included, and what comparison matters. If an event occurs in only 5 percent of cases, a rule that always predicts its absence is already 95 percent accurate. It may still be useless for finding the cases that require action.</p>
 <p>Begin by testing the estimate on observations that did not determine the fitted model, keeping validation separate from final testing (James et al., 2023). Then follow the estimate into use: which errors change actions, what capacity limits those actions, and what consequences follow? Keeping these checks separate prevents a favorable model score from standing in for an evaluation of the decision.</p>
 <p><span id="make-the-test-resemble-the-task"></span></p>
@@ -1105,102 +1008,50 @@ Table&nbsp;42.4: Select methods for the work a decision needs; their uses overla
 </section>
 <section id="why-this-final-chapter" class="level2">
 <h2 data-anchor-id="why-this-final-chapter">Why this is the final chapter</h2>
-<p>The book began by asking how a decision should be made and how it actually takes shape. Data analysis brings those two questions together. Description makes the current process visible; diagnosis investigates its failures; prediction reduces uncertainty; and prescription compares possible actions. AI can assist this work, while the human discussion of what matters and who may act remains explicit. A city with better pipe estimates still needs to decide what its replacement program should accomplish.</p>
-<p>Using that opportunity draws on the whole book:</p>
-<ul>
-<li><strong>Attention and interpretation:</strong> <a href="../chapters/03-limited-attention.html#inattentional-blindness-what-attention-leaves-out">Chapter 3</a> asks what becomes evidence; <a href="../chapters/12-framing.html#equivalent-facts-different-meanings">Chapter 12</a> examines how its presentation changes a decision. These questions apply to the cases included in a dataset, the information supplied to an AI assistant, and the way a score or recommendation is displayed.</li>
-<li><strong>Prediction and evidence:</strong> <a href="../chapters/14-base-rates-and-bayesian-updating.html#probability-begins-with-a-model">Chapters 14</a> and <a href="../chapters/15-randomness-and-overconfidence.html#calibration-makes-confidence-answerable">15</a> supply base rates, updating, and calibration. They help us judge whether an AI forecast deserves reliance and whether an apparent improvement survives an appropriate comparison.</li>
-<li><strong>Valuation and a better life:</strong> <a href="../chapters/06-valuation.html#using-valuation-wisely">Chapter 6</a> examines how outcomes become worth pursuing; <a href="../chapters/22-deciding-for-a-better-life.html#one-word-several-targets">Chapter 22</a> asks what makes the resulting life better. Together they keep a convenient target—spending, clicks, or speed—from silently defining success.</li>
-<li><strong>Other minds and institutions:</strong> <a href="../chapters/28-social-influence.html#authority-and-responsibility">Chapter 28</a> examines authority and responsibility, while <a href="../chapters/35-negotiation-as-joint-decision-making.html#prepare-the-joint-decision">Chapter 35</a> treats negotiation as joint decision design. An AI-supported policy still needs a way to address conflicting interests, hear objections, and assign authority over the final choice.</li>
-<li><strong>Design and learning:</strong> <a href="../chapters/39-behavior-design.html#one-primary-workflow">Chapters 39</a> through <a href="../chapters/41-decision-hygiene.html#decision-hygiene-build-a-process-that-can-learn">41</a> turn these distinctions into changes that can be implemented and tested. A forecast becomes useful when someone can act on it, record the result, and revise the process.</li>
-</ul>
-<p>These connections give the chapter its practical test: identify the uncertainty a tool could reduce, decide what action would follow, and compare that arrangement with the existing process. A model’s score matters because of what it enables people to do.</p>
+<p>A hiring panel seldom sees how the applicants it rejected would have worked out in the job. A customer who gives up after one <a href="../chapters/18-decisions-from-experience.html#stopping-is-part-of-the-evidence">bad experience</a> may never find out how often it happens. A bakery stops recording sales when the bread runs out. In Flint, where the city digs determines which pipe materials become known. <strong>What did the decision itself prevent us from learning?</strong></p>
+<p>The remedy depends on what is missing. A bakery could start counting requests after a sellout. To learn about streets that have rarely been inspected, the city may have to devote some crew time to them. To test whether following a new forecast improves a schedule, the factory needs a credible comparison of the procedures. Collecting another month of orders under the same schedule answers a narrower question.</p>
+<p>Now take out the <a href="../chapters/41-decision-hygiene.html#production-decision-record">bike company’s Monday entry</a>. Imagine that an analyst had forecast exactly 68 orders. Would you have written different instructions on Monday? The estimate would have put you closer to Friday’s order count. It would have told you nothing about which customers could accept a delay. A feasible schedule protecting both dates might have changed what the team could offer.</p>
 </section>
 <section id="practice-lab-build-a-small-ai-decision-system" class="level2">
 <h2 data-anchor-id="practice-lab-build-a-small-ai-decision-system">Practice Lab: improve a decision with data</h2>
 <details class="exercise-disclosure"><summary>Open exercise</summary>
 <div>
-<p>Work with a recurring decision that is important enough to improve but small enough to test: scheduling staff, classifying incoming requests, prioritizing maintenance inspections, or preparing a document review. First state whether the missing contribution is descriptive, diagnostic, predictive, or prescriptive. A spreadsheet or simple comparison may be sufficient; add AI when it has a defined job. If using real records, use data authorized for this purpose and the chosen tool. The exercise can also use fictional cases. Working alone, record your assessment before seeing the analysis and preserve that version. You can study how the output changes your judgment, but you cannot use your own two assessments as evidence about disagreement between independent people.</p>
+<p>Begin with the decision you reviewed in Chapter 41. If it was a one-time choice, choose a recurring part of it, such as reviewing offers or estimating delivery times. You can also use the factory case. Before looking at an analysis, record your provisional action, the strongest reason for it and something a better estimate could change. If you have an earlier dated entry, use it. If you already know the result, work on the next decision and keep that knowledge visible.</p>
+<p>Use fictional cases or records authorized for this purpose and the chosen tool. A spreadsheet may be enough. Working with a partner, make separate entries before discussion. Working alone, compare your earlier and later judgments without treating them as independent observations.</p>
 <p><span id="ai-decision-canvas"></span></p>
-<p>Use <a href="#tbl-ai-decision-canvas" class="quarto-xref">Table&nbsp;<span>42.5</span></a> to specify the decision, missing evidence, protected values, and review rule before selecting a product or writing a prompt. The separate fields make it possible to judge the tool by the contribution the decision actually needs.</p>
-<div id="tbl-ai-decision-canvas" class="quarto-float quarto-figure quarto-figure-center">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ai-decision-canvas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;42.5: A decision canvas that keeps the analytical question, valuation, causal evidence, and responsibility distinct
-</figcaption>
-<div aria-describedby="tbl-ai-decision-canvas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Field</th>
-<th>What to write before the pilot</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Decision and owner</strong></td>
-<td>Who must choose what, by when, from which feasible alternatives?</td>
-</tr>
-<tr class="even">
-<td><strong>Analytical question</strong></td>
-<td>Is the immediate task description, diagnosis, prediction, or prescription? What would its answer change?</td>
-</tr>
-<tr class="odd">
-<td><strong>Evidence or estimate</strong></td>
-<td>What information is needed? For a prediction, specify unit, target, horizon, and uncertainty.</td>
-</tr>
-<tr class="even">
-<td><strong>Valuation</strong></td>
-<td>Whose benefits, burdens, rights, and error costs count? Which constraints are protected?</td>
-</tr>
-<tr class="odd">
-<td><strong>Causal link</strong></td>
-<td>Why would the proposed action improve the outcome? What evidence is still needed?</td>
-</tr>
-<tr class="even">
-<td><strong>Tool and baseline</strong></td>
-<td>Which function should the tool perform? What simple rule or existing process must it improve upon?</td>
-</tr>
-<tr class="odd">
-<td><strong>Evidence and test</strong></td>
-<td>Which data are legitimate and available at decision time? What held-out or prospective comparison will be used?</td>
-</tr>
-<tr class="even">
-<td><strong>Authority and exceptions</strong></td>
-<td>Who authorizes actions, checks uncertain cases, handles challenges, and can stop the system?</td>
-</tr>
-<tr class="odd">
-<td><strong>Learning rule</strong></td>
-<td>What is logged, when is it reviewed, and what result triggers continuation, revision, or withdrawal?</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
-<p><strong>Round 1: preserve independent judgment.</strong> Give two people the same case. Each records the available actions, the missing information, any relevant forecast, the consequences that matter, and a provisional choice before seeing analytical output. This uses the independence principle from <a href="../chapters/41-decision-hygiene.html#chapter-41-start">Chapter 41</a>.</p>
-<p><strong>Round 2: assign the analysis a bounded job.</strong> Produce the summary, investigate the pattern, estimate the missing quantity, or compare feasible actions under stated criteria. Select a tool suited to that job and record the time and cost of obtaining and checking the result. If using AI, request a specific contribution. If the system cannot justify a probability from an appropriate model and validation, keep its suggestions qualitative rather than inventing precision.</p>
-<p>For an LLM helping with a document-based decision, a useful instruction is:</p>
+<p><span id="tbl-ai-decision-canvas"></span></p>
+<p><strong>Plan a limited pilot.</strong> Copy these prompts into your notes. Start with what the decision needs before choosing a product or writing a prompt.</p>
+<ol type="1">
+<li><strong>Owner and decision.</strong> By ____ , ____ must choose between ____ .</li>
+<li><strong>Question.</strong> We need to describe, explain, predict or recommend ____ . The answer could change ____ .</li>
+<li><strong>Evidence.</strong> We need to know ____ . For a prediction, give the unit, target, time horizon and uncertainty.</li>
+<li><strong>Values.</strong> The benefits, burdens and costs of errors fall on ____ . We must protect ____ .</li>
+<li><strong>Intervention.</strong> We expect the action to change ____ because ____ . The causal evidence still missing is ____ .</li>
+<li><strong>Tool and baseline.</strong> The tool will ____ . It must improve on the current procedure or simple rule ____ .</li>
+<li><strong>Test.</strong> At decision time we may use ____ . We will evaluate the result on held-out cases or in a prospective comparison of ____ .</li>
+<li><strong>Authority.</strong> ____ may approve or stop the action. ____ reviews doubtful cases and hears challenges.</li>
+<li><strong>Review.</strong> We will record ____ and check it on ____ . Continue if ____ , revise if ____ and stop if ____ .</li>
+</ol>
+<p><strong>Test one contribution.</strong> Produce the summary, investigate the pattern, estimate the missing quantity, or compare feasible actions under stated criteria. Record the time and cost of obtaining and checking the result. If a tool lacks a basis for estimating probabilities, use its suggestions to identify possibilities and questions to investigate.</p>
+<p>For a document-based decision, you might give a large language model this instruction.</p>
 <blockquote class="blockquote">
 <p>Using only the supplied material, make a comparison table for these alternatives. Link each factual claim to its supporting passage. Separate stated facts, assumptions, and missing information. Show which additional evidence could change the comparison. Use our stated criteria; flag any value trade-off that we have not resolved.</p>
 </blockquote>
 <p>Verify the supporting passages and important calculations before using the table.</p>
-<p><strong>Round 3: diagnose the disagreement.</strong> When individual assessments and analytical results differ, classify the reason. Do they disagree about evidence, probability, values, feasibility, or authority? A model cannot settle a disagreement about priorities merely by restating its forecast. A senior person cannot refute a well-validated forecast merely by disliking its implications.</p>
-<p><strong>Round 4: record a choice and a test.</strong> Use the canvas to authorize a limited action or decide that more evidence is needed. Preserve the initial forecasts, the advice received, what was checked, and why the advice changed—or did not change—the decision. Set a review date before the outcome can rewrite the story.</p>
-<p>Debrief with one question: <strong>What became better because of the analysis, and what evidence would show that improvement?</strong> A useful answer identifies a changed part of the process and an observable consequence, taking the cost of analysis and implementation into account. “The output sounded professional” is not enough.</p>
+<p><strong>Return to the choice.</strong> Identify the fact, priority or newly feasible option that explains your final recommendation. Say who can contest it and who can act. Before recording the result, check that your review date and comparison will let you judge whether the analysis was worth its cost.</p>
+<ul>
+<li><strong>Before seeing the analysis</strong>, I recommended ____ because ____ .</li>
+<li><strong>After checking the analysis</strong>, I recommend ____ because ____ .</li>
+</ul>
 </div>
 </details>
 </section>
 <section id="take-it-forward" class="level2">
 <h2 data-anchor-id="take-it-forward">Take it forward</h2>
 <p>Flint needed a replacement policy it could explain to anxious residents and evaluate against the removal of hazardous pipes. Better predictions made the search more informative; the dispute concerned how those predictions should guide action and who could set the priorities. A defensible process needs both useful evidence and accountable authority over the trade-offs.</p>
-<p>More available data and cheaper computation make this discipline feasible for more recurring decisions. Choose one this week. State the question, identify the relevant records, and begin with a simple analysis. Use AI where it improves a defined contribution. Make the values behind the choice explicit, keep an identifiable owner, and preserve a record that later evidence can challenge.</p>
+<p><span id="return-to-lunch"></span></p>
 <p>Go back to lunch. Your friend’s message is still on the screen. This time, when you read “sold out in a day,” you have a question for the person who scheduled the first batch. You also have one your friend can answer. “What made you buy the shares?” Perhaps she has looked into what the company earns on a bike. Perhaps she simply loves riding hers. You would learn something different from each reply.</p>
-<p>The <a href="../index.html#fig-master-loop">decision map in the Preface</a> began while you were still deciding what to do with your money. You can still compare other uses for the money. The people inside the factory can still ask what a larger run would displace. Think of a choice that is still yours to make. What would you like to know now that you didn’t think to ask the first time?</p>
+<p>At <a href="../index.html#fig-master-loop">lunch in the Preface</a>, the size of the first batch could change your forecast. The date of the deposit could change what you could afford to risk. The people inside the factory can still ask what a larger run would displace. Think of a choice that is still yours to make. What would you like to know now that you didn’t think to ask the first time?</p>
 </section>
 <section id="practice-c42" class="level2">
 <h2 data-anchor-id="practice-c42">Chapter practice</h2>
@@ -1402,7 +1253,7 @@ Table&nbsp;42.5: A decision canvas that keeps the analytical question, valuation
 <section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
 <hr>
 <ol>
-<li id="fn1"><p>The hit rate is the share of excavations that uncover a service line containing hazardous material. Agrawal and colleagues report the approximate 80 percent and 70 percent rates for model-guided phases; Webb and colleagues report 15 percent for the whole of 2018. These are successive phases of the field programme, with changing excavation locations and remaining pipe stock, rather than randomized groups of otherwise identical properties.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn1"><p>The hit rate is the share of excavations that uncover a service line containing hazardous material. Agrawal and colleagues report the approximate 80 percent and 70 percent rates for model-guided phases; Webb and colleagues report 15 percent for the whole of 2018.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 <li id="fn2"><p>Russakovsky et al.&nbsp;(2015) report 5.1% top-five error for a trained annotator on 1,500 test images; a second, less-trained annotator had 12.0% error on 258 images. The often-used human line is therefore a task- and annotator-specific reference. The paper also notes changes in challenge categories between 2010 and 2012. The historical sequence shows progress in the benchmark family, rather than the same test administered unchanged each year. He et al.&nbsp;(2016) report the 2015 winning ensemble’s 3.57% error on the full test set.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section>

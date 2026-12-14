@@ -18,7 +18,7 @@ aliases:
 
 Many people are more willing to wait in the second choice than in the first. Yet both require waiting one additional month for the same additional €20. If the distant choice later reverses when the smaller reward becomes immediate, the person has changed a plan as the dates approached.[^ch19-reversal]
 
-Consider a manager who decides on Friday to discuss a recurring problem with a colleague on Monday. On Monday, the discomfort is immediate and the improvement in their working relationship remains uncertain. Postponing until Tuesday feels reasonable, just as it did the week before. What would help the manager carry out the conversation—and how would the answer differ if waiting really allowed better information or a calmer setting?
+A manager decides on Friday to talk with a colleague on Monday about a series of late handovers. Monday comes. The discomfort is immediate and the improvement in their working relationship remains uncertain. Last week the manager put it off until Tuesday. Now that seems tempting again. This time a log showing when each team received the work is due on Monday afternoon. Would you wait?
 
 ::: {.callout-note .core-idea icon=false}
 ## Core Idea
@@ -52,9 +52,20 @@ Observed choices usually identify neither component cleanly. A person choosing m
 
 Exponential discounting treats each added period proportionally. Human choices often display **declining impatience**: the difference between now and soon feels larger than an equal difference between two distant dates. Hyperbolic models capture this pattern by making the implied discount rate fall with delay (Ainslie, 1975). Quasi-hyperbolic models simplify it into a special penalty for anything not immediate, followed by more regular discounting across later periods (Laibson, 1997).
 
-![The same fixed payments viewed today and at month 12. The choices use the illustrative discount functions and linear utility specified below.](../figures/same-payoff-two-evaluation-dates.svg){#fig-discount-model-crossover fig-alt="Option A pays 100 euros in month 12 and option B pays 120 euros in month 13. The exponential and hyperbolic examples prefer B at both evaluation dates. The quasi-hyperbolic example prefers B today and reverses to A in month 12." .phone-fit}
+[]{#fig-discount-model-crossover}
 
-The worked example in @fig-discount-model-crossover shows **dynamic inconsistency**: a plan that looks best from a distance can lose when temptation or effort becomes immediate. O'Donoghue and Rabin (1999) show how present bias can produce two familiar failures:
+Fix the payment dates. Option A pays €100 in month 12. Option B pays €120 in month 13. Suppose you can reconsider the choice in month 12, just before the first payment would be due. Try the quasi-hyperbolic model first. What happens to the extra penalty for waiting once you can collect €100 immediately?
+
+Compare your prediction with @tbl-discount-preference. All three examples assume linear utility and use the illustrative monthly discount factors in the mathematical analysis below.
+
+| Model | Preferred today | Preferred in month 12 |
+| --- | --- | --- |
+| Quasi-hyperbolic | B (€120) | A (€100) |
+| Exponential | B (€120) | B (€120) |
+| Hyperbolic | B (€120) | B (€120) |
+: Preferred payment at two decision dates {#tbl-discount-preference}
+
+Only the quasi-hyperbolic example reverses **with these parameters**. This illustrates **dynamic inconsistency**. A plan that looks best from a distance can lose its appeal when temptation or effort becomes immediate. O'Donoghue and Rabin (1999) show how present bias can produce two familiar failures.
 
 - **procrastination:** an action has an immediate cost and delayed benefit, so the person repeatedly postpones it;
 - **premature indulgence:** an action has an immediate reward and delayed cost, so the person repeatedly brings it forward.
@@ -73,11 +84,31 @@ $$
 
 Here, $u(c_t)$ is the utility of consumption or another outcome at time $t$, and $\delta$ is the weight placed on each additional period of delay.
 
-Three discount functions illustrate different implications: exponential $D(t)=0.95^t$, hyperbolic $D(t)=1/(1+0.15t)$, and quasi-hyperbolic $D(0)=1$ and $D(t>0)=0.70(0.95^t)$. With linear utility, the quasi-hyperbolic example prefers €120 in thirteen months when viewed today but reverses to €100 when that reward becomes immediate; exponential discounting keeps the relative ranking stable.
+Measure delay $t$ in months. The exponential example uses $D(t)=0.95^t$ and the hyperbolic example uses $D(t)=1/(1+0.15t)$. The quasi-hyperbolic example gives an immediate payment its full weight, $D(0)=1$. For any positive delay it uses $D(t)=0.70\, (0.95)^t$.
 
-Compare the illustrative discount factors and the worked quasi-hyperbolic values in @fig-discount-factor-functions.
+Look at the left edge of @fig-discount-factor-functions. As a positive delay shrinks toward zero, the quasi-hyperbolic factor approaches 0.70. At zero it jumps to 1. The quasi-hyperbolic factor never takes an intermediate value in that gap.
 
-![Illustrative discount factors as a function of delay. The worked values show how the quasi-hyperbolic model can reverse a preference.](../figures/discount-model-crossover.svg){#fig-discount-factor-functions fig-alt="A plot compares exponential, hyperbolic, and quasi-hyperbolic discount functions with declared parameters. Below it, a worked quasi-hyperbolic example prefers 120 euros in thirteen months when both rewards are delayed but reverses to 100 euros when the smaller reward becomes immediate." width=100%}
+![Three illustrative discount functions through month 13.](../figures/discount-model-crossover-reading.svg){#fig-discount-factor-functions fig-alt="The exponential and hyperbolic curves begin at one and fall continuously. The quasi-hyperbolic factor equals one at zero. For positive delays it starts just below 0.70 and falls with the same proportional decline as the exponential curve." .phone-fit .reading-chart}
+
+**Viewed today**, both payments receive the extra factor of 0.70. With linear utility, their discounted values in euros are
+
+$$
+\begin{aligned}
+A &= 100(0.70)(0.95)^{12} \approx 37.83,\\
+B &= 120(0.70)(0.95)^{13} \approx 43.12.
+\end{aligned}
+$$
+
+**Viewed in month 12**, only B still requires waiting. The values in euros are now
+
+$$
+\begin{aligned}
+A &= 100,\\
+B &= 120(0.70)(0.95) = 79.80.
+\end{aligned}
+$$
+
+The payment dates stayed fixed. The extra penalty now applies only to the larger payment, so A overtakes B.
 :::
 ::::
 
@@ -89,57 +120,34 @@ Commitment devices alter future options or make deviation costly before the temp
 
 []{#fig-intertemporal-choice}
 
-A delay raises different questions. What evidence would make the later payment credible? What would an ordinary day for the future beneficiary look like? Which first step could the person take now? Use @tbl-22-delay-mechanisms to find the question that changes the choice.
+[]{#tbl-22-delay-mechanisms}
 
-| Mechanism | Diagnostic question | Example |
-| --- | --- | --- |
-| Immediate salience | Which outcome can be felt or imagined now? | The taste of dessert competes with an abstract health benefit. |
-| Uncertainty | Will the later outcome arrive, and can the promise be trusted? | An unstable employer promises a future bonus. |
-| Liquidity and need | What urgent constraint changes marginal value today? | Cash now prevents a late fee or missed meal. |
-| Subjective time | How long does the interval feel? | “In six months” feels different from a calendar date. |
-| Future-self continuity | Does the later beneficiary feel like me? | Retirement saving can feel like giving money to a stranger. |
-| Anticipatory emotion | Is waiting filled with savoring, dread, anxiety, or relief? | Delaying a holiday can create pleasure; delaying a medical result can create dread. |
-: Delay enters the decision through several mechanisms {#tbl-22-delay-mechanisms}
+Two employees take cash today instead of a larger bonus next month. One faces a late fee tomorrow. The other can afford to wait but doubts the employer will pay. Would a payment guarantee help them equally? Who might change their mind if the bill could wait?
 
-The diagnosis changes the intervention. A future-self exercise cannot repair an institution’s broken promises, and advice about patience cannot pay an overdue bill.
+The first employee faces a liquidity constraint. The second questions the credibility of a promise. Even when waiting is affordable and payment is certain, an immediate pleasure can be easier to imagine than a benefit months away.
 
 ### Amount, sign, wording, search, and domain
 
 There is no single discount rate that travels unchanged across every choice. Several recurring patterns show that time preferences are partly constructed.
 
-Before trying to make someone more patient, check whether the way the options are described changes the comparison. The classroom mnemonic **MOST** in @tbl-most-discounting keeps four option attributes visible, so that a change in wording or scale is not mistaken for a change in patience:
+[]{#tbl-most-discounting}
 
-| Letter | Attribute | Recurring pattern | Diagnostic |
-| --- | --- | --- | --- |
-| **M** | Magnitude | Larger outcomes are often discounted less steeply | Does a fixed cost of waiting matter more for a small reward? |
-| **O** | Opportunity cost | A choice hides what is received at the other date | Are both outcome streams, including zeros, visible? |
-| **S** | Sign | Delayed gains and losses are not mirror images | Do dread, savoring, or a reference point change the comparison? |
-| **T** | Time frame | Dates and delays create different representations | Does the wording make waiting or the future event salient? |
-: MOST: four attributes that shift apparent discounting {#tbl-most-discounting}
+Before attributing a choice to impatience, try the classroom mnemonic **MOST**. Check magnitude, opportunity cost, sign and time frame.
 
-**Larger outcomes often receive more patience.**
+**Magnitude.**
 
 People commonly discount small rewards more steeply than large rewards—the **magnitude effect** (Thaler, 1981). Someone who refuses to wait for €10 may wait for €10,000 even when the proportional return is the same. Larger stakes can justify fixed waiting costs, attract more attention, or invite more deliberate comparison.
 
-**Gains and losses are not temporal mirror images.**
-
-Delayed gains are often discounted differently from delayed losses. People may be impatient to receive a gain yet willing to postpone a payment. But waiting for a negative outcome can also generate dread, making sooner resolution preferable. The **sign effect** therefore depends on framing, anticipation, and domain (Loewenstein & Prelec, 1992; Weber et al., 2007).
-
-**Dates and delays create different representations.**
-
-“In six months” emphasizes waiting. “On February 12” locates an event in a calendar and may make it more concrete. Read and colleagues (2005) found lower discounting when outcomes were described with dates rather than delays. A calendar date can make the future event easier to imagine.
-
-**The invisible zero can be made visible.**
+**Opportunity cost.**
 
 []{#fig-hidden-zero-frame}
 
-Make a choice from @tbl-hidden-zero-abbreviated before reading the second display.
+[]{#tbl-hidden-zero-abbreviated}
 
-| Option | Amount and date shown |
-| --- | --- |
-| A | €100 today |
-| B | €120 in one month |
-: Abbreviated payment choices {#tbl-hidden-zero-abbreviated}
+**Would you take €100 today or €120 in one month?** Write down your choice before opening the comparison.
+
+::: {.callout-note icon=false collapse=true}
+## Compare the two payment streams
 
 Now compare the same options in @tbl-hidden-zero-complete. Would you keep your first choice?
 
@@ -150,6 +158,15 @@ Now compare the same options in @tbl-hidden-zero-complete. Would you keep your f
 : The same two payment streams with both dates shown {#tbl-hidden-zero-complete}
 
 Making both zeros explicit increased selection of delayed rewards in the hidden-zero studies (Magen et al., 2008). The full display makes the forgone reward visible at each date.
+:::
+
+**Sign.**
+
+Delayed gains are often discounted differently from delayed losses. People may be impatient to receive a gain yet willing to postpone a payment. But waiting for a negative outcome can also generate dread, making sooner resolution preferable. The **sign effect** therefore depends on framing, anticipation, and domain (Loewenstein & Prelec, 1992; Weber et al., 2007).
+
+**Time frame.**
+
+“In six months” emphasizes waiting. “On February 12” locates an event in a calendar and may make it more concrete. Read and colleagues (2005) found lower discounting when outcomes were described with dates rather than delays. A calendar date can make the future event easier to imagine.
 
 []{#search-paths-and-patience}
 
@@ -259,9 +276,9 @@ Hershfield and colleagues (2011) tested this approach using age-progressed image
 
 Study 2 compared an older avatar of oneself with an older avatar of someone else, while asking participants to discuss their similarities to the depicted person. Its 21 participants showed a pattern of greater willingness to favor future rewards in the self condition, including on a task with real delayed payments. The combined test across three outcomes was suggestive rather than conclusive (*p* = .056).
 
-A later field experiment connected the idea to actual saving. Robalino and colleagues (2023) randomized 48,853 retirement-account holders in Mexico to receive ordinary saving messages or invitations to see an aged selfie, followed by a saving prompt and contribution link. Over one month, one-time contributions occurred among approximately 1.7% of the intervention group and 1.5% of controls. That modest difference concerned an outcome added after preregistration; the preregistered participation outcomes—recurring-deposit enrollment and any voluntary contribution—showed no statistically significant effects. The study tests the whole invitation-and-image intervention, and cannot isolate a photograph's effect or establish that greater future-self continuity was the mechanism.
+Robalino and colleagues (2023) tested a related idea with actual saving. They randomized 48,853 retirement-account holders in Mexico to receive ordinary saving messages or invitations to see an aged selfie, followed by a saving prompt and contribution link. The preregistered tests showed no statistically significant effect on enrollment in recurring deposits or on making any voluntary contribution. Over one month, approximately 1.7% of the intervention group and 1.5% of controls made a one-time contribution. This outcome was added after preregistration. The percentages tell us the share of account holders who made a one-time contribution. How much they contributed is a different question.
 
-The evidence supports making the future beneficiary concrete, while leaving the precise mechanism open. Seeing an older self may strengthen connection, increase attention, or make future needs easier to imagine. For a decision aid, the useful sequence is to picture an ordinary day in that person's life, identify what today's action could make possible, and choose an affordable step. Making the beneficiary feel closer can support patience when the delayed benefit is credible and the present sacrifice is feasible.
+The field experiment tested the invitation, image, and prompt together. A photograph might strengthen a sense of connection, draw attention to saving, or make a future need easier to picture. A decision aid could ask someone to imagine an ordinary day in retirement, identify what today’s saving might make possible, and choose an affordable step. Whether that prompt helps people sustain the saving they want remains a question to test.
 
 :::: {#research-lens-a-future-reward-can-motivate-now}
 ::: {.callout-note .research-lens icon=false collapse=true}
@@ -282,7 +299,7 @@ The person weighing now against later is also developing. An adolescent may expl
 
 O'Brien and colleagues (2011) randomly assigned one hundred participants aged eighteen to twenty to make choices about hypothetical money either alone or while two friends of the same age and sex watched. Those observed by friends showed a stronger preference for immediate rewards. The delay and amounts did not change; the social setting did. Because the study included no older comparison group, it does not establish that this effect is unique to adolescence. In a separate simulated-driving study with adolescent, young-adult, and adult groups, Chein and colleagues (2011) found that peer observation increased adolescent risk taking and reward-related neural responses. The scans did not measure dopamine release or demonstrate that teenagers cannot understand risk.
 
-Development therefore needs a more careful description than an emotional brain waiting for a rational part to turn on. Across four longitudinal samples, Mills and colleagues (2016) found different trajectories for cortical gray matter and cerebral white matter between childhood and early adulthood. These MRI measures neither count individual neurons nor identify a birthday when judgment becomes mature. As Somerville (2016) explains, a claim about brain maturity depends on which property is measured and which capacity it is supposed to establish. The familiar age of twenty-five is not a universal neurological deadline.
+Development therefore needs a more careful description than an emotional brain waiting for a rational part to turn on. Across four longitudinal samples, Mills and colleagues (2016) found different trajectories for cortical gray matter and cerebral white matter between childhood and early adulthood. These measures from magnetic resonance imaging neither count individual neurons nor identify a birthday when judgment becomes mature. As Somerville (2016) explains, a claim about brain maturity depends on which property is measured and which capacity it is supposed to establish. The familiar age of twenty-five is not a universal neurological deadline.
 
 The practical response is to give young people opportunities to choose with feedback while examining the audience, urgency, and consequences around the choice. A private decision before a public commitment may reveal whether peer approval is changing its appeal. Safe opportunities for exploration can make learning possible without treating every dangerous experience as necessary for development. The question becomes how to support judgment in this setting, rather than whether someone possesses an adult amount of self-control.
 ::::::::
@@ -305,9 +322,9 @@ The same sensitivity to immediate rewards can be exploited to sell credit, subsc
 
 []{#worked-application-a-difficult-conversation}
 
-Return to the manager who postpones the conversation each Monday. A specific plan gives the intention a place in the working day: “At Monday’s one-to-one, after reviewing current work, I will describe the observable pattern and ask for their view.” Preparing that observation and an opening question reduces the work of finding words at an uncomfortable moment. Listening to the colleague’s account can then reveal whether the manager has understood the problem correctly.
+Suppose the log will tell the manager whether the delay occurred before the colleague even received the work. That could change the opening question. On Monday the manager can book Tuesday morning and agree to look at the log together. “I noticed that the last three handovers came in late. Can we trace what happened to the work?”
 
-The delayed benefit is a more workable relationship. Agreeing on a change and a review date makes that benefit less vague: both people can check whether the conversation improved how they work together.
+Now it’s Tuesday. The log has arrived, both people are free, and the manager still wants to put it off. What would Wednesday add? If the only gain is relief from having to ask the question today, delay has become avoidance. Once the two agree on a change, they can set a date to see whether it helped.
 
 ### Commitment devices: evidence and application {#evidence-update-commitment-devices-require-current-evidence}
 
@@ -326,16 +343,15 @@ The study establishes that this particular voluntary offer could help some smoke
 
 Intertemporal choice is not always a smaller-sooner versus larger-later pair. An option can create value or cost **before**, **during**, and **after** the focal event. Anticipating a holiday can be enjoyable, waiting for a medical procedure can create dread, representative moments can differ from the later memory, and peaks or endings can disproportionately influence whether an episode is repeated.
 
-Before choosing, use @tbl-intertemporal-time-stream to sketch what each option creates before, during, and after the focal event:
+[]{#tbl-intertemporal-time-stream}
 
-| Part of the stream | Prompt | Minimum record |
-| --- | --- | --- |
-| Before | What savoring, dread, preparation, or foregone activity occurs while waiting? | Likely intensity and duration |
-| During | What will an ordinary or representative period actually contain? | Benefits, costs, and how long each lasts |
-| After | What peak, ending, or story is likely to shape memory and the next choice? | Expected memory and likely repeat decision |
-: A three-part time-stream prompt {#tbl-intertemporal-time-stream}
+Compare a week away with a week at home. Sketch each holiday in three lines.
 
-Circle the row on which the options differ most, then state whose perspective should govern the choice and why. Do not optimize a memorable ending while hiding duration or serious harm. Where possible, compare the forecast with records from similar past episodes rather than relying on the current state alone. [*Deciding for a Better Life: Satisfaction, Connection, and Meaning*](22-deciding-for-a-better-life.qmd#deciding-for-a-better-life-satisfaction-connection-and-meaning) develops experienced, remembered, relational, and evaluated well-being in full.
+1. **Before.** How much pleasure, worry or effort will planning bring, and for how long?
+2. **During.** What will an ordinary day feel like? Record the intensity and duration of the best and worst parts.
+3. **After.** What moment will you remember, and which holiday will you want to repeat?
+
+Circle the line on which the options differ most. Whose experience should guide the choice? A memorable ending can hide a long stretch of discomfort. Check the forecast against records of similar experiences where possible. [Chapter 22](22-deciding-for-a-better-life.qmd#tbl-two-working-lives) applies the same comparison to two jobs.
 :::
 
 ## Practice Lab
@@ -344,7 +360,7 @@ Choose a saving, retirement, health, or project decision with an immediate cost 
 
 ## Take it forward
 
-For the manager, “have the conversation” becomes an appointment, an opening sentence, and a specific observation to discuss. Preparing them on Friday reduces what must be worked out at the uncomfortable moment on Monday. Afterward, the manager can review how the conversation went and what preparation would help next time.
+By Monday afternoon the manager has the log and an appointment to talk. Before putting off Tuesday’s conversation, the manager can ask, “What am I still waiting to learn?”
 
 A plan can also lose out without a fresh comparison of now and later. Checking a phone or opening an inbox may begin because a familiar setting brings that action to mind. [Habits, Wanting, and Self-Control](21-habits-wanting-and-self-control.qmd#habits-wanting-and-self-control) examines how a repeated response can become easier to start even when it no longer serves the goal.
 
@@ -364,6 +380,8 @@ Present value reverses the direction:
 $$
 PV = \frac{FV}{(1+r)^n}.
 $$
+
+Over one year, the **discount factor** is the fraction of a future amount retained in present value. A factor of 0.9 takes €80 down to €72. It removes 10% of the future amount. To go back from €72 to €80 in one year takes an interest rate of $1/0.9 - 1$, about 11.11%.
 
 A market interest rate contains inflation, default risk, liquidity, transaction costs, market power, and institutional conditions as well as compensation for waiting. A market rate therefore cannot be read directly as a measure of one person’s impatience.
 :::

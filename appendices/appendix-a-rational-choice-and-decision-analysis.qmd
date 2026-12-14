@@ -329,7 +329,13 @@ $$
 NVSI(Y)=EVSI(Y)-c(Y).
 $$
 
-False positives, false negatives, and other ordinary signal errors belong in the likelihood $p(y\mid\theta)$. The cost term can include money, delay, attention, privacy loss, implementation effort, and strategic disclosure. Model misspecification—such as an incorrect likelihood or an omitted state—is a separate robustness problem rather than a cost that should be added after the fact.
+Return to the [student’s question about supervision](../chapters/02-structuring-a-decision.qmd#gather-information-only-when-it-can-change-action). Suppose she receives a report from a recent hire. If good supervision is available, the report is favorable 80% of the time. If it is unavailable, the report is unfavorable 80% of the time. Assume again that the two states are equally likely and that both jobs will remain open.
+
+Imagine 100 such cases. Of the 50 with good supervision, 40 produce a favorable report. Of the 50 without it, 10 do too. Among the 50 favorable reports, 40 therefore come from cases with good supervision. The corresponding fraction among unfavorable reports is 10 out of 50. [Chapter 14](../chapters/14-base-rates-and-bayesian-updating.qmd#worked-update-the-same-screen-in-two-applicant-pools) shows how these fractions change when the starting probabilities differ.
+
+After a favorable report, the start-up’s expected utility is $0.8 \times 8 + 0.2 \times 2 = 6.8$, so she chooses it over consulting. After an unfavorable report, the same calculation gives $0.2 \times 8 + 0.8 \times 2 = 3.2$, so she takes consulting for 6. Before she asks, each report is equally likely. Her expected utility from following this plan is $(6.8 + 6)/2 = 6.4$. The report is worth **0.4 utility units** above the 6 she could get by taking consulting immediately. Perfect information was worth 1. Asking is worthwhile if its cost is below 0.4 on this scale.
+
+The possibility of a misleading report already reduced the gain from 1 to 0.4. False positives, false negatives, and other ordinary signal errors belong in the likelihood $p(y\mid\theta)$. The cost term can include money, delay, attention, privacy loss, implementation effort, and strategic disclosure. Model misspecification—such as an incorrect likelihood or an omitted state—is a separate robustness problem rather than a cost that should be added after the fact.
 
 If every possible signal leads to the same action and the signal changes no other payoff or future decision, then the information has zero instrumental value for this decision. This is the formal counterpart of Chapter 2's branch test: state what action follows each plausible answer before gathering more information (Raiffa, 1968).
 

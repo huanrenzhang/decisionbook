@@ -40,17 +40,17 @@ Even “survival and reproduction” needs precision. Survival matters evolution
 
 Kin-selection theory concerns genetic relatedness relative to a population, rather than a feeling of belonging. Under the usual outbred diploid assumptions, full siblings have expected relatedness one-half, as do parent and offspring; first cousins have one-eighth (Hamilton, 1964). A matching group badge is not the same thing. A biological **greenbeard mechanism** requires a genetic link among a recognizable trait, its recognition, and preferential social behavior toward bearers (West & Gardner, 2010). Nationality or a team shirt does not establish that mechanism. Cooperation alone also cannot identify group selection: the explanation must distinguish within-group and between-group differences in transmission or success, alongside alternative processes such as reciprocity. [Chapter 25](../chapters/25-cooperation-and-social-preferences.qmd#advanced-research-track-evolutionary-and-spatial-models) compares these mechanisms and their modeling assumptions.
 
-Before judging whether a preference serves the person well, distinguish four questions. How strongly does the person favor an outcome, what experience follows, what evolutionary history is proposed, and what ought they to pursue? @tbl-fitness-utility-welfare-morality keeps these questions separate, so that an explanation of a preference is not mistaken for a reason to endorse it:
+Imagine reaching for a second pastry. The appeal of sweetness may have a plausible evolutionary history, yet concentrated sugar is readily available today. What would each question in @tbl-fitness-utility-welfare-morality tell you about the next bite?
 
-| Kind of assessment | Unit of analysis | The question it answers |
-| --- | --- | --- |
-| Subjective decision value | A person choosing in a current state and context | How much weight does the option receive now? |
-| Experienced value or well-being | A person's experience and evaluation over a stated horizon | What pleasure, pain, satisfaction, connection, or meaning follows? |
-| Evolutionary fitness consequence | Relative genetic representation in a specified population and environment | How did a variant affect transmission across generations? |
-| Normative value | Persons and institutions under an ethical or prudential argument | What ought to be pursued, protected, permitted, or prohibited? |
-: Fitness, preference, well-being, and moral worth are not interchangeable {#tbl-fitness-utility-welfare-morality}
+| Assessment | Question about the pastry |
+| --- | --- |
+| Subjective decision value | How much do I want it right now, given what else I could have? |
+| Experienced value or well-being | How much pleasure will it bring, and how will I feel for the rest of the afternoon? |
+| Evolutionary fitness | In a specified ancestral population and environment, did a heritable preference for sweetness increase relative genetic representation over generations? |
+| Normative value | Given my goals and obligations, what ought I to choose? |
+: Four questions about a taste for sweetness {#tbl-fitness-utility-welfare-morality}
 
-Sweetness illustrates the distinction. A preference can have a plausible evolutionary history while producing different consequences in a setting where concentrated sugar is readily available. Explaining its origin does not decide whether eating another pastry serves this person's present goals.
+A person can want the pastry now, expect to regret eating it later and still wonder why sweetness has such appeal. An account of how that preference arose leaves the present choice open.
 
 The same distinction applies beyond food. A status motive may once have improved access to resources and allies while making a current career choice anxious or destructive. People may deliberately value contraception, celibacy, adoption, scholarship, art, spiritual practice, truth, or justice. Such commitments are not errors in a hidden reproductive utility function. They are products of human capacities for learning, language, reflection, culture, and institutional life.
 
@@ -68,14 +68,9 @@ Earlier evidence was also less orderly than the pyramid suggests. Wahba and Brid
 
 Kenrick and colleagues (2010) renovated the hierarchy using evolutionary, developmental, and life-history reasoning. Their proposal retains immediate physiological needs, self-protection, affiliation, and status or esteem, then distinguishes mate acquisition, mate retention, and parenting. Later-developing systems overlap rather than replace earlier ones, and current cues can activate any system that has developed.
 
-| Maslow's original proposal | Popular simplification | Kenrick et al.'s proposal |
-| --- | --- | --- |
-| Several partly satisfied needs; relative priority, reversals, and multiple motivation | A fixed staircase completed one level at a time | Overlapping, cue-sensitive systems linked to development and proposed evolutionary problems |
-| Physiological, safety, belonging, esteem, and self-actualization | The same labels presented as a universal ranked pyramid | Physiological, self-protection, affiliation, status, mate acquisition, mate retention, and parenting |
-| Useful taxonomy with limited direct testing in the original paper | Memorable teaching icon | Integrative theory linking motives to development and evolutionary function |
-: Three representations that should not be treated as equivalent {#tbl-maslow-popular-kenrick}
+[]{#tbl-maslow-popular-kenrick}
 
-The comparison in @tbl-maslow-popular-kenrick shows why the popular pyramid cannot stand in for either theoretical proposal. Keep three questions separate when using these accounts: when a motive develops, what activates it now, and what historical function is proposed for it. Those are different claims even when they concern the same behavior.
+Return to the shared meal. If a hungry guest postpones eating to welcome a friend, which motives could be active at once? Maslow allowed their relative priority to change. Kenrick’s account also asks when each system developed, what activates it now and which historical function it might have served. The familiar staircase, completed one level at a time, obscures these possibilities.
 
 Kenrick and colleagues also removed self-actualization as a separate fundamental motive; they proposed that activities commonly described as self-actualizing could be largely subsumed under status or esteem and mating-related motives. Commentators argued that this reduction underweights culture, meaning, and distinctively human symbolic goals, and that discarding self-actualization was premature (Kesebir et al., 2010; Peterson & Park, 2010).
 
@@ -85,15 +80,17 @@ Maslow offered a taxonomy of recurring needs; Kenrick and colleagues proposed an
 
 A quick choice of food might be consistent with a person's preference, sensible given limited time, and unhelpful for a long-term health goal. The standards in @tbl-rationality-standards can therefore produce different assessments of the same choice: consistency, feasible effort, and fit to the environment are distinct criteria. [Appendix A](appendix-a-rational-choice-and-decision-analysis.qmd) develops the formal benchmark. Here the task is to keep its purpose distinct from ecological and evolutionary questions.
 
-| Rationality standard | Central question | A possible failure or limit |
-| --- | --- | --- |
-| Coherence rationality | Do beliefs and preferences satisfy stated logical, probabilistic, and consistency relations? | Intransitive choice or a probability judgment that violates the named rule |
-| Epistemic rationality | Are beliefs and confidence appropriately responsive to the available evidence? | Confidence can exceed what the evidence warrants. |
-| Instrumental rationality | Given the person's beliefs and endorsed ends, is the chosen means expected to advance those ends? | The chosen means may not be expected to advance the endorsed end. An instrumentally rational action can also fail because a reasonable belief was false or bad luck intervened. |
-| Procedural rationality under bounds | Is the process appropriate to the stakes and the limits of information, time, attention, and computation? | A feasible process can still spend far too much or too little effort for the decision. |
-| Ecological rationality | How well does this strategy exploit the structure of this environment? | A reliable cue in one ecology can become misleading in another. |
-| Resource rationality | Does the procedure use limited computational resources efficiently for the modeled objective and costs? | The conclusion changes when the assumed resource, prior, objective, or cost changes. |
-: Different rationality standards can produce different assessments of one behavior {#tbl-rationality-standards}
+| Standard | A question about choosing lunch |
+| --- | --- |
+| Coherence | Do my rankings of the three lunches satisfy transitivity under the same conditions? |
+| Epistemic | Does the evidence warrant my confidence that this lunch will keep me full? |
+| Instrumental | Given my beliefs, will the lunch I chose serve my goal of staying alert? |
+| Procedural under bounds | With five minutes to order, is my way of choosing feasible and proportionate to the stakes? |
+| Ecological | In this cafeteria, how well does the length of the line predict the quality of the food? |
+| Resource | Given a model of my goals and the costs of searching and thinking, could I use my limited attention more efficiently? |
+: Six standards for assessing the same lunch choice {#tbl-rationality-standards}
+
+An instrumentally reasonable choice can end badly. The diner might have had good grounds for expecting the meal to keep them alert and still felt sleepy afterward.
 
 An **evolutionary explanation** asks a different question: what historical fitness consequences could have favored this mechanism over alternatives? It is not an additional rationality standard. Historical success need not produce present coherence, welfare, or moral value.
 
@@ -118,13 +115,9 @@ A richer model may vindicate a simple rule or reveal why it no longer fits the s
 
 ## Heuristics can be tools and sources of bias {#heuristics-tools-and-biases}
 
-A familiar cue can make a good shortcut when it tracks the outcome we care about. If the relationship changes, the same shortcut can mislead. The recognition and availability examples in @tbl-heuristics-fit-and-failure show why evaluation must specify which cues track the target and what could break that relationship.
+[]{#tbl-heuristics-fit-and-failure}
 
-| Heuristic | Why it can work | When it can fail |
-| --- | --- | --- |
-| Recognition | Exposure may covary with prominence, size, quality, or another target. | Advertising or unequal exposure breaks the relation. |
-| Availability | Ease of retrieval can track frequency or recency in a representative sample of experience. | Vivid news, selective memory, and engineered exposure distort what is retrievable. |
-: Heuristics and the conditions that support or weaken them {#tbl-heuristics-fit-and-failure}
+**Recognition** can guide a choice when familiarity tracks a feature we care about, such as quality. Advertising can make a brand recognizable regardless of quality. **Availability** can help us judge frequency when our experiences are representative and common events come readily to mind. Vivid coverage of a rare event can make it just as easy to recall.
 
 **Skilled intuition** is a broader capacity, rather than another heuristic in this comparison. Kahneman and Klein (2009) argue that intuitive expertise deserves trust when an environment contains learnable regularities and the decision-maker has substantial practice with sufficiently clear feedback. Rare, unstable, or strategically manipulated events and delayed feedback can prevent that learning.
 
@@ -172,19 +165,20 @@ Take the notification example. Testing the same sound with messages from a frien
 
 ## What the evolutionary lens changes in a decision {#evolutionary-valuation-audit}
 
-Return to the invitation to give a prestigious talk from Chapter 6. Its prestige makes acceptance appealing, but accepting also commits time that could serve other priorities. Calling the attraction a status motive explains little about whether to accept. The useful question is what prestige predicts here and how those consequences fit the person's commitments. The questions in @tbl-evolutionary-valuation-audit unpack the attraction before asking whether to act on it:
+[]{#tbl-evolutionary-valuation-audit}
 
-| Lens | Question for the invitation |
-| --- | --- |
-| Proximate mechanism | Which feelings, bodily states, memories, and anticipated rewards make the invitation attractive or aversive now? |
-| Development and culture | How did professional identity, family obligations, institutional norms, and prior experience shape those signals? |
-| Evolutionary hypothesis | Are status, affiliation, threat, or opportunity motives plausible parts of the explanation, and what evidence would distinguish them? |
-| Ecological fit | Does prestige predict the outcomes the person cares about in this professional environment, or is it a noisy cue? |
-| Resource fit | Would further analysis improve the choice enough to justify its time and attention costs? |
-| Normative judgment | After forecasting consequences for self and others, which values and obligations does the person endorse? |
-: Applying the evolutionary lens to a decision {#tbl-evolutionary-valuation-audit}
+Return to the invitation to give a prestigious talk in [Chapter 6](../chapters/06-valuation.qmd#chapter-06-start). Accepting would take time away from another commitment. Write two accounts of the invitation’s appeal. Perhaps recognition itself feels rewarding. Perhaps previous talks led to collaborations you value. Which observation would help you distinguish those explanations? Would it be worth the time to find out?
 
-For the invitation, the next useful step may be to investigate whether prestige brings the opportunities the person expects, or to reconsider the time those opportunities would cost. An evolutionary explanation can help us ask why status attracts attention. It leaves the present choice to be evaluated against the person's commitments and the available alternatives.
+On a second pass, consider what you might have missed.
+
+- **Proximate mechanism.** What feeling, memory or anticipated reward drew you to the invitation?
+- **Development and culture.** How did professional expectations, family obligations and past experience shape that response?
+- **Evolutionary hypothesis.** What evidence could distinguish a proposed history of status seeking from one centered on affiliation?
+- **Ecological fit.** In your field, how reliably does prestige predict the opportunities you want?
+- **Resource fit.** What could you learn by asking a previous speaker, and could the answer change your choice?
+- **Normative judgment.** After considering the consequences for yourself and others, which commitments do you want to honor?
+
+Decide whether to accept. Identify the alternative you would give up and the reason you are willing to give it up.
 
 ## Genes develop in environments {#genes-develop-in-environments}
 
@@ -196,13 +190,15 @@ A revealing experiment tested the portability of genetic differences. Crabbe et 
 
 **Heritability** estimates how much variation in a measured trait, in a specified population and environment, is attributable to genetic variation under a statistical model (Visscher et al., 2008). It is not the proportion of an individual's ability that genes supplied. Nor does a high estimate show that education, nutrition, or other environmental changes cannot shift the population's average. A cause shared by nearly everyone may explain little of the differences among them while remaining necessary for the trait to develop. Estimates also depend on the measurement, ages, environments, and assumptions used to separate genetic and environmental resemblance.
 
-Turkheimer et al. (2003) illustrated this dependence in a study of seven-year-old twins in the United States. Their model attributed less variation in IQ to genetic differences in poorer families than in more affluent families. But this pattern is not a universal rule that poor children's outcomes are environmental while rich children's outcomes are genetic. Tucker-Drob and Bates's (2016) meta-analysis found the predicted socioeconomic moderation in U.S. samples, whereas estimates in Western European and Australian samples were zero or reversed. The comparison establishes variation across settings; it does not isolate which national policy produced it. It also provides no basis for assigning a fixed genetic percentage to a particular child or for explaining mean differences between social groups.
+Turkheimer et al. (2003) illustrated this dependence in a study of seven-year-old twins in the United States. Their model attributed less variation in intelligence quotient (IQ) scores to genetic differences in poorer families than in more affluent families. But this pattern is not a universal rule that poor children's outcomes are environmental while rich children's outcomes are genetic. Tucker-Drob and Bates's (2016) meta-analysis found the predicted socioeconomic moderation in U.S. samples, whereas estimates in Western European and Australian samples were zero or reversed. The comparison establishes variation across settings; it does not isolate which national policy produced it. It also provides no basis for assigning a fixed genetic percentage to a particular child or for explaining mean differences between social groups.
 
 ### Reading the genetics of personality {#reading-personality-genetics}
 
 The [personality discussion in Chapter 29](../chapters/29-culture-personality-and-identity.qmd#personality-genetics) raises four questions that require different evidence. Does a DNA variant correlate with a trait? How much population variation is associated with inherited differences? How well can a score predict a new person's measured trait? Would changing that trait improve an outcome?
 
-A **genome-wide association study (GWAS)** tests associations between measured characteristics and variants across the genome. Its significant markers may tag nearby causal variation; a list of associated variants is not a list of established biological mechanisms. A **polygenic index** combines many variants using weights estimated in a discovery sample. Its predictive performance must be evaluated in other people. By contrast, **SNP heritability** estimates the proportion of measured variation attributable to the additive effects tagged by common variants under the fitted model; it is not the accuracy of a particular prediction score (Visscher et al., 2008).
+A **genome-wide association study (GWAS)** tests associations between measured characteristics and variants across the genome. Its significant markers may tag nearby causal variation. A **polygenic index** combines many variants using weights estimated in a discovery sample. Its predictive performance must be evaluated in other people.
+
+One common type of variation involves a difference at a single position in the DNA sequence, called a **single-nucleotide polymorphism (SNP)**. **SNP heritability** estimates the proportion of measured variation in a trait attributable to the additive effects tagged by common variants under the fitted model. This estimate tells us neither which mechanisms produce the differences nor how accurately a particular score predicts the trait (Visscher et al., 2008).
 
 In Schwaba et al. (2026), population-level SNP heritability was 4.8–9.3% across the five traits in European-ancestry analyses, with higher estimates for more reliable questionnaires. Their Mendelian-randomization analyses also supported a possible contribution of conscientiousness to lower smoking initiation and body mass index. These findings concern different quantities and designs, not successive steps toward reading a person's future from DNA.
 
@@ -239,7 +235,7 @@ The useful scientific lesson is narrower than Sapolsky's conclusion about free w
 ::: {.callout-note collapse="true" icon=false}
 ## Research lens: neural preparation and conscious choice
 
-Can a brain recording show that a decision has already been made before a person knows it? Libet et al. (1983) asked five participants to make repeated, self-initiated movements and report where a rapidly moving clock spot had been when they first felt the intention to move. Electrical activity recorded with **EEG**, averaged relative to movement onset, began changing before the reported intention. The study concerned the timing of a simple movement and a retrospective report of awareness. It did not use an MRI scanner or establish that every consequential choice is completed unconsciously.
+Can a brain recording show that a decision has already been made before a person knows it? Libet et al. (1983) asked five participants to make repeated, self-initiated movements and report where a rapidly moving clock spot had been when they first felt the intention to move. The researchers used **electroencephalography (EEG)** to record electrical activity at the scalp. When they aligned the recordings with movement onset and averaged them, activity began changing before the reported intention. The study concerned a simple movement and a retrospective report of awareness. It used no magnetic resonance imaging and cannot establish that every consequential choice is completed unconsciously.
 
 The interpretation also depends on what that averaged **readiness potential** represents. Schurger et al. (2012) showed that a model accumulating spontaneous neural fluctuations toward a movement threshold could reproduce the buildup. Aligning trials to the eventual movement can create an average ramp even when its early onset does not mark a completed decision. Their model also predicted a pattern in responses to unexpected interruptions that a second EEG experiment supported. This provides an alternative account of the signal, not proof for either side of the free-will debate.
 
@@ -255,18 +251,19 @@ These studies sharpen the distinction between a process, our awareness of it, an
 
 Human choices draw on immediate attraction, learned rewards, imagined futures, and other people's knowledge. Treating all of this as one capacity called intelligence hides the different ways a choice can form. How could capacities for learning from consequences, simulating possibilities, and interpreting other minds have arisen? Max Bennett works forward from simpler nervous systems to address that question. In *A Brief History of Intelligence*, drawing on an earlier hypothesis-and-theory article, Bennett proposes five cumulative “breakthroughs” in the lineage leading to humans (Bennett, 2021, 2023).
 
-| Proposed breakthrough | Lineage used in Bennett's model | Decision-relevant capacity | Connection in this book |
-| --- | --- | --- | --- |
-| **Steering** | Early bilaterians | Integrate internal state with external cues to approach or avoid | [Valuation](../chapters/06-valuation.qmd#chapter-06-start) |
-| **Reinforcing** | Early vertebrates | Learn action values from experienced consequences | [Habits and reinforcement](../chapters/21-habits-wanting-and-self-control.qmd#chapter-21-start) |
-| **Simulating** | Early mammals | Represent possible actions and outcomes before acting | [Internal models](../chapters/04-predictive-mind.qmd#chapter-04-start) and [goal-directed behavior](../chapters/21-habits-wanting-and-self-control.qmd#goal-directed-behavior-and-habitual-behavior) |
-| **Mentalizing** | Early primates | Represent one's own and others' knowledge, intentions, and future states | [Strategic interdependence](../chapters/23-strategic-interdependence.qmd#chapter-23-start) and [communication](../chapters/33-communication.qmd#chapter-33-start) |
-| **Speaking** | Early humans | Use semantic, rhythmic communication, including language and music | [Communication](../chapters/33-communication.qmd#chapter-33-start) |
-: Bennett's proposed five breakthroughs {#tbl-bennett-five-breakthroughs}
+Bennett treats the proposed sequence as a first approximation. Living species have their own evolutionary histories.[^app-b-bennett]
+
+| Proposed breakthrough | Lineage in Bennett’s account | Capacity relevant to choice |
+| --- | --- | --- |
+| **Steering** | Early bilaterians | [Value cues in light of internal needs](../chapters/06-valuation.qmd#chapter-06-start) and approach or avoid them |
+| **Reinforcing** | Early vertebrates | [Learn action values from consequences](../chapters/21-habits-wanting-and-self-control.qmd#chapter-21-start) |
+| **Simulating** | Early mammals | Use [internal models](../chapters/04-predictive-mind.qmd#chapter-04-start) to [imagine actions and outcomes](../chapters/21-habits-wanting-and-self-control.qmd#goal-directed-behavior-and-habitual-behavior) |
+| **Mentalizing** | Early primates | Represent [one’s own and others’ intentions](../chapters/23-strategic-interdependence.qmd#chapter-23-start), [knowledge](../chapters/33-communication.qmd#chapter-33-start) and future states |
+| **Speaking** | Early humans | [Communicate](../chapters/33-communication.qmd#chapter-33-start) through meaning and rhythm, including language and music |
+: Bennett’s five proposed breakthroughs in the lineage leading to humans {#tbl-bennett-five-breakthroughs}
 
 The proposed sequence in @tbl-bennett-five-breakthroughs suggests an expansion in the sources from which choice can learn: inherited valence, the consequences of one's own actions, internally simulated futures, observed agents and inferred minds, and culturally communicated experience. Later capacities do not replace earlier ones. Human deliberation still depends on approach and avoidance, reinforcement, and embodied action; language and culture can redirect those systems rather than float above them.
 
-Bennett presents this human-lineage account as a **first approximation**.[^app-b-bennett] It connects phylogeny to capacities for valuing, learning, imagining, understanding other agents, and sharing models.
 :::
 
 ::: {.callout-note collapse="true" icon=false}
@@ -310,21 +307,17 @@ A rare hawk among doves receives five while residents receive approximately thre
 
 This calculation describes a population of fixed types. A model in which every individual randomizes between actions can produce the same average encounter frequencies while making a different claim about behavior. Evolutionary stability, equilibrium, and a particular update rule must therefore be stated separately. Changing the interaction structure or allowing additional strategies can change what persists (Maynard Smith & Price, 1973).
 
-Spatial models add another dependency: who interacts with whom. Cooperative clusters, conditional helping, or aggregate segregation can arise under particular neighborhoods and update rules. The record in @tbl-model-provenance makes these dependencies explicit, so another reader can reconstruct the result and assess how far it applies:
+[]{#tbl-model-provenance}
 
-| Aspect to document | Minimum provenance |
-| --- | --- |
-| Frequency update | Payoffs, initial shares, update rule, and horizon |
-| Spatial interaction | Topology, neighborhood, timing, mobility, vacancies, and tie-breaking |
-| Stochastic simulation | Pseudorandom generator, seed, replications, and outcome distribution—not only one attractive run |
-| Transport claim | The real-world observation that could distinguish the modeled process from learning, imitation, institutional change, or selection |
-: A minimum provenance record for population and spatial models {#tbl-model-provenance}
+To reconstruct the beetle and hawk–dove results, you need the payoff matrix, initial population shares, update rule and time horizon. Spatial models add another dependency. Who interacts with whom? Cooperative clusters, conditional helping or segregation can arise under particular neighborhoods and update rules.
 
-@fig-schelling-emergence applies that standard. In one seeded Schelling-style teaching run, agents move only when fewer than one-third of their occupied neighbours share their group and choose a vacancy satisfying that threshold. The average same-group-neighbour share rises from 0.48 to 0.68.
+In @fig-schelling-emergence, agents move only when fewer than one-third of their occupied neighbors share their group. They choose a vacancy satisfying that threshold. In this run the mean share of same-group neighbors rises from 0.48 to 0.68. Before trying to reproduce it, identify the neighborhood, order of moves, choice among vacancies, random generator, seed and stopping rule in the record below.
 
-![Local moves produce more same-group clustering in one teaching simulation (seed 20260830). Agents seek at least one-third same-group occupied neighbors. A sweep visits agents once; neighbor shares exclude vacancies.](../figures/schelling-emergence.svg){#fig-schelling-emergence fig-alt="Three eighteen-by-fourteen grids show the same population initially, after one sweep, and after four sweeps with no further moves. The average share of same-group occupied neighbors rises from .48 to .64 to .68. Blue and red marks represent groups and empty marks represent vacancies." width=100%}
+![One simulated neighborhood over time, using seed 20260830. Each number on the right gives the mean share of occupied neighbors belonging to an agent’s own group. Vacancies are excluded. A sweep visits each agent once.](../figures/schelling-emergence-reading.svg){#fig-schelling-emergence fig-alt="Three 18 by 14 grids show the same population initially, after one sweep and after four sweeps. Same-group clusters become more pronounced. The mean share of same-group neighbors rises from 0.48 to 0.64 to 0.68. No agent moves in the fourth sweep." .phone-fit .reading-chart .long-grid}
 
 The retained generator, `scripts/build_schelling_sequence.py`, uses Python’s `random.Random(20260830)` on a bounded 18 × 14 grid, with 107 agents per group and 38 vacancies. Neighbors are the eight surrounding cells, excluding vacancies from the same-group share. An agent with no occupied neighbors is treated as satisfied and assigned a same-group share of one. Each sweep shuffles occupied cells; an unsatisfied agent moves uniformly among currently acceptable vacancies. The run stops after a sweep with no moves or after 25 sweeps. Here it stops after four sweeps and 44 moves.
+
+Reproducing this path still leaves two questions. How typical is the change? Repeat the simulation with different seeds and report the distribution of outcomes. Then consider a neighborhood outside the model. What observation could distinguish this move rule from learning, imitation, institutional change or selection?
 
 Reproducible teaching implementations include Schelling-style segregation (Schelling, 1969; Wilensky, 1997), evolutionary prisoner's-dilemma dynamics (Wilensky, 2002), and one specified ethnocentrism model (Hammond & Axelrod, 2006; Wilensky, 2003). Tournament success, repeated-game equilibrium, and evolutionary stability answer different questions: tit-for-tat's success in one tournament and its vulnerability under another mutation–selection process are not contradictory findings (Axelrod, 1984; Imhof et al., 2007).
 :::

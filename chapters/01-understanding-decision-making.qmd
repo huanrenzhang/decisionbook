@@ -46,14 +46,14 @@ After reading this chapter, you should be able to:
 
 ## Three questions of decision science
 
-Suppose you decide to wait a day before acting on a tip. What would make that a sensible change? It depends on what the delay gives you time to do and whether that addresses a difficulty in your decision. The normative, descriptive, and prescriptive perspectives in @tbl-three-questions separate those questions and give each a standard of success.
+Suppose you decide to wait a day before acting on a tip. What would make that a sensible change? It depends on what the delay gives you time to do and whether that addresses a difficulty in your decision. The three perspectives in @tbl-three-questions help separate those questions. Consider how each applies when an employer sets the pension contribution that takes effect unless an employee changes it.
 
-| Perspective | Central question | Standard of success |
-|---|---|---|
-| **Normative** | How should the decision be made under stated assumptions? | Coherence, evidence-responsive beliefs, legitimate objectives, and fit between means and ends. |
-| **Descriptive** | How are judgments and choices actually formed? | Empirical accuracy about attention, interpretation, option construction, prediction, valuation, action, and learning. |
-| **Prescriptive** | How can the actual process be improved? | Better calibration, consistency, fairness, implementation, contestability, and learning, given real human capacities and environments. |
-: Three questions of decision science {#tbl-three-questions}
+| Perspective | Central question | The pension default |
+| --- | --- | --- |
+| **Normative** | What choice best serves the stated goals under the assumptions? | Which contribution balances retirement income and current needs for this employee? |
+| **Descriptive** | How do people actually choose? | Who keeps the default, who changes it, and why? |
+| **Prescriptive** | How could the procedure improve decisions? | Would a chance to review the default help employees choose a rate that suits their needs? |
+: Three questions about a pension default {#tbl-three-questions}
 
 Here, **descriptive** has a broader meaning than descriptive statistics: it includes explaining and predicting actual decisions (Bell et al., 1988). Counting how many employees retain a pension default documents a pattern; investigating whether effort or perceived endorsement causes that pattern seeks an explanation. Both belong to the empirical side of decision science. In a classification of research methods, the second question would more specifically be called *explanatory* or *causal*.
 
@@ -87,11 +87,11 @@ The benchmark is powerful because it separates disagreements that ordinary langu
 
 Values may include family welfare, dignity, fairness, environmental consequences, loyalty, moral duties, future generations, or the interests of other affected people. Emotion can provide information about what matters. A choice may consistently advance one person's objectives while violating another person's rights. Legitimate objectives, affected parties, and procedural justice therefore cannot simply be hidden inside an unexplained score.
 
-The model is a **benchmark**, not yet a psychological portrait. It tells us how the ingredients of a coherent consequence-based choice should relate once the alternatives, beliefs, and values have been specified. It does not tell us how alternatives become visible, which evidence receives attention, how that evidence is interpreted, or why beliefs and values change with context. The distinction can be tested. If the alternatives, beliefs, and values stay fixed, what should happen when only their presentation changes?
+As Thaler (2018) explains, a model of optimal choice can give us a **benchmark** for studying actual decisions. Here the benchmark tells us how to compare options once we have specified the alternatives, beliefs, and values. It does not tell us how alternatives become visible, which evidence receives attention, how that evidence is interpreted, or why beliefs and values change with context. The distinction can be tested. If the alternatives, beliefs, and values stay fixed, what should happen when only their presentation changes?
 
 ### From a normative benchmark to descriptive predictions
 
-A normative model generates descriptive predictions only after we add assumptions about stability. Suppose that two presentations leave the feasible alternatives, predicted consequences, values, and action costs unchanged. A thin rational-choice account then predicts that the choice should also remain unchanged.
+A normative model generates descriptive predictions only after we add assumptions about stability. Suppose that two presentations leave the feasible alternatives, predicted consequences, values, and action costs unchanged. A thin rational-choice account then predicts the same ranking. If one option ranks first on its own, the choice should stay the same too. If two options tie for first place, predicting the same choice requires a [stable way to break the tie](../appendices/appendix-a-rational-choice-and-decision-analysis.qmd#preferences-and-choice-correspondence).
 
 For example, expressing the same outcome as survival or mortality should not reverse preference when the descriptions are understood as equivalent. Adding an inferior option should not improve the attributes of an existing one. Yet a default may change the effort needed to act, and an internal state may change what someone currently values. Those cases require different explanations.
 
@@ -129,15 +129,15 @@ There are other ways a choice can change. In [Chapter 11](11-anchors-halos-and-d
 
 Compare changes in representation, options, and the path to action in @tbl-seven-context-examples. The subscription comparison comes from Ariely (2008) and related attraction-effect experiments (Huber et al., 1982). Stated agreement in Johnson and Goldstein (2003) and deceased donation in Dallacker et al. (2024) are different outcomes. The reported increase in clicks followed a bundled redesign (Land & Yuan, 2012).[^ch01-ad-redesign]
 
-| Example | What changed—and why it matters | Study or observation |
-|---|---|---|
-| Lung-cancer treatment frame | Complementary survival and mortality descriptions shifted treatment preference; representation can alter valuation. | Controlled study of hypothetical treatment preferences. |
-| Subscription decoy | A dominated option shifted choice toward the target; the comparison set can construct relative value. | Classroom demonstration and attraction-effect experiments. |
-| Organ-donation default | Stated agreement changed with the default; inaction, effort, recommendation, and responsibility enter choice. | Online experiment measuring stated agreement; longitudinal research on donation rates. |
-| Advertising redesign | Clicks reportedly increased after a bundled redesign; visibility and affordance affect implementation. | Corporate report of a bundled redesign. |
-| Mars publicity | Sales reportedly rose during Mars publicity; accessibility may influence consideration and evaluation. | News report of a sales association. |
-| Museum message | Message effectiveness changed across induced states; active motives shape interpretation and valuation. | Factorial advertising experiment measuring student ratings. |
-: Six ways context enters a decision {#tbl-seven-context-examples}
+| Example | Reported outcome | Limit on inference |
+| --- | --- | --- |
+| Treatment framing | Surgery was more attractive in the survival frame. | The choices were hypothetical. |
+| Subscription decoy | More people chose the target with a dominated option on the menu. | The classroom comparison leaves the reasons for the shift open. |
+| Organ donation | Stated agreement differed between online defaults. | Actual donation rates require a separate comparison. |
+| Advertising redesign | The company reported more clicks. | Several features changed together. |
+| Mars publicity | News reports linked the mission to higher candy sales. | Other causes of the increase remain possible. |
+| Museum message | Students’ ratings depended on the appeal and the induced state. | The experiment measured evaluations. Actual visits could differ. |
+: Six changes in context and the evidence for each {#tbl-seven-context-examples}
 
 News reports in 1997 linked rising Mars-bar sales to publicity around NASA's Pathfinder mission. Repeated references to *Mars* offer an intuitive hypothesis: the product name may have become easier to retrieve without any change in the chocolate. The available sales account cannot establish that causal connection (Grant, 1997).[^ch01-mars-sales]
 
@@ -178,11 +178,11 @@ This is **outcome bias**: judging a decision by how it turned out rather than by
 
 Feedback therefore does not automatically create learning. A useful review reconstructs what was known, which alternatives were considered, what was predicted, what mattered, and what could have changed the decision. A dated record protects the earlier judgment from a narrator who already knows the ending. [*Rationalization*](07-rationalization.qmd#the-narrator-after-choice-why-reasons-are-not-always-causes) develops that problem; [*Decision Hygiene*](41-decision-hygiene.qmd#decision-hygiene-build-a-process-that-can-learn) turns it into organizational practice.
 
-The [preface’s map](../index.qmd#fig-master-loop) sends feedback to five decision functions because a review can change more than a forecast. It may reveal a missed signal, suggest another option, alter the importance attached to a consequence, or change how a choice is carried out. Reconsidering what matters also requires judgment about whose interests count, rather than simply copying whichever action was rewarded.
+Think back to the [two discoveries at lunch](../index.qmd#fig-master-loop). A review can change more than a forecast. It may reveal a missed signal, suggest another option, alter the importance attached to a consequence, or change how a choice is carried out. Reconsidering what matters also requires judgment about whose interests count, rather than simply copying whichever action was rewarded.
 
 Learning changes future information as well. An option avoided after a disappointing experience is less likely to be tried again, leaving fewer opportunities to discover that the first result was misleading. Denrell and March (2001) show how adaptive sampling can sustain this kind of error. **Current context and information** therefore describe the starting point for a particular decision, not conditions that remain fixed across decisions.
 
-## Use the decision map across settings {#one-architecture-across-the-book}
+## Use these questions across settings {#one-architecture-across-the-book}
 
 The same questions extend beyond individual choice. Persuasion changes what another person notices or believes; communication makes interpretations open to checking; negotiation lets people construct a path they could not take alone. Throughout, we will ask whose decision is being changed, toward whose objective, and with what opportunity to question or revise it.
 
@@ -191,7 +191,7 @@ The final chapter, [*Deciding With Data and AI*](42-deciding-with-data-and-ai.qm
 []{#the-hiring-decision-mapped-once}
 []{#investment-decision-mapped}
 
-Before you close the chart, try the two accounts side by side in @tbl-hiring-loop. Find the row where you know least about your own decision. If it is the forecast, there may be a fact worth looking up. If it is the use you had in mind for the money, the person with the most relevant information might be you.
+Before closing the chart, compare the two accounts of the investment in @tbl-hiring-loop. Which entry would be hardest for you to fill in today?
 
 | Question | What you could record before deciding | What may already have shaped the choice |
 | --- | --- | --- |
@@ -203,13 +203,16 @@ Before you close the chart, try the two accounts side by side in @tbl-hiring-loo
 
 ## Practice Lab
 
-Choose one consequential decision that has not yet been finalized.
+[]{#first-decision-note}
 
-1. Write two short accounts. The first answers **How should this decision be made?** The second answers **How is it actually being made?**
-2. Identify one normative, one descriptive, and one prescriptive question.
-3. State the feasible alternatives, beliefs about their consequences, and values over those consequences. Show how constraints determine feasibility rather than listing them as another preference input.
-4. Use the six examples as diagnostic prompts. Could framing, comparison, a default, an action path, accessibility, or message–motive fit be changing the choice?
-5. Draw the decision loop. Mark one function where the actual process is most vulnerable and one piece of evidence that would change your current recommendation.
+Choose a decision that is still open. You can use the folding-bike shares or a choice of your own. Date a short note and begin with the option you favor today. Give two accounts of that choice.
+
+1. **What would justify it?** Name the best feasible alternative and one constraint. What do you expect to happen, and by when? What matters enough to make you choose differently even if that prediction proves right?
+2. **What first attracted you to it?** Did it change your forecast, shift your priorities or simply bring the option to your attention?
+
+You have answered a normative question and a descriptive one. Add a prescription for yourself. What will you check next, and what answer would change your recommendation? **Keep the dated note as you wrote it.** In [Chapter 7](07-rationalization.qmd#remember-before-reading) you will compare it with what you remember.
+
+**Extension.** Use the [six examples of changes in context](#context-examples-extension) to investigate one further influence on the choice. What would you expect to change if you altered only that part of the situation?
 
 ## Take it forward
 

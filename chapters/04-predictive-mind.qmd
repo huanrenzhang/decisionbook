@@ -18,7 +18,7 @@ aliases:
 ::: {#patches-become-a-scene}
 Look at @fig-recognition-two-tone for a few seconds. What, if anything, do the patches represent? Write down your first interpretation, or note that you cannot yet find one. Keep your answer for the [grayscale reveal](#recognition-reveal) after the examples of visual context.
 
-![What do these patches represent? Record your first impression before continuing.](../figures/recognition-two-tone.png){#fig-recognition-two-tone fig-alt="Irregular black patches on a white field. Some form small isolated clusters, while others join into larger dark regions. The image's subject is deliberately left unnamed for this recognition exercise." width=100% .phone-fit}
+![What do these patches represent? Record your first impression before continuing.](../figures/recognition-two-tone-b.png){#fig-recognition-two-tone fig-alt="Irregular black patches on a white field. Small clusters spread across the left side, with a larger dark area in the upper right and several long, narrow marks near the bottom." width=100% .phone-fit}
 
 Removing the intermediate shades of gray makes it harder to tell which patches belong to the same object, which mark shadows, and which belong to the background. The visual information reaches your eyes, but its organization may remain unclear. Some readers will recognize the scene immediately; others will need a cue. Keep your own response in mind as we ask how an internal model gives sensory information meaning.
 :::
@@ -51,9 +51,11 @@ Which learned expectations come into play depends partly on **context**. Surroun
 
 ## When context changes what appears
 
-Read the middle symbol in each row of @fig-context-b13-demonstration. Its shape is identical in the two rows, but the neighbors invite different readings. The surrounding numbers make a numerical sequence relevant; the letters make the alphabet relevant. Both are familiar structures learned through experience. Context makes one interpretation easier to access. How much of your reading came from the mark, and how much came from its setting?
+Read each row of @fig-context-b13-demonstration aloud. What did you call the middle symbol each time?
 
-![The same mark can be read as “13” in a number context or “B” in a letter context.](../figures/context-b13-demonstration.svg){#fig-context-b13-demonstration fig-alt="Two horizontal rows contain the same central ambiguous mark. The top row places it between 12 and 14, encouraging a reading of 13. The bottom row places it between A and C, encouraging a reading of B." width=100%}
+![Two rows to read from left to right.](../figures/context-b13-demonstration-reading.svg){#fig-context-b13-demonstration fig-alt="The middle mark has a vertical stroke beside two joined curves. In the first row it lies between 12 and 14. In the second it lies between A and C." .phone-fit .reading-chart}
+
+Did you read “13” in the first row and “B” in the second? The middle mark is identical in both. The surrounding numbers invite you to complete a numerical sequence. The letters invite you to complete part of the alphabet. Both are familiar structures learned through experience.
 
 []{#color-and-illumination-context}
 
@@ -69,15 +71,19 @@ The blue-green scene also supplies information about illumination. **Color const
 
 ### Return to the opening image {#recognition-reveal}
 
-Before looking below, recall your first interpretation of @fig-recognition-two-tone. Now examine the grayscale image in @fig-recognition-grayscale, then cover it or turn back to the opening image. Does the same arrangement of black and white look different?
+Recall what you first saw in @fig-recognition-two-tone. When you’re ready, look at the grayscale image, then return to the patches. Can you still see them as you did at first?
 
-![The grayscale source of the opening image. Compare the same landmarks in both versions, then try to recover your first impression of the patches.](../figures/recognition-grayscale-reveal.png){#fig-recognition-grayscale fig-alt="A grayscale illustration of a Dalmatian resting in dappled shade, its head facing left. Its nose is near the center-left, its eye is above it, and a dark ear hangs on the right." width=100% .phone-fit}
+::: {.recognition-answer preview-image="../figures/recognition-two-tone-b.png"}
 
-The scene shows a Dalmatian. Locate the nose toward the center-left, the eye above it, and the dark ear on the right. Can you now find the same features in the opening image? Try to see that image again as unrelated patches, without seeing the animal.
+![The scene behind the patches.](../figures/recognition-grayscale-reveal.png){#fig-recognition-grayscale fig-alt="A grayscale illustration of a Dalmatian resting in dappled shade, its head facing left. Its nose is near the center-left, its eye is above and to the right, and a dark ear hangs on the right." width=100% .phone-fit}
 
-**The patches you return to have not changed; the interpretation available to you has.** The cue can connect prior knowledge of the animal with this particular arrangement, making individual marks into parts of a recognizable whole. Once that interpretation takes hold, it may be difficult to recover the earlier uncertainty. Your response may differ: you might have recognized the scene immediately, or still find the two-tone image difficult.[^ch04-recognition-illustrations]
+In @fig-recognition-grayscale, a Dalmatian rests in dappled shade. Find the nose just left of center, the eye above and to its right, and the dark ear farther right. Which of those features can you pick out when you look back at the patches?
 
-Laboratory research with two-tone images supports this broader phenomenon: seeing the corresponding grayscale image can greatly improve later recognition of the degraded image (Dolan et al., 1997). The illustration makes the chapter's central idea tangible: experience supplies ways to organize incoming signals, and a new cue can change which organization becomes available.
+:::
+
+**The patches stay the same. What you can see in them may change.** A cue can connect prior knowledge with this particular arrangement, making individual marks into parts of a recognizable whole. Once that interpretation takes hold, it may be difficult to recover the earlier uncertainty. You might also have recognized the scene immediately or still find the two-tone image difficult.[^ch04-recognition-illustrations]
+
+In laboratory studies with two-tone images, seeing the corresponding grayscale image can greatly improve later recognition of the degraded image (Dolan et al., 1997). When you look back at the patches, you are trying to infer what is already there. If you ask whether a classmate will recognize the scene after seeing the grayscale picture, you are forecasting the consequence of showing it. We use the word *prediction* in both settings. The evidence that could settle the second question is your classmate’s response.
 
 []{#perception-comparisons}
 
@@ -86,11 +92,11 @@ Laboratory research with two-tone images supports this broader phenomenon: seein
 
 []{#ambiguous-animals-and-seasonal-context}
 
-Before reading the caption, name the animal in @fig-duck-rabbit-context. Then try to find another animal without rotating the image. The challenge is to reorganize the same marks, not discover a second hidden drawing.
+Name the animal in @fig-duck-rabbit-context. Then try to find a second reading without rotating the image. Which part of the drawing would have to change its role?
 
-![A line drawing can be read as a duck facing right or a rabbit facing left.](../figures/duck-rabbit-context.svg){#fig-duck-rabbit-context fig-alt="A single navy outline on white has a shared eye, rounded head, and two long extensions pointing right. It can be interpreted as a duck facing right, with the extensions forming its bill, or as a rabbit facing left, with the extensions forming its ears." width=100% .phone-fit}
+![A single outline with two possible readings.](../figures/duck-rabbit-context.svg){#fig-duck-rabbit-context fig-alt="A single navy outline on white has a round head, an eye, and two long extensions pointing right." .phone-fit}
 
-Once one interpretation takes hold, the parts seem to fall into place: the same extension that was a bill becomes an ear. What is already accessible in memory is one possible influence on which reading arrives first. Around Easter, rabbits may be especially accessible to people familiar with that celebration. Brugger and Brugger (1993) reported a striking seasonal pattern: Zurich Zoo visitors tested on Easter Sunday predominantly named a rabbit, whereas a different group tested on an October Sunday predominantly named a bird.[^ch04-seasonal-design]
+In a duck facing right, the projections form the bill. In a rabbit facing left, they become the ears. What is already accessible in memory is one possible influence on which reading arrives first. Around Easter, rabbits may be especially accessible to people familiar with that celebration. Brugger and Brugger (1993) reported a striking seasonal pattern: Zurich Zoo visitors tested on Easter Sunday predominantly named a rabbit, whereas a different group tested on an October Sunday predominantly named a bird.[^ch04-seasonal-design]
 
 The seasonal story also needs an update. A later study conducted in the weeks around Easter found predominantly bird responses, failing to reproduce rabbit predominance (Dudda et al., 2026). The evidence for a seasonal influence is mixed. The drawing makes the perceptual point directly: **one set of marks can support more than one coherent interpretation**.
 
@@ -98,9 +104,11 @@ The seasonal story also needs an update. A later study conducted in the weeks ar
 
 The symbol and the ambiguous animal show how the same marks can support different identities. Context also changes the apparent properties of something we already recognize. The next demonstrations let us compare an appearance with a measurable property. Shadows, shading, and even synchronized touch have been used to study how sensory signals are organized into an experience (Adelson, 2000; Ramachandran, 1988; Botvinick & Cohen, 1998).
 
-In @fig-perception-context-lab, the paired shafts, centre circles, and grey patches are physically identical within each comparison. The surrounding geometry or luminance changes their appearance. Measuring the target can correct the judgment without necessarily turning off the impression.
+Make three judgments in @fig-perception-context-lab before you check them. Which red line looks longer between its endpoints? Which blue circle looks larger? Which gray rectangle looks lighter? A tie is a possible answer each time.
 
-![Three perceptual demonstrations hold a measurable target constant while changing its context: equal line shafts receive different fins, equal centre circles receive differently sized neighbours, and identical grey patches appear on dark and light fields.](../figures/perception-context-lab.svg){#fig-perception-context-lab fig-alt="Three panels compare physically identical targets in different contexts. Equal horizontal shafts have different arrow fins, equal blue centre circles are surrounded by small or large circles, and identical grey patches appear on dark and light backgrounds." width=100%}
+![Compare the red lines, the blue circles and the gray rectangles in turn.](../figures/perception-context-lab-reading.svg){#fig-perception-context-lab fig-alt="Two red lines have differently directed fins. Blue circles sit among smaller or larger neighbors. Gray rectangles appear against dark and light backgrounds." .phone-fit .reading-chart}
+
+The two red lines have the same length, the two blue circles have the same diameter, and the gray rectangles have the same fill. Try covering the surroundings or measuring the targets. You may correct your judgment while the impression persists.
 
 []{#hollow-face-illusion}
 
@@ -166,15 +174,13 @@ We need learned structure to interpret incomplete signals, and reliable new obse
 
 ## Two meanings of prediction
 
-Once you recognize the dog, it can be hard to imagine how you first saw the patches. What did your prior knowledge help you predict? Here the question concerns the cause of the marks already in front of you. Predicting how a job will turn out asks about consequences still to come. Both draw on prior information.
+Think back to the difference between recognizing the scene yourself and anticipating how someone else would respond to a cue. What would count as an error in each case?
 
-| Use of prediction | Meaning in this book |
-| --- | --- |
-| **Prediction in predictive processing** | An internal model anticipates sensory signals or infers their hidden causes. A mismatch between expected and incoming signals can alter perception or update the model. |
-| **Prediction in judgment and decision-making** | A person or model forecasts a state or consequence that may occur, often under a specified option and time horizon. The forecast becomes one input into valuation and choice. |
-: Predictive processing and predictive judgment ask different questions {#tbl-two-meanings-prediction}
+[]{#tbl-two-meanings-prediction}
 
-The first row of @tbl-two-meanings-prediction asks, in effect, **“What is producing the signals I am receiving?”** The second asks **“What is likely to happen if this option is chosen?”** Both use prior information and uncertainty, but they predict different objects and are evaluated against different evidence. In a hiring interview, interpreting a quiet answer as thoughtfulness is an inference about what just happened; predicting reliable future work is a further claim.
+**“What is producing the signals I am receiving?”** In predictive processing, the answer can be a guess about a hidden cause. Once you recognize a familiar object, you expect its outline to continue in certain places. An edge that appears where the model predicted a blank patch is a sensory prediction error.
+
+**“What is likely to happen if this option is chosen?”** calls for a forecast. In a hiring interview, you may interpret a quiet answer as thoughtfulness. Predicting that the candidate will deliver the first project on time goes further. If you hire the candidate, you can compare that forecast with the delivery date. The two uses of prediction draw on prior information and uncertainty, but different observations tell you when each has gone wrong.
 
 This chapter concentrates on interpreting sensory and bodily signals. It also considers how the nervous system anticipates the bodily effects of actions such as drinking. Such anticipation need not involve a conscious forecast. The next chapter asks how expectations about an outcome can themselves help change that outcome.
 
@@ -188,9 +194,11 @@ Ernst and Banks (2002) made that weighting observable. Participants estimated th
 
 The **generative process** is the world and body producing the observations; the **generative model** is the system's account of how those observations could arise. A model of a chair anticipates what its shape would look like from a particular angle and in particular lighting. Perceptual inference uses incoming signals to work back toward the likely object and setting. The actual chair belongs to the process, while these learned relationships belong to the model. Keeping them separate matters because a familiar model can be wrong.
 
-![A simplified predictive-processing account. Expectations and incoming signals both contribute to perception; action changes subsequent sampling, while mismatches can update the model. Estimated reliability affects the weight given to the signals.](../figures/judgment-and-decision-making-according-to-predictive-processing.svg){#fig-predictive-processing-decision fig-alt="Expectations and incoming signals converge on perception. Perception informs action and sampling, which changes the next evidence. A feedback arrow shows that mismatch can update the internal model."}
+[]{#fig-predictive-processing-decision}
 
-Predictive-processing models differ in their scope and implementation. Some model aspects of attention through precision assignment (Feldman & Friston, 2010), but precision and attention are not interchangeable. The return path through action and sampling in @fig-predictive-processing-decision also explains why a smaller prediction error need not mean a better account of the world: the system may have sampled only evidence its model already explains.
+Return to the dim kitchen. You can turn on the light and look for the chair, or you can avoid that corner on your way out. Both actions may spare you another surprise. Only the first checks where the chair is. Action changes which evidence you sample, so a smaller prediction error can also come from avoiding evidence that would challenge your model.
+
+Predictive-processing models differ in their scope and implementation. Some model aspects of attention through precision assignment (Feldman & Friston, 2010), but precision and attention are not interchangeable.
 
 []{#learning-a-sound-that-is-not-there}
 
@@ -283,19 +291,13 @@ When applying these ideas to everyday judgment, three possible obstacles are wor
 
 More information is therefore not automatic correction. A signal changes the model only if it enters attention, is treated as sufficiently reliable, and can be integrated into the current account. If it is dismissed as irrelevant or noisy, the model may survive unchanged.
 
-The calibration exercise below turns this possibility into a test: compare the interpretation you favor with a plausible alternative, then choose an observation that would help distinguish them.
-
 ::: {.callout-tip .calibration-test icon=false}
-## Calibration test
+## What else could explain what you saw?
 
-For one disputed perception or interpretation, write four lines: **prior
-model**, **current evidence**, **why each source deserves its present
-weight**, and **what observation would change that weight**. “Use less
-intuition” is not yet a test; specify what evidence should become more
-diagnostic.
+Suppose nobody objected to a proposal. How strongly would that silence support agreement if the manager usually interrupts anyone who raises a concern? Write down your first interpretation, an alternative, and the evidence you used. What could you observe next that you would expect under one explanation more than the other? Explain why that observation would deserve more weight than the silence.
 :::
 
-A perceptual model and a data tool can both use learned regularities, and the mechanisms need to be examined separately. [Chapter 42](42-deciding-with-data-and-ai.qmd#ai-workbench) asks how to check a tool’s output before using it in a decision. The extension below develops the comparison in more detail.
+Systems that use artificial intelligence (AI) can also draw on learned patterns to interpret new information. When an answer changes, has the system learned a lasting relationship or has the current question changed? [Chapter 42](42-deciding-with-data-and-ai.qmd#ai-workbench) asks how to check a tool’s output before using it in a decision. The extension below develops the comparison in more detail.
 
 ::: {#generative-ai-and-predictive-processing}
 
@@ -328,13 +330,11 @@ Across these examples, learned patterns and supplied context constrain what gets
 
 ### Learning and adapting to new evidence {.unlisted #changing-the-current-interpretation-and-changing-the-model}
 
-A **prompt** can supply instructions, examples, facts, and a conversation history. It plays a role analogous to contextual cues: it helps establish what the current task is and which responses fit. The model's learned parameters supply enduring structure; its temporary internal representations depend on the input being processed. During ordinary prompting, those representations change without retraining the parameters. This distinction underlies **in-context learning**: examples can alter how a task is performed without a training update to the model's weights (Brown et al., 2020).
+Return to “At the bank, she…” A **prompt** supplies the text the model has to work with, including any instructions, examples, and conversation history. Change the preceding paragraph from fishing to finance and the model can change its continuation immediately. In ordinary prompting, its **parameters**, the numerical values adjusted during training, stay fixed. Examples can also change how the model performs a task within the current conversation. This is **in-context learning** (Brown et al., 2020).
 
 Human learning is interwoven with ongoing perception and action. Yet people also distinguish, in effect, between **what is happening now** and **what is generally true**. Discovering that someone moved the chair changes your estimate of its current location. Finding it there every morning may change where you expect chairs to be kept. Predictive-processing accounts distinguish updating a current state estimate from learning more enduring relationships; a momentary correction need not rewrite a lasting expectation (Friston, 2010).
 
-This makes the comparison with AI more precise. Standard LLM use usually separates parameter training from answering a particular prompt. Human brains remain capable of lasting learning during everyday activity. But a fixed-parameter LLM can still adapt its answers to examples within a conversation, and further training can change its parameters. The distinction concerns **where and when change occurs**, not whether one system can respond to new information at all.
-
-The word *weight* can obscure this distinction. A model's **parameters** encode learned relationships; the **weight given to evidence** concerns how strongly an observation should influence the current judgment. A knowledgeable person can give decisive weight to a clear observation that contradicts an expectation. Having learned more does not mechanically mean assigning less weight to new evidence.
+For the language model, further training can change the parameters themselves. To judge what happened in a particular exchange, ask what information was supplied with the current question and whether any training took place. Keep two uses of *weight* separate here. A model’s weights are learned parameters. The weight you give an observation is how strongly you let it influence your judgment. A clear view of the empty kitchen floor can overturn years of experience of finding the chair there.
 
 []{#does-experience-make-the-mind-less-open-to-evidence}
 
@@ -386,7 +386,7 @@ In the kitchen, moving closer or switching on the light can settle what the unce
 [^ch04-color-cues]: The display combines learned signal identity with chromatic contrast, adaptation, and inferred illumination (Shevell & Kingdom, 2008). The lens is identical, but other surrounding cues differ. Memory-color effects in judgments need not always imply a corresponding change in visual appearance (Valenti & Firestone, 2019).
 [^ch04-seasonal-design]: Brugger and Brugger (1993) compared different visitor groups on two dates. Dudda et al. (2026) sampled in the weeks around Easter, using different collection procedures and without an October comparison.
 [^ch04-jennings-vision]: Residual eye damage and later serious illness also affected Jennings’s vision (Sacks, 1993).
-[^ch04-recognition-illustrations]: The grayscale scene and its two-tone simplification were generated for this book. They are corresponding illustrations, not a pixelwise threshold conversion or stimuli from the cited experiment. The exercise compares your responses to the unchanged two-tone image before and after the reveal; no recognition rate has been measured for this particular illustration.
+[^ch04-recognition-illustrations]: Both illustrations were generated for this book. The two-tone version breaks up contours and adds patches in the background, so the two images correspond approximately. The exercise uses the same two-tone image before and after the grayscale cue. The cited experiment used different stimuli. No recognition rate has been measured for this illustration.
 
 ## Chapter practice {#practice-c04}
 

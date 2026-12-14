@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-40922f3b5b0b78c61d0289916be30c13.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2f0b64520798c070da39532f3aaa21d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -73,6 +73,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -632,7 +661,7 @@ ul.task-list li input[type="checkbox"] {
 </blockquote>
 </div>
 <p>An invitation arrives from an organization you admire. Before checking the date, you imagine standing on its stage and being introduced to the audience. Then you notice the travel: two flights, a weekend away, and several days of preparation. The invitation has not changed, but its appeal has.</p>
-<p>The prestige that first made the invitation attractive competes with time you would give up elsewhere. Both responses contain something worth hearing, but accepting whichever feeling is strongest at the moment could leave a consequential cost unexamined. Which priorities should guide the commitment? To answer, we need to examine what each response is valuing.</p>
+<p>What did you like so much about the invitation? Perhaps being asked to speak feels good in itself. Perhaps you expect to meet people who might join you on a project. Or perhaps you were still excited about some good news when you opened the message. Each possibility suggests a different way to decide whether to give up the weekend.</p>
 <div class="core-idea callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -658,6 +687,7 @@ ul.task-list li input[type="checkbox"] {
 <p><span id="evaluability-and-attention"></span></p>
 <p>An attribute also needs an interpretable scale. <strong>Evaluability</strong> is how easily someone can judge whether a particular level of an attribute is good or bad. Hsee (1996) showed that comparing alternatives can change their relative valuations by making an otherwise obscure attribute easier to assess. <a href="../chapters/11-anchors-halos-and-decoys.html#evaluation-modes">Chapter 11</a> develops the evidence. For the invitation, knowing that an audience is unusually large still leaves a further question: what would reaching those people contribute to the speaker’s aims?</p>
 <p>The <strong>focusing illusion</strong> concerns the weight given to that feature in judging the whole: something occupying attention can receive disproportionate influence over an overall evaluation (Schkade &amp; Kahneman, 1998). Imagining the applause may push preparation, travel, and family time out of the picture. Comparison can clarify a feature’s advantages while also making it dominate attention. <strong>Make important consequences easier to evaluate, then consider them within the whole decision.</strong> <a href="../chapters/22-deciding-for-a-better-life.html#focusing-illusion">Chapter 22</a> applies this distinction to forecasts of a better life.</p>
+<p>A further question concerns the origins of our motives. <strong>Evolutionary fitness</strong> refers to relative reproductive success. We might ask whether seeking recognition once helped people gain allies and ultimately leave more descendants. Even a well-supported answer to that question would leave the <strong>normative</strong> question open. How much weight should recognition carry in your choice today?</p>
 <p>Neuroeconomic evidence links valuation to interacting systems rather than one literal “value center” (Bartra et al., 2013; Clithero &amp; Rangel, 2014; Levy &amp; Glimcher, 2012; Rangel et al., 2008).</p>
 <div id="how-value-works-is-not-why-a-value-system-exists" class="callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
@@ -683,56 +713,18 @@ ul.task-list li input[type="checkbox"] {
 <section id="automatic-evaluation-is-a-first-pass-not-the-decision" class="level2">
 <h2 data-anchor-id="automatic-evaluation-is-a-first-pass-not-the-decision">How automatic evaluation influences choice</h2>
 <p>An immediate attraction can make an option feel settled before its costs have received attention. Yet the invitation that excites you may still be a poor use of the weekend. To understand that gap, separate the first positive response from the comparison that supports a commitment.</p>
-<p>Value can begin to bend before deliberate comparison. Evaluative-priming studies, for example, measure whether a positive or negative cue changes response speed to a later target. Such latency differences can reveal rapid valence activation shaped by task, semantic relatedness, attention, and goal relevance (Giner-Sorolla et al., 1999; Klauer et al., 2016; Spruyt et al., 2018). Chapter 13 examines accessibility and priming in detail; here <a href="#tbl-automatic-evaluation-stages" class="quarto-xref">Table&nbsp;<span>6.1</span></a> separates the initial appraisal from the broader valuation and action it may influence.</p>
-<div id="tbl-automatic-evaluation-stages" class="quarto-float quarto-figure quarto-figure-center">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-automatic-evaluation-stages-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;6.1: A first-pass valence signal is an input to choice, not choice itself
-</figcaption>
-<div aria-describedby="tbl-automatic-evaluation-stages-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Stage</th>
-<th>Question it answers</th>
-<th>What may shape it</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Rapid evaluative appraisal</td>
-<td>“Good or bad for me, here, now?”</td>
-<td>Learned associations, perceptual features, attention, and current goals</td>
-</tr>
-<tr class="even">
-<td>Subjective valuation</td>
-<td>“How worthwhile is this option overall?”</td>
-<td>Expected consequences, probability, delay, effort, state, identity, and social meaning</td>
-</tr>
-<tr class="odd">
-<td>Decision and action</td>
-<td>“What will I do under these constraints?”</td>
-<td>Comparisons, control, habits, defaults, opportunity costs, and feasible actions</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
+<p>Value can begin to bend before deliberate comparison. Evaluative-priming studies, for example, measure whether a positive or negative cue changes response speed to a later target. Such latency differences can reveal rapid valence activation shaped by task, semantic relatedness, attention, and goal relevance (Giner-Sorolla et al., 1999; Klauer et al., 2016; Spruyt et al., 2018). Chapter 13 examines accessibility and priming in detail.</p>
+<p><span id="tbl-automatic-evaluation-stages"></span></p>
+<p>Return to the invitation. <strong>What draws you to it?</strong> Your pleasure at being asked is a rapid appraisal. <strong>Is the invitation worth the preparation, travel and weekend away?</strong> That broader judgment concerns subjective value. <strong>Will you go?</strong> Your answer also depends on what else you could do and which commitments you can change.</p>
 <p>“Automatic” is not all-or-none: a response can be fast yet conscious, unintended yet goal-dependent, or efficient yet controllable (Moors &amp; De Houwer, 2006). Treat rapid appraisal as a hypothesis about what first pulled the decision, not as the chooser’s true preference.</p>
 <p><span id="incidental-value-and-incentive-effort"></span></p>
 <p>Neuroimaging provides another way to test whether evaluation requires an explicit instruction. Lebreton and colleagues (2009) showed participants faces, houses, and paintings. During scanning, participants judged either pleasantness or age; afterward, they chose preferred pictures from pairs. Activity in regions associated with valuation tracked later preferences even during the age task. People could attend to an object for one purpose while registering information related to liking it. The objects were visible and attended; <em>incidental</em> evaluation here does not mean subliminal perception.</p>
 <p>Pessiglione and colleagues (2007) tested a different boundary. Participants squeezed a handgrip to earn money, with a briefly presented coin indicating a larger or smaller possible reward. They exerted more force for higher rewards even in a masked condition where they could not report which amount had appeared. The task already supplied the goal and the action. It shows that a hard-to-report incentive cue can modulate effort within that setting, not that people unconsciously solve an entire complex decision. Together, the two studies separate <strong>evaluating without being asked to evaluate</strong> from <strong>responding to a cue without being able to report it</strong>.</p>
-<p>The word “preference” can also hide differences between enjoying an outcome, feeling drawn toward it, judging it worth choosing, and acting from habit. The distinctions in <a href="#tbl-value-is-not-one-thing" class="quarto-xref">Table&nbsp;<span>6.2</span></a> will matter when an action continues even though it brings little pleasure:</p>
+<p>The word “preference” can hide differences between enjoying an outcome, feeling drawn toward it, judging it worth choosing and acting from habit. In <a href="#tbl-value-is-not-one-thing" class="quarto-xref">Table&nbsp;<span>6.1</span></a>, imagine walking past the pastry counter on your way to work. Which observations would help you distinguish those possibilities?</p>
 <div id="tbl-value-is-not-one-thing" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-value-is-not-one-thing-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;6.2: Liking, wanting, choice value, and habit strength can come apart
+Table&nbsp;6.1: Four ways a pastry can matter to a choice
 </figcaption>
 <div aria-describedby="tbl-value-is-not-one-thing-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -744,37 +736,37 @@ Table&nbsp;6.2: Liking, wanting, choice value, and habit strength can come apart
 <thead>
 <tr class="header">
 <th>Construct</th>
-<th>Diagnostic question</th>
-<th>Why divergence matters</th>
+<th>Question</th>
+<th>At the counter</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Liking</td>
-<td>How pleasurable is the outcome?</td>
-<td>Pleasure can fade while pursuit continues.</td>
+<td>How much pleasure do I feel?</td>
+<td>The last pastry gave me little pleasure when I ate it.</td>
 </tr>
 <tr class="even">
 <td>Wanting</td>
-<td>How strongly does a cue pull action?</td>
-<td>Cue-triggered desire can persist with little enjoyment.</td>
+<td>How strong is the pull?</td>
+<td>The smell makes me want one even though I expect little enjoyment.</td>
 </tr>
 <tr class="odd">
 <td>Choice value</td>
-<td>Which option is worth selecting now?</td>
-<td>Comparison integrates costs, goals, uncertainty, and context.</td>
+<td>Is it worth choosing now?</td>
+<td>Given my health goal, I decide to pass.</td>
 </tr>
 <tr class="even">
 <td>Habit strength</td>
-<td>What do I automatically do in this setting?</td>
-<td>A learned policy can guide action with little fresh comparison.</td>
+<td>How automatic is the action here?</td>
+<td>I find myself reaching for the usual bag before I have thought about breakfast.</td>
 </tr>
 </tbody>
 </table>
 </div>
 </figure>
 </div>
-<p>The separation will matter again when the book turns from choice to habit and self-control. For now, it supplies a diagnostic: a pastry can trigger positive appraisal and wanting yet receive low choice value under a health goal; a painful treatment can trigger negative affect yet receive high choice value because of its expected long-term benefit. <a href="../chapters/22-deciding-for-a-better-life.html#experiencing-and-remembering-self">Chapter 22</a> develops a further distinction: how an outcome feels while it unfolds can differ from how we remember and evaluate it afterward.</p>
+<p>The reverse is also possible. A painful treatment can trigger negative affect yet have high choice value because of its expected long-term benefit. <a href="../chapters/22-deciding-for-a-better-life.html#experiencing-and-remembering-self">Chapter 22</a> develops a further distinction. How an outcome feels while it unfolds can differ from how we remember and evaluate it afterward.</p>
 </section>
 <section id="price-can-be-both-an-outcome-and-an-input" class="level2">
 <h2 data-anchor-id="price-can-be-both-an-outcome-and-an-input">Price as a cost and a signal of quality</h2>
@@ -784,7 +776,7 @@ Table&nbsp;6.2: Liking, wanting, choice value, and habit strength can come apart
 <p><span id="neural-predictors-of-purchases"></span></p>
 <p>Knutson and colleagues (2007) separated the appeal of a product from the cost of obtaining it. Participants first saw a product, then its price, and finally chose whether to buy it. Product preference was associated with nucleus accumbens activity; excessive prices were associated with insula activity and reduced medial prefrontal activity. These signals helped predict purchases before the overt response, over and above participants’ reported preferences and acceptable prices. The time sequence matters: liking an item and deciding it is worth its price are different stages of the task. The correlations are evidence about components of purchasing, not a brain scan that reads an immutable true value or guarantees what a new customer will buy.</p>
 <p>Imagine tasting two glasses poured from the same bottle, one described as a modestly priced wine and the other as an expensive one. <strong>The price you see can influence how much pleasure you report.</strong> If the price shapes your expectations, tasting comparable wines without price labels gives you another way to decide whether to pay the premium.</p>
-<p>Controlled studies let researchers separate the product from its label. A meta-analysis by Rao and Monroe (1989) found a positive relationship between price and perceived product quality, although the size of the relationship varied with the research design and the strength of the price manipulation. In an fMRI experiment with 20 participants, Plassmann and colleagues (2008) had people taste wines under different stated retail prices, with two of the wines each presented at both a low and a high price. Higher stated prices increased reported pleasantness and activity in medial orbitofrontal cortex, whereas taste-intensity ratings did not show the same pattern. The researchers found no corresponding pattern in an unlabeled follow-up tasting. The experiment varied the stated price while holding the wine in each comparison fixed.</p>
+<p>Controlled studies let researchers separate the product from its label. A meta-analysis by Rao and Monroe (1989) found a positive relationship between price and perceived product quality, although the size of the relationship varied with the research design and the strength of the price manipulation. In a functional magnetic resonance imaging (fMRI) experiment with 20 participants, Plassmann and colleagues (2008) had people taste wines under different stated retail prices, with two of the wines each presented at both a low and a high price. Higher stated prices increased reported pleasantness and activity in medial orbitofrontal cortex, whereas taste-intensity ratings did not show the same pattern. The researchers found no corresponding pattern in an unlabeled follow-up tasting. The experiment varied the stated price while holding the wine in each comparison fixed.</p>
 <p>Shiv and colleagues (2005) found a related marketing-placebo effect. Participants who bought the same energy drink at a discount solved fewer puzzles than those who paid its regular price. Across three experiments, the authors interpreted the pattern as consistent with price-related expectations. A lower price did not merely reduce monetary sacrifice; in that setting, it also reduced expected efficacy and performance.</p>
 <p>Scarcity provides another possible route. In classic cookie experiments, a scarce supply increased desirability, especially when scarcity appeared to result from high demand rather than an accident (Worchel et al., 1975). A later meta-analysis likewise found that product-scarcity effects were heterogeneous: effects depended on whether scarcity came from demand or restricted supply, which kind of product was involved, and whether the product carried social meaning (Ladeira et al., 2023). A high price may sometimes borrow these meanings—“many people must want it,” “few people can obtain it,” or “this is exclusive”—and thereby increase desirability.</p>
 <p>The wine and energy-drink studies examined <strong>price</strong>, while the cookie studies examined <strong>scarcity</strong>. A high price can signal quality or exclusivity, but it can also signal poor value, unfairness, or exploitation. Expertise, transparent quality information, credible comparisons, and distrust of the seller can weaken or reverse the inference.</p>
@@ -832,7 +824,7 @@ Table&nbsp;6.2: Liking, wanting, choice value, and habit strength can come apart
 <p>This debate concerns the <strong>somatic-marker hypothesis</strong>: learned bodily signals may help guide choices by anticipating possible outcomes (Damasio, 1994). It asks what those signals contribute beyond other forms of learning.</p>
 <p>The <strong>risk-as-feelings</strong> framework asks how immediate feelings interact with judgments of probability and consequence (Loewenstein et al., 2001). The <strong>affect heuristic</strong> concerns using a positive or negative impression to judge an option’s risks and benefits (Slovic et al., 2002). Chapter 9 develops that shortcut. Here the useful question is whether a feeling reveals what matters or is being used to infer what will happen.</p>
 <p>Emotion also affects judgment in different ways depending on the emotion. Lerner and Keltner (2001) found that fear and anger have different effects on risk perception. Fear tends to be associated with pessimistic risk assessments and avoidance. Anger, by contrast, can be associated with more optimistic risk assessments and approach. Lerner and colleagues’ appraisal-tendency framework argues that different emotions carry different appraisals of certainty, control, responsibility, and anticipated effort, which then influence judgments and choices (Lerner et al., 2015).</p>
-<p>For the invitation, a practical check is to ask what the excitement and hesitation are about. If excitement concerns recognition, include recognition openly among the benefits. If unease comes from unrelated fatigue, revisit the choice when rested. Neither step requires treating emotion as an enemy or as a verdict.</p>
+<p>Suppose you still feel delighted about the invitation the next morning. That pleasure may be one reason to accept. To find out whether you are likely to meet a future collaborator, you could ask the organizer who plans to attend and how much time you would have together.</p>
 <p><span id="reappraisal-and-emotional-learning"></span></p>
 <p>An interpretation can itself become a target for change. <strong>Cognitive reappraisal</strong> means changing how a situation is construed so that its emotional significance changes. Ochsner and colleagues (2002) asked fifteen women viewing disturbing photographs either to attend to their feelings or to reinterpret the scenes in less negative terms. Reappraisal reduced reported negative affect and was accompanied by changes in prefrontal and amygdala activity. The imaging comparison identifies neural correlates of the strategy; it does not show that a single frontal command switched emotion off.</p>
 <p><span id="childhood-hardship-and-reappraisal"></span></p>
@@ -930,7 +922,7 @@ Table&nbsp;6.2: Liking, wanting, choice value, and habit strength can come apart
 <div id="tbl-contextual-cues-and-waiting" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-contextual-cues-and-waiting-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;6.3: Four claims about contextual cues require different evidence
+Table&nbsp;6.2: Four claims about contextual cues require different evidence
 </figcaption>
 <div aria-describedby="tbl-contextual-cues-and-waiting-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -972,7 +964,7 @@ Table&nbsp;6.3: Four claims about contextual cues require different evidence
 </div>
 </figure>
 </div>
-<p>The evidence requirements in <a href="#tbl-contextual-cues-and-waiting" class="quarto-xref">Table&nbsp;<span>6.3</span></a> show why arousal or neural reward responses alone cannot establish a change in intertemporal choice. A behavioral shift may instead reflect perceived time or a starting-point bias toward immediate rewards. The designs help distinguish these pathways.</p>
+<p>The evidence requirements in <a href="#tbl-contextual-cues-and-waiting" class="quarto-xref">Table&nbsp;<span>6.2</span></a> show why arousal or neural reward responses alone cannot establish a change in intertemporal choice. A behavioral shift may instead reflect perceived time or a starting-point bias toward immediate rewards. The designs help distinguish these pathways.</p>
 </div>
 </div>
 </div>
@@ -996,7 +988,7 @@ Table&nbsp;6.3: Four claims about contextual cues require different evidence
 <h2 data-anchor-id="other-people-enter-the-value-calculation">Experience and social meaning shape value</h2>
 <p>A choice can improve our private circumstances while disappointing people whose respect or company matters to us. Conversely, a costly commitment can become worthwhile because of the relationship it sustains. A comparison limited to money and time would miss these consequences. Human beings also care about approval, belonging, status, respect, fairness, reputation, and social meaning.</p>
 <p>Social approval can feel rewarding, while rejection, exclusion, and humiliation can be aversive. Behavioral and neural evidence show the motivational force of social experience (Eisenberger et al., 2003; Eisenberger, 2012; Izuma et al., 2008).</p>
-<p>Consider whether the invitation would still appeal if nobody in your professional circle heard about it. A different answer would reveal a social benefit. Recognition and relationships can matter in their own right. The question is whether they deserve the weight they receive relative to the other consequences.</p>
+<p>Keep the guest list and the chance to talk to everyone on it exactly the same. Suppose nobody outside the room will ever hear that you were invited. Would you still go? You could still enjoy being introduced and meet a future collaborator. What you would give up is the wider recognition. How much of the trip was that prospect worth to you?</p>
 <p>Affiliation also shapes value. People value belonging, friendship, team identity, and being part of something larger than themselves. Deci and Ryan’s self-determination theory identifies relatedness, along with autonomy and competence, as a basic psychological need (Deci &amp; Ryan, 2000). Belongingness theory similarly argues that humans have a strong need for stable, positive social bonds (Baumeister &amp; Leary, 1995).</p>
 <p>Social value can make a costly action worthwhile: working late for a trusted team may express care and commitment. It can also make necessary disagreement difficult when belonging feels at risk. Later chapters examine these consequences for cooperation and negotiation. Here, name the relationship or audience whose response enters the choice.</p>
 <p><span id="personal-story-proper-lunch"></span></p>
@@ -1017,11 +1009,9 @@ Table&nbsp;6.3: Four claims about contextual cues require different evidence
 </div>
 <section id="how-a-delicacy-acquires-value" class="level3">
 <h3 data-anchor-id="how-a-delicacy-acquires-value">How a delicacy acquires value</h3>
-<p>What counts as a delicacy can vary just as much as what counts as lunch. In nineteenth-century America, some of the eggs taken from sturgeon went into bait or animal feed. In an account published in 1908, Walter Tower credited demand for caviar in Europe, especially Germany, with making U.S. sturgeon fishing more profitable. The buyers wanted caviar, the roe prepared with salt. Fishers had a higher-paying use for their catch once processors could reach those buyers. Heavy fishing later depleted stocks in several areas, making the wild supply harder to sustain (Tower, 1908).</p>
-<p>Farming changed where much of the roe came from. China’s farmed caviar production rose from less than one tonne in 2006 to 135 tonnes in 2018 as more farmed females reached maturity (Food and Agriculture Organization of the United Nations, 2019). If diners regard farmed and wild caviar of a given grade as close substitutes, additional supply can make that grade easier to obtain and bring it within reach of more buyers. Some guests may still prize a spoonful of caviar for what it brings to a celebration. Foie gras can play a similar part in a meal. France’s rural code recognizes it as part of the country’s protected cultural and gastronomic heritage (République française, 2006).</p>
-<p>Familiarity can change the appeal of the food itself. In Patricia Pliner’s (1982) experiment, students sampled unfamiliar fruit juices different numbers of times. They subsequently gave higher liking ratings to juices they had tasted more often. A friend might persuade you to try a truffle dish for the first time. After several meals, you might look forward to the aroma even when eating alone. Liking a flavor more can raise its value to you. How much more you would pay depends on what else you could order and what it would cost.</p>
-<p>Other people’s choices can matter before your first taste. Would you order truffle pasta if the menu called it the most ordered dish last week? In a restaurant field experiment, Cai and colleagues (2009) randomly assigned some tables to see a ranking of the five dishes that had sold most the previous week. Diners at those tables ordered the popular dishes more often than diners at tables without the information. In a separate comparison within the experiment, displaying the dishes as examples without saying they were popular produced no clear increase in orders. Knowing what other people ordered can help you decide what you might enjoy. Joining in can also be part of the appeal, especially when you are eating with people whose company you value. <a href="../chapters/26-social-norms-and-conformity.html#conformity-is-an-outcome-not-a-mechanism">Chapter 26</a> examines how these two influences can differ.</p>
-<p>The ingredients can matter too. Culleré and colleagues (2013) separated the aroma compounds in samples of Chinese and Périgord black truffles and found differences in which compounds contributed most to their aromas. If you are deciding whether to pay a premium, you might first compare the two preparations blind, then ask what knowing the origin or sharing the dish on a special occasion would add. Comparing the same dish under two accurate descriptions would address a different question about the value of the information.</p>
+<p>In nineteenth-century America, some sturgeon eggs went into bait or animal feed. European demand for caviar, the roe prepared with salt, gave fishers a more profitable use for the catch. Heavy fishing later depleted stocks in several areas (Tower, 1908). Farming expanded supply. China’s farmed caviar production rose from less than one tonne in 2006 to 135 tonnes in 2018 (Food and Agriculture Organization of the United Nations, 2019). Even a widely available food may carry special meaning. France’s rural code recognizes foie gras as part of the country’s protected cultural and gastronomic heritage (République française, 2006).</p>
+<p>How might a dish become a favorite of yours? Other diners may influence what you try. In a restaurant field experiment, Cai and colleagues (2009) randomly assigned some tables to see a ranking of the five dishes that had sold most the previous week. Diners at those tables ordered the popular dishes more often. Displaying the dishes as examples without mentioning popularity produced no clear increase in orders. <a href="../chapters/26-social-norms-and-conformity.html#conformity-is-an-outcome-not-a-mechanism">Chapter 26</a> asks what we learn from other people’s choices and why we might enjoy joining in.</p>
+<p>Once you have tried the dish, familiarity can change your enjoyment. In Patricia Pliner’s (1982) experiment, students gave higher liking ratings to unfamiliar fruit juices they had sampled more often. The ingredients also make a difference. Culleré and colleagues (2013) found that different compounds contributed most to the aromas of Chinese and Périgord black truffles. To decide whether to pay a premium, you could taste two preparations blind. Then ask what knowing the origin or sharing the dish on a special occasion would add.</p>
 <p><span id="personal-story-a-crystal-or-a-diamond"></span></p>
 <div class="personal-example callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -1037,7 +1027,7 @@ Table&nbsp;6.3: Four claims about contextual cues require different evidence
 </div>
 </div>
 <p>Through <strong>socialization</strong>, we learn what people around us expect and what they attach meaning to. De Beers used the durability of diamonds in its “A Diamond Is Forever” advertising to suggest a marriage that would last (De Beers Group, 2015). When two people recognize the association, a ring can convey a commitment. The shared meaning can give the giver and the recipient a reason to value the stone.</p>
-<p>Resale adds another reason. You might keep a gold coin because you expect someone else to pay for it later. A manufacturer buying platinum for a catalytic converter values its ability to help treat exhaust (U.S. Geological Survey, n.d.). If a cheaper catalyst can do the same job, the manufacturer may be willing to pay less for platinum. Your bid for the coin could fall if you expect fewer buyers when you want to sell. <a href="../chapters/27-markets-mispricing-and-bubbles.html#strategic-resale-and-synchronization-risk">Chapter 27</a> develops the role of resale expectations in asset markets.</p>
+<p>A manufacturer may pay for platinum because it helps treat exhaust in a catalytic converter (U.S. Geological Survey, n.d.). How much you would pay for a gold coin may depend on what someone else will pay you when you sell. <a href="../chapters/27-markets-mispricing-and-bubbles.html#strategic-resale-and-synchronization-risk">Chapter 27</a> takes up that resale decision.</p>
 </section>
 <section id="music-and-cultural-reward" class="level3">
 <h3 data-anchor-id="music-and-cultural-reward">What gives unfamiliar music its appeal?</h3>
@@ -1061,79 +1051,30 @@ Table&nbsp;6.3: Four claims about contextual cues require different evidence
 <p>Value-related signals arise in interacting networks, not one literal “value center.” An association between activity in a region and a choice does not show that the region contains a unique psychological function.</p>
 <p>The <strong>amygdala</strong>, for example, participates in more than threat processing. Paton and colleagues (2006) recorded individual neurons in monkeys learning which images predicted a reward or an aversive outcome. When the assignments reversed, responses in distinct neuronal populations changed with the images’ positive or negative value. This is evidence of learned valuation in that task, rather than a meter of fear or aggression.</p>
 <p>It is equally misleading to picture a rational outer brain governing an emotional mammalian layer and an instinctive reptilian core. This historical <strong>triune-brain</strong> account does not describe how vertebrate brains evolved (Cesario et al., 2020). Cognitive control, bodily regulation, learning, and emotion depend on interacting circuitry. The contribution of a region must be established through the comparison being studied; a label such as “emotional brain” cannot do that work. <a href="../chapters/08-intuition-and-deliberation.html#fast-thinking-is-not-primitive-thinking">Chapter 8</a> similarly treats System 1 and System 2 as descriptions of processing rather than separate anatomical occupants.</p>
-<p>Neural measures have also been used to investigate what a wider audience will value. Berns and Moore (2012) linked music-listening scans from 27 adolescents to sales totals collected roughly three years later. Across songs with available sales data, average nucleus accumbens activity had a modest positive association with sales, whereas average liking ratings did not have a statistically significant association. This was a retrospective analysis of earlier scans, with sales accumulated from each release through the follow-up date. The association suggests that neural measures can add information about market response.</p>
-<p>The music and car studies discussed earlier measured willingness to pay and attractiveness; this analysis measured an association with later sales. Keeping those outcomes separate helps establish what a neural measure predicts and what remains unexplained.</p>
+<p>Could the scans help a record company forecast sales? Berns and Moore (2012) linked music-listening scans from 27 adolescents to sales totals collected roughly three years later. This retrospective analysis counted sales of singles, albums and compilations containing each song from its release through May 2010. Across songs with sales data, the correlation with <span class="math inline">\(\log(\text{sales}+1)\)</span> was 0.32 for average nucleus accumbens activity during listening and 0.11 for average liking ratings. Only the first correlation was statistically significant.</p>
+<p>How much would adding the scans to a forecast based on ratings reduce the error for a new song? The two significance results cannot tell us whether the forecasts would improve at all. One way to find out would be to fit both forecasting models on the same set of songs and compare their errors on a separate set neither model had seen.</p>
 <p>Inferring a mental process from a nonspecific neural pattern is <strong>reverse inference</strong> (Poldrack, 2006). A neural measure may improve prediction while still failing to reveal a stable preference, identify a causal mechanism, or determine what anyone ought to value. <a href="../appendices/appendix-e-how-behavioral-evidence-is-built.html#match-the-final-sentence-to-the-design">Appendix D</a> develops the corresponding claim-to-method discipline.</p>
 </div>
 </div>
 </div>
-<p>The speaking invitation can have several kinds of value at once. Giving the talk might be satisfying in itself and a way to join a community whose work you value. Which of those benefits would make the trip worthwhile?</p>
 </section>
 </section>
 <section id="using-valuation-wisely" class="level2">
 <h2 data-anchor-id="using-valuation-wisely">Using valuation wisely</h2>
-<p>Return to the invitation with its alternative in view. For accepting the talk and for keeping the weekend, write down what you expect to happen and why each consequence matters. Check whether you can fit in the travel and preparation. Then inspect the most influential entries. Does prestige stand for a real professional opportunity, enjoyment of recognition, or an assumption that an admired organization must be offering something worthwhile? Each is a different reason and deserves its own evidence.</p>
-<p>For an important choice, compare the current appeal with the experience you expect afterward, revisit it under another ordinary state, and ask a trusted person to examine your assumptions. Their interpretation is additional evidence, not privileged access to your motives.</p>
+<p>If meeting a future collaborator would make the trip worthwhile, the organizer’s answer could change your decision. Suppose the people you hope to meet will leave before your session. Would the pleasure of giving the talk and the recognition still justify two flights, the preparation and a weekend away? What would you do with that weekend if you declined?</p>
 <p>Organizations influence valuation through what they reward, display, and discuss. A team that celebrates speed while ignoring defects can make rushing attractive; changing the measures can make other consequences easier to consider. Such design should help people assess consequences and pursue aims they can endorse, with room to question the priorities being promoted.</p>
 <p>This distinction becomes central when an organization uses AI. An accurate prediction cannot by itself establish which outcome is worth predicting, whose welfare should count, or how costly different mistakes would be. <a href="../chapters/42-deciding-with-data-and-ai.html#ai-target-variable-problem">Chapter 42</a> turns this chapter’s valuation audit into questions about a model’s target and the action it supports. Making prediction cheaper increases the practical importance of stating and examining those priorities.</p>
-<p>Apply <a href="#tbl-07-1" class="quarto-xref">Table&nbsp;<span>6.4</span></a> to the strongest reason for accepting the invitation. A feeling may identify a benefit worth valuing, but a claim about what will happen still needs independent evidence.</p>
-<div id="tbl-07-1" class="quarto-float quarto-figure quarto-figure-center">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-07-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;6.4: Questions for separating value from evidence
-</figcaption>
-<div aria-describedby="tbl-07-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Question</th>
-<th>What it diagnoses</th>
-<th>Typical risk</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>What am I feeling?</td>
-<td>The current value signal.</td>
-<td>Treating emotion as probability.</td>
-</tr>
-<tr class="even">
-<td>What feature has my attention?</td>
-<td>Attribute weighting in the moment.</td>
-<td>Ignoring a quiet but important objective.</td>
-</tr>
-<tr class="odd">
-<td>Do I want this, or expect to like it?</td>
-<td>Motivational pull versus experienced value.</td>
-<td>Choosing the cue rather than the outcome.</td>
-</tr>
-<tr class="even">
-<td>Whose approval or identity is involved?</td>
-<td>Social and self-relevance.</td>
-<td>Borrowing another audience’s values.</td>
-</tr>
-<tr class="odd">
-<td>What changes if my state changes?</td>
-<td>Hunger, fatigue, threat, or mood dependence.</td>
-<td>Mistaking a temporary state for a stable preference.</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
+<p><span id="tbl-07-1"></span></p>
+<p>Try a short <strong>valuation audit</strong> on the invitation. Name the feeling that most draws you to accept. What do you expect to happen because you go, and what evidence supports that forecast? Being pleased to receive the invitation tells you something about the value of recognition. It tells you little about who will stay for your talk.</p>
+<p>Now look at the same answer again. Whose approval matters to you? Which cost slipped out of view? Would a good night’s sleep change how much you want to say yes or how much you expect to enjoy the trip?</p>
 <p>For the longer questions about motives and their developmental origins, see <a href="../appendices/appendix-b-evolutionary-explanations-of-value-choice-and-rationality.html#maslow-and-kenrick">Appendix B</a>. <a href="../chapters/21-habits-wanting-and-self-control.html#chapter-21-start">Chapter 21</a> takes up the case in which a strong pull to act can persist even after the action yields little pleasure.</p>
 </section>
 <section id="practice-lab" class="level2">
 <h2 data-anchor-id="practice-lab">Practice Lab</h2>
 <details class="exercise-disclosure"><summary>Open exercise</summary>
 <div>
-<p>Choose one option whose appeal changes across states or audiences. Produce a <strong>valuation audit</strong> with four rows—body and immediate state, self and identity, other people and relationships, situation and motive. For each row, record the predicted consequence, why it matters, whose welfare is included, and whether the emotional signal is integral to the decision or incidental to it. Identify one forecast that must be checked independently of preference. Choose one concern from your audit and decide what to investigate. You might check a consequence of accepting, look for a feasible change to the option, or revisit the choice after your state changes.</p>
+<p>Choose an option whose appeal varies with your mood or your audience. Make your own valuation audit. Name the benefit that first attracted you. Would you still want it if you felt rested and nobody else knew about your choice? Identify whose welfare enters your comparison and what you would give up.</p>
+<p>Separate a feeling about the consequences from a feeling you may have brought to the decision. Write down one forecast you could check independently and say which answer would change your choice.</p>
 </div>
 </details>
 </section>
@@ -1498,7 +1439,7 @@ Table&nbsp;6.4: Questions for separating value from evidence
 <hr>
 <ol>
 <li id="fn1"><p>The Iowa Gambling Task and its interpretation remain debated; the findings do not establish that a particular bodily signal is necessary or sufficient for valuation.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
-<li id="fn2"><p>Monk et al.&nbsp;(1996) observed a vigilance dip in five of twelve participants even when hourly liquid supplements replaced lunch. Reyner et al.&nbsp;(2012) found greater EEG sleepiness and lane drifting after a heavier lunch in a counterbalanced driving-simulator study of twelve men restricted to five hours’ sleep. That meal differed in calories, fat, and carbohydrate, so the study did not isolate carbohydrate as the cause.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Monk et al.&nbsp;(1996) observed a vigilance dip in five of twelve participants even when hourly liquid supplements replaced lunch. Reyner et al.&nbsp;(2012) found more signs of sleepiness in recordings of electrical brain activity and more lane drifting after a heavier lunch in a counterbalanced driving-simulator study of twelve men restricted to five hours’ sleep. That meal differed in calories, fat, and carbohydrate, so the study did not isolate carbohydrate as the cause.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
 </ol>
 </section>
 

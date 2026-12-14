@@ -97,16 +97,22 @@ REQUIRED_CONTENT = [
     "Data Fabrication",
     "Registered Reports",
     "Famous findings after replication",
-    "Elderly-word priming slows walking",
-    "Ill-fated disease–birth-year combinations shorten Chinese-American lives",
+    "Walking speed after words associated with old age",
+    "found no such slowing in a larger replication with automated timing",
+    "Birth years and mortality",
+    "Chinese-American decedents with disease and birth-year combinations",
+    "Independent California records for 1960–1968 and 1991–2002 also failed to replicate the finding",
     "Find out what kind of check was performed",
     "The same-name rule",
-    "freeze → compare → update",
+    "At review, preserve the original entry",
+    "Judge process and outcome separately",
+    "Use a series of comparable forecasts to assess calibration",
     "Preface",
     PREFACE_OPENING,
     "We should pay attention to our decisions while they are still in the making.",
-    "Predictive processing and predictive judgment ask different questions",
-    "Prediction is not responsibility",
+    "Two meanings of prediction",
+    "Suppose an AI system predicts hospital readmission accurately",
+    "Responsibility includes deciding who may authorize or reverse that action, hear an appeal and review its consequences",
     "Recover from a lapse without self-blame",
     "modeled times to reach that criterion had a median of 66 days and ranged from 18 to 254 days among cases with good model fit",
     "Index of Concepts",
@@ -637,19 +643,26 @@ def main() -> int:
             if chapter_four_root is not None
             else None
         )
-        meanings_table = prediction_meanings.find(f".//{{{XHTML}}}table") if prediction_meanings is not None else None
-        first_row = meanings_table.find(f".//{{{XHTML}}}tr") if meanings_table is not None else None
-        first_row_cells = (
-            [child for child in list(first_row) if child.tag in {f"{{{XHTML}}}th", f"{{{XHTML}}}td"}]
-            if first_row is not None
-            else []
-        )
+        # The old table anchor now leads to a pair of questions in running text.
+        # Check that each survives in bold with its own test of prediction error.
         chapter_four_text = normalized_text(chapter_four_root) if chapter_four_root is not None else ""
-        check(
-            "Chapter 4 prediction distinction uses an EPUB-safe two-column table",
-            len(first_row_cells) == 2,
-            f"{chapter_four_path}: {len(first_row_cells)} columns",
-        )
+        paragraphs = list(chapter_four_root.iter(f"{{{XHTML}}}p")) if chapter_four_root is not None else []
+        anchor_index = next((i for i, p in enumerate(paragraphs)
+                             if prediction_meanings is not None and prediction_meanings in p.iter()), None)
+        questions = [
+            ("What is producing the signals I am receiving?", "sensory prediction error"),
+            ("What is likely to happen if this option is chosen?", "compare that forecast with the delivery date"),
+        ]
+        for offset, (question, criterion) in enumerate(questions, 1):
+            para = (paragraphs[anchor_index + offset]
+                    if anchor_index is not None and anchor_index + offset < len(paragraphs) else None)
+            check(
+                f"Chapter 4 pairs a question with its error check — {question}",
+                para is not None
+                and any(question in normalized_text(bold) for bold in para.iter(f"{{{XHTML}}}strong"))
+                and criterion in normalized_text(para),
+                f"{chapter_four_path} near tbl-two-meanings-prediction",
+            )
         check("Chapter 4 contains no stale manual Table 6.1 caption", "Table 6.1" not in chapter_four_text)
         chapter_four_ids = [
             element.get("id") for element in chapter_four_root.iter() if element.get("id")

@@ -8,7 +8,15 @@ Imagine giving the bike company a model that forecasts orders for its folding e-
 
 ## Transfer exercise
 
-Design the production meeting. Choose one quantity to forecast, one judgment to record before seeing the model’s forecast, and one observation at the next review that would change how the team allocates the line. Identify who has authority to act and what that person should do if the model and the team disagree.
+Return to the [production record](../chapters/41-decision-hygiene.qmd#production-decision-record). Suppose the team has a model that forecasts firm orders for folding bikes. Design Monday’s meeting. What should each member record before seeing the forecast? Who may change the schedule, and whose agreement is needed?
+
+Only at Friday’s review do you learn that the model predicted the order count exactly. Two commuter customers still need their promised dates. What should the production lead do? Name one question the review can settle, one it cannot, and a comparison that would help you judge whether to keep using the model.
+
+::: {.callout-tip icon=false collapse=true}
+## Check your reasoning
+
+Keep individual forecasts and recommendations separate. Keep the promised deliveries. The production lead might approve a split run if operations verifies it can meet both sets of dates. Changing promised dates still requires the affected customers’ agreement under the team’s rule. Count firm orders on the specified date and check actual delays. The sales figures cannot reveal orders fulfilled under a schedule the team never tried. Across runs, compare forecasts on the same target against a simple baseline. To assess the scheduling policy, compare outcomes such as late deliveries and costs across comparable runs assigned to use each procedure where feasible. A perfect order count leaves that question open.
+:::
 
 ## Practice questions {#practice-p07}
 

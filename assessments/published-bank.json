@@ -1614,7 +1614,7 @@
       4,
       6
     ],
-    "stem": "Customers give higher ratings to coffee sold at higher prices, but both the coffees and customers differ. Which follow-up best separates a price-induced expectation effect from a physical coffee difference?",
+    "stem": "Customers give higher ratings to coffee sold at higher prices, but both the coffees and customers differ. Which follow-up best isolates the effect of the displayed price on ratings?",
     "choices": [
       {
         "text": "Compare premium beans with cheaper beans at their usual prices.",
@@ -1628,7 +1628,7 @@
       },
       {
         "text": "Randomly assign price labels to tasters served the same coffee.",
-        "rationale": "Identical coffee and random labels isolate the label manipulation.",
+        "rationale": "Random assignment estimates the effect of the label for the same coffee. The label could change expectations, attention or what tasters think they should report.",
         "correct": true
       },
       {
@@ -3218,7 +3218,7 @@
     "chapters": [
       15
     ],
-    "stem": "A fair coin has landed heads four times. What is the probability of heads on the next toss?",
+    "stem": "A fair coin is tossed independently each time. The first four tosses were heads. What is the probability of heads on the next toss?",
     "choices": [
       {
         "text": "1/16",
@@ -3788,31 +3788,31 @@
       8,
       15
     ],
-    "stem": "Across 200 resolved events, A assigned 20% to 100 events, of which 20 occurred, and 80% to 100 events, of which 80 occurred. B assigned 50% to all 200. What does this record show?",
+    "stem": "Two teams forecast delays on the same 150 shipments. A assigns a 40% chance of delay to each shipment. B assigns 25% to 100 shipments and 70% to the other 50. The two groups have 25 and 35 delays, respectively. What does this record show?",
     "choices": [
       {
-        "text": "Both are calibrated; B has greater resolution.",
-        "rationale": "B assigns a constant probability and does not distinguish risk groups.",
+        "text": "Both are calibrated and A has greater resolution.",
+        "rationale": "A gives every shipment the same forecast, so A cannot distinguish the two groups.",
         "correct": false
       },
       {
-        "text": "Only B is calibrated; A has greater resolution.",
-        "rationale": "A's two forecast bins each match their outcome frequency.",
+        "text": "Only A is calibrated and B has greater resolution.",
+        "rationale": "Both rates reported by B match the group frequencies. Averaging the two percentages without weighting would ignore the unequal group sizes.",
         "correct": false
       },
       {
-        "text": "Neither is calibrated; both have equal resolution.",
-        "rationale": "The observed frequencies match both sets of stated probabilities.",
+        "text": "Both are calibrated and their resolution is equal.",
+        "rationale": "Matching the overall frequency leaves open whether the forecasts separate high-risk from low-risk shipments. Only B does so here.",
         "correct": false
       },
       {
-        "text": "Both are calibrated on this record; A has greater resolution.",
-        "rationale": "Both match frequencies at their stated probabilities, while A separates lower- from higher-frequency groups.",
+        "text": "Both are calibrated and B has greater resolution.",
+        "rationale": "Overall, 60 of 150 shipments were delayed. B also matches both group rates, 25 of 100 and 35 of 50, while distinguishing groups with different risks.",
         "correct": true
       },
       {
-        "text": "Only A is calibrated; both have equal resolution.",
-        "rationale": "B's 50% equals the overall 100/200 frequency, and A separates risks better.",
+        "text": "Only B is calibrated and B has greater resolution.",
+        "rationale": "A correctly reports the overall rate of 60 in 150. Using one probability limits resolution but can still give calibration.",
         "correct": false
       }
     ],
@@ -4988,7 +4988,7 @@
     "chapters": [
       21
     ],
-    "stem": "A slot-machine player interprets a near miss as evidence of improving skill. Which comparison best tests that interpretation?",
+    "stem": "A player thinks a near miss on a slot machine predicts a higher chance of winning on the next spin. A fixed-length record logs every spin under the same game rules. Which comparison best tests that prediction?",
     "choices": [
       {
         "text": "Compare the visual similarity of near misses and successful spins.",
@@ -5006,8 +5006,8 @@
         "correct": false
       },
       {
-        "text": "Compare subsequent win rates after near misses and clear losses under the same game rules.",
-        "rationale": "The interpretation predicts an improvement in future success, not merely greater motivation.",
+        "text": "Compare win rates on spins following near misses and clear losses.",
+        "rationale": "Comparing what happens immediately after each kind of loss tests the prediction. Any difference would still need an explanation before attributing it to skill.",
         "correct": true
       },
       {
@@ -5576,7 +5576,7 @@
       },
       {
         "text": "The certain payment; the lottery is worth €8 today.",
-        "rationale": "This uses the 10% discount rate as the weight instead of the 0.9 discount factor.",
+        "rationale": "This multiplies the expected €80 by the fraction removed, 0.1. The amount retained is 0.9 × €80 = €72.",
         "correct": false
       },
       {

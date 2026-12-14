@@ -46,16 +46,14 @@ Use bibliographic databases alongside the references and later citations of usef
 
 Before selecting the main evidence, state the inclusion criteria. For example: which populations, goals, and forms of positive thought are relevant; whether both observational and experimental studies are included; which outcomes and follow-up periods count; and how the review will handle working papers, unavailable texts, languages, or publication dates. The criteria should follow the question. A rule that admits only statistically significant findings would instead select the answer.
 
-Keep the record in @tbl-literature-search-record as you work. It lets a reader understand the scope and lets you recover a decision you might otherwise forget.
+[]{#tbl-literature-search-record}
 
-| Record | What to preserve |
-| --- | --- |
-| Search | Database or source, search date, exact query, filters, and number of records returned |
-| Citation trail | The paper whose references or later citations led to another record |
-| Screening | Inclusion or exclusion decision and a reason tied to the criteria |
-| Version | Publication details, DOI or stable link, and relationship to earlier versions |
-| Remaining limits | Unavailable texts, coverage restrictions, and questions requiring another search |
-: A compact search and selection record {#tbl-literature-search-record}
+Give each search an identifier. Copy the first line for every search and the second for each candidate paper. For a paper found by following citations, name the paper that led you there.
+
+- **Search** ____ . Source and date ____ . Exact query and filters ____ . Records returned ____ .
+- **Candidate** ____ . Search ID or citation trail ____ . Version, publication details and DOI or stable link ____ . Related versions ____ . Include or exclude ____ because ____ .
+
+At the end of each search, note unavailable texts, gaps in coverage and questions to pursue next.
 
 Check versions before counting studies. A working paper and its published article may report the same experiment; several articles may reuse one sample. Keep useful versions linked in the record and identify overlapping data so the synthesis does not treat them as independent confirmations. Check corrections and retractions on the publisher's record, and return to the search before finalizing a review of an active topic.
 
@@ -65,18 +63,17 @@ Use search tools and generated summaries to find papers, then verify citations a
 
 Begin each paper with the question you need it to answer. Locate the design, comparison, outcome, and result before treating the authors' interpretation as your own. If confident students later perform better, they may already have stronger skills or better preparation. That association does not establish what would happen if an intervention increased their confidence. Conversely, an experiment that changes feelings of energy does not by itself establish a lasting change in achievement.
 
-The fields in @tbl-literature-evidence-matrix keep the study’s design, result, and role in the review distinct. Use one row per study, adding separate rows for materially different experiments or outcomes and marking shared samples. Record enough detail to reconstruct a claim, without copying every result into the review.
+Build an **evidence matrix** with one row per study. Give each experiment and sample a stable identifier so you can mark shared samples and separate outcomes. Record the version and page, table or figure supporting each claim. Alongside the design and comparison, note the population, recruitment, setting, outcome, units, timing and uncertainty. What competing explanation could fit the result? What role does the study play in your review?
 
-| Field | Question to answer while reading |
-| --- | --- |
-| Study and location | Which version is this, and where is the supporting passage, table, or figure? |
-| Question and proposed explanation | What is being investigated, and what competing account would fit? |
-| Design and comparison | What variation supports the claim? Was treatment assigned, chosen, or changed by a policy? |
-| Population and setting | Who was studied, how were they recruited, and which conditions may matter? |
-| Outcome and horizon | What was measured, in what units, and when? |
-| Finding and uncertainty | What estimate or qualitative finding is reported, and how precise or well supported is it? |
-| Limits and role in the review | What can this study establish, what remains open, and why is it included? |
-: An evidence matrix for comparing studies {#tbl-literature-evidence-matrix}
+In @tbl-literature-evidence-matrix, two experiments from the [lucky-ball example](#lucky-ball-replication-comparison) appear side by side so that you can compare the same fields. The identifiers are local labels for these notes. Which result answers a question about how the players felt, and which answers a question about their performance?
+
+| Selected field | Calin-Jageman and Caldwell (2014), first replication | Calin-Jageman and Caldwell (2014), second replication |
+| --- | --- | --- |
+| Study and sample | R1, sample A | R2, sample B |
+| Luck cue compared with a control | Verbal suggestion | Stronger announcement and a clover on the ball |
+| Recalled luck before putting, rated afterward | Higher with the cue | Higher with the cue |
+| Mean putting score | Nearly the same across groups | Nearly the same across groups |
+: Selected fields from a review of whether a luck cue improves putting {#tbl-literature-evidence-matrix}
 
 Keep three kinds of notes separate: what the study reports, how its authors interpret that finding, and your assessment of what follows. Mark copied language as a quotation immediately, with its location. This prevents a later paraphrase from inheriting either the wording or the confidence of the original without inspection.
 
@@ -105,9 +102,9 @@ A synthesis could begin:
 
 The positive-thinking studies used different ways of encouraging or measuring a state of mind. What if two research teams use the same cue to change that state, but only one finds better performance? Consider the **lucky golf ball**. In Damisch and colleagues’ (2010) original experiment, participants attempted ten putts. Those told that their ball was lucky made more successful putts than those told only that it was the ball previous participants had used. Calin-Jageman and Caldwell (2014) tested this finding in two larger replication studies. The first repeated the verbal luck cue; the second reinforced it with a ball bearing a green clover and a more enthusiastic announcement that the participant had received the lucky ball.
 
-In both replications, participants were asked after putting how lucky they had felt before the task. Those given the lucky-ball cue reported feeling luckier than controls, yet the two groups’ average putting scores were almost identical. The feeling ratings served as a *manipulation check*: they assessed whether the cue had produced the intended psychological response. The putting scores addressed the separate question of whether the cue improved performance. A favorable result on the first measure did not establish a benefit on the second.
+Look back at the two outcomes in @tbl-literature-evidence-matrix. The feeling ratings served as a *manipulation check*. They assessed whether the cue produced the intended psychological response. The putting scores addressed the separate question of whether the cue improved performance.
 
-For the review, these replications qualify the original putting claim and show why evidence that a cue changes reported feelings is insufficient grounds for recommending it to improve performance. Add them to the evidence matrix as a check on that specific claim. They did not test the original paper’s other experiments, every superstition, or all forms of optimism.
+For the review, the two replications qualify the original putting claim. A cue that makes people report feeling luckier offers little reason to recommend it to improve performance when their scores barely differ. Record that limit beside the scores. The replications leave open the original paper’s other experiments, other superstitions and other forms of optimism.
 
 When findings appear to conflict, compare what was actually estimated. Differences may concern treatment content, comparison group, population, measurement, follow-up, or research design. They may also reflect imprecision or selection in what reached publication. A significant finding in one paper and a nonsignificant finding in another do not establish that their effects differ; inspect the estimates and uncertainty rather than counting significant papers as votes. [Appendix E](appendix-f-when-evidence-breaks.qmd#when-evidence-breaks-the-replication-crisis-and-research-integrity) examines how selective reporting can distort the body of evidence itself.
 
@@ -132,16 +129,11 @@ A new country or population may matter when institutions, incentives, or other c
 
 ## Write the review as an argument
 
-Draft from the question and evidence matrix. Use @tbl-literature-review-structure to give each section a job in answering the question, then write paragraphs that make an interpretable claim, examine its support, and explain what the comparison adds. Revise the introduction once you know the answer so that it promises the review you actually deliver.
+[]{#tbl-literature-review-structure}
 
-| Section | Its job for the reader |
-| --- | --- |
-| Introduction | Establish the problem, its importance, the review question, scope, and principal answer |
-| Background or theory | Explain the concepts and competing accounts needed to compare the evidence |
-| Search and selection | Show how the relevant evidence was found and which limits remain |
-| Thematic synthesis | Develop the answer through explicit comparisons among studies |
-| Conclusion | Answer the question at the strength the evidence allows, explain the implications, and identify useful next research |
-: A writing structure in which each section advances the answer {#tbl-literature-review-structure}
+Draft from the question and evidence matrix. In the introduction, establish why the problem matters, define the scope and underline the sentence that gives your principal answer. Explain the concepts and competing accounts readers need to interpret the evidence. Show how you found and selected the studies and where the search fell short.
+
+For each theme, check which comparison advances your answer and how strongly the evidence supports it. In the conclusion, say what follows for theory or practice and which study would resolve an important uncertainty. Then return to the underlined sentence. Does the review support the answer you promised?
 
 The introduction can move from common ground (**And**) to a consequential difficulty (**But**) and then to the review's response (**Therefore**). The difficulty must explain why the reader needs an answer; the response must say what the review will clarify. In this example, advice that encourages confidence may leave preparation and realistic assessment unspecified. Comparing forms of positive thought can clarify what that advice should ask people to do. Use this progression when it clarifies the argument, without forcing every paragraph into a fixed template.
 
@@ -179,7 +171,9 @@ Positive Thinking: When It Helps—and When It Backfires
 
 Under what conditions do positive expectations help rather than hinder goal attainment?
 
-This first question still needs refining to match the proposed comparison of expectations and fantasies. The contribution is an explanation of the conditions under which encouragement supports effective action. “Positive thinking” works as an accessible title, but the review needs to define and distinguish the forms it examines.
+This first question still needs refining to match the proposed comparison of expectations and fantasies. Would a student who expects to do well prepare more carefully? Would advising that student to imagine success change how carefully they prepare? A comparison between confident and less confident students can inform the first question. To answer the second, look for studies that vary the advice, specify what the comparison group receives and measure what students subsequently do. Prior preparation could already have made the confident students optimistic.
+
+Follow [Chapter 5](../chapters/05-expectations.qmd#chapter-05-start) in asking how an expectation might change an opportunity. Then apply [Chapter 39’s test of a routine](../chapters/39-behavior-design.qmd#tbl-writing-routine-test). Did students begin earlier, and did their work improve? If the literature measures only how ready they feel, state which part of the advice remains untested.
 
 Develop the proposal in four steps:
 

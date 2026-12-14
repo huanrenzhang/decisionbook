@@ -70,20 +70,22 @@ The reference price is not always mistaken. A high resort price may signal scarc
 
 Labels can also separate resources before a purchase is considered. People commonly organize expenditures into food, housing, entertainment, education, and holiday budgets; wealth into cash, investments, and retirement savings; and income into salary, bonus, refund, or windfall. These categories reduce computational burden and can protect long-run goals. “The retirement account is not for ordinary spending” is a self-control rule before it is a financial calculation.
 
-But a notional budget can become nonfungible. Someone may reject a worthwhile theatre ticket because the entertainment budget was used on a sports event, yet buy it after an equally costly medical expense or after receiving the sports ticket as a gift. Heath and Soll (1996) used such comparisons to show category-sensitive spending. @tbl-mental-budgets reports the study's **$50 prior-expense condition**. Each entry is the percentage showing the predicted “no after a prior purchase, yes after receiving that item as a gift, yes after an unrelated expense” pattern, averaged across four unrelated-expense controls.
+But a notional budget can become nonfungible. Someone may reject a worthwhile theater ticket because the entertainment budget was used on a sports event, yet buy it after an equally costly medical expense or after receiving the sports ticket as a gift. Heath and Soll (1996) used such comparisons to study category-sensitive spending.
 
-| Prior purchase | New theatre ticket | New Chinese takeaway | New sweatshirt |
+In the $50 prior-expense condition, **33 respondents** considered a new purchase. Each percentage in @tbl-mental-budgets measures how often the answer was “no” after the prior purchase, “yes” after receiving that item as a gift and “yes” after an unrelated expense. Each cell averages over four unrelated-expense controls, with up to 132 respondent-by-control comparisons.
+
+| Prior purchase | Theater ticket | Chinese takeout | Sweatshirt |
 | --- | ---: | ---: | ---: |
-| Sports ticket | **38** | 12 | 12 |
-| Boat tour | **41** | 16 | 6 |
+| Sports ticket | 38 | 12 | 12 |
+| Boat tour | 41 | 16 | 6 |
 | Party snacks | 21 | 12 | 6 |
-| Salmon | 21 | **24** | 0 |
-| Dinner out | 32 | **32** | 6 |
-| Wine | 15 | **18** | 3 |
-| Jeans | 0 | 0 | **12** |
+| Salmon | 21 | 24 | 0 |
+| Dinner out | 32 | 32 | 6 |
+| Wine | 15 | 18 | 3 |
+| Jeans | 0 | 0 | 12 |
 | Watch | 15 | 3 | 9 |
-| Costume | **38** | 9 | 9 |
-: Percentage underconsumption patterns in the $50 prior-expense condition, averaged across four unrelated-expense controls. Reconstructed from Heath and Soll (1996).[^ch20-budget-denominator] {#tbl-mental-budgets}
+| Costume | 38 | 9 | 9 |
+: Underconsumption by prior and proposed purchase (%), reconstructed from Heath and Soll (1996) {#tbl-mental-budgets}
 
 A later Registered Report found mixed results. Li and Feldman’s (2025) adapted replication recovered the predicted dinner-versus-sports-ticket contrast, but not the flu-vaccination-versus-sports-ticket contrast: the flu-vaccination responses resembled the supposedly related sports-ticket condition.
 
@@ -111,7 +113,7 @@ A visible per-use charge keeps a “running meter” in mind; delayed billing or
 
 ### Close: sunk costs, realized outcomes, and targets {#close-sunk-costs-and-the-pain-of-closing-an-account}
 
-Vince can skip one painful game and leave the membership open. Giving up the season altogether forces him to reckon with the unused payment. [Chapter 2](02-structuring-a-decision.qmd#sunk-costs-and-escalation-of-commitment) explains why that irrecoverable cost alone cannot justify another game. Mental accounting helps explain why they nevertheless enter the comparison: abandoning an activity can feel like closing its account in the red. This can contribute to **escalation of commitment**, as the person invests further to avoid acknowledging the loss.
+Vince can skip one painful game and leave the membership open. Giving up the season altogether forces him to reckon with the unused payment. [Chapter 2](02-structuring-a-decision.qmd#sunk-costs-and-escalation-of-commitment) explains why that irrecoverable cost alone cannot justify another game. Mental accounting helps explain why it nevertheless enters the comparison: abandoning an activity can feel like closing its account in the red. This can contribute to **escalation of commitment**, as the person invests further to avoid acknowledging the loss.
 
 Arkes and Blumer (1985) identified reluctance to appear wasteful as one contributor to sunk-cost effects. Abandoning the activity makes the earlier expense visible as a loss; continuing offers the hope that something worthwhile will eventually balance the account.
 
@@ -157,11 +159,13 @@ Consider a 50–50 gamble that gains €20 or loses €10. Many people reject on
 
 Broad bracketing still requires defensible probabilities, affordable losses, and a realistic account of dependence, leverage, and transaction costs. Repetition cannot make an unaffordable worst case disappear, particularly when exposures share a common shock or funding source.
 
-Evaluation frequency can itself create myopia. Investors who see frequent returns encounter many visible losses even when long-horizon performance is favorable. In Study 3 of Benartzi and Thaler (1999), the median hypothetical allocation to stocks was 40% among staff shown one-year return distributions and 90% among those shown 30-year distributions, with 25 participants in each group. The result illustrates **myopic loss aversion**: loss aversion combined with narrow, frequent evaluation can make long-run risk look worse.
+[]{#fig-mental-accounting-evidence-redraw}
 
-![Median hypothetical allocation to stocks under two displayed return horizons, with 25 participants per group (Benartzi & Thaler, 1999, Study 3).](../figures/mental-accounting-return-horizon.svg){#fig-mental-accounting-evidence-redraw fig-alt="Median hypothetical stock allocation rises from 40 percent when the displayed distribution shows one-year returns to 90 percent when it shows 30-year returns. The outcome is a hypothetical allocation." .phone-fit}
+Suppose two groups choose how much of a hypothetical portfolio to invest in stocks. One sees a distribution of one-year returns, the other a distribution of 30-year returns. Which display do you expect to elicit more investment?
 
-In @fig-mental-accounting-evidence-redraw, the return horizon changes how the investment looks. The difference concerns hypothetical allocations between display conditions. The earlier brokerage comparison concerns subsequent returns on positions investors chose to sell or hold. Together they give separate reasons to check when an account feels closed and how often outcomes are evaluated.
+In Study 3 of Benartzi and Thaler (1999), the median hypothetical stock allocation was **40%** with the one-year display and **90%** with the 30-year display, with 25 participants per group. This illustrates **myopic loss aversion**. Investors who evaluate returns frequently encounter more occasions to see losses, which can make a long-term investment less attractive.
+
+The earlier brokerage comparison concerned subsequent returns on positions investors chose to sell or hold. These two studies give separate reasons to check when an account feels closed and how often outcomes are evaluated.
 
 []{#when-the-menu-becomes-the-portfolio}
 
@@ -190,23 +194,20 @@ Mental accounting also explains why a gift may be appreciated precisely because 
 
 []{#ethics-labels-can-protect-or-exploit}
 
-A budget helps protect money for a purpose, yet the same boundary can make a worthwhile purchase seem unaffordable while funds sit elsewhere. The audit needs to preserve the useful protection and expose the costly restriction. Check whose goal the boundary serves, whether total cost and alternatives remain visible, and whether the chooser can revise it. A saving rule should protect a goal the household endorses; a seller benefits from a misleading boundary when it hides a cost or a feasible substitute. Use @tbl-mental-accounting-audit to reconstruct the decision twice, comparing the existing account with the alternatives and future costs that its boundary may hide:
+A budget can protect money for a purpose, yet the same boundary can make a worthwhile purchase seem unaffordable while funds sit elsewhere. Ask whose goal the boundary serves and whether the chooser can revise it. A seller can benefit from a misleading boundary when it hides a cost or a feasible substitute.
 
-| Audit step | Narrow representation | Broader test |
+Suppose a household keeps €30,000 in a “do not touch” savings account while carrying €20,000 on a high-interest credit card. Compare the two views of that money in @tbl-mental-accounting-audit. What would the household have to check before using any savings?
+
+| Question | Separate accounts | Combined balance sheet |
 | --- | --- | --- |
-| Label | What is this money called? | Would another source label change the choice? |
-| Reference | Compared with what does it feel like a gain or loss? | Is that comparison relevant to future value? |
-| Boundary | Which budget or transaction contains it? | What substitutes and opportunity costs sit outside? |
-| Time | When did the account open, and when will it close? | Which costs are sunk; which consequences remain? |
-| Portfolio | Is this one gamble, purchase, or asset? | What is the combined exposure across choices? |
-| Function | What goal does the boundary protect? | Could a more flexible rule protect it at lower cost? |
-: A two-representation audit for mental accounts {#tbl-mental-accounting-audit}
+| What does the money protect? | Savings cover emergencies. The card pays ordinary bills. | The household has €10,000 more in savings than it owes on the card. |
+| What does the rule cost? | Track interest earned on savings and payments due on the card. | The household earns a low rate while paying a high one. |
+| What can it use today? | The label puts all savings off limits. | Check withdrawal restrictions and how much cash must stay available. |
+: Savings and card debt viewed separately and together {#tbl-mental-accounting-audit}
 
-**Worked application: savings beside expensive debt.**
+Paying the full €20,000 leaves **€10,000** in savings. Suppose that the household can withdraw the money freely and needs €8,000 available for emergencies. Could it clear the debt and still meet that need? Now suppose it needs €15,000 because a rent deposit may fall due before the next paycheck. It could repay €15,000 now, leaving €5,000 on the card, and still protect the reserve.
 
-A household keeps €30,000 in a “do not touch” savings account while revolving €20,000 on a high-interest credit card. The narrow labels are safety and ordinary spending. The broad balance sheet reveals simultaneous lending at a low rate and borrowing at a high rate.
-
-But simply ordering the household to use all savings may destroy the emergency buffer that prevents future expensive borrowing. A better redesign protects the function rather than the rigid label: define a minimum emergency reserve, use excess cash against high-cost debt, automate repayment, and set a rule for rebuilding the buffer. The goal is not perfect fungibility. It is an account system whose boundaries serve the household rather than the reverse.
+The interest rates have stayed the same. What changed is the amount the household needs to keep available. Ask what the “do not touch” label protects, how the household estimated that amount, and when it can revisit the balance.
 
 **Worked application: a project in the red.**
 
@@ -214,15 +215,15 @@ A team has spent two years on a product that has missed its adoption targets. As
 
 ## Practice Lab
 
-Choose a subscription, retirement contribution, household budget, or project that is currently “in the red.” Produce two decision sheets: one using the existing account boundaries and one using total future consequences across the relevant portfolio. On the second sheet, remove unrecoverable expenditure, retain information or switching costs that still affect the future, state the best feasible alternative, and define the milestone that would continue or close the account.
+Choose a subscription, retirement contribution, household budget or project. Use two sheets to describe the decision, one for the existing account and one for the whole portfolio. How would paying at each use change the choice? Which other commitments affect your total exposure?
+
+On the second sheet, set aside unrecoverable spending, retain information and switching costs that still affect the future, and name the best feasible alternative. Which milestone would lead you to continue or close the account?
 
 ## Take it forward
 
 Would you still make the twenty-minute trip if the €6 saving came from a different purchase? Asking that question reveals the account boundary without forcing you to abandon every budget. Keep the boundaries that protect a worthwhile goal, and reopen those that make the same resources seem unavailable for a better use.
 
 Keeping money in a savings account can protect a future goal, but spending it today may become more attractive when an immediate need or temptation appears. [Intertemporal Decision Making](20-intertemporal-decision-making.qmd#chapter-19-start) examines how timing changes that comparison and why a plan made in advance may be revised when action is due.
-
-[^ch20-budget-denominator]: The $50 condition had 33 respondents and up to 132 respondent-by-control comparisons per cell. Each entry averages the predicted underconsumption pattern across four unrelated-expense controls.
 
 ## Chapter practice {#practice-c19}
 

@@ -77,12 +77,12 @@
 <label class="practice-option" for="p02-09-e"><input type="radio" id="p02-09-e" name="p02-09" value="4"><span><strong>E.</strong> 96% success and 4% failure</span></label>
 <p class="practice-item-result" id="p02-09-result" hidden></p></fieldset>
 <fieldset class="practice-question" id="p02-10" aria-describedby="quiz-p02-instructions">
-<legend><span class="practice-number">10.</span> Across 200 resolved events, A assigned 20% to 100 events, of which 20 occurred, and 80% to 100 events, of which 80 occurred. B assigned 50% to all 200. What does this record show?</legend>
-<label class="practice-option" for="p02-10-a"><input type="radio" id="p02-10-a" name="p02-10" value="0"><span><strong>A.</strong> Both are calibrated; B has greater resolution.</span></label>
-<label class="practice-option" for="p02-10-b"><input type="radio" id="p02-10-b" name="p02-10" value="1"><span><strong>B.</strong> Only B is calibrated; A has greater resolution.</span></label>
-<label class="practice-option" for="p02-10-c"><input type="radio" id="p02-10-c" name="p02-10" value="2"><span><strong>C.</strong> Neither is calibrated; both have equal resolution.</span></label>
-<label class="practice-option" for="p02-10-d"><input type="radio" id="p02-10-d" name="p02-10" value="3"><span><strong>D.</strong> Both are calibrated on this record; A has greater resolution.</span></label>
-<label class="practice-option" for="p02-10-e"><input type="radio" id="p02-10-e" name="p02-10" value="4"><span><strong>E.</strong> Only A is calibrated; both have equal resolution.</span></label>
+<legend><span class="practice-number">10.</span> Two teams forecast delays on the same 150 shipments. A assigns a 40% chance of delay to each shipment. B assigns 25% to 100 shipments and 70% to the other 50. The two groups have 25 and 35 delays, respectively. What does this record show?</legend>
+<label class="practice-option" for="p02-10-a"><input type="radio" id="p02-10-a" name="p02-10" value="0"><span><strong>A.</strong> Both are calibrated and A has greater resolution.</span></label>
+<label class="practice-option" for="p02-10-b"><input type="radio" id="p02-10-b" name="p02-10" value="1"><span><strong>B.</strong> Only A is calibrated and B has greater resolution.</span></label>
+<label class="practice-option" for="p02-10-c"><input type="radio" id="p02-10-c" name="p02-10" value="2"><span><strong>C.</strong> Both are calibrated and their resolution is equal.</span></label>
+<label class="practice-option" for="p02-10-d"><input type="radio" id="p02-10-d" name="p02-10" value="3"><span><strong>D.</strong> Both are calibrated and B has greater resolution.</span></label>
+<label class="practice-option" for="p02-10-e"><input type="radio" id="p02-10-e" name="p02-10" value="4"><span><strong>E.</strong> Only B is calibrated and B has greater resolution.</span></label>
 <p class="practice-item-result" id="p02-10-result" hidden></p></fieldset>
 <div class="practice-controls"><p class="practice-progress" aria-live="polite">0 of 10 answered</p>
 <button class="practice-submit" type="submit" disabled>Check answers</button>
@@ -153,11 +153,11 @@
 <dt>E. 96% success and 4% failure <span class="practice-verdict">(Correct)</span></dt><dd>Failure requires both components to fail: 0.2×0.2 = 0.04.</dd>
 </dl><p class="practice-source">Review: <a href="../chapters/12-framing.html">Chapter 12</a> · <a href="../chapters/14-base-rates-and-bayesian-updating.html">Chapter 14</a>. <a href="#p02-09">Back to question 9</a></p></li>
 <li data-answer="3" data-question="p02-10"><h3>Question 10: D</h3><p class="practice-your-answer" hidden></p><dl>
-<dt>A. Both are calibrated; B has greater resolution. <span class="practice-verdict">(Incorrect)</span></dt><dd>B assigns a constant probability and does not distinguish risk groups.</dd>
-<dt>B. Only B is calibrated; A has greater resolution. <span class="practice-verdict">(Incorrect)</span></dt><dd>A&#x27;s two forecast bins each match their outcome frequency.</dd>
-<dt>C. Neither is calibrated; both have equal resolution. <span class="practice-verdict">(Incorrect)</span></dt><dd>The observed frequencies match both sets of stated probabilities.</dd>
-<dt>D. Both are calibrated on this record; A has greater resolution. <span class="practice-verdict">(Correct)</span></dt><dd>Both match frequencies at their stated probabilities, while A separates lower- from higher-frequency groups.</dd>
-<dt>E. Only A is calibrated; both have equal resolution. <span class="practice-verdict">(Incorrect)</span></dt><dd>B&#x27;s 50% equals the overall 100/200 frequency, and A separates risks better.</dd>
+<dt>A. Both are calibrated and A has greater resolution. <span class="practice-verdict">(Incorrect)</span></dt><dd>A gives every shipment the same forecast, so A cannot distinguish the two groups.</dd>
+<dt>B. Only A is calibrated and B has greater resolution. <span class="practice-verdict">(Incorrect)</span></dt><dd>Both rates reported by B match the group frequencies. Averaging the two percentages without weighting would ignore the unequal group sizes.</dd>
+<dt>C. Both are calibrated and their resolution is equal. <span class="practice-verdict">(Incorrect)</span></dt><dd>Matching the overall frequency leaves open whether the forecasts separate high-risk from low-risk shipments. Only B does so here.</dd>
+<dt>D. Both are calibrated and B has greater resolution. <span class="practice-verdict">(Correct)</span></dt><dd>Overall, 60 of 150 shipments were delayed. B also matches both group rates, 25 of 100 and 35 of 50, while distinguishing groups with different risks.</dd>
+<dt>E. Only B is calibrated and B has greater resolution. <span class="practice-verdict">(Incorrect)</span></dt><dd>A correctly reports the overall rate of 60 in 150. Using one probability limits resolution but can still give calibration.</dd>
 </dl><p class="practice-source">Review: <a href="../chapters/08-intuition-and-deliberation.html">Chapter 8</a> · <a href="../chapters/15-randomness-and-overconfidence.html">Chapter 15</a>. <a href="#p02-10">Back to question 10</a></p></li>
 </ol></details></form>
 <script src="../assets/practice.js" defer></script>
@@ -267,13 +267,13 @@ E) 96% success and 4% failure
 :::
 
 ::: {#p02-10 .practice-question}
-**Question 10.** Across 200 resolved events, A assigned 20% to 100 events, of which 20 occurred, and 80% to 100 events, of which 80 occurred. B assigned 50% to all 200. What does this record show?
+**Question 10.** Two teams forecast delays on the same 150 shipments. A assigns a 40% chance of delay to each shipment. B assigns 25% to 100 shipments and 70% to the other 50. The two groups have 25 and 35 delays, respectively. What does this record show?
 
-A) Both are calibrated; B has greater resolution.
-B) Only B is calibrated; A has greater resolution.
-C) Neither is calibrated; both have equal resolution.
-D) Both are calibrated on this record; A has greater resolution.
-E) Only A is calibrated; both have equal resolution.
+A) Both are calibrated and A has greater resolution.
+B) Only A is calibrated and B has greater resolution.
+C) Both are calibrated and their resolution is equal.
+D) Both are calibrated and B has greater resolution.
+E) Only B is calibrated and B has greater resolution.
 
 :::
 
@@ -376,11 +376,11 @@ Review: [Chapter 12](../chapters/12-framing.qmd) · [Chapter 14](../chapters/14-
 
 **Question 10: D.**
 
-- **A. Both are calibrated; B has greater resolution. (Incorrect)** B assigns a constant probability and does not distinguish risk groups.
-- **B. Only B is calibrated; A has greater resolution. (Incorrect)** A's two forecast bins each match their outcome frequency.
-- **C. Neither is calibrated; both have equal resolution. (Incorrect)** The observed frequencies match both sets of stated probabilities.
-- **D. Both are calibrated on this record; A has greater resolution. (Correct)** Both match frequencies at their stated probabilities, while A separates lower- from higher-frequency groups.
-- **E. Only A is calibrated; both have equal resolution. (Incorrect)** B's 50% equals the overall 100/200 frequency, and A separates risks better.
+- **A. Both are calibrated and A has greater resolution. (Incorrect)** A gives every shipment the same forecast, so A cannot distinguish the two groups.
+- **B. Only A is calibrated and B has greater resolution. (Incorrect)** Both rates reported by B match the group frequencies. Averaging the two percentages without weighting would ignore the unequal group sizes.
+- **C. Both are calibrated and their resolution is equal. (Incorrect)** Matching the overall frequency leaves open whether the forecasts separate high-risk from low-risk shipments. Only B does so here.
+- **D. Both are calibrated and B has greater resolution. (Correct)** Overall, 60 of 150 shipments were delayed. B also matches both group rates, 25 of 100 and 35 of 50, while distinguishing groups with different risks.
+- **E. Only B is calibrated and B has greater resolution. (Incorrect)** A correctly reports the overall rate of 60 in 150. Using one probability limits resolution but can still give calibration.
 
 Review: [Chapter 8](../chapters/08-intuition-and-deliberation.qmd) · [Chapter 15](../chapters/15-randomness-and-overconfidence.qmd). [Back to question 10](#p02-10).
 

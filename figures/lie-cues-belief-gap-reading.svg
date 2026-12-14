@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1134" viewBox="0 0 360 567" data-layout="compact" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Observed associations and beliefs</title><desc id="desc">Nine observed correlations and seven pairs of beliefs. Student and professional estimates on foot and leg movements coincide horizontally. No beliefs were reported for nodding or hand movements.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<circle cx="12" cy="19" r="4.7" fill="#17324d" stroke="white" stroke-width="1"/>
+<text x="23" y="24" font-size="14" fill="#17324d" text-anchor="start" font-weight="700">Observed r</text>
+<path d="M122 13.2l5.8 5.8 -5.8 5.8 -5.8 -5.8Z" fill="#b44b25"/>
+<text x="133" y="24" font-size="14" fill="#17324d" text-anchor="start" font-weight="700">Students</text>
+<rect x="215.6" y="14.6" width="8.8" height="8.8" fill="#176889"/>
+<text x="231" y="24" font-size="14" fill="#17324d" text-anchor="start" font-weight="700">Professionals</text>
+<line x1="21" y1="53" x2="21" y2="505" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="21" y="47" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">−.2</text>
+<text x="21" y="525" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">−.2</text>
+<line x1="78.75" y1="53" x2="78.75" y2="505" stroke="#8195a3" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="78.75" y="47" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">0</text>
+<text x="78.75" y="525" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">0</text>
+<line x1="135.95" y1="53" x2="135.95" y2="505" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="135.95" y="47" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">.2</text>
+<text x="135.95" y="525" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">.2</text>
+<line x1="193.7" y1="53" x2="193.7" y2="505" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="193.7" y="47" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">.4</text>
+<text x="193.7" y="525" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">.4</text>
+<line x1="250.9" y1="53" x2="250.9" y2="505" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="250.9" y="47" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">.6</text>
+<text x="250.9" y="525" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">.6</text>
+<line x1="308.65" y1="53" x2="308.65" y2="505" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="308.65" y="47" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">.8</text>
+<text x="308.65" y="525" font-size="14" fill="#405c71" text-anchor="middle" font-weight="400">.8</text>
+<line x1="21" y1="92" x2="337.25" y2="92" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<rect x="14" y="58" width="205" height="20" fill="white"/>
+<text x="17" y="74" font-size="15" fill="#17324d" text-anchor="start" font-weight="400">Blinking</text>
+<circle cx="78.75" cy="92" r="4.7" fill="#17324d" stroke="white" stroke-width="1"/>
+<path d="M170.6 80.2l5.8 5.8 -5.8 5.8 -5.8 -5.8Z" fill="#b44b25"/>
+<rect x="226.7" y="93.6" width="8.8" height="8.8" fill="#176889"/>
+<line x1="21" y1="142" x2="337.25" y2="142" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<rect x="14" y="108" width="205" height="20" fill="white"/>
+<text x="17" y="124" font-size="15" fill="#17324d" text-anchor="start" font-weight="400">Gaze aversion</text>
+<circle cx="75.45" cy="142" r="4.7" fill="#17324d" stroke="white" stroke-width="1"/>
+<path d="M231.1 130.2l5.8 5.8 -5.8 5.8 -5.8 -5.8Z" fill="#b44b25"/>
+<rect x="203.6" y="143.6" width="8.8" height="8.8" fill="#176889"/>
+<line x1="21" y1="192" x2="337.25" y2="192" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<rect x="14" y="158" width="205" height="20" fill="white"/>
+<text x="17" y="174" font-size="15" fill="#17324d" text-anchor="start" font-weight="400">Head movements</text>
+<circle cx="95.8" cy="192" r="4.7" fill="#17324d" stroke="white" stroke-width="1"/>
+<path d="M161.8 180.2l5.8 5.8 -5.8 5.8 -5.8 -5.8Z" fill="#b44b25"/>
+<rect x="215.15" y="193.6" width="8.8" height="8.8" fill="#176889"/>
+<line x1="21" y1="242" x2="337.25" y2="242" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<rect x="14" y="208" width="205" height="20" fill="white"/>
+<text x="17" y="224" font-size="15" fill="#17324d" text-anchor="start" font-weight="400">Smiling</text>
+<circle cx="69.95" cy="242" r="4.7" fill="#17324d" stroke="white" stroke-width="1"/>
+<path d="M121.65 230.2l5.8 5.8 -5.8 5.8 -5.8 -5.8Z" fill="#b44b25"/>
+<rect x="140.35" y="243.6" width="8.8" height="8.8" fill="#176889"/>
+<line x1="21" y1="292" x2="337.25" y2="292" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<rect x="14" y="258" width="205" height="20" fill="white"/>
+<text x="17" y="274" font-size="15" fill="#17324d" text-anchor="start" font-weight="400">Adaptor movements</text>
+<circle cx="84.25" cy="292" r="4.7" fill="#17324d" stroke="white" stroke-width="1"/>
+<path d="M322.95 280.2l5.8 5.8 -5.8 5.8 -5.8 -5.8Z" fill="#b44b25"/>
+<rect x="300.95" y="293.6" width="8.8" height="8.8" fill="#176889"/>
+<line x1="21" y1="342" x2="337.25" y2="342" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<rect x="14" y="308" width="205" height="20" fill="white"/>
+<text x="17" y="324" font-size="15" fill="#17324d" text-anchor="start" font-weight="400">Illustrator gestures</text>
+<circle cx="84.25" cy="342" r="4.7" fill="#17324d" stroke="white" stroke-width="1"/>
+<path d="M107.35 330.2l5.8 5.8 -5.8 5.8 -5.8 -5.8Z" fill="#b44b25"/>
+<rect x="241" y="343.6" width="8.8" height="8.8" fill="#176889"/>
+<line x1="21" y1="392" x2="337.25" y2="392" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<rect x="14" y="358" width="205" height="20" fill="white"/>
+<text x="17" y="374" font-size="15" fill="#17324d" text-anchor="start" font-weight="400">Foot / leg movements</text>
+<circle cx="58.4" cy="392" r="4.7" fill="#17324d" stroke="white" stroke-width="1"/>
+<path d="M239.35 380.2l5.8 5.8 -5.8 5.8 -5.8 -5.8Z" fill="#b44b25"/>
+<rect x="234.95" y="393.6" width="8.8" height="8.8" fill="#176889"/>
+<line x1="21" y1="442" x2="337.25" y2="442" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<rect x="14" y="408" width="205" height="20" fill="white"/>
+<text x="17" y="424" font-size="15" fill="#17324d" text-anchor="start" font-weight="400">Nodding</text>
+<circle cx="52.35" cy="442" r="4.7" fill="#17324d" stroke="white" stroke-width="1"/>
+<text x="333" y="438" font-size="14" fill="#405c71" text-anchor="end" font-weight="400">Beliefs unavailable</text>
+<line x1="21" y1="492" x2="337.25" y2="492" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<rect x="14" y="458" width="205" height="20" fill="white"/>
+<text x="17" y="474" font-size="15" fill="#17324d" text-anchor="start" font-weight="400">Hand movements</text>
+<circle cx="23.75" cy="492" r="4.7" fill="#17324d" stroke="white" stroke-width="1"/>
+<text x="333" y="488" font-size="14" fill="#405c71" text-anchor="end" font-weight="400">Beliefs unavailable</text>
+<text x="180" y="552" font-size="15" fill="#17324d" text-anchor="middle" font-weight="400">Effect size on the source scale</text>
+</svg>

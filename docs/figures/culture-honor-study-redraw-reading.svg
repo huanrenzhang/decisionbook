@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="530" viewBox="0 0 360 265" data-layout="compact" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Mean change in cortisol</title><desc id="desc">Control and insult group means are 42% and 79% in the South and 39% and 33% in the North. Upbringing was measured.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="12" y="24" font-size="17" fill="#17324d" text-anchor="start" font-weight="700">Mean change in cortisol</text>
+<text x="12" y="58" font-size="16" fill="#17324d" text-anchor="start" font-weight="700">Raised in the U.S. South</text>
+<text x="81" y="91" font-size="14" fill="#17324d" text-anchor="end" font-weight="400">Control</text>
+<rect x="90" y="77" width="110.25" height="18" fill="#176889"/>
+<text x="206.25" y="91" font-size="15" fill="#17324d" text-anchor="start" font-weight="700">42%</text>
+<text x="81" y="125" font-size="14" fill="#17324d" text-anchor="end" font-weight="400">Insult</text>
+<rect x="90" y="111" width="207.375" height="18" fill="#b44b25"/>
+<text x="303.375" y="125" font-size="15" fill="#17324d" text-anchor="start" font-weight="700">79%</text>
+<line x1="90" y1="72" x2="90" y2="134" stroke="#17324d" stroke-width="1" stroke-dasharray="none"/>
+<line x1="12" y1="146" x2="348" y2="146" stroke="#d6e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="12" y="173" font-size="16" fill="#17324d" text-anchor="start" font-weight="700">Raised in the U.S. North</text>
+<text x="81" y="206" font-size="14" fill="#17324d" text-anchor="end" font-weight="400">Control</text>
+<rect x="90" y="192" width="102.375" height="18" fill="#176889"/>
+<text x="198.375" y="206" font-size="15" fill="#17324d" text-anchor="start" font-weight="700">39%</text>
+<text x="81" y="240" font-size="14" fill="#17324d" text-anchor="end" font-weight="400">Insult</text>
+<rect x="90" y="226" width="86.625" height="18" fill="#b44b25"/>
+<text x="182.625" y="240" font-size="15" fill="#17324d" text-anchor="start" font-weight="700">33%</text>
+<line x1="90" y1="187" x2="90" y2="249" stroke="#17324d" stroke-width="1" stroke-dasharray="none"/>
+</svg>

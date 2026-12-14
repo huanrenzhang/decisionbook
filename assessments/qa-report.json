@@ -21,7 +21,7 @@
     "E": 64
   },
   "longest_answer_run": 4,
-  "correct_to_distractor_mean_word_ratio": 1.038,
+  "correct_to_distractor_mean_word_ratio": 1.035,
   "parts": {
     "1": {
       "questions": 45,
@@ -38,9 +38,9 @@
     },
     "2": {
       "questions": 50,
-      "correct_option_mean_words": 6.76,
-      "distractor_mean_words": 6.75,
-      "correct_uniquely_longest": 6,
+      "correct_option_mean_words": 6.72,
+      "distractor_mean_words": 6.78,
+      "correct_uniquely_longest": 5,
       "answers": {
         "A": 11,
         "B": 14,
@@ -51,9 +51,9 @@
     },
     "3": {
       "questions": 45,
-      "correct_option_mean_words": 7.18,
+      "correct_option_mean_words": 7.09,
       "distractor_mean_words": 6.76,
-      "correct_uniquely_longest": 10,
+      "correct_uniquely_longest": 9,
       "answers": {
         "A": 9,
         "B": 10,

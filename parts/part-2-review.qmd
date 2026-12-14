@@ -8,7 +8,13 @@ An impressive applicant may be easy to remember and genuinely talented. The comm
 
 ## Transfer exercise
 
-Two recruiting panels use the same screen in pools with different base rates. Describe which comparison would test the reliability of a quick impression, then identify the denominator needed to update a positive result.
+Two panels use the same screen in different applicant pools. Each panel also interviews the applicants who pass. The chair thinks a good interview reveals something the test misses. Which predictions should the panels record, and against what outcome would you compare them? Explain which applicants belong in the denominator when interpreting a pass and whose performance the panels might never observe.
+
+::: {.callout-tip icon=false collapse=true}
+## Check your reasoning
+
+In each pool, start with everyone who passed, including those who would fall short on the job. Record a forecast of the same work outcome for each applicant before and after the interview. Compare the accuracy of the two sets of forecasts on the same people. A stronger feeling of confidence alone would tell you little. If you see job performance only for hires, a common work sample for all who passed could supply a wider comparison. You would still need to establish how well the sample represents the job.
+:::
 
 ## Practice questions {#practice-p02}
 

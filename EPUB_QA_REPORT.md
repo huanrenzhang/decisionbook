@@ -57,7 +57,8 @@ Artifact: `docs/Decision-in-the-Making.epub`
 | Every packaged content image resolves to a local image | **PASS** |
 | All EPUB teaching figures defined in the sources are packaged | **PASS** |
 | The manifest identifies one packaged cover image | **PASS** |
-| Chapter 4 prediction distinction uses an EPUB-safe two-column table | **PASS** |
+| Chapter 4 pairs a question with its error check — What is producing the signals I am receiving? | **PASS** |
+| Chapter 4 pairs a question with its error check — What is likely to happen if this option is chosen? | **PASS** |
 | Chapter 4 contains no stale manual Table 6.1 caption | **PASS** |
 | Chapter 4 develops visual context and reveals the opening image before extensions, formal distinctions, and practice | **PASS** |
 | Required content: Understanding Decision Making | **PASS** |
@@ -96,16 +97,22 @@ Artifact: `docs/Decision-in-the-Making.epub`
 | Required content: Data Fabrication | **PASS** |
 | Required content: Registered Reports | **PASS** |
 | Required content: Famous findings after replication | **PASS** |
-| Required content: Elderly-word priming slows walking | **PASS** |
-| Required content: Ill-fated disease–birth-year combinations shorten Chinese-American lives | **PASS** |
+| Required content: Walking speed after words associated with old age | **PASS** |
+| Required content: found no such slowing in a larger replication with automated timing | **PASS** |
+| Required content: Birth years and mortality | **PASS** |
+| Required content: Chinese-American decedents with disease and birth-year combinations | **PASS** |
+| Required content: Independent California records for 1960–1968 and 1991–2002 also failed to replicate the finding | **PASS** |
 | Required content: Find out what kind of check was performed | **PASS** |
 | Required content: The same-name rule | **PASS** |
-| Required content: freeze → compare → update | **PASS** |
+| Required content: At review, preserve the original entry | **PASS** |
+| Required content: Judge process and outcome separately | **PASS** |
+| Required content: Use a series of comparable forecasts to assess calibration | **PASS** |
 | Required content: Preface | **PASS** |
 | Required content: At lunch, a friend sends you a photo of a folding electric bike tucked under her desk. | **PASS** |
 | Required content: We should pay attention to our decisions while they are still in the making. | **PASS** |
-| Required content: Predictive processing and predictive judgment ask different questions | **PASS** |
-| Required content: Prediction is not responsibility | **PASS** |
+| Required content: Two meanings of prediction | **PASS** |
+| Required content: Suppose an AI system predicts hospital readmission accurately | **PASS** |
+| Required content: Responsibility includes deciding who may authorize or reverse that action, hear an appeal and review its consequences | **PASS** |
 | Required content: Recover from a lapse without self-blame | **PASS** |
 | Required content: modeled times to reach that criterion had a median of 66 days and ranged from 18 to 254 days among cases with good model fit | **PASS** |
 | Required content: Index of Concepts | **PASS** |

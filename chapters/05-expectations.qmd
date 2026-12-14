@@ -49,41 +49,15 @@ Expectations can also prevent their predicted outcomes. A warning about failure 
 
 Imagine an anxious presenter who expects to look incompetent. Scanning only bored-looking faces would bias the evidence without necessarily changing the audience. If the presenter also speeds up, stops asking questions, and avoids eye contact, the audience may actually disengage. The first pathway concerns selective attention and interpretation; the second adds a possible self-fulfilling effect. Compare independent audience ratings with the private prediction, and test whether changing the presentation changes those ratings. Counting more friendly faces alone would not establish that the audience's experience improved.
 
-::: {#tbl-self-fulfilling-self-defeating}
-<table class="table">
-<thead>
-<tr>
-<th scope="col">Type of forecast</th>
-<th scope="col">Example loop</th>
-<th scope="col">What the later outcome means</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th scope="rowgroup" rowspan="2" style="vertical-align: middle;">Self-fulfilling</th>
-<td>Distrust → withhold information → ambiguity and defensiveness → “They cannot be trusted.”</td>
-<td>The outcome is partly caused by acting on the forecast.</td>
-</tr>
-<tr>
-<td>Expect failure → avoid practice → weak performance → “I knew I would fail.”</td>
-<td>Confirmation is not independent evidence for the original ability judgment.</td>
-</tr>
-<tr>
-<th scope="rowgroup" rowspan="2" style="vertical-align: middle;">Self-defeating</th>
-<td>Forecast operational risk → prepare contingencies → disruption is contained.</td>
-<td>The forecast may have been useful even though the predicted disaster did not occur.</td>
-</tr>
-<tr>
-<td>Fear an exam failure → create and follow a study plan → pass.</td>
-<td>Non-occurrence does not show that the warning was irrational.</td>
-</tr>
-</tbody>
-</table>
+Suppose a student thinks, “I’m going to fail this exam.” Hold that expectation fixed in @tbl-self-fulfilling-self-defeating. What could you conclude about the student’s ability from each result?
 
-Predictions can create or prevent the outcomes they describe
-:::
+| Effect | What the student does | What happens |
+| --- | --- | --- |
+| Self-fulfilling | Convinced practice is pointless, the student cuts back. | Less practice contributes to a failing grade. |
+| Self-defeating | Worried about failing, the student makes a study plan and follows it. | The extra preparation helps the student pass. |
+: Two possible responses to the same forecast of failure {#tbl-self-fulfilling-self-defeating}
 
-The contrasting loops in @tbl-self-fulfilling-self-defeating make “Was the forecast right?” an incomplete review question. Ask also: **Through what actions did the forecast change exposure, effort, resources, or other people’s responses?** A label such as “promising” or “unreliable” may influence the conditions under which the person will next be judged. The review must distinguish that treatment from evidence about performance under other conditions.
+In the first case, the failure partly reflects the lost practice. In the second, passing can be evidence that the warning helped. Neither grade tells us how the student would have done with the original amount of practice. To review a forecast, ask **what changed because someone believed it**. A label such as “promising” or “unreliable” may influence the conditions under which the person will next be judged.
 
 []{#fig-expectation-loop}
 
@@ -107,7 +81,7 @@ Atlas and colleagues (2012) separated receiving pain relief from expecting it. D
 
 Expectations can affect anxiety, attention to symptoms, and endogenous pain regulation, although the mechanisms and size of effects vary by outcome and procedure (Finniss et al., 2010; Kirsch, 1985).
 
-Risk communication should therefore preserve accurate probabilities and explain what support is available. A clinician can describe both the proportion likely to experience a side effect and the proportion unlikely to experience it, using the same outcome and time horizon.
+Risk communication should therefore preserve accurate probabilities and explain what support is available. A clinician can describe the proportions likely and unlikely to experience a side effect over the same period. Clinician and patient can then agree on what to do if it occurs.
 
 []{#beer-before-and-after-disclosure}
 
@@ -116,7 +90,7 @@ Risk communication should therefore preserve accurate probabilities and explain 
 
 Lee, Frederick, and Ariely (2006) offered pub patrons regular beer and beer containing a little balsamic vinegar. Some tasted without learning the ingredient; others learned it before tasting or immediately afterward, before stating their preference. Disclosure reduced preference for the altered beer significantly when it came **before** tasting. Learning the same fact afterward did not produce the same reduction. The timing helps distinguish an expectation entering the experience from a disliked ingredient merely being counted against the beer afterward.
 
-The result does not reveal taste independently of participants' reports. It does, however, make a more informative comparison than asking whether people like a labeled drink. [Chapter 6](06-valuation.qmd#price-can-be-both-an-outcome-and-an-input) develops the related wine-price and energy-drink studies.
+The result does not reveal taste independently of participants' reports. It does, however, make a more informative comparison than asking whether people like a labeled drink. [Chapter 6](06-valuation.qmd#price-can-be-both-an-outcome-and-an-input) develops the related experiments on the stated price of wine (Plassmann et al., 2008) and the price paid for an energy drink (Shiv et al., 2005).
 :::
 
 []{#mindset-physiology-and-measured-outcomes}
@@ -126,7 +100,7 @@ The result does not reveal taste independently of participants' reports. It does
 
 In Crum and colleagues' (2011) milkshake experiment, 46 participants consumed the same 380-calorie drink on two occasions. One label described a 620-calorie indulgence; the other described a 140-calorie sensible option. Blood samples showed a steeper postconsumption decline in ghrelin, a hormone involved in appetite regulation, under the indulgent label. This was a short-term physiological outcome, not a test of weight loss or proof that beliefs determine nutritional effects.
 
-Different outcomes need separate measurement. Franssen and colleagues (2022) induced a sense of control or loss of control around chocolate. Mindset affected reported craving and subsequent consumption, while ghrelin and GLP-1 responses did not differ by mindset. This was a different manipulation, not a direct replication of the milkshake labels. It shows why a change in reported experience or behavior cannot establish the proposed hormonal route.
+Different outcomes need separate measurement. Franssen and colleagues (2022) induced a sense of control or loss of control around chocolate. Mindset affected reported craving and subsequent consumption, while the responses of two hormones, ghrelin and glucagon-like peptide 1 (GLP-1), did not differ by mindset. This was a different manipulation, not a direct replication of the milkshake labels. It shows why a change in reported experience or behavior cannot establish the proposed hormonal route.
 
 The same issue arises over longer periods. Crum and Langer (2007) informed hotel room attendants that their work already constituted exercise. The informed group showed improvements in several health measures after four weeks relative to controls. Yet a four-week expectancy intervention with 348 adolescents did not improve the measured physiological health indicators (Beauchamp et al., 2011). Differences in populations and procedures matter. These studies motivate tests of specific pathways; they do not justify treating a favorable belief as a substitute for exercise, nutrition, or medical care.[^ch05-expectancy-mechanisms]
 :::
@@ -169,7 +143,7 @@ Self-efficacy is not the same as empty confidence. It is most useful when ground
 
 Dweck’s work on implicit theories of intelligence makes a related point. A fixed mindset treats ability as relatively stable; a growth mindset treats ability as developable through effort, strategy, and support (Dweck & Leggett, 1988; Dweck, 2006). Students with growth-oriented beliefs may respond differently to difficulty because failure carries a different meaning. Blackwell, Trzesniewski, and Dweck (2007) found that growth mindset interventions could improve motivation and academic trajectories in some settings.
 
-Meta-analytic work finds modest, context-dependent mindset effects (Sisk et al., 2018). Yeager and colleagues (2019) found that a brief intervention raised end-of-ninth-grade GPAs in core subjects among lower-achieving US students by an estimated 0.10 points on a four-point scale relative to the control group. In the follow-up covering both lower- and higher-achieving students, advanced mathematics enrollment in tenth grade was 36% in the intervention group, compared with 33% in the control group. The grade benefit depended partly on school context. The practical lesson is to pair beliefs about development with real opportunities, strategies, support, and feedback.
+Meta-analytic work finds modest, context-dependent mindset effects (Sisk et al., 2018). Yeager and colleagues (2019) found that a brief intervention raised ninth graders’ end-of-year grade point averages in core subjects among lower-achieving US students by an estimated 0.10 points on a four-point scale relative to the control group. In the follow-up covering both lower- and higher-achieving students, advanced mathematics enrollment in tenth grade was 36% in the intervention group, compared with 33% in the control group. The grade benefit depended partly on school context. The practical lesson is to pair beliefs about development with real opportunities, strategies, support, and feedback.
 
 ::: {.callout-note icon=false collapse=true}
 ## Research note: learning that an action can help
@@ -195,9 +169,11 @@ Levy and colleagues (2002) followed 660 adults aged 50 and older, linking earlie
 
 ## Expectations between people
 
-So far, the question has been what happens when people expect something of themselves. The manager in the opening expects something of *another* person. She controls which assignments the employee gets and therefore what the employee has a chance to learn. Classrooms let researchers investigate a similar possibility. Rosenthal and Jacobson’s famous study, Pygmalion in the Classroom, suggested that teacher expectations could influence student achievement (Rosenthal & Jacobson, 1968). Teachers were told that certain randomly selected students were likely to show intellectual growth. Those students later showed greater IQ gains than classmates who had not been singled out, especially among younger children. Later reviews find moderate teacher expectancy effects that vary across settings (Jussim & Harber, 2005).
+So far, the question has been what happens when people expect something of themselves. The manager in the opening expects something of *another* person. She controls which assignments the employee gets and therefore what the employee has a chance to learn. Classrooms let researchers investigate a similar possibility. Rosenthal and Jacobson’s famous study, Pygmalion in the Classroom, suggested that teacher expectations could influence student achievement (Rosenthal & Jacobson, 1968). Teachers were told that certain randomly selected students were likely to show intellectual growth. The researchers reported greater gains on an intelligence test among those pupils, especially in the younger grades.
 
-Expectancy effects can operate through multiple channels: teachers may provide more warmth, more challenging material, more response opportunities, more detailed feedback, and more patience to students from whom they expect growth (Harris & Rosenthal, 1985). Students then respond to the richer environment.
+Sometimes a teacher expects a pupil to do well because the pupil has already shown what they can do. How much does the expectation itself contribute? Reviewing the classroom evidence, Jussim and Harber (2005) found that self-fulfilling effects were usually small, although they could be larger for some pupils from stigmatized groups. How much these expectations affect intelligence remains uncertain.
+
+Teachers may offer students from whom they expect growth more warmth, more challenging material, more opportunities to respond, more detailed feedback, and more patience (Harris & Rosenthal, 1985). A teacher who expects a pupil to improve can demonstrate a strategy, give the pupil a chance to practice it and respond to the next attempt.
 
 The same logic applies to management. Eden (1992) described Pygmalion effects in organizations: leaders’ high expectations can improve subordinate performance when they produce confidence, support, challenge, and opportunity. McNatt’s (2000) meta-analysis found evidence for Pygmalion effects in management contexts. Low expectations can produce the opposite, sometimes called a Golem effect, where negative expectations undermine performance.
 
@@ -207,7 +183,7 @@ Anticipating a difficult conversation can help us prepare. It can also change ou
 
 Suppose you expect a colleague to be defensive. You enter the conversation cautiously, use guarded language, avoid warmth, and interpret questions as resistance. Your colleague senses distrust, becomes less open, and responds stiffly. You leave thinking, “I knew they would be defensive.”
 
-The colleague’s response could therefore reflect both an existing concern and a reaction to your guarded manner.
+The colleague’s response could therefore reflect both an existing concern and a reaction to your guarded manner. If you suspect the colleague has rejected your proposal, ask directly, “Which parts, if any, would you be willing to try?”
 
 Snyder, Tanke, and Berscheid (1977) demonstrated this kind of behavioral confirmation in a classic study. Men spoke by telephone with women whom they believed to be either physically attractive or unattractive, based on photographs that were not actually of the women. Men who believed they were speaking with an attractive woman behaved more warmly. The women, responding to that warmth, behaved in ways that independent observers judged as warmer and more sociable. The men’s expectations changed their own behavior, which elicited confirming behavior from the women.
 
@@ -221,32 +197,31 @@ In a negotiation, the corresponding step might be to ask a useful question while
 
 The manager’s bounded assignment shows how to turn a broad expectation into a specific, supported test. “This employee lacks initiative” is too broad; “Given a clear goal and authority over the method, will the employee propose a workable plan within a week?” identifies both the behavior and its conditions. Record the prediction before the assignment, provide the promised support, and compare the result with the original expectation.
 
+Now imagine the manager gives the most promising employees the best opportunities and they do especially well. How much of that success did she foresee, and how much did the assignments help produce? For a training project with more eligible employees than places, the manager could first record her expectations for everyone. If places are allocated by lottery, she could then compare everyone offered a place with those left on the waiting list, using the same assessment on the same date. That would help estimate the effect of offering the opportunity. The high performers’ results alone leave both explanations open.
+
 Separate an assessment from a decision about treatment. Evidence that someone currently lacks a skill does not determine whether they should receive training, and a temporary performance problem should not silently become a permanent identity. The relevant question is what opportunity would allow improvement and what evidence would show it.
 
-Support also has to be credible. Telling employees they are trusted while retaining every decision gives them conflicting instructions. @tbl-08-1 pairs each setting’s pathway with the support or safeguard it requires, from balanced risk information in medicine to credible authority and resources in management. A disappointing result may reflect the task, material constraints, discrimination, or luck; it cannot be used to conclude that the person failed to believe strongly enough.
+[]{#tbl-08-1}
 
-| Domain | Pathway | Ethical condition |
-| --- | --- | --- |
-| Medicine | Expectation changes attention, anxiety, and symptom experience. | Give balanced risk information and a credible coping plan. |
-| Education | Ability beliefs change effort, persistence, and interpretation of difficulty. | Pair high expectations with strategy, support, and opportunity. |
-| Management | Leader expectations change autonomy, feedback, and challenge. | Make resources and standards match the expectation. |
-| Relationships | Predicted rejection changes behavior and the response it elicits. | Test the prediction through perspective-getting, not mind-reading. |
-: Expectation pathways and ethical conditions {#tbl-08-1}
+Support also has to be credible. Telling employees they are trusted while retaining every decision gives them conflicting instructions. A manager can specify which decisions the employee now controls and provide the time and resources the assignment requires. A disappointing result may reflect the task, material constraints, discrimination, or luck. It cannot establish that the person failed to believe strongly enough.
+
+A forecast can change a decision even before anyone knows whether it was accurate. Suppose a team records this estimate for a fictional October launch. “If we launch on October 1 with current staffing, there is a 45% chance that at least 90% of our first day’s paying users will still be active 90 days later.” If that warning prompts extra support for new users, what conditions will the team actually be testing?
 
 ::: {.callout-note .research-lens icon=false collapse=true #build-the-forecast-before-telling-its-story}
 ## Research Lens: recording a forecast that can change its outcome
 
-The studies in this chapter distinguish what people expect from what that expectation helps bring about. The practical recording tool in @tbl-consequence-forecast keeps both questions visible. Its product-launch figures are illustrative assumptions, not measured success rates.
+Read @tbl-consequence-forecast with the staffing decision in mind. Which details would you need to preserve to explain a later revision? The figures are illustrative.
 
-| Forecast element | Question to answer | October-launch example |
-| --- | --- | --- |
-| Option | What action is being evaluated? | Launch the current product on 1 October. |
-| Outcome and horizon | What event resolves the forecast, and when? | At least 90% of paid users remain active after 90 days. |
-| Reference class | What comparable cases provide a starting rate? | Similar first releases with the same customer type and onboarding model. |
-| Causal pathways | What must happen for the outcome to occur or fail? | Reliability, onboarding, support capacity, and product–market fit. |
-| Range or probability | How uncertain is the estimate? | 45% probability, with a plausible range of 30–60% across assumptions. |
-| Update trigger | Which new observation should change the estimate or action? | A usability pilot, defect rate, staffing milestone, or pre-commitment threshold. |
-: Anatomy of a consequence forecast {#tbl-consequence-forecast}
+| Field | October launch |
+| --- | --- |
+| Option | Launch on October 1 with current staffing. |
+| Outcome | At least 90% of the first day’s paying users are still active 90 days later. |
+| Reference class | Similar first releases with the same customer type and onboarding model. |
+| Assumptions | The product fits users’ needs, works reliably and has adequate onboarding and support. |
+| Probability | 45%, ranging from 30% to 60% under different assumptions. |
+| Update trigger | Revisit staffing and the forecast if the pilot reveals a backlog of requests for help. |
+| Response | Record whether managers added staff, when, and for which users. |
+: A forecast and the response it might prompt {#tbl-consequence-forecast}
 
 A **reference class** supplies a starting rate from comparable cases; a causal account explains why this case might differ. [Chapter 14](14-base-rates-and-bayesian-updating.qmd#reference-classes-are-judgment-calls) examines that comparison group, and [Chapter 15](15-randomness-and-overconfidence.qmd#calibration-makes-confidence-answerable) shows how to assess forecasts against outcomes.
 
@@ -257,7 +232,9 @@ Finally, record what changes when people receive or act on the forecast: effort,
 
 ## Practice Lab
 
-Choose one consequential option and produce a one-page **forecast-and-reactivity audit**: a record of the prediction and how people might react to it. Define the outcome and deadline, give a range or probability, defend a reference class, name two causal pathways, and state one update trigger. Then ask whether communicating or acting on the forecast can change physiology, the focal person's behavior, other people's responses, or resources and opportunities. Add one measure collected before that loop can operate and one comparison that could separate an accurate forecast from an outcome partly produced by the forecast.
+Use the October launch or a decision of your own. Write a one-page record of what you predict and how people might react. Specify the outcome, deadline, and conditions you assume. Give a probability or range, explain which past cases you would use for comparison, and name one observation that would make you revise the forecast.
+
+Describe two ways that acting on the prediction could change the result. What could you measure before either change occurs? Choose one of the changes and propose a comparison that would help you tell what it contributed. If you cannot make that comparison, what could you still learn from the outcome?
 
 ## Take it forward
 
@@ -356,7 +333,7 @@ Jamieson, J. P., Nock, M. K., & Mendes, W. B. (2012). Mind over matter: Reapprai
 :::
 
 ::: {.reference}
-Jussim, L., & Harber, K. D. (2005). Teacher expectations and self-fulfilling prophecies: Knowns and unknowns, resolved and unresolved controversies. Personality and Social Psychology Review, 9(2), 131–155.
+Jussim, L., & Harber, K. D. (2005). Teacher expectations and self-fulfilling prophecies: Knowns and unknowns, resolved and unresolved controversies. *Personality and Social Psychology Review, 9*(2), 131–155. https://doi.org/10.1207/s15327957pspr0902_3
 :::
 
 ::: {.reference}

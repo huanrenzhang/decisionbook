@@ -53,16 +53,18 @@ Find out what makes trying the tool unattractive. The owner may doubt its accura
 
 ## Choose a form for the decision
 
-The simplest pitch might be a table comparing two forecasts. When would the owner gain anything from a story? @tbl-27-1 distinguishes five jobs a message can do. A case may contain a story, and an anecdote may also illustrate a concept.
+The simplest pitch might be a table comparing two forecasts. When would the owner gain anything from a story? In @tbl-27-1 the kitchen faces the same decision throughout. What does each version let the reader see?
 
-| Communication task | Form and function | Example | Limitation |
-| --- | --- | --- | --- |
-| Report facts | A factual summary states events, features, dates, or numbers. | "The team introduced monthly check-ins." | May not show why the change was difficult or meaningful. |
-| Clarify a concept | An example illustrates the concept. | "Asking each colleague for a risk illustrates upward feedback." | May not create tension, cause, stakes, or transformation. |
-| Make an individual experience concrete | An anecdote provides a vivid individual case. | "One customer waited three hours and gave up." | Can be unrepresentative and can overpower base rates. |
-| Support analysis | A case describes a real or hypothetical situation to examine. | A company adopts a feedback system and engagement rises. | A useful case can remain descriptive; it need not contain an inner transformation. |
-| Show action and its consequences | A story follows motivated action under constraint and change through cause and consequence. | Sara reads a colleague’s criticism, reconsiders her habit of offering solutions, and waits long enough to hear about a delivery risk. | Can mislead if causality, evidence, or representativeness is distorted. |
-: Choose the form that supplies what the audience needs to understand {#tbl-27-1}
+| Form | What the owner might say | What it offers |
+| --- | --- | --- |
+| Factual summary | “We prepared 100 portions and sold 82 yesterday.” | A count the kitchen can check |
+| Example | “Those 18 portions illustrate the cost of preparing too much.” | A concrete instance of a concept |
+| Anecdote | “I still remember packing away the last tray after closing.” | A vivid experience whose frequency is unknown |
+| Case | “Bookings look like yesterday’s. How many portions should we make today?” | A problem readers can analyze |
+| Story | “I couldn’t face another full tray, so I cut the order to 82. When the last guests asked for the dish, I had to disappoint them. Now I track the orders we miss.” | A choice, its consequences and a change of practice |
+: Five ways to present a fictional restaurant’s preparation decision {#tbl-27-1}
+
+The forms can overlap. An anecdote may illustrate a concept, and a case may contain a story. A vivid ending can make an unusual outcome feel typical or an assumed cause seem certain.
 
 []{#protagonist-goal-and-stakes}
 
@@ -98,17 +100,9 @@ A pitch can make the owner care about wasted food and still leave tomorrow’s p
 
 ## The STORY framework
 
-**STORY** is this book’s drafting mnemonic: Shared reality, Trouble, Opportunity, Reasons, and Yes. “Yes” names the decision being requested; a well-informed “no” remains a legitimate outcome. The tests in @tbl-27-story keep each part tied to that decision, from a recognizable opening to a request the audience can evaluate and decline.
+[]{#tbl-27-story}
 
-
-| Letter | Function | Test |
-| --- | --- | --- |
-| S · Shared reality | Start with an accepted goal, behavior, change, or constraint. | Is the opening recognizable without jargon or a claim the audience already rejects? |
-| T · Trouble | Identify a consequential difficulty the current approach leaves unresolved. | Is the difficulty real, and does the proposed response address it? |
-| O · Opportunity | Explain the better model or mechanism of progress. | Does it resolve this trouble, rather than merely advertise a feature? |
-| R · Reasons | Supply the evidence needed for the pivotal claim, including a relevant comparison and uncertainty. | Can the audience inspect the support, and does it match the claim? |
-| Y · Yes | Ask for a specific decision or next step. | Who does what, by when, at what cost—and can the audience genuinely decline? |
-: Five prompts for drafting a message {#tbl-27-story}
+**STORY** stands for **Shared reality**, **Trouble**, **Opportunity**, **Reasons**, and **Yes**. This book uses the five words as drafting prompts. The last names the decision you are asking for. A well-informed “no” remains a legitimate outcome.
 
 For a brief version, try **AND–BUT–THEREFORE (ABT)**, the practitioner framework developed by Olson (2015): the shared situation, the consequential difficulty, and the proposed response. Use it as a compression test. A **narrative index** based on counts of connecting words can flag a draft that keeps adding information without establishing a difficulty or consequence. Such a writing heuristic does not measure whether the causal argument is valid or whether an audience understands it. Inspect what the connections actually mean.
 
@@ -118,36 +112,51 @@ Lincoln's Gettysburg Address offers a compact historical example to analyze with
 
 The useful lesson is the movement of the argument. Replacing every connecting word with “and” would leave a list of facts about a founding, a war, a cemetery, and a duty. The actual connections explain why this audience is being asked to act. In a product pitch, the corresponding test is whether the proposed action addresses the difficulty just established.
 
-Here is an imagined pitch built from those moves.
+Here is a first draft of the fictional restaurant pitch. Underline the step that would require evidence the proposed trial cannot provide.
 
-> **Shared reality:** You already plan tomorrow's preparation using bookings and experience, and you need enough food without tying money up in leftovers.
->
-> **Trouble:** Suppose you prepare 100 portions and sell 82. You can count the 18 left over. On a day when you sell out, though, the sales record cannot tell you how many more portions people would have bought.
->
-> **Opportunity:** We propose comparing your estimate with a forecast built from sales history, bookings, and local events. We can mark days when a dish sold out, so neither of us mistakes sales on those days for all the demand there was.
->
-> **Reasons:** A working prototype would establish that a forecast can be produced. It would not establish that following it reduces waste. We need forecasts recorded before demand is known and a comparison with your existing estimates.
->
-> **Yes:** Would you consider a four-week trial in which both estimates are recorded, while you keep control of preparation? We would agree on the data, staff time, costs, and criteria for continuing before the trial begins; either side could decide the evidence does not justify adoption.
+> Our team has built an advanced forecasting assistant. Four weeks of comparing its predictions with yours while you prepare food as usual will show how much waste you will save by following its advice.
 
+In the revised pitch, test each part against the owner’s decision.
 
-After drafting, read the message from the owner’s position. Is tomorrow’s preparation decision still visible, or has the pitch drifted back to celebrating the software? Keep a statistic when it helps evaluate the proposal, and remove it when it merely makes the slide look authoritative.
+**Shared reality.** Would the owner recognize this goal?
+
+> You already plan tomorrow’s preparation using bookings and experience, and you need enough food without tying money up in leftovers.
+
+**Trouble.** What problem can the owner verify?
+
+> Suppose you prepare 100 portions and sell 82. You can count the 18 left over. On a day when you sell out, though, the sales record cannot tell you how many more portions people would have bought.
+
+**Opportunity.** How would the proposal address that problem?
+
+> We propose comparing your estimate with a forecast built from sales history, bookings and local events. We can mark days when a dish sold out, so neither of us mistakes sales on those days for all the demand there was.
+
+**Reasons.** What would the comparison establish?
+
+> A working prototype shows we can produce a forecast. To see how well it works, we need to record both estimates before customers order and compare them with actual requests. We still won’t know whether following the forecast would reduce waste.
+
+**Yes.** What is the owner being asked to approve, and what can the owner decline?
+
+> Would you consider a four-week trial in which both estimates are recorded while you keep control of preparation? We would agree on the data, staff time, costs and criteria for continuing before the trial begins. Either side could decide the evidence does not justify adoption.
+
+Label the first day’s figures *portions prepared*, *portions sold*, and *portions left*. On a day when all 100 portions sell, what should a chart labeled *demand* show? Customers wanted at least 100 portions. Requests after the kitchen ran out may have gone unrecorded. Keeping a count of customers turned away could recover some of that missing information.
+
+The trial could compare each forecast with the number of portions customers requested on days when that number is known. The owner still prepares food as usual. Even if the assistant’s forecasts are closer, how much waste would following its recommendation prevent? To answer that question, compare actual preparation under the two policies. For example, assign comparable days at random to the usual procedure or the new one. Record leftovers, unmet orders, and costs in both groups. A kitchen can cut waste by preparing too little.
 
 ## Match evidence to the claim
 
-The owner needs to know whether using the software improves preparation enough to justify its cost. A demonstration that the software runs leaves that question open, just as observed adoption would not by itself show that users benefit. Even an established benefit may cost more to deliver than it is worth. Start by identifying the claim on which the decision depends, then use @tbl-27-claim-evidence to ask what evidence could test it and what that evidence would leave unestablished.
+The owner could run the software every day and still lose money on it. Use @tbl-27-claim-evidence to find the claim on which the next decision depends. What evidence would test that claim, and what would remain open?
 
-| Claim to be tested | Decision question | Evidence that can address it | What that evidence alone does not establish |
-| --- | --- | --- | --- |
-| **Need or problem** | Does the problem exist, for whom, how often, and with what consequence? | Representative surveys, administrative or behavioral records, systematic observation, interviews with a clear sampling purpose, prevalence and distribution data | That the proposed solution works or that every affected group experiences the same problem |
-| **Mechanism** | Why should the proposed change produce the predicted result? | Discriminating process measures, mechanism-specific predictions, experiments or comparisons that vary the proposed pathway, triangulated qualitative process evidence | Population-scale effectiveness, durability, or affordability |
-| **Feasibility** | Can the intervention or product be delivered reliably under the relevant constraints? | Working prototypes, technical tests, operational pilots, failure logs, capacity and safety checks | Demand, beneficial impact, or viable economics |
-| **Adoption or behavior** | Will eligible users choose, use, return to, pay for, or comply with it under realistic conditions? | Observed uptake, use, retention, purchase, referral, or completion with a stated denominator and comparison period | Why behavior changed or whether use improves welfare |
-| **Causal impact** | Does the intervention change the intended outcome relative to a credible counterfactual? | Randomized experiments or defensible quasi-experimental and comparative designs, with outcome definitions, uncertainty, attrition, and relevant follow-up | Generalization to every setting, implementation capacity, or net value |
-| **Economics** | Can the model create and sustain value after relevant costs, risks, and alternatives? | Transparent cost and revenue data, unit economics, sensitivity analysis, opportunity costs, and distribution of gains and losses | Causal or social benefit merely because the activity is financially viable |
-: Match the pivotal claim to evidence that can test it {#tbl-27-claim-evidence}
+| Claim | What to check | What remains open |
+| --- | --- | --- |
+| Need. The kitchen often runs out. | Count days with unmet requests across a representative period. | Would a different forecast help? |
+| Mechanism. Event listings help predict orders. | Compare forecasts with and without event data on new days with reliable request counts. | Would staff act on the difference? |
+| Feasibility. The forecast arrives before preparation starts. | Record late and failed runs during a pilot. | Would staff use a timely forecast? |
+| Adoption. Staff consult the forecast. | Count shifts with recorded use out of all eligible shifts. | Did use improve preparation? |
+| Causal impact. Following the forecast reduces waste. | Compare leftovers on days assigned at random to each policy. Check adherence and missing records. | Did more customers go without a meal? |
+| Economics. The change pays for itself. | Compare savings and lost sales with fees, training and staff time under plausible scenarios. | Who gains, and who does extra work? |
+: Six claims a restaurant might need to test before adopting a forecast {#tbl-27-claim-evidence}
 
-Not every message needs all six claim types. A policy recommendation may hinge on need, causal impact, distribution, and cost; an early prototype may appropriately make only a feasibility claim. For the **Reasons** row of STORY, record the pivotal claim, its type, the strongest available evidence, the relevant source or comparison, and what remains unestablished. If the available evidence cannot support the necessary claim, weaken the claim, change the requested action, or collect better evidence.
+For *Reasons*, name the pivotal claim, the best evidence you have, its source or comparison, and what remains uncertain. A prototype may support a request for a trial. If the owner needs evidence of impact before buying, narrow the request or collect that evidence. [Appendix D](../appendices/appendix-e-how-behavioral-evidence-is-built.qmd#the-experimental-workflow) develops the design and analysis of a comparison in more detail.
 
 ## Make the message clear and keep the evidence visible {#fluency-power-and-danger}
 
@@ -211,35 +220,28 @@ A message worth sharing is not necessarily worth believing. People may pass cont
 
 []{#common-mistakes}
 
-Check the draft for five recurring failures:
+Check the opening and the request first. If you begin with the development team, will the owner recognize a problem worth solving? Does the proposed comparison address that problem? A slide full of accurate numbers can still leave the crucial question unanswered.
 
-- **Speaker-first opening:** beginning with the organization, product, or research team before establishing the audience's decision. Start with shared reality and a consequential stake.
-- **Decorative trouble:** adding a dramatic *but* that changes the subject without exposing why the current model fails. The trouble must make the proposed explanation necessary to consider.
-- **Anecdote as denominator:** allowing one vivid case to imply frequency, representativeness, or causal force. Pair the case with the comparison or distribution needed to judge scale.
-- **Evidence dump:** presenting impressive numbers that do not test the pivotal claim. State what each item of evidence should change and what it cannot establish.
-- **Inevitable yes:** ending as though understanding obliges agreement. Name the decision, costs, alternatives, uncertainty, and a meaningful way to decline, revise, or stop.
+Read the two restaurant pitches side by side. Use @tbl-27-2 to mark what the owner would actually do over the four weeks. Which claim in the first draft goes beyond what that comparison can show?
 
-| Principle | Guiding question | Warning sign |
-| --- | --- | --- |
-| Truthfulness | Is the story factual, composite, or fictional, and is that clear? | Invented realism or altered key facts. |
-| Representativeness | Does the case reflect a broader pattern supported by evidence? | Anecdote pretending to be a base rate. |
-| Dignity | Are people more than props, victims, villains, or stereotypes? | Humans reduced to symbols or emotional instruments. |
-| Complexity | Is causality simplified without becoming false? | One villain explains everything. |
-| Transparency | Does the audience know what kind of story this is? | Composite or illustrative stories presented as single real cases. |
-| Evidence alignment | Does the story illuminate evidence rather than replace it? | The story is used to hide weak or missing evidence. |
-| Agency | Does the story expand action possibilities? | Fear, shame, or identity threat without a path forward. |
-| Plurality | Are important missing perspectives acknowledged? | The story prevents the audience from seeing anything else. |
-| Proportion | Does emotional force match the real significance of the issue? | Rare cases presented as common without scale. |
-| Actionability | Does the story point toward a meaningful response? | Distress without a credible path. |
-: An ethical story audit {#tbl-27-2}
+| Mark in the drafts | Try this edit |
+| --- | --- |
+| A claim about savings or how often a problem occurs | Limit it to what the records or trial can show. |
+| A missing perspective | Add the work a server would have to do to record unmet requests. |
+| A request | Give the owner a specific way to decline or stop without buying. |
+: Three edits to test on the restaurant pitches {#tbl-27-2}
 
-Before sharing the draft, use @tbl-27-2 to check whether its emotional force, treatment of people, and requested action remain proportionate to the evidence. A vivid case needs revision if it leaves the audience with a mistaken impression of how common the problem is.
-
-Read the restaurant pitch beside its first draft. Mark the audience’s food-ordering decision, then find the comparison that would show whether the assistant helps with it. A sentence describing the tool’s workflow helps the owner understand the proposal. The decision to adopt needs evidence about outcomes the restaurant cares about.
+When you use a real person’s experience, identify who selected and sponsored the account. Distinguish observed events from composite or imagined scenes. Check that the people involved could recognize their concerns in the story and that the emotional emphasis fits the stakes. One frustrated customer deserves a hearing. How often others face the same problem still requires evidence.
 
 ## Practice Lab
 
-Build a **one-page STORY brief** for one research claim, policy, product, leadership request, or negotiation proposal. The single brief contains five rows: Shared reality, Trouble, Opportunity, Reasons, and Yes. In the Reasons row, identify the pivotal claim, classify it using @tbl-27-claim-evidence, give the strongest available evidence and comparison, state the uncertainty, and name what the evidence does not establish. At the bottom, answer three audit questions: Is any case presented as representative without a denominator? Can the audience meaningfully decline or revise the requested action? Which one sentence should be weakened or removed if the evidence is insufficient? Use the completed brief to deliver a 90-second message. Peer feedback identifies one unsupported inferential jump and one concrete repair. Working alone, mark every claim that needs outside evidence, check the pivotal one against its source, and revise the brief before delivering it again.
+[]{#revise-after-a-refusal}
+
+Use the proposal you started in [Chapter 30](30-persuasion.qmd#proposal-to-revise) and the decision about a story you made in [Chapter 31](31-storytelling.qmd#story-for-the-proposal). If you are starting here, use the restaurant pitch. Draft five lines using the [five STORY prompts](#tbl-27-story). For *Reasons*, use @tbl-27-claim-evidence to name the pivotal claim, the comparison that supports it, and what remains uncertain.
+
+Deliver your message in 90 seconds. Ask a partner to explain the request and give one reason to decline it. Working alone, try the owner’s reply. “I can spare four weeks to compare forecasts, but I can’t have staff counting every customer who walks away.”
+
+What can you still learn under that constraint? A trial limited to days when food remains might tell you little about your busiest days. Decide whether to narrow the claim, propose another way to record missed orders, or withdraw the request. Underline the sentence in your own proposal that the refusal changes. Write the revised request in words the listener could accept, question, or decline.
 
 ## Take it forward
 

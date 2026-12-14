@@ -2,9 +2,9 @@
 
 Canonical chapters: **42**
 
-Unique references in the master union: **1307**
+Unique references in the master union: **1303**
 
-Chapter reference blocks: **1317**
+Chapter reference blocks: **1313**
 
 Unresolved author–year citations: **0**
 
@@ -42,13 +42,13 @@ Unresolved author–year citations: **0**
 | Social Influence | 26 | 0 |
 | Culture, Personality, and Identity | 64 | 0 |
 | Persuasion | 30 | 0 |
-| Storytelling | 12 | 0 |
+| Storytelling | 11 | 0 |
 | Message Design | 16 | 0 |
-| Communication | 27 | 0 |
-| Connection {#connection-and-repair} | 45 | 0 |
+| Communication | 26 | 0 |
+| Connection {#connection-and-repair} | 44 | 0 |
 | Negotiation as Joint Decision Making {#negotiation-as-joint-decision-design} | 17 | 0 |
 | Distributive Negotiation {#preparing-and-claiming-value} | 16 | 0 |
-| Integrative Negotiation {#creating-value-across-differences} | 13 | 0 |
+| Integrative Negotiation {#creating-value-across-differences} | 12 | 0 |
 | Designing Better Agreements | 17 | 0 |
 | Behavior Design | 44 | 0 |
 | Choice Architecture | 37 | 0 |

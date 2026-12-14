@@ -14,9 +14,15 @@ aliases:
 > — Oscar Wilde, [*The Picture of Dorian Gray*](https://www.gutenberg.org/cache/epub/174/pg174-images.html), 1891, ch. IV
 :::
 
-You are choosing between online access and a more expensive print-plus-online subscription. Then a third offer appears: print alone at exactly the same price as print plus online. You would never buy it, yet the combined offer suddenly looks easier to justify.
+Suppose you want a subscription to *The Economist*. Which of these three offers would you take?
 
-The added option has changed no feature of the original two. It has made an easy comparison available, even though the real question remains whether you would use enough of the extra service to justify its cost. Similar shifts can occur when a first number starts a discussion or one favorable impression colors everything that follows. To make the judgment answer to your objective, you need to identify which comparison is doing the work.
+- Web only for US$59
+- Print only for US$125
+- Print plus web for US$125
+
+Write down your choice. Now cross out the print-only offer. If you did not choose it, would removing it change how attractive the combined subscription looks?
+
+The price and features of the remaining subscriptions are exactly as before. What disappears is an easy comparison. Similar shifts can occur when a first number starts a discussion or one favorable impression colors everything that follows. To judge a subscription on its merits, you still need to decide how much you would use the extra service.
 
 ::: {.callout-note .core-idea icon=false}
 ## Core Idea
@@ -41,11 +47,18 @@ The **attraction effect** occurs when adding an **asymmetrically dominated decoy
 
 The proposed mechanism is relative evaluation. A customer uncertain about the usefulness of print can easily see that print plus online offers more than print alone at the same price. That comparison may receive weight before the customer has decided whether either package is worth more than online access.
 
-Ariely (2008) reported a classroom demonstration using a subscription menu displayed on *Economist.com*. One group of 100 participants saw three options: web only for US$59, print only for US$125, and print plus web for US$125. Sixteen chose web only, nobody chose print only, and 84 chose print plus web. A different group of 100 saw the same menu without the print-only option. This time, 68 chose web only and 32 chose print plus web. The option nobody selected therefore changed the distribution of choices between the two remaining options.
+[]{#fig-subscription-decoy}
 
-![A reported classroom demonstration of the subscription decoy effect (Ariely, 2008). Separate groups of 100 participants saw the menus with and without the dominated print-only option.](../figures/economist-subscription-decoy.svg){#fig-subscription-decoy fig-alt="Two side-by-side subscription menus show reported choices in classroom groups of 100. With a print-only decoy priced at 125 dollars, 16 chose web only at 59 dollars, none chose print only at 125 dollars, and 84 chose print plus web at 125 dollars. Without the decoy, 68 chose web only and 32 chose print plus web."}
+Ariely (2008) reported a classroom demonstration using the subscription menu displayed on *Economist.com*. Two separate groups of 100 participants each saw one menu. In @tbl-subscription-menus, compare the number choosing print plus web when nobody chose print alone and when it was unavailable.
 
-@fig-subscription-decoy is memorable because the decoy received no choices, yet its removal changed what people selected. Huber et al. (1982) provide the experimental foundation for this attraction effect.
+| Subscription | Three offers | Two offers |
+| --- | ---: | ---: |
+| Web only (US$59) | 16 | 68 |
+| Print only (US$125) | 0 | Unavailable |
+| Print plus web (US$125) | 84 | 32 |
+: Choices by group, with 100 participants per menu (Ariely, 2008) {#tbl-subscription-menus}
+
+The share choosing print plus web was 52 percentage points higher in the group that saw the print-only offer. To attribute the difference to the menu, we need to know how people came to see one menu or the other. Huber et al. (1982) provide experimental evidence for the attraction effect.
 
 The easy comparison is also a boundary condition: an attraction effect need not survive when the advantage is harder to interpret. Frederick, Lee, and Baskin (2014) often failed to obtain attraction effects when people tasted products or saw attributes in pictures rather than comparing numerical ratings. Yang and Lynn (2014) likewise found much weaker effects with meaningful verbal or pictorial descriptions. Test the intended choice and presentation.
 
@@ -127,9 +140,11 @@ An anchor influences an estimate, a halo spreads an impression across attributes
 
 Imagine a team drawing up a shortlist for a job. Its members want to predict future performance, yet they also have to decide which applicants to consider and how to compare them. Three features of the selection process can shape those judgments.
 
-One committee member proposes that a strong candidate should have “about eight years” of experience. That number can anchor later discussion even if job analysis does not justify it. The first applicant is warm, confident, and from a prestigious firm; the global impression can spill into ratings of judgment, learning, and reliability. The shortlist then includes a clearly weaker candidate whose profile resembles the prestigious applicant, making that applicant look dominant relative to the remaining candidate.
+One committee member proposes that a strong candidate should have “about eight years” of experience. That number can anchor later discussion even if a study of the job would suggest a different requirement. The first applicant is warm, confident and from a prestigious firm. That impression can spill into ratings of judgment, learning and reliability.
 
-In this hypothetical case, the proposed experience requirement narrows the comparison, the favorable impression fills gaps in the evidence, and the weaker profile makes one candidate look especially strong. Trace each judgment to its source.
+Now suppose the committee has scores on just two work samples, analysis and writing. Higher scores are better on both. Applicant A scores **(9, 6)** and B scores **(6, 9)**. Which would you choose? Add C, who scores **(8, 5)**. A beats C on both tasks. B writes better than C but scores lower on analysis. C gives A a clear advantage in one comparison while leaving the trade-off between A and B unchanged.
+
+Does this make C a successful decoy? Randomly assign comparable decision makers to choose between A and B or among A, B and C. An attraction effect would mean that a larger share of **all** decision makers in the three-option group choose A than in the two-option group. Count anyone choosing C in the denominator. The scores tell us who dominates whom. We need the choices and an assessment of sampling uncertainty to judge the evidence for attraction.
 
 A structured process interrupts each pathway upstream. Define job outcomes and acceptable experience ranges before applications are discussed. Collect comparable work samples. Score evidence for each criterion independently before forming an overall judgment. Where a profile appears dominated on the agreed criteria, verify that judgment and ask whether removing it changes the comparison. Then compare the preferred candidate with an external performance standard, not merely with the designed shortlist.
 
@@ -137,17 +152,17 @@ A structured process interrupts each pathway upstream. Define job outcomes and a
 
 The hiring case shows why the correction must match the comparison. More careful adjustment cannot create an estimate independent of the anchor; more discussion of the candidate cannot supply a missing work sample. @tbl-14-1 matches the diagnosed problem to a practical change informed by research on debiasing (Larrick, 2004).
 
-| Observed effect | Context to examine | Process response |
+| Effect | What changed? | Independent check |
 | --- | --- | --- |
-| Anchoring | An estimate shifts toward an initial number or range | Generate an independent estimate before seeing the anchor |
-| Halo or horn effect | A global impression spills into ratings of particular attributes | Score criteria separately before discussion |
-| Attraction effect | Adding an asymmetrically dominated decoy increases preference for the target | Check the choice without the decoy and compare each option with an external standard |
-| Preference reversal | An ordering changes between joint and separate evaluation, or between choice, pricing, and matching | Compare responses under equivalent information; check the trade-off against the decision’s objective |
-: Observed comparison effects and checks on the decision process {#tbl-14-1}
+| Anchoring | An estimate moved toward an initial number. | Get an estimate from someone who has yet to see that number. |
+| Halo or horn | An overall impression influenced ratings of specific attributes. | Score the evidence for each criterion before discussion. |
+| Attraction | An asymmetrically dominated decoy increased preference for the target. | Remove the decoy and compare the remaining options with an external standard. |
+| Preference reversal | Rankings changed with joint or separate evaluation, choice, pricing or matching. | Hold information constant and compare the trade-off with the stated objective. |
+: Comparison effects and checks on judgment {#tbl-14-1}
 
 ## Practice Lab
 
-Choose one hiring, budgeting, pricing, or purchasing decision. Produce a **comparison audit** with three versions: an estimate collected before the proposed anchor is revealed, using a new case or an unexposed observer if you already know it; criterion-by-criterion ratings made before an overall impression; and the same choice menu with every dominated option removed. Report which judgments changed, which remained stable, and what external standard should govern the final comparison.
+Choose a hiring, budgeting, pricing or purchasing decision. Try one check from @tbl-14-1. Which judgment changed, if any? Explain what you learned and state the standard you would use to decide. Revisiting a menu you have already seen can prompt a useful question. To measure its effect on choice, how would you arrange the comparison?
 
 ## Take it forward
 

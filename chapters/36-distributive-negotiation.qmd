@@ -32,19 +32,19 @@ Know what you can do without the deal before deciding what to accept. That alter
 
 ## Learning goals
 
-- Produce a preparation sheet containing BATNA, reservation value, target, estimated ZOPA, standards, and learning questions.
+- Identify your best alternative to a negotiated agreement, set your reservation value and target, and estimate the zone of possible agreement.
 - Make or answer a first offer using independent analysis and a defensible rationale.
 - Conduct and audit a concession sequence from opening through close.
 
 ## 1. Prepare your alternative and target {#prepare-the-case-before-the-vocabulary}
 
-The five answers describe different parts of preparation. Start with the firm €8,000 offer: if this negotiation fails, you can accept it instead. That course of action is your **BATNA**, the best alternative to a negotiated agreement (Fisher et al., 2011).
+The five answers describe different parts of preparation. Start with the firm €8,000 offer. If this negotiation fails, you can accept it instead. That course of action is your **best alternative to a negotiated agreement (BATNA)** (Fisher et al., 2011).
 
 Your **reservation value** is the point at which a deal is as good as that alternative. With identical payment, timing, risk, and selling costs, it is €8,000. If the competing offer involves travel, uncertain payment, or other costs, account for those differences before comparing prices. A BATNA is an available course of action; its value in this negotiation must be assessed.
 
 Your **target**, or aspiration, is what you hope to obtain. It might be €9,800 if comparable sales and the car’s condition support that amount. The target guides your requests; the reservation value guards against accepting less than the alternative is worth.
 
-The buyer has an alternative and a reservation value too, although you may know little about them. When acceptable prices overlap, there is a **zone of possible agreement**, or **ZOPA**. We will calculate it below. In a negotiation involving several issues, that zone is a set of packages rather than a single price interval.
+The buyer has an alternative and a reservation value too, although you may know little about them. The set of terms that both parties would find at least as attractive as their alternatives is the **zone of possible agreement (ZOPA)**. We will calculate it below. When several issues are open, the zone can contain different packages of terms.
 
 A credible alternative is an important source of bargaining power because it makes refusal possible. It is not the only source: information, timing, authority, resources, and the rules of the negotiation also shape what each party can do.
 
@@ -54,7 +54,19 @@ The car example is simple because the alternative is another offer for the same 
 
 **A job in Copenhagen.** Suppose the alternative is to return home and live with your parents while continuing your search. After considering housing costs, independence, work experience, and the job itself, you judge that an annual salary of $17,500 would make taking the job equally attractive. Returning home is the BATNA; $17,500 is the salary threshold for this particular job. An alternative need not be another job offer to affect the terms you should accept.
 
-**Tom's two job opportunities.** Tom can work at McDonald's for $1,600 a month or remain unemployed. He prefers the job. He also values the training and benefits of an IT position at $500 a month more than those of the McDonald's job. An IT salary of $1,100 would therefore make him indifferent between the two packages. Now suppose another employer offers $2,500 a month with the same non-salary benefits as the first IT position. That offer becomes Tom's BATNA, and his reservation salary in the original negotiation rises to $2,500. A stronger alternative changes the threshold; merely feeling more confident does not.
+[]{#student-evening-rotation}
+
+**A job with evening calls.** Return to the student comparing [consulting and a sustainability start-up](02-structuring-a-decision.qmd#chapter-02-start). In [one version of her first month in consulting](22-deciding-for-a-better-life.qmd#ordinary-tuesday), she made it to three Tuesday dinners but spent two of them checking her phone. Go back to the week before she accepted, while both offers are open. What could she negotiate?
+
+> **Student.** I could cover some evenings if I knew which ones in advance. What needs to happen when a client calls late?
+>
+> **Manager.** Someone who knows the account must be available each Tuesday. Clients need a decision that evening.
+>
+> **Student.** Could the four of us rotate, with one person on call and a handoff before the others leave?
+
+Before offering anything in exchange, check whether all four people can handle the account and whether everyone can rely on the handoff. If they can, would she accept less pay for three protected Tuesdays a month? How much would the higher salary matter if it let her pay rent without borrowing? Work out what would make her indifferent to the start-up for each schedule. A change in the terms can change her reservation salary even if the other offer stays exactly the same.
+
+**Tom’s two job opportunities.** Tom can work at McDonald’s for $1,600 a month or remain unemployed. He prefers the job. He also values the training and benefits of an information technology position at $500 a month more than those of the McDonald’s job. A salary of $1,100 in the technology position would therefore make him indifferent between the two packages. Now suppose another employer offers $2,500 a month with the same non-salary benefits as the first technology position. That offer becomes Tom’s BATNA, and his reservation salary in the original negotiation rises to $2,500. A stronger alternative changes the threshold.
 
 **The dream house.** You value one house at up to $550,000 relative to staying where you are. A second house is worth up to $410,000 to you and is available for $350,000. Before reading on, decide the most you should pay for the first house, assuming comparable transaction costs and no other relevant differences.
 
@@ -89,11 +101,11 @@ These examples express differences in a common monetary measure. When important 
 
 ### Map the bargaining zone
 
-![A positive zone of possible agreement (ZOPA) exists when the buyer’s maximum exceeds the seller’s minimum; the overlap is the bargaining surplus. If the buyer’s maximum were below the seller’s minimum, tactics alone could not create agreement: the parties would need to add issues or walk away.](../figures/zopa.svg){#fig-zopa fig-alt="Number line showing seller reservation at 8,000 euros, buyer reservation at 10,000 euros, and a 2,000-euro zone between them." .phone-fit}
+In the used-car case, the seller has a firm €8,000 offer. Suppose the buyer would pay at most €10,000 and all other terms are equivalent. Use @fig-zopa to work out how much each party gains at a price of €9,000. What changes if the seller gets €9,200?
+
+![The zone of possible agreement (ZOPA) for the used car.](../figures/zopa.svg){#fig-zopa fig-alt="A number line shows the seller’s minimum of 8,000 euros, the buyer’s maximum of 10,000 euros and the 2,000-euro interval between them." .phone-fit}
 
 Every extra euro of price goes to the seller and comes from the buyer. While the other terms stay fixed, bargaining divides a given gain. This is the simplest case of **distributive negotiation**.
-
-@fig-zopa shows the bargaining zone in the used-car case, assuming all non-price terms are equivalent. The seller’s competing offer makes the reservation value €8,000. Suppose the buyer’s reservation value is €10,000: above that, the buyer prefers another option.
 
 Prices between €8,000 and €10,000 improve on both parties’ alternatives. At either endpoint one party is indifferent. The €9,000 midpoint leaves each side €1,000 better off. That calculation tells the seller what an even split would mean *if* the buyer’s limit were known. At the table the seller still has to estimate it.
 
@@ -125,7 +137,7 @@ The two shares add to the total bargaining surplus. These comparisons assume the
 :::
 ::::
 
-A positive surplus means mutually beneficial prices exist. If the seller instead requires €12,000 and the buyer will pay at most €10,000, there is no acceptable price overlap. Another issue might change that calculation, but pressure alone cannot make an inferior deal worthwhile.
+Now suppose the seller requires €12,000 and the buyer will pay at most €10,000. Can you find a price both would accept? The two limits leave no overlap. If the parties cannot add an issue that changes the calculation, each can do better by walking away than by accepting the other’s limit.
 
 ### Prepare your own side before approaching the table {#the-negotiation-before-the-negotiation}
 
@@ -138,18 +150,9 @@ Improve the alternative while it is still possible to do so: seek another buyer,
 
 []{#a-complete-preparation-test}
 
-Before entering the room, use @tbl-31-preparation-test to identify **both** sides’ alternatives, possible trades, and unresolved questions. Each answer should inform a decision about how to bargain:
+[]{#tbl-31-preparation-test}
 
-| Domain | Decision to make before bargaining |
-| --- | --- |
-| Alternatives | What are each side's BATNA and current reservation value? How could ours improve, and how might theirs change over time? |
-| Surplus | Is a positive ZOPA plausible? What facts support that estimate, and what would falsify it? |
-| Aspiration | What is our ambitious but defensible target? What objective standard supports it? |
-| Unknowns | Which facts, constraints, stakeholders, and approvals do we need to learn? What question could reveal each one? |
-| Issues and priorities | Which issues matter to each side, how strongly, and where might priorities differ? |
-| Trades and forecasts | What can be exchanged across issues? Where do predictions differ enough for a contingent term? |
-| Process | Who decides, in what sequence, by what deadline, and how will agreement be documented and implemented? |
-: Preparation as a set of decisions rather than a list of wishes {#tbl-31-preparation-test}
+Use the [buyer’s and supplier’s questions in Chapter 35](35-negotiation-as-joint-decision-making.qmd#tbl-bilateral-preparation) to prepare both sides of your case. Where might priorities differ enough to permit a trade? Which facts could change the deal, who can confirm them and who can approve the terms? Write down your answers in the [negotiation worksheet in Appendix F](../appendices/appendix-c-portable-course-tools.qmd#tool-negotiation-preparation).
 
 Prepare at least one tough question you would prefer not to hear, then answer it truthfully without surrendering private information. For example, a job candidate asked about current pay can say, “I prefer to discuss the responsibilities and compensation for this role. What range have you budgeted?” That states a boundary and asks a relevant question; it does not invent a competing offer or misrepresent current salary. Also prepare one question whose answer could make you abandon your favored strategy. That second question protects preparation from becoming confirmation bias.
 
@@ -227,31 +230,24 @@ Emphasizing the studio's possible benefit still requires care: a favorable descr
 
 []{#fig-first-offer-information-matrix}
 
-If you have reliable information about alternatives and a defensible range, an opening number can give the discussion a reference point. If you know little about the other party’s constraints, ask questions before choosing a number that could reveal your own uncertainty. When both sides have sound information, use the standard and outside options to explain the proposed range. Opening creates leverage and discloses something about how you reached your estimate.
+A first offer can give the discussion a reference point. It also reveals something about how you reached your estimate. In @tbl-31-first-offer-matrix, choose the row for your knowledge of alternatives and comparable deals, then the column for the other party’s likely knowledge. These are practical starting points. If you cannot judge how well either side is informed, investigate before committing.
 
-Use @tbl-31-first-offer-matrix to pair each possible opening strategy with the risk you need to test. These are conservative preparation heuristics:
+| Your information | Counterpart well informed | Counterpart poorly informed |
+| --- | --- | --- |
+| Strong | Consider opening with a defensible number. An extreme demand could end the discussion. | Explain the standard behind your offer. Exploiting an information gap can cost you trust. |
+| Weak | Ask for their reasoning first. An early offer may give away more than necessary. | Research comparable deals. An arbitrary figure could steer both parties. |
+: Choosing whether to make the first offer {#tbl-31-first-offer-matrix}
 
-| Your information | Counterpart's information | Default move | Main risk to test |
-| --- | --- | --- | --- |
-| Good | Good | Consider opening first. | Credibility or chilling from an extreme offer. |
-| Weak | Good | Invite or learn before opening. | Revealing ignorance and anchoring below a defensible target. |
-| Good | Weak | A first offer can anchor, but use a defensible standard. | Exploitation, relationship cost, or an uninformed impasse. |
-| Weak | Weak | Research first; if forced, use a provisional, justified range. | An arbitrary number becoming the conversation's center. |
-: A first-offer decision heuristic when each side’s information can be assessed {#tbl-31-first-offer-matrix}
+Return to the car. A seller can say, “Comparable sales, adjusted for the recent service, support my asking price.” Use @tbl-31-1 to decide which sales you would need to see before naming a price. Which figure depends on information the buyer alone may have?
 
-If you cannot assess your information or the counterpart’s, ask and investigate before committing.
-
-A rationale gives the counterpart something to examine. “Comparable sales, adjusted for the recent service, put my asking price at €9,800” is more informative than a bare demand. Use accurate comparisons that the counterpart can check. Keep the distinctions in @tbl-31-1 explicit: an opening offer aims to shape the discussion, while the reservation value determines when agreement is no better than walking away.
-
-
-| Concept | Question |
+| Term | The seller’s preparation |
 | --- | --- |
-| BATNA | What will I actually do if no agreement is reached? |
-| Reservation value | At what point is an agreement as good as the BATNA? |
-| Target | What ambitious but defensible outcome am I pursuing? |
-| Opening offer | What anchor can I justify with standards and information? |
-| Estimated ZOPA | Where might both parties prefer agreement to their alternatives? |
-: The alternatives, thresholds, and offers to prepare before bargaining {#tbl-31-1}
+| BATNA | Accept the firm €8,000 offer. Check when it expires. |
+| Reservation value | €8,000 if timing, costs and risks are identical. What would change that calculation? |
+| Target | Aim for €9,800 if the car’s condition and comparable sales support it. |
+| Opening offer | What price would you ask, and which comparison would justify it to the buyer? |
+| Estimated ZOPA | If the buyer can pay up to €10,000, the interval is €8,000 to €10,000. What does the buyer’s next best option suggest about that upper limit? |
+: Preparing to sell the used car when the buyer’s limit is uncertain {#tbl-31-1}
 
 ### Precise offers and range offers {#precise-and-range-offers}
 
@@ -259,16 +255,13 @@ How a number is expressed can communicate how it was formed. Precise offers can 
 
 Precision can also reflect a seller's willingness to trade price for speed. In millions of online bargaining interactions, Backus and colleagues (2019) found that listings at multiples of $100 received lower offers but attracted offers sooner and were more likely to sell than nearby precise listings. The authors interpret round-number asking prices as signals of willingness to cut the price to sell sooner. A seller's preferred price format depends partly on the cost of waiting.
 
-A **range offer** supplies two anchors. The distinction in @tbl-negotiation-range-offers matters more than merely using a range. Suppose a caterer would otherwise ask $100 per person; the examples follow the offer types studied by Ames and Mason (2015).
+[]{#tbl-negotiation-range-offers}
 
-| Offer form | Caterer's proposal | What changes relative to $100? |
-| --- | --- | --- |
-| Point offer | $100 | One reference point |
-| Backdown range | $80–$100 | Adds a less ambitious endpoint |
-| Bracketing range | $90–$110 | Places endpoints on either side |
-| Bolstering range | $100–$120 | Extends from the original request in the more ambitious direction |
-| Higher point offer | $120 | Raises the demand without offering a range |
-: Different ways to express an opening proposal {#tbl-negotiation-range-offers}
+A **range offer** supplies two anchors. Suppose a caterer would otherwise ask $100 per person. Compare each proposal in @fig-offer-ranges with the $100 point offer. Which ones leave the customer room to suggest a lower price than the caterer originally had in mind? The examples follow the offer types studied by Ames and Mason (2015).
+
+![Five illustrative catering offers in dollars per person.](../figures/offer-ranges.svg){#fig-offer-ranges fig-alt="The original point offer is $100. The backdown range runs from $80 to $100, the bracketing range from $90 to $110, and the bolstering range from $100 to $120. The higher point offer is $120." .phone-fit}
+
+A **backdown range** of $80 to $100 adds a lower endpoint. A **bracketing range** of $90 to $110 extends in both directions. A **bolstering range** of $100 to $120 keeps the original request as its lower endpoint. Compare that last proposal with simply asking $120.
 
 Across the authors' studies, some bolstering ranges improved economic outcomes without the relational costs of a comparable increase in a single demand. A backdown range can instead advertise willingness to concede. The authors identified widths of roughly 5%–25% as conventional in their settings and found limited additional benefits from much wider ranges. An already extreme demand does not become persuasive by extending it into a range. For a buyer, the more ambitious direction is toward a lower price.
 
@@ -321,9 +314,31 @@ A late request for an extra benefit changes the package you have just evaluated.
 
 ## Practice Lab
 
-Run the used-car negotiation in pairs. Before speaking, each side submits a preparation sheet with BATNA, reservation value, target, estimated counterpart limit, evidence, opening decision, and planned questions. Record every offer, concession, condition, pause, and justification. Afterward, calculate each party's surplus; mark where an anchor changed an estimate; and evaluate economic outcome, information quality, relationship, ethics, and implementation separately.
+Try a fresh used-car sale in pairs. In this fictional exercise both parties have seen comparable cars sell for €11,000 to €13,000. The car has passed inspection. Payment and collection are the same under all options, and neither side faces additional costs. Choose a role before reading further. Read only your own card until the debrief. In print, have a third person distribute the two cards separately.
 
-Use the same debrief for a real-estate exercise: compare the settlement with each role's confidential reservation value, rather than ranking negotiators by sale price alone. Identify one assumption you revised, one question you failed to ask, and one concession that obtained nothing in return. Revisit your opening decision in light of what you knew at the time.
+::: {.callout-note icon=false collapse=true}
+## Seller’s private role
+
+A dealer has made a firm offer of €10,800, available until tomorrow. You would like €12,600. Work out your minimum, estimate the buyer’s limit, and decide whether to name a price first. What could you ask to check your estimate?
+:::
+
+::: {.callout-note icon=false collapse=true}
+## Buyer’s private role
+
+You can buy an equally good car for €12,200 until tomorrow. You would like to pay €11,200 for this one. Work out your maximum, estimate the seller’s limit, and decide whether to name a price first. What could you ask to check your estimate?
+:::
+
+Record your estimates privately. Negotiate, keeping a record of each offer, concession, condition, pause, and reason. If you are working alone, read one card and prepare a response to an opening at the end of the comparable range least favorable to you.
+
+::: {.callout-tip icon=false collapse=true}
+## Debrief after bargaining
+
+Reveal the two alternatives and compare them with your initial estimates. The seller can get €10,800 elsewhere and the buyer can pay €12,200 elsewhere. That leaves €1,400 to divide. At your settlement price, how much did the seller receive above €10,800, and how much did the buyer save below €12,200? If you walked away, which belief or constraint prevented agreement?
+
+At what point did you change your estimate of the other side’s limit? Identify the evidence for that change. If the opening number itself did most of the work, try answering again from your original preparation.
+:::
+
+Use the same debrief for a real-estate exercise. Compare the settlement with each role’s confidential reservation value. Evaluate the economic result, information exchanged, relationship, ethics, and implementation separately. Identify one question you failed to ask and one concession that obtained nothing in return.
 
 ## Take it forward
 

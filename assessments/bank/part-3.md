@@ -233,8 +233,8 @@ A writer opens social media whenever a paragraph becomes difficult. Which plan s
 - Count the total number of open tabs at bedtime. | Later measurement does not supply the immediate replacement.
 
 ## C21.05 | near-miss | medium | analyze | 21
-A slot-machine player interprets a near miss as evidence of improving skill. Which comparison best tests that interpretation?
-+ Compare subsequent win rates after near misses and clear losses under the same game rules. | The interpretation predicts an improvement in future success, not merely greater motivation.
+A player thinks a near miss on a slot machine predicts a higher chance of winning on the next spin. A fixed-length record logs every spin under the same game rules. Which comparison best tests that prediction?
++ Compare win rates on spins following near misses and clear losses. | Comparing what happens immediately after each kind of loss tests the prediction. Any difference would still need an explanation before attributing it to skill.
 - Compare the reported urge to continue after near misses and clear losses. | Motivation to continue does not establish greater skill or better odds.
 - Compare reported enjoyment after near misses and successful spins. | Enjoyment does not test whether a near miss predicts future success.
 - Compare time spent watching near-miss and clear-loss displays. | Attention to a display does not establish improved performance.
@@ -349,7 +349,7 @@ With linear utility and an annual discount factor of 0.9, compare a certain €7
 + The delayed lottery; its discounted expected value is €72. | 0.9×(0.8×100) = 72, above 70.
 - The certain payment; the lottery is worth €64 today. | This applies the 0.8 probability twice and omits discounting.
 - The delayed lottery; its discounted expected value is €90. | This ignores the 20% chance of no payment.
-- The certain payment; the lottery is worth €8 today. | This uses the 10% discount rate as the weight instead of the 0.9 discount factor.
+- The certain payment; the lottery is worth €8 today. | This multiplies the expected €80 by the fraction removed, 0.1. The amount retained is 0.9 × €80 = €72.
 - The options tie; discounting cancels the probability. | Probability and discounting both enter multiplicatively.
 
 ## P03.10 | positive-mean-and-experience | hard | analyze | 16,18

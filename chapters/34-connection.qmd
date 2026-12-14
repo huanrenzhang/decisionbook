@@ -15,11 +15,13 @@ aliases:
 > — Fred Rogers, [*The World According to Mister Rogers*](https://www.fredrogersinstitute.org/resources/reflections-on-fred-rogers-healing-power-of-presence), 2003, p. 93
 :::
 
-A project manager receives a colleague’s section after the client deadline and writes, “This is unacceptable. We need to discuss your reliability.” The colleague replies, “You never told me the client changed the date.”
+Imagine a different version of the [missed deadline in Chapter 33](33-communication.qmd#begin-with-a-failed-email). The manager receives a colleague’s section on Friday and copies the client team on this reply.
 
-The manager checks the email thread. The new date was discussed with the client, but the colleague was never copied in. There is still a delivery problem to solve, and now there is an unfair accusation to repair. Explaining the original intention will not do both jobs.
+> The client moved the deadline from Friday to Wednesday. Your section is two days late. This is unacceptable. We need to discuss your reliability.
 
-What should the manager say first? Imagine being the colleague. You need the right date for your work, but you also need the people who heard the accusation to learn why it was unfair. Fixing the schedule answers only one of those concerns.
+The colleague replies privately, “You never told me the client changed the date.” The manager checks the email thread. Everyone on the client team saw the change, but nobody sent it to the colleague in operations.
+
+What should the manager say first? Write a sentence to the colleague and one to the people who received the accusation. Would fixing the schedule alone give either audience what it needs?
 
 ::: {.callout-note .core-idea icon=false}
 ## Core Idea
@@ -56,18 +58,20 @@ In the project exchange, the colleague must defend both a factual account and a 
 
 ### Ask questions that reveal what matters {#diagnose-the-conversation-before-answering-it}
 
-The manager still needs a delivery plan, while the colleague needs the accusation about reliability corrected. Moving straight to scheduling may look efficient to the manager and dismissive to the colleague; discussing only the hurt leaves the work unresolved. The first task is to identify what kind of response the conversation needs at this moment. The same sentence can carry at least three kinds of need. A **practical** conversation asks what to do. An **emotional** conversation asks for recognition, regulation, or company. A **social or identity** conversation asks what the event says about respect, belonging, competence, fairness, or the relationship (Duhigg, 2024; Stone et al., 2010). These are practical prompts for listening, not three experimentally established kinds of conversation. The layers in @tbl-29-conversation-layer connect possible needs to opening questions. Advice can miss a request for understanding, while recognition alone can leave an urgent problem unresolved.
+The manager needs a delivery plan. The colleague wants an accusation corrected. Moving straight to scheduling may look efficient to one person and dismissive to the other. How can we tell what kind of help the speaker wants?
 
-| Conversation layer | What the speaker may need | A useful opening question | Common mismatch |
-| --- | --- | --- | --- |
-| Practical | Options, information, decision, next step. | “Would it help to think through what to do?” | Solving before the problem is understood. |
-| Emotional | Validation, containment, companionship. | “Do you want me to listen, or help you think?” | Advice that implies the feeling is a defect. |
-| Social or identity | Dignity, respect, belonging, role clarity. | “What did this seem to say about you or the relationship?” | Debating facts while the person experiences disrespect. |
-: Three conversations can occupy the same words {#tbl-29-conversation-layer}
+Imagine hearing “I can’t keep doing this.” For each reply in @tbl-29-conversation-layer, decide what the listener assumes the speaker needs. How could the speaker correct that assumption?
+
+| Possible reply | What the speaker might say next |
+| --- | --- |
+| “Shall we work out a better way to pass on changes?” | “We can do that later. I’m still upset about that email.” |
+| “Would you like me to listen for a while?” | “I need the client team to hear what happened.” |
+| “Are you worried they’ll question your work?” | “They know me well. I need help getting the next section in on time.” |
+: Three possible exchanges after the same opening {#tbl-29-conversation-layer}
 
 []{#fig-conversation-needs-map}
 
-“I can’t keep doing this” could express any of these needs, so ask what kind of help is useful now rather than choosing a response from the words alone. A conversation may move between layers as the answer changes.
+The first reply offers **practical** help, the second offers **emotional** support and the third explores a **social or identity** concern about standing. These are prompts for listening (Duhigg, 2024; Stone et al., 2010). They offer no formal test for classifying a conversation. Several needs can arise together or change as people talk.
 
 ::: {.callout-note .media-example .predict-first icon=false}
 ## Watch for the mismatch
@@ -79,61 +83,24 @@ The manager still needs a delivery plan, while the colleague needs the accusatio
 
 The manager cannot identify the colleague’s immediate need by deciding privately which conversation to have. A question gives the colleague a voice in that decision. Huang and colleagues (2017) tested another benefit in online conversations between people getting acquainted. Instructing one partner to ask more rather than fewer questions increased the other partner’s reported liking and perceived responsiveness. Building on the answer matters more than pursuing a quota.
 
-Use the answer to decide what to ask next. The ladder in @tbl-29-1 moves from what happened to why it mattered:
+[]{#tbl-29-1}
 
-| Level | Example question |
+Let the answer guide the next question. If the speaker hesitates, check whether they want to explore what the event meant or stay with the immediate task.
+
+In the project exchange, “What happened?” opens the sequence of events. “What did my message imply to you?” opens its meaning. The second question is useful only if the manager is prepared to hear an answer that changes the account.
+
+Verification may take several turns. Suppose the manager paraphrases, “You were upset because the date changed.” The colleague corrects this: “Changes happen. I was upset that you questioned my reliability before checking whether I knew.” A useful next response incorporates the correction and checks the stakes: “You feel unfairly blamed, and you are concerned that others may now doubt your work. You want that accusation corrected. Have I understood what matters?” The colleague can confirm this or explain what is still missing.
+
+
+Suppose the manager responds to the correction with one of the questions in @tbl-29-question-patterns. Rewrite one so that the colleague’s answer could change what the manager does.
+
+| Follow-up | What would the colleague have to do to answer? |
 | --- | --- |
-| Facts or events | What happened? |
-| Experience | Which moment stays with you? |
-| Meaning | What did that mean to you? |
-| Emotion | What did you feel then? |
-| Values or needs | What mattered, or what did you need? |
-: A question ladder {#tbl-29-1}
+| “Why didn’t you check the deadline yourself?” | Defend a missed check before establishing how changes are communicated |
+| “Don’t you think we should just move on?” | Disagree with the manager to keep the accusation on the agenda |
+: Two ways a question can close down discussion {#tbl-29-question-patterns}
 
-Depth does not mean forcing intimacy. It means allowing the conversation to move beyond labels into experience, meaning, emotion, values, needs, or identity when appropriate. Follow the last answer rather than reciting a prepared list. Ask for specificity, label emotion tentatively, invite correction, and move only one level deeper at a time.
-
-In the project exchange, “What happened?” opens the sequence of events; “What did my message imply to you?” opens its meaning. The second question is useful only if the manager is prepared to hear an answer that changes the account.
-
-Kardas and colleagues (2022) found that people overestimated the awkwardness of conversations and underestimated the connection they would feel, especially when discussing deeper topics. Participants also reported wanting more intimacy than their typical conversations with strangers provided. Underestimating the other person's interest helped keep conversations shallow. Choosing small talk can therefore reflect a pessimistic forecast about one's partner rather than a preference for distance. Preface a personal question with control: “May I ask something a little more personal? It is completely fine to pass.”
-
-Closeness depends on more than question depth. In a structured experiment, gradually escalating **reciprocal** self-disclosure produced greater immediate feelings of closeness between strangers than comparable small-talk tasks (Aron et al., 1997). In ongoing relationships, disclosure was more closely connected to intimacy when the partner was experienced as understanding, validating, and caring (Laurenceau et al., 1998). Disclose at an appropriate pace, notice whether the other person reciprocates voluntarily, and respond to what was entrusted rather than treating vulnerability as a technique.
-
-[]{#find-depth-in-an-ordinary-opening}
-
-The same responsiveness can turn an ordinary opening into a meaningful conversation. “What do you do?” may produce a job title; “What part of the work matters most to you?” invites a value or experience. @tbl-34-deeper-questions offers openings across familiar topics. Choose one that fits the setting, then let the answer determine the next turn.
-
-| Starting topic | A more revealing invitation |
-| --- | --- |
-| Home and belonging | “Where have you felt most at home, and what made it feel that way?” |
-| Work and study | “How did you choose this path? What would you like to change about it?” |
-| Relationships | “Who has influenced you most? When did you last feel really understood?” |
-| Personal history | “What experience changed how you see yourself?” |
-| Interests and skills | “What are you good at but do not enjoy? What do you enjoy even though you are still learning?” |
-| Joy and everyday life | “What made you laugh recently? What would your best ordinary day include?” |
-| Pride and gratitude | “What choice are you proud of? Who or what are you especially grateful for?” |
-| Regret and the future | “What would you do differently? What would you like people to remember about you in twenty years?” |
-| Current passions | “What are you excited about or celebrating? What book, activity, or idea has caught your attention?” |
-: Ordinary topics can lead to experience, emotion, and values {#tbl-34-deeper-questions}
-
-For example, a fictional interview might move from “Why did you become a teacher?” to “Who encouraged you?” The answer may reveal a relationship that mattered more than the career itself. If the speaker mentions a painful separation, continuing with increasingly personal questions may feel intrusive. Ask whether they want to say more, or return to how that person influenced their teaching. Curiosity needs room for the speaker to choose the boundary.
-
-The patterns in @tbl-29-question-patterns adapt Brooks's (2025) practitioner framework to distinguish questions that invite an answer from those that corner the listener or ignore what they have said:
-
-| Pattern | What goes wrong | Better move |
-| --- | --- | --- |
-| Boomerasking | Ask, then immediately answer your own question; the interest appears performative. | Disclose directly, then ask a real follow-up. |
-| Gotcha question | The question is designed to expose or corner. | State the concern and invite an explanation. |
-| Repeated question | Re-asking signals disbelief or ignores the answer. | Paraphrase the answer and identify what remains unclear. |
-| Agenda-laden question | Only one acceptable answer is implied. | Use neutral wording and acknowledge your own interest. |
-: Questions should make updating possible {#tbl-29-question-patterns}
-
-Follow a point the other person has made rather than searching for the next question on a list. If the colleague says, “I felt you had already decided I was unreliable,” ask what in the message conveyed that verdict.
-
-[]{#test-the-social-forecast}
-
-The obstacle to connection can arise before a conversation begins. Epley and Schroeder (2014) randomly assigned commuters to connect with a stranger, remain disconnected, or commute as usual. People expected more enjoyment from solitude, but participants assigned to connect reported a more positive experience, without the predicted loss of productivity. Boothby and colleagues (2018) documented a related **liking gap**: after conversations, people tended to underestimate how much their partners liked them. When the situation is appropriate, test a small prediction—say hello, ask one genuine follow-up question, or invite later contact—and compare the anticipated with the experienced result.
-
-Avoidance can preserve the original prediction: a conversation that never happens supplies no evidence about how it would have gone. When contact is safe and welcome, do not let an untested pessimistic forecast make the decision by itself. Leave the other person an easy way to decline.
+In Brooks’s (2025) practitioner framework, the first can work as a **gotcha question** and the second as an **agenda-laden question**. Repeating a question after it has been answered can also signal disbelief. Asking a question mainly to supply your own answer is sometimes called **boomerasking**. Try acknowledging the correction first. “I questioned your reliability in front of the team. What would help set the record straight?”
 
 ### Listen and check your understanding {#replace-mind-reading-with-verified-understanding}
 
@@ -147,7 +114,6 @@ Use the [ask–listen–reflect–verify routine](33-communication.qmd#ask-rathe
 
 Think back to [Yu opening channels for the floodwaters](21-habits-wanting-and-self-control.qmd#yu-and-the-flood). In conversation, the useful “channel” is a chance to express a concern and discover that someone has understood it. A person may argue about the schedule while leaving the hurt of being unfairly judged unspoken. A quick “Calm down; let's just fix the schedule” can leave the colleague defending the same point again. If the accusation has not been acknowledged, another explanation of the deadline still misses what hurts. Begin by making room for the account: “What about my message affected you most?”
 
-Verification may take several turns. Suppose the manager paraphrases, “You were upset because the date changed.” The colleague corrects this: “Changes happen. I was upset that you questioned my reliability before checking whether I knew.” A useful next response incorporates the correction and checks the stakes: “You feel unfairly blamed, and you are concerned that others may now doubt your work. You want that accusation corrected. Have I understood what matters?” The colleague can confirm this or explain what is still missing.
 
 Reflect **the event, its felt impact, and the concern or need at stake**, using your own words. Offer an emotion label as something the speaker can correct: “It sounds as though you felt humiliated—is that right?” The check matters more than reproducing the original sentences. Being able to state the concern accurately gives both people a clearer basis for deciding what should happen next.
 
@@ -192,7 +158,7 @@ Listening to the colleague's humiliation may leave the manager feeling upset too
 
 Singer and colleagues (2004) compared brain activity when volunteers received a painful stimulus with activity when a signal indicated that their partner was receiving one. Some regions, including anterior insula and parts of anterior cingulate cortex, responded in both conditions; other responses were specific to receiving pain. The overlap supports a partial sharing of affective processing. It does not mean that the observer literally receives the same pain, that one region produces all empathy, or that feeling another's distress automatically produces helping.
 
-The response to suffering can also change with practice. In Klimecki and colleagues' (2014) study, one group of women first trained in sharing others' emotions and then in cultivating compassionate concern; a comparison group trained memory. After empathy training, distressing videos elicited more negative feeling. Following compassion training, negative feeling fell and positive feeling rose, alongside changes in measured brain activity. Because compassion always followed empathy in this group, the comparison does not cleanly separate training content from order. Nor did fMRI measure dopamine release or establish a treatment for burnout.
+In Klimecki and colleagues’ (2014) study, one group of women first trained in sharing others’ emotions and then in cultivating compassionate concern. A comparison group trained memory. After empathy training, distressing videos elicited more negative feeling. Following compassion training, negative feeling fell and positive feeling rose, alongside changes in brain activity measured with functional magnetic resonance imaging. Because compassion always followed empathy in this group, the comparison cannot cleanly separate training content from order. The brain scans did not measure dopamine release, and the study did not test a treatment for burnout.
 
 Helping requires a separate behavioral test. Weng and colleagues (2013) randomly assigned adults to two weeks of compassion practice or cognitive reappraisal training. Of 56 completers, fifteen were excluded from the behavioral analysis because they did not believe the task involved real partners. Among the remaining 41 participants, the compassion group spent more of its own money to redistribute funds after an unfair allocation. The finding is suggestive, but excluding participants after randomization can compromise the original comparison.
 
@@ -201,21 +167,11 @@ For the manager, the practical task is to stay engaged enough to learn what happ
 
 ### Listen for the layer beneath the words
 
-The manager sees a late section and wants to prevent another missed deadline. The colleague hears a judgment about reliability and wants the accusation corrected. Treating either account as the whole problem would leave the other concern unanswered. Start by separating the event, your own felt impact, and your interpretation. @tbl-29-2 is a self-check before listening: it helps identify which parts of your account the other person needs an opportunity to correct.
+[]{#tbl-29-2}
 
-| Layer | Meaning | Question |
-| --- | --- | --- |
-| What | Perceived situation, event, issue, task, or context | What is happening? |
-| How | Bodily feeling, emotion, affect, impulse, anticipated feeling | How does it land in me? |
-| Why | Interpretation, appraisal, attribution, perceived intent, prediction | Why did I feel that way? |
-| Who | Value, need, identity, dignity, status, belonging, competence, autonomy | What self-relevant concern is touched? |
-| When | History, habit, culture, prior experience, learned expectation | Where did I learn to see or feel it this way? |
-| Action | Automatic reaction or mindful response | What do I do next? |
-: Separate your reaction before checking the other person’s experience {#tbl-29-2}
+Read the manager’s first account. “The section arrived on Friday, after the client’s deadline. I felt exposed in front of the client. I thought I couldn’t rely on my colleague.” Underline what the colleague could correct. Which part could both check against the email record?
 
-In the project case, the event is a late section, the manager’s feeling is exposure to the client, and the first interpretation is unreliability. The colleague’s concern is being judged for information they never received. Separating these elements makes two corrections possible: revise the attribution and repair the handoff process.
-
-Choose the prompts that expose an uncertainty in your account, rather than asking the colleague to work through every category.
+The colleague can explain how the change in dates went unnoticed. The manager can withdraw the accusation and still ask how to prevent the next missed deadline. If earlier experiences or professional identity matter to the exchange, try the [Layered Listening prompts in Appendix F](../appendices/appendix-c-portable-course-tools.qmd#tool-layered-listening).
 
 ### Building connection through validation and shared experiences {#validation-creates-understanding-expansion-creates-growth}
 
@@ -257,17 +213,17 @@ Speaking honestly also requires deciding what private information the conversati
 
 Honesty is complicated because people often use kindness as a reason to avoid truth. White lies can protect feelings, but they can also be paternalistic or prevent learning. People often underestimate others’ desire for honest feedback and overpredict how badly honest conversations will go (Levine & Cohen, 2018; Levine et al., 2020). In professional contexts, avoiding necessary feedback may feel kind in the moment but unfair in the long run.
 
-The alternatives in @tbl-34-honesty-styles show how attempts to protect a relationship can withhold useful information or deliver it in a damaging form.
+After checking the email thread, the manager has a choice. Which response in @tbl-34-honesty-styles gives the colleague both a fact to examine and room to correct the account?
 
-| Response to a problem | What it offers and what it can cost |
+| Response | What the colleague hears |
 | --- | --- |
-| Nice silence | Avoids immediate discomfort but leaves the other person unaware of a concern. |
-| Protective white lie | Offers reassurance by distorting the account; it can prevent an informed choice or useful learning. |
-| Brutal honesty | States a concern through contempt or a character verdict, making the message harder to examine. |
-| Warm honesty | Expresses care, identifies a specific problem, invites the other account, and seeks a workable change. |
-: Four responses when truth feels uncomfortable {#tbl-34-honesty-styles}
+| A | The manager drops the subject. |
+| B | “It’s fine. The delay made no difference to anyone.” |
+| C | “We missed the deadline because you’re unreliable.” |
+| D | “Your section came in on Friday. I should have checked who received the new date before I questioned your reliability. How did you first learn it had changed?” |
+: Four possible responses to a missed deadline, assuming the delay caused extra work {#tbl-34-honesty-styles}
 
-Useful feedback identifies behavior the recipient can examine and change. Instead of “You are unreliable,” the manager can begin, “The section arrived after the client deadline; I had not checked whether you received the revised date.” This makes the event discussable without turning it into a character judgment.
+A illustrates **nice silence**. B offers a **protective white lie** that conceals the cost of the delay. C illustrates what people sometimes defend as **brutal honesty**, though the accusation outruns the facts. D attempts **warm honesty**. The manager owns a mistake and leaves space for the colleague’s account. How could the manager correct the accusation in front of everyone who saw it?
 
 A specific observation can still contain an inference. “You interrupted Anna twice” is easier to verify than “You made her feel unimportant.” If the impact on Anna matters, ask her rather than presenting your interpretation as her experience.
 
@@ -276,14 +232,14 @@ Admitting uncertainty or a mistake can make this exchange more credible when it 
 
 []{#conflict-is-a-cycle-across-three-realities}
 
-Bradford and Robin (2021) distinguish three realities in an interaction: the actor's intent, observable behavior, and the recipient's experienced impact. @tbl-34-three-realities shows who has direct access to each. The distinction explains how both people can describe the same exchange sincerely while talking about different parts of it.
+Bradford and Robin (2021) distinguish the actor’s intent, observable behavior and the recipient’s experience of the impact. In @tbl-34-three-realities, two colleagues disagree about a last-minute agenda change. Which part of the account could a record settle? What can each person learn only by asking the other?
 
-| Reality | Whose knowledge is needed? | In an agenda dispute |
+| Aspect | Account | Who can check it? |
 | --- | --- | --- |
-| Intent: needs, motives, and circumstances behind an action | The actor can explain what they were trying to do. | “I changed the agenda to address the client's new concern.” |
-| Behavior: words and actions available to both | Both can compare their observations or a record. | “The agenda changed after the preparation material had been sent.” |
-| Impact: feelings, interpretations, and consequences for the recipient | The recipient can describe how the action affected them. | “I felt frustrated because my preparation no longer fitted the meeting.” |
-: Three realities in the same interaction {#tbl-34-three-realities}
+| Intent | “I wanted to address a new client concern.” | Ask the person who changed the agenda. |
+| Behavior | “The agenda changed after the materials went out.” | Both can compare the messages and dates. |
+| Impact | “I felt frustrated because I had prepared the wrong items.” | Ask the person who prepared. |
+: Three perspectives on the same agenda change {#tbl-34-three-realities}
 
 A sharp reply can become the next action in the exchange. The manager may hear defiance while the colleague is responding to an accusation made without the revised date. Each knows something about their own intention and effects they experienced. The other person can hear the words and ask about the rest (Bradford & Robin, 2021; Stone et al., 2010).
 
@@ -293,15 +249,11 @@ A sharp reply can become the next action in the exchange. The manager may hear d
 
 Imagine a tennis net separating your knowledge of an interaction from the other person's private experience. **Stay on your side of the net** by describing what you observed and how it affected you. Ask about the other person's motives instead of announcing them. “You changed the agenda because you do not respect my time” crosses the net: it treats a possible explanation as known intent. “I feel that you do not respect me” makes the same attribution despite beginning with “I feel.”
 
-A useful opening follows five moves: **care, observation, impact, inquiry, and request**. For example: “I want us to prepare well together. The agenda changed after I had prepared the original items. I felt frustrated because I lost preparation time. What was happening on your side? Could we agree on changes by noon, or flag an urgent exception?” The statements and questions in @tbl-29-net keep the two kinds of knowledge distinct.
+[]{#tbl-29-net}
 
-| My side: state | Beyond the net: ask |
-| --- | --- |
-| Behavior: “The agenda changed after I prepared.” | Intent: “What was happening on your side?” |
-| Impact: “My preparation no longer fitted the meeting.” | Motive or priority: “What mattered to you at that moment?” |
-| Feeling and need: “I felt frustrated; I need notice to prepare.” | Experience: “How did my response land?” |
-| Request: “Could we decide changes by noon?” | Agreement: “What arrangement could work for both of us?” |
-: State your observations and experience; ask about the other person's {#tbl-29-net}
+Try an opening that expresses **care**, states an **observation** and its **impact**, then makes room for **inquiry** and a **request**.
+
+> I want us to prepare well together. The agenda changed after I had prepared the original items. I felt frustrated because I lost preparation time. What was happening on your side? Could we agree on changes by noon, or flag an urgent exception?
 
 This boundary works in both directions. The person who changed the agenda can explain their intention but must ask how the change affected the colleague. Good intentions do not cancel an experienced cost, and a painful impact does not by itself establish a hostile intention. Staying on your side still permits a firm limit: “I can prepare the new item for tomorrow; I cannot present it accurately in ten minutes.”
 
@@ -319,15 +271,15 @@ Early discussion is useful when the other person can respond constructively. Whe
 
 Once the manager has checked the thread, the fictional exchange can develop as follows.
 
-> **Manager.** Your section arrived after the client’s revised deadline. When did you learn the date had changed?
+> **Manager.** I checked the thread. I hadn’t sent you the new deadline. When did you first learn it had changed?
 >
-> **Colleague.** From your message about my reliability. I had worked to the date I was given.
+> **Colleague.** From your message about my reliability. I’d worked to the date I was given.
 >
-> **Manager.** I found the revised date in my exchange with the client. I hadn’t sent it to you. Calling your work unreliable was unfair. I’ll correct what I said and put the current date in the shared schedule.
+> **Manager.** I called your work unreliable in front of the client team. That was unfair. I’ll correct it with them today. What else do we need to put right?
 >
 > **Colleague.** Let’s also check which version each of us has when the client makes a change.
 
-The crucial turn comes when the manager learns how the colleague discovered the new date. The very message that questioned the colleague’s reliability was also the first notice of the change. Recording future dates can prevent a repeat. Who else heard the accusation and needs to hear the correction?
+The message that blamed the colleague for missing Wednesday’s deadline was also her first notice of it. Recording dates can help prevent a repeat. The client team still has the manager’s original account of this delay.
 
 []{#fig-conversation-repair}
 
@@ -338,7 +290,9 @@ Explaining “I only wanted to protect the deadline” leaves the colleague’s 
 Which parts of an apology make that response credible? Lewicki and colleagues (2016) gave participants a scenario in which an accountant had submitted an incorrect tax return, then varied the apology’s components. An explanation combined with acknowledgment of responsibility and an offer of repair was rated more effective than a combination of regret, a declaration of repentance, and a request for forgiveness. The finding concerned evaluations of a hypothetical apology, not demonstrated reconciliation. Other work also finds that the fit between an apology and the recipient matters (Fehr & Gelfand, 2010). For this manager, the practical question is what acknowledgment and repair would address the actual harm.
 
 
-“I’m sorry if you were offended” leaves the disputed action and responsibility unclear. The manager’s apology can instead identify the actual mistake: “I called your reliability into question before checking whether I had sent you the revised date. I had not, and the accusation was unfair. I am sorry. I will correct that account with the client team, and from now on we will record deadline changes in the shared plan and confirm who has received them.”
+“I’m sorry if you were offended” leaves the action and responsibility unclear. The manager can tell the colleague, “I’m sorry I questioned your reliability before checking who received the change.” A correction to the original recipients serves a different purpose.
+
+> I told you that the late section raised a question about our colleague’s reliability. I was wrong. I received the revised date and failed to pass it on to operations. She delivered on Friday, the date she was given. From now on I’ll send date changes to the operations lead and obtain confirmation of what the team can deliver.
 
 The colleague may still want time, an explanation, or a stronger safeguard. Forgiveness and reconciliation are separate decisions; an apology does not entitle the speaker to either. What can be checked is the promised correction and whether the next deadline change reaches the people responsible for it.
 
@@ -359,7 +313,7 @@ What does the evidence show? Toussaint et al. (2015) collect research and theory
 
 The manager and colleague may agree that the accusation was unfair while still disagreeing about how the next handoff should work. Suppressing that disagreement could preserve a calm meeting and an unreliable process. Pursuing it as another contest over competence could undo the repair. They need a way to test competing accounts while keeping each other able to contribute.
 
-Suppose the manager proposes a shared calendar and the colleague asks for an acknowledgment each time a date changes. One wants a single place to look. The other worries about a change nobody sees. Each proposal protects something the other person may also care about. Asking what failure each has in mind gives them a way to disagree without questioning each other’s commitment.
+Suppose the manager proposes a shared calendar and the colleague asks for an acknowledgment each time a date changes. One wants a single place to look. The other worries about a change nobody sees. The plan in the correction above asks for confirmation. What would help a third person who joins the project later find the current date? Asking what failure each has in mind can reveal a reason to do both.
 
 Expectations can discourage even a manageable disagreement. Across three experiments with U.S. adults, Wald and colleagues (2024) found that people underestimated how positively conversations about potentially divisive topics would unfold, especially with someone who disagreed. Participants underestimated the common ground that could emerge. The finding gives a reason to test a pessimistic forecast in a suitable setting, while the practices here help keep that test constructive.
 
@@ -370,6 +324,8 @@ Personal experience can also preserve respect across moral disagreement. Kubin a
 Before answering an argument, reflect it in terms the other person recognizes. In the project case: “You want the correction recorded because the original accusation could affect how others judge your work.” This identifies a concern that another explanation of the deadline would miss.
 
 Then examine the evidence together and state what remains in disagreement. Respect makes the discussion possible; it does not require equal weight for claims with unequal support.
+
+A relationship can also help someone discover information that no close friend has. Imagine looking for work. A friend you see every week listens after a disappointing interview. An acquaintance from a course mentions a vacancy in a field none of your friends works in. That **weak tie** is useful here because it connects two circles with different information. A close friend who worked in that field could provide the same bridge.
 
 []{#networks-and-opportunity}
 
@@ -400,6 +356,22 @@ These practices become especially consequential in negotiation. Parties need eno
 
 ## Practice Lab
 
+To practice the missed-deadline conversation, go to [Lab 3](#warm-honesty-practice). The first two labs ask how accurately we predict what another person will welcome in a conversation.
+
+[]{#test-the-social-forecast}
+
+The obstacle to connection can arise before a conversation begins. Epley and Schroeder (2014) randomly assigned commuters to connect with a stranger, remain disconnected, or commute as usual. People expected more enjoyment from solitude, but participants assigned to connect reported a more positive experience, without the predicted loss of productivity. Boothby and colleagues (2018) documented a related **liking gap**: after conversations, people tended to underestimate how much their partners liked them. When the situation is appropriate, test a small prediction—say hello, ask one genuine follow-up question, or invite later contact—and compare the anticipated with the experienced result.
+
+Avoidance can preserve the original prediction: a conversation that never happens supplies no evidence about how it would have gone. When contact is safe and welcome, do not let an untested pessimistic forecast make the decision by itself. Leave the other person an easy way to decline.
+
+Kardas and colleagues (2022) found that people overestimated the awkwardness of conversations and underestimated the connection they would feel, especially when discussing deeper topics. Participants also reported wanting more intimacy than their typical conversations with strangers provided. Underestimating the other person's interest helped keep conversations shallow. Choosing small talk can therefore reflect a pessimistic forecast about one's partner rather than a preference for distance. Preface a personal question with control: “May I ask something a little more personal? It is completely fine to pass.”
+
+Closeness depends on more than question depth. In a structured experiment, gradually escalating **reciprocal** self-disclosure produced greater immediate feelings of closeness between strangers than comparable small-talk tasks (Aron et al., 1997). In ongoing relationships, disclosure was more closely connected to intimacy when the partner was experienced as understanding, validating, and caring (Laurenceau et al., 1998). Disclose at an appropriate pace, notice whether the other person reciprocates voluntarily, and respond to what was entrusted rather than treating vulnerability as a technique.
+
+[]{#find-depth-in-an-ordinary-opening}
+
+The same responsiveness can turn an ordinary opening into a meaningful conversation. “What do you do?” may produce a job title. “What part of the work matters most to you?” invites a value or experience.
+
 ### Lab 1: Predict and experience a conversation — 10 minutes
 
 Work with a partner. During the first minute, privately predict enjoyment, awkwardness, and connection on scales from 0 to 10. Choose a topic you are comfortable discussing: a choice you are proud of, a challenge you faced, a moment of support or feeling understood, an experience that changed how you see yourself, or a time you felt deeply moved or close to tears. Either person can pass or choose a less personal topic.
@@ -410,9 +382,32 @@ Debrief: Which prediction was furthest off? What did the partner do that affecte
 
 ### Lab 2: Practice depth and responsiveness — 14 minutes
 
-Take two seven-minute turns, exchanging speaker and listener roles. Choose a new partner if possible. In the first three minutes of each turn, converse naturally about a meaningful but safe topic. In the next four minutes, ask permission to go one level deeper and ask two or three follow-up questions about meaning or emotion. Paraphrase the account, invite a correction, and revise until the speaker recognizes what mattered. The speaker identifies one response that made them feel understood and one that could improve.
+Take two seven-minute turns, exchanging speaker and listener roles. Choose a new partner if possible. In the first three minutes of each turn, start with an everyday question, such as “What made you laugh recently?” Let the answer guide your follow-up. If a sensitive subject comes up, ask whether the speaker wants to continue or change topics. Either partner can switch topics at any time.
+
+::: {.callout-tip icon=false collapse=true}
+## Other ways to open the conversation
+
+Choose one invitation from @tbl-34-deeper-questions that fits the setting. If a partner mentions an unexpected influence on their choice of career, for instance, ask about that person before introducing another topic.
+
+| Starting topic | A more revealing invitation |
+| --- | --- |
+| Home and belonging | “Where have you felt most at home, and what made it feel that way?” |
+| Work and study | “How did you choose this path? What would you like to change about it?” |
+| Relationships | “Who has influenced you most? When did you last feel really understood?” |
+| Personal history | “What experience changed how you see yourself?” |
+| Interests and skills | “What are you good at but do not enjoy? What do you enjoy even though you are still learning?” |
+| Joy and everyday life | “What made you laugh recently? What would your best ordinary day include?” |
+| Pride and gratitude | “What choice are you proud of? Who or what are you especially grateful for?” |
+| Regret and the future | “What would you do differently? What would you like people to remember about you in twenty years?” |
+| Current passions | “What are you excited about or celebrating? What book, activity, or idea has caught your attention?” |
+: Ordinary topics can lead to experience, emotion, and values {#tbl-34-deeper-questions}
+:::
+
+In the next four minutes, ask permission to explore what the experience meant or how it felt. Ask two or three follow-up questions if welcome. Paraphrase the account, invite a correction and revise until the speaker recognizes what mattered. The speaker identifies one response that made them feel understood and one that could improve.
 
 Before and after the exercise, rate enjoyment, awkwardness, and connection from 0 to 10. Debrief which question changed the depth, which response showed that the answer was heard, and when curiosity felt welcome or intrusive. Compare experiences with Lab 1 without treating the difference as an experimental effect: partners, topics, practice, and order may all differ.
+
+[]{#warm-honesty-practice}
 
 ### Lab 3: Warm honesty and repair — 15 minutes
 
@@ -576,10 +571,6 @@ Niiya, Y. (2016). Does a favor request increase liking toward the requester? The
 :::
 
 ::: {.reference}
-Rogers, C. R., & Roethlisberger, F. J. (1952). Barriers and gateways to communication. *Harvard Business Review, 30*(4), 46–52. https://digicoll.lib.berkeley.edu/record/70979/files/irla0191.pdf
-:::
-
-::: {.reference}
 Rose, A. J. (2002). Co-rumination in the friendships of girls and boys. Child Development, 73(6), 1830–1843.
 :::
 
@@ -626,3 +617,7 @@ Zhao, X., & Epley, N. (2021). Insufficiently complimentary? Underestimating the 
 ::: {.reference}
 Zhao, X., & Epley, N. (2022). Surprisingly happy to have helped: Underestimating prosociality creates a misplaced barrier to asking for help. Psychological Science, 33(10), 1708–1731.
 :::
+
+## Further reading {#further-reading-34}
+
+Rogers, C. R., & Roethlisberger, F. J. (1952). [Barriers and gateways to communication](https://digicoll.lib.berkeley.edu/record/70979/files/irla0191.pdf). *Harvard Business Review, 30*(4), 46–52.

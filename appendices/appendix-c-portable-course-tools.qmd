@@ -10,18 +10,15 @@ You can recognize a bias after a decision and still repeat it next time. When th
 
 The worksheets are teaching adaptations of the evidence and decision principles developed in the chapters. Their particular layouts and combinations are not independently validated interventions. Follow the chapter links for the underlying studies, and evaluate a proposed change by what it helps you notice or accomplish.
 
-The [writing routine in Chapter 39](../chapters/39-behavior-design.qmd#tbl-writing-routine-test) shows what a completed test of a change looks like. The [bike company’s production record in Chapter 41](../chapters/41-decision-hygiene.qmd#production-decision-record) shows what to preserve so a forecast can be checked later.
+The [writing routine in Chapter 39](../chapters/39-behavior-design.qmd#tbl-writing-routine-test) shows how to plan a test before collecting results. The [bike company’s production record in Chapter 41](../chapters/41-decision-hygiene.qmd#production-decision-record) shows what to preserve so a forecast can be checked later.
 
 ## Choose a tool {#choose-a-tool-in-thirty-seconds}
 
-What do you need to do next? If a decision is still open, start a [Decision Journal](#tool-one-page-decision-journal) while you can still record your reasons. If you already know the outcome, use the [Decision Audit Studio](#tool-decision-audit-studio) to review the choice. If you have identified a particular difficulty, go to the corresponding task in the [tool directory](#twelve-canonical-tools). The labels in @tbl-tool-levels indicate how much work each tool involves and what you should have when you finish.
+[]{#tbl-tool-levels}
 
-| Level | Use it for | Expected output |
-| --- | --- | --- |
-| **Quick check** | A low-stakes, reversible decision with one visible weakness | A five-minute diagnosis and one next action |
-| **Core tool** | A consequential or repeated task that needs a reusable record | One completed page or map |
-| **Specialized extension** | A specific question left unresolved by a core tool | An additional check or exercise |
-: Scale the tool to the decision rather than the number of available frameworks {#tbl-tool-levels}
+If a decision is still open, start a [Decision Journal](#tool-one-page-decision-journal) while you can still record your reasons. If you already know the outcome, use the [Decision Audit Studio](#tool-decision-audit-studio) to review the choice. For a particular difficulty, go to the corresponding task in the [tool directory](#twelve-canonical-tools).
+
+For a low-stakes, reversible choice, try a **quick check**. Spend five minutes finding one weakness and choosing one action. A **core tool** gives you a page or map to reuse when a decision matters or recurs. Add a **specialized extension** when a specific question remains open.
 
 ## Twelve core tools {#twelve-canonical-tools}
 
@@ -38,7 +35,7 @@ In @tbl-canonical-tools, start with the task in the first column, follow the too
 | Compare risky alternatives | [Risky-Choice Audit](#tool-risky-choice-audit) | Outcomes, probabilities, values, reference point, and affordable loss |
 | Diagnose strategic dependence | [Strategic Interdependence Map](#tool-strategic-interdependence-map) | Players, options, payoffs, information, timing, and rule change |
 | Redesign repeated behavior | [Behavior Redesign Canvas](#tool-behavior-redesign-canvas) | Target action, bottleneck, prompt, friction change, feedback, and recovery |
-| Check mutual understanding | [Verified Understanding Loop](#tool-verified-understanding-loop) | Interpretation, reflection, correction, and agreed next action |
+| Check mutual understanding | [Verified Understanding Loop](#tool-verified-understanding-loop) | A corrected account the speaker recognizes, including any disagreement |
 | Prepare a joint decision | [Negotiation Preparation](#tool-negotiation-preparation) | Alternatives, reservation values, priorities, uncertainty, and authority |
 | Redesign an organizational decision | [Structured Judgment Pipeline](#tool-structured-judgment-pipeline) | Decomposed judgments, independent estimates, challenge, record, and review |
 
@@ -57,25 +54,58 @@ Preserve a decision before its outcome with the journal, or examine an earlier d
 
 [Core tool]{.tool-level}
 
-Use one entry for a consequential, uncertain, repeated, contested, or difficult-to-reverse decision. Complete **Before choosing** before the result is knowable. At the review trigger, append **After the outcome** without rewriting the original. Definitions and evidence are in [Chapter 41](../chapters/41-decision-hygiene.qmd#what-a-decision-journal-is).
+For a short entry, copy these three lines into your own notes. Keep the review separate until its date arrives.
 
-Use the same seven labels in @tbl-portable-decision-journal at both moments. Read across each row: the entry after the outcome must answer the question recorded before choosing, so hindsight cannot silently replace the original reasoning.
+- **Date, owner and choice** ____ . The best alternative is ____ .
+- **Before choosing** I expect ____ by ____ . I would change my choice if ____ . I want to protect ____ .
+- **Review on** ____ . We observed ____ . We still cannot tell ____ . Next time we will ____ because ____ .
 
-| Learning loop | Before choosing — freeze | After the outcome — append; do not overwrite |
+For a consequential, uncertain, contested or recurring decision, copy @tbl-portable-decision-journal. Complete the middle column before you can know the outcome. At review, append an answer beside each original entry. [Chapter 41](../chapters/41-decision-hygiene.qmd#what-a-decision-journal-is) shows how a dated record can change what a team learns.
+
+| Field | Before choosing | At review |
 | --- | --- | --- |
-| **1. Decision and execution** | Entry ID, time stamp, owner, deadline, scope, and exact decision. | What was implemented, when, and with what deviations or delayed effects? |
-| **2. Alternatives and opportunity cost** | Serious options, best feasible alternative forgone, and excluded options. | Was an important option missing? What is known—and still unknowable—about the forgone paths? |
-| **3. Evidence and reference class** | Sources, base rate or comparable cases, missing evidence, and fact–estimate–assumption labels. | Which evidence proved diagnostic, weak, misleading, missing, or unresolved? What new evidence arrived? |
-| **4. Predictions and assumptions** | Resolvable forecasts with horizons, probabilities or ranges, and load-bearing assumptions and causal rationale. | Resolve the same forecasts. Which assumptions were supported, failed, or remain untested? Score calibration across comparable entries where useful. |
-| **5. Values and stakeholders** | Criteria, priorities, affected people, protected constraints, and trade-offs. | Evaluate the same criteria and people. What was misweighted, neglected, or legitimately changed? |
-| **6. Context, incentives, dissent, and tools** | Affect, pressure, incentives, roles, conflicts, strongest contrary view, and model or AI advice with follow-or-override reasons. | Which influence, dissenting concern, or tool output mattered? Was reliance or override calibrated to demonstrated value? |
-| **7. Choice, thresholds, and learning rule** | Choice and reason, implementation owner, review trigger, evidence to collect, and continue–stop–scale–revise thresholds. | Were the process and thresholds followed? Rate process and outcome separately. State what should change, what should not, and the next test or review. |
+| 1. Decision and execution | Who chooses what by when? ____ | What actually happened, and when? ____ |
+| 2. Alternatives and opportunity cost | Which option would I give up? ____ | What can I establish about the alternatives? ____ |
+| 3. Evidence and reference class | Which sources and comparable cases inform me? ____ | What evidence changed my view? ____ |
+| 4. Predictions and assumptions | What do I expect by when, and with what probability? ____ | Which forecasts and assumptions held up? ____ |
+| 5. Values and stakeholders | Whose interests and rights matter here? ____ | Whose interests did I overlook? ____ |
+| 6. Context, dissent and tools | What pressure, objection or advice could change my choice? ____ | What influenced me, and was it reliable? ____ |
+| 7. Choice and review rule | What will I do, and what would make me reconsider? ____ | Did I follow the rule, and what should change? ____ |
+: A dated decision and its review {#tbl-portable-decision-journal}
 
-: A decision journal that compares the original reasoning with the later outcome. {#tbl-portable-decision-journal}
+Give the record an identifier and date. Distinguish facts, estimates and assumptions. Record the strongest objection, any priorities you will protect, the person responsible for implementation and the thresholds for continuing, revising, expanding or stopping. Note which advice you followed or overrode and why.
 
-Remember the rhythm: **freeze → compare → update**. A concern noticed only afterward is useful evidence, but label it “not anticipated” rather than rewriting the original reasoning.
+At review, preserve the original entry. Mark a new concern “not anticipated” and leave unresolved forecasts open. Judge process and outcome separately. Use a series of comparable forecasts to assess calibration.
 
 Keep access and retention proportionate to the stakes. Keep any required minutes, approvals, and professional records alongside the journal.
+:::
+
+
+[]{#feedback-pilot-review}
+
+**Would you expand the feedback pilot?** A university teacher is considering an AI tool for written feedback. In an earlier test of 20 assignments, editing time averaged 12 minutes without the tool and 8 with it. Four drafts needed major corrections. The teacher then tried the tool in one course for four weeks.
+
+Before the pilot, the teacher set a target for time and two conditions for expansion. A confirmed privacy breach would stop the pilot immediately. None was reported. Compare the three results in @tbl-feedback-pilot-review with the earlier commitments. Which result, if any, rules out extending the tool to all courses?
+
+| Measure | Agreed target or condition | Result |
+| --- | --- | ---: |
+| Mean editing time | Below 9 minutes | 8.5 minutes |
+| Drafts needing major correction | At most 10% | 8% |
+| Students rating the feedback helpful | At least 70% | 62% |
+: Hypothetical four-week pilot covering 100 assignments. The record omits the number of student respondents. {#tbl-feedback-pilot-review}
+
+::: {.callout-note icon=false collapse=true}
+## Compare your decision with the teacher’s journal
+
+**Keep the test limited.** The reported helpfulness rating fell short of the teacher’s threshold. Without a response count, the teacher also has little basis for judging how many students the rating represents.
+
+1. **Decision and execution.** By September 15 the teacher had to decide whether to keep the current process, add teaching-assistant time, test the tool or adopt it in all courses. The pilot ran for four weeks in one course as planned.
+2. **Alternatives and opportunity cost.** Additional teaching-assistant time was the best alternative. The teacher never observed what that option would have achieved.
+3. **Evidence and reference class.** The twelve-minute comparison came from the earlier test. How long the same 100 assignments would have taken without the tool remains unknown.
+4. **Predictions and assumptions.** The teacher gave a 60% chance to meeting the editing target, a 70% chance to meeting the helpfulness threshold and a 15% chance to exceeding the correction limit. Only the first event occurred. Errors that escaped review remain unmeasured.
+5. **Values and stakeholders.** Speed mattered alongside accuracy, privacy, student trust and a genuine choice to decline. The pilot did not measure trust or whether students felt free to decline.
+6. **Context, dissent and tools.** Instructors hoped to save time. A colleague might worry that checking drafts would consume the savings. The pilot did not time verification separately.
+7. **Choice and review rule.** After 100 assignments the teacher decided against expansion. Before another test, explain the tool to students, measure trust and freedom to decline, record verification time and set the next review date.
 :::
 
 []{#tool-decision-audit-studio}
@@ -87,10 +117,35 @@ Keep access and retention proportionate to the stakes. Keep any required minutes
 
 **Part 1 — capture the story.** In five sentences, state the decision, choice, why it seemed right at the time, what happened, and how good the decision now seems on a 1–7 scale.
 
-**Part 2 — expose the process.** Reconstruct alternatives, predictions, valuation, opportunity cost, context or state, and intended feedback. Identify the weakest link. Rate process quality and outcome quality separately. Finish: “The weakest link was ___ because ___. Process quality: __/7. Outcome quality: __/7. Next time I will improve it by ___.”
+**Part 2 — check the story.** Before looking at the record, ask what you noticed, believed, valued and gave up at the time. Then choose the most consequential claim in your account. Test it with the questions below.
 
-Use the difference between your two ratings to identify what the outcome alone would have hidden. A good result may conceal a weak process, while a disappointing result may follow a reasonable choice.
+- Did I record this reason before the choice or first think of it after the outcome?
+- Could the same reason justify the option I rejected?
+- If the outcome had reversed, what story would I now tell?
+- What fact would make my explanation less likely?
+- Which comparable attempts are missing, and how did they turn out?
+- Who benefits if this becomes the official account?
+
+Rate the process and outcome separately on the same 1–7 scale. Which part of the decision would you improve even if the outcome had been different?
 :::
+
+In @tbl-portable-retrospective-audit, mark each answer *remembered*, *documented* or *uncertain*. Where a record exists, give its date or location. Choose one repair for the weakest part of the process.
+
+| Question | Status and evidence | Possible repair |
+| --- | --- | --- |
+| Which alternatives were feasible? | ____ | Negotiate an option or try a pilot. |
+| What did I predict under each option? | ____ | Check base rates and look for contrary evidence. |
+| What mattered, and to whom? | ____ | Name the trade-off and the rights to protect. |
+| What was the best alternative forgone? | ____ | Compare it explicitly before committing. |
+| Which cue, emotion, incentive or constraint mattered? | ____ | Change the timing, order or setting. |
+| What did I plan to learn, and when? | ____ | Date the forecast and schedule its review. |
+: Checking a later account against the record {#tbl-portable-retrospective-audit}
+
+[]{#choose-the-next-check}
+
+[]{#tbl-portable-next-move}
+
+Choose one next step. **Notice** what escaped attention. **Test** a prediction against a rival account. **Ask** the person whose perspective is missing. **Design** a change to the setting. Or **learn** from comparing the original forecast with the result. Finish the sentence “Before the next decision, I will ____ because ____ . The person who could supply the missing evidence is ____ .”
 
 []{#tool-attention-audit}
 
@@ -235,9 +290,13 @@ The habit studies in [Chapter 21](../chapters/21-habits-wanting-and-self-control
 
 [Core tool]{.tool-level}
 
-Choose one mild, repeated behavior. Reconstruct **cue → impulse → action → outcome**, using *impulse* to mean readiness to act even when it was not consciously noticed. Record what the action accomplished in the moment.
+Choose a mild everyday behavior. Copy the five lines and complete them for one test. [Chapter 39](../chapters/39-behavior-design.qmd#tbl-writing-routine-test) illustrates the comparison.
 
-Specify one feasible replacement and one change to the setting that would help it occur. Decide what you will record for a week, when you will review it, and how you will resume after a lapse. The output is the old routine, the proposed change, and a measure of whether it helped the person's own goal.
+1. **Define the behavior.** When ____ happens, I want to ____ . Currently I ____ instead.
+2. **Diagnose the bottleneck.** The cue is ____ . The immediate benefit of the current response is ____ . The main obstacle is ____ .
+3. **Redesign the decisive point.** I will change ____ and keep ____ the same.
+4. **Measure.** At present ____ . During ____ I expect ____ . I will record both whether I act ____ and whether it helps ____ .
+5. **Review.** On ____ I will keep, revise or stop the change according to ____ . If I miss a day I will ____ . I will stop early if ____ .
 :::
 
 ::: {.callout-note .urge-surf .tool .tool-quick icon=false}
@@ -262,12 +321,16 @@ Before drafting, state who the audience is, what they currently believe, what co
 For a short message, use **AND–BUT–THEREFORE**: establish the audience's reasonable expectation, show the obstacle or observation that disrupts it, and make clear what is at stake. Let the resulting question lead to the proposed response. The logic should read naturally; the message need not display the labels. For a fuller message, **STORY** means Shared reality, Trouble, Opportunity, Reasons to believe, and Yes to a specific decision. Make the action feasible and the uncertainty visible.
 :::
 
+[]{#tool-layered-listening}
+
 ::: {.callout-note .layered-listening .tool .tool-quick icon=false}
 ## Layered Listening
 
 [Quick check]{.tool-level}
 
-Begin with what happened, then ask what it meant to the speaker. Explore feelings, history, or relationships when they are relevant and the person welcomes the question. Check what is wanted from the conversation: understanding, advice, a decision, repair, or a commitment.
+Begin with the event, your reaction and the interpretation you put on it. Where did you learn to expect that response? Did the exchange touch your sense of competence, status, autonomy or belonging? Notice what you feel inclined to do and choose how to respond.
+
+Check your account with the speaker. “What happened from your point of view?” Then ask what it meant to them. If they welcome a more personal question, you might ask, “Has something like this happened before?” or “What felt most at stake for you?” Let them decide how much to share. Check whether they want understanding, advice, a decision, repair or a commitment.
 :::
 
 []{#tool-verified-understanding-loop}
@@ -304,16 +367,20 @@ Begin with Negotiation Preparation to establish what would make an agreement wor
 
 Use @tbl-tactic-diagnostic to separate what a bargaining move may be trying to signal from the evidence you need before responding.
 
-| Move | What it may be trying to signal or produce | Disciplined response |
+| Move | Possible signal | Response |
 | --- | --- | --- |
-| Flinch or visible shock | Your proposal is unreasonable | Return to standards and ask for the basis of the reaction. |
-| Nibble | A late, small request will be conceded because both sides want closure | Reopen the package and link any addition to a reciprocal change. |
-| Limited authority | An absent approver prevents movement | Verify the mandate and make any proposal conditional on approval of the whole package. |
-| Good cop / bad cop | Pressure followed by relief should accelerate concession | Treat the roles as one process; slow down and ask for constraints and proposals in writing. |
-| Exploding offer or deadline | Delay will destroy the opportunity | Verify what changes at the deadline, compare the BATNA, and request enough time for informed review. |
-| Take it or leave it | The stated term is final | Test credibility without bargaining against yourself; compare the complete offer with the BATNA. |
-| Bogey—falsely presenting a low-priority issue as crucial—false scarcity, or a fake bottom line | A priority or constraint is more important or fixed than it is | Ask for evidence, use conditional packages, and verify claims where possible. Deliberate deception remains unethical even when tactically common. |
-: A diagnostic response to common bargaining tactics. {#tbl-tactic-diagnostic}
+| Flinch | Your proposal is unreasonable. | Ask which standard it violates. |
+| Nibble | A small late request will pass. | Reopen the package and ask for a reciprocal change. |
+| Limited authority | Someone else must approve. | Verify the mandate and condition the whole deal on approval. |
+| Good cop / bad cop | Relief from pressure should prompt a concession. | Pause and ask both parties for written proposals. |
+| Exploding offer | Delay will cost you the deal. | Check what changes at the deadline and request time for review. |
+| Take it or leave it | The terms are final. | Test that claim and compare the offer with your BATNA. |
+| Bogey | A minor issue is presented as vital. | Compare packages that trade it for another priority. |
+| False scarcity | Supply is said to be running out. | Check availability independently. |
+| Fabricated bottom line | A claimed limit supposedly rules out agreement. | Ask what sets the limit and test a conditional offer. |
+: Checking a bargaining move before responding {#tbl-tactic-diagnostic}
+
+A deadline or limit can be genuine. Verify what you can before inferring intent. Deliberately misleading the other party about priorities, scarcity or a limit remains unethical.
 :::
 
 ::: {.callout-note .mediation-arbitration .tool .tool-extension icon=false}
@@ -338,12 +405,21 @@ If the disagreement concerns a future event, consider a contingent term with a c
 
 Use the Structured Judgment Pipeline to organize a group decision. Add the choice-architecture audit or AI-use record when the design involves those features. For a new AI-supported workflow, use the [AI Decision Canvas](#tool-ai-decision-canvas); use the ethical audit to examine who is affected.
 
+[]{#tool-choice-architecture-audit}
+
 ::: {.callout-note .choice-architecture-audit .tool .tool-extension icon=false}
 ## Choice-Architecture Audit
 
 [Specialized extension]{.tool-level}
 
-Trace one real path: objective → menu → understanding → action → feedback. Mark the options, order, categories, default, mapping, friction, timing, social information, and exit. Write the mechanism as a testable sentence: “Changing ___ should affect ___ because ___.” Compare a nudge with a boost, incentive, mandate, or structural change. Check purpose, welfare, evidence, transparency, exit, and distribution of burden.
+Trace one person’s path from the opening menu through action, feedback and exit. Mark the options, order, categories, defaults, mapping between options and outcomes, effort, timing and social information. Complete “Changing ____ should affect ____ because ____ .” Compare that change with teaching a skill, changing incentives, setting a rule or removing a structural barrier.
+
+- Whose objective does the design serve? Would those affected endorse it after an informed review?
+- What evidence supports the proposed mechanism? Is the strength of the influence proportionate to the problem, stakes, evidence and rights involved?
+- Can people understand the designer’s role and the feature that influences them? Would it still work if people had ample time, understood it and paid attention?
+- How much effort does refusing, switching or correcting a choice take? Where preferences differ, would active choice serve people better than a default?
+- Who benefits, who bears the burden and what protects vulnerable groups?
+- Who monitors the consequences, hears challenges and can remove a harmful feature?
 :::
 
 []{#tool-structured-judgment-pipeline}
@@ -358,6 +434,20 @@ Define the decision, its owner, and the people affected. Break the judgment into
 Compare estimates and the reasons behind them, then examine the strongest objection. Record the decision, trade-offs, implementation responsibility, and conditions for reconsidering it. Set a review date and an outcome that can be checked. Use fewer steps when the stakes and complexity are low.
 :::
 
+The hiring panel in [Chapter 41](../chapters/41-decision-hygiene.qmd#proportionate-decision-process) could clarify an ambiguous task before adding more judges. In @tbl-judgment-safeguards, choose the row closest to your difficulty. What could the more demanding response change, and would that justify its cost?
+
+| Difficulty | First check | Stronger response when warranted |
+| --- | --- | --- |
+| Inconsistent judges | Audit common cases and anchor scores to examples. | Use multiple judges, check calibration and compare predictions with a model. |
+| Overconfident plan | Consult comparable cases and give a range. | Test sensitivity and several setbacks occurring together. Run a premortem. |
+| Costly or irreversible error | Compare reversible options and exit costs. | Stage the commitment with safeguards and stopping rules. |
+| Hierarchy or conformity | Record independent views before the senior person speaks. | Invite anonymous concerns or an independent challenge. |
+| Remembering a forecast differently | Date the forecast and its review. | Score forecasts across comparable decisions. |
+| Inconsistent predictions | Compare with a transparent statistical rule. | Validate a model and monitor fairness and drift. |
+| Uncritical reliance on AI | Form an independent view and verify the advice. | Audit subgroup errors and provide independent human review and a way to challenge decisions. |
+| Excess bureaucracy | Keep checks tied to a known failure. | Remove low-value controls and preserve justified discretion. |
+: Choosing safeguards for a repeated judgment {#tbl-judgment-safeguards}
+
 []{#ai-use-record}
 
 ::: {.callout-note .ai-use-record .tool .tool-extension icon=false}
@@ -365,15 +455,15 @@ Compare estimates and the reasons behind them, then examine the strongest object
 
 [Specialized extension]{.tool-level}
 
-Use this extension when a model materially informs a consequential decision:
+[]{#tbl-portable-ai-use-record}
 
-1. **Task and tool:** task delegated; tool, model, or rule; version or access date; and reason for use.
-2. **Inputs and boundaries:** material inputs and sources, missing information, and privacy, consent, or use restrictions.
-3. **Output and reliance:** material output; what was followed, modified, or rejected; and why.
-4. **Independent checks:** fact and source verification, baseline or independent human comparison, uncertainty and subgroup checks where relevant, and strongest contrary evidence.
-5. **Authority and correction:** decision owner, affected people, exception or appeal, monitoring signal, review date, and who can pause or reverse the use.
+Use the [Chapter 42 canvas](../chapters/42-deciding-with-data-and-ai.qmd#ai-decision-canvas) to plan a pilot. For a consequential decision already assisted by AI, copy the five prompts below. Keep the record and checks proportionate to the stakes, repetition, reversibility, unequal power and degree of automation.
 
-Scale the record and validation with consequence, repetition, irreversibility, unequal power, and automation. Do not place sensitive data in an unauthorized record. [Chapter 42](../chapters/42-deciding-with-data-and-ai.qmd#chapter-42-start) explains the distinction between prediction, valuation, intervention, and responsibility.
+1. **Task and tool.** I delegated ____ to ____ (version or access date ____ ) because ____ .
+2. **Inputs and boundaries.** Check privacy, consent and use restrictions before recording anything. Identify the authorized sources ____ and material gaps ____ . Keep sensitive information out of unauthorized records.
+3. **Output and reliance.** Quote the relevant output or identify its authorized location ____ . I followed, changed or rejected it because ____ .
+4. **Independent checks.** I checked the sources, facts and forecast against ____ . The strongest contrary evidence was ____ . Record uncertainty and subgroup performance where relevant.
+5. **Authority and correction.** ____ owns the decision. People affected can challenge it through ____ . On ____ we will check ____ . The person who may pause or reverse the action is ____ .
 :::
 
 []{#tool-ai-decision-canvas}

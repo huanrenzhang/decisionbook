@@ -8,7 +8,13 @@ The chair asks whether the migration can go ahead on Friday. Nobody objects. Did
 
 ## Transfer exercise
 
-Everyone publicly supports the migration date. Name a check for shared knowledge and a distinct check for whether private disagreement was withheld. Explain how the next move depends on the answer.
+Everyone publicly supports the Friday migration. How would you check whether the teams know that the others have received the timetable? How would you look for private disagreement? Suppose all the private votes also favor Friday, but one engineer has seen a failed test of a system the new service depends on. What should the chair do before confirming the date?
+
+::: {.callout-tip icon=false collapse=true}
+## Check your reasoning
+
+A shared acknowledgement visible to both teams can clarify who has seen the timetable. A confidential recommendation can reveal a concern that is costly to voice. Either procedure can leave the failed test unmentioned. Ask each team to supply evidence the others may lack. Assign someone with the relevant expertise to verify the failure and give the person responsible for the migration authority to pause it. Another vote on the same evidence may change nothing.
+:::
 
 ## Practice questions {#practice-p04}
 

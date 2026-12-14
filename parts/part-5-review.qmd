@@ -8,7 +8,13 @@ comments: false
 
 ## Transfer exercise
 
-Write a response to the accountability email that tests its meaning. If the sender clarifies what they wanted and the recipient still feels blamed, write a separate step that could repair the relationship.
+In one version of a missed deadline, you receive a request to discuss accountability. Write a reply that lets the sender correct your interpretation. In a second version, the manager questions your reliability in front of the client team and then discovers that you were never sent the new deadline. Write the manager’s next two sentences. How would you check whether each response did its job?
+
+::: {.callout-tip icon=false collapse=true}
+## Check your reasoning
+
+Try “Are you asking me to confirm who passes on date changes, or do you want to discuss how I handled the last one?” The sender may supply a third interpretation. In the second version the manager might say, “I blamed you before checking who received the change. I’ll tell the client team today that I missed you off the message and that you worked to the date you had.” Check whether the next handoff is clear and whether the same people heard the correction. The colleague may still feel hurt.
+:::
 
 ## Practice questions {#practice-p05}
 

@@ -75,7 +75,9 @@ Consider an indefinitely repeated version of the opening game. Under a **grim-tr
 
 Whether that trade is worthwhile depends on how strongly the future relationship counts, allowing for both the chance of another encounter and the discounting of later payoffs. With the opening payoffs, cooperation can remain a best response when each next round carries at least half the weight of the current round. The optional analysis derives that threshold.
 
-This identifies when cooperation can be sustained by these strategies, not that players will necessarily reach it. The comparison assumes reliable observation and the specified response to defection. Misobserved actions can trigger punishment after an innocent error. A known final round can also unravel cooperation by backward induction when the stage-game incentives and rationality assumptions apply throughout. Experimental evidence reviewed by Dal Bó and Fréchette (2018) makes continuation and incentives central to understanding when repeated cooperation emerges. Reputational links or further relationships can preserve future consequences after one particular project ends.
+This calculation assumes reliable observation and a credible response to defection. Misobserved actions can trigger punishment after an innocent error. Experimental evidence reviewed by Dal Bó and Fréchette (2018) makes continuation and incentives central to understanding when repeated cooperation emerges.
+
+Now announce **exactly four rounds**, as in the Practice Lab. Suppose each player cares only about their own total points and nothing they do has consequences after round four. In the last round, withholding notes earns two more points whichever action the partner chooses. If both know that both will withhold in round four, what could sharing in round three buy? With common knowledge of these incentives and rational play, the argument works back to the first round. This is **backward induction**. The one-half threshold applies to an indefinite relationship. A project with a known end may still be part of such a relationship if colleagues expect to work together afterward.
 
 :::: {#math-repeated-cooperation}
 ::: {.callout-note .research-lens .mathematical-analysis icon=false collapse=true}
@@ -167,6 +169,12 @@ Rejecting a positive offer costs the responder money. That sacrifice changes the
 
 An offer can still mix motives. A proposer may value fairness, fear rejection, follow a norm, or misunderstand responders. A responder may dislike inequality, punish an insulting intention, preserve self-respect, or enforce a norm. Rejection reveals a willingness to sacrifice money, without uniquely identifying the reason.
 
+[]{#worked-identification-contrast-same-allocation-different-control}
+
+Suppose you are offered €2 out of €10. The proposer would keep €8. Would you accept if the proposer chose that split over €5 each? Would you accept if a computer assigned the split and the proposer had no say? In both cases, rejection leaves you both with nothing.
+
+The amounts are identical. If people reject more often when the proposer had a choice, an explanation based only on what each person receives misses something. What did the responder think the proposer intended? Did the responder believe an equal split was available? The [research discussion below](#outcomes-and-intentions-are-different) suggests how to investigate those questions.
+
 The linked [ultimatum scene](https://youtu.be/7mETgb-fPRo) provides a communication exercise. Identify the demand, the threatened consequence, and the recipient's outside options. Then consider whether posing the ultimatum changes only the material menu or also respect, identity, and the perceived intention behind the offer.
 
 []{#dictator-game-remove-strategic-rejection}
@@ -185,7 +193,7 @@ Harbaugh, Mayr, and Burghart (2007) compared mandatory, tax-like transfers to a 
 
 ### Reciprocity changes what feels rewarding {#mutual-cooperation-and-reward}
 
-Sharing notes may matter because the other person responds in kind. In two fMRI experiments involving 36 women, Rilling and colleagues (2002) found that mutual cooperation with a presumed human partner was associated with stronger responses in parts of the ventral striatum and orbitofrontal cortex than the average of the other three Prisoner's Dilemma outcomes. Mutual cooperation paid less than exploiting a cooperating partner.
+Sharing notes may matter because the other person responds in kind. Rilling and colleagues (2002) used functional magnetic resonance imaging (fMRI) in two experiments involving 36 women. They found that mutual cooperation with a presumed human partner was associated with stronger responses in parts of the ventral striatum and orbitofrontal cortex than the average of the other three Prisoner's Dilemma outcomes. Mutual cooperation paid less than exploiting a cooperating partner.
 
 Reciprocated help may acquire value through social connection and expectations of continued cooperation. The repeated-game design leaves both in play. For the colleagues, a reliable exchange can make contributing valuable because of the relationship it sustains as well as the notes it delivers.
 
@@ -286,21 +294,21 @@ Check whether help actually crosses the old boundary and persists after the init
 
 Return to the joint report. Individual assessment may reward withholding useful notes; colleagues may doubt that anyone will reciprocate; they may disagree about what can legitimately be shared; or they may reserve help for their own department. Recognizing shared work addresses the first problem, a small reciprocal trial with visible contributions can address the second, and an agreed disclosure rule can address the third. A joint task with complementary roles can help bridge a group boundary.
 
-@tbl-cooperation-mechanisms collects the conditions examined in this chapter. They can coexist: a continuing relationship can also have a reputation system and formal enforcement. Each changes the reason cooperation might be chosen.
+The conditions in @tbl-cooperation-mechanisms can coexist. A continuing relationship gives the same partner a chance to respond later. A reputation system lets a different partner learn what happened.
 
 []{#compare-the-cooperation-mechanisms}
 
 ::: {.callout-note icon=false}
 ## Compare the conditions for cooperation
 
-| Interaction feature | What changes? | Why cooperation may appear | Main boundary |
-| --- | --- | --- | --- |
-| One-shot material-payoff game | No future strategic consequence. | Social preferences, norms, mistakes, communication, or beliefs about the game. | A cooperative action does not identify which motive operated. |
-| Repeated game | Current behavior changes future play. | Direct reciprocity, threats, forgiveness, relationship value. | Requires sufficient continuation, monitoring, and credible response. |
-| Reputation system | Others observe or learn one's history. | Indirect reciprocity and future access. | Records may be noisy, manipulable, or impossible to escape. |
-| Institutional rules | Rules change payoffs, information, or enforcement. | Contracts, sanctions, matching, insurance, or dispute resolution. | Enforcement can be costly, unequal, or alter the meaning of the act. |
-| Shared task across groups | Joint success requires contributions across an existing boundary. | Complementary incentives and a potentially more inclusive group identity. | A shared goal need not create shared identity; unequal costs and free-riding can remain. |
-: Interaction features change the conditions for cooperation {#tbl-cooperation-mechanisms}
+| Setting | Why cooperate? | What could limit it? |
+| --- | --- | --- |
+| One encounter with no future consequences | Preferences, norms or communication can favor sharing. | The act alone leaves room for other explanations, including mistakes. |
+| Repeated play with the same partner | Sharing now may bring help later. | The partner must be likely to return, observe the act and respond. |
+| Reputation visible to others | A good record can open future opportunities. | Records can be inaccurate, manipulated or hard to escape. |
+| Rules that change rewards or enforcement | Contracts and sanctions can make cooperation worthwhile. | Enforcement can be costly, unequal or change the meaning of the act. |
+| Shared task across groups | Complementary efforts may help both groups and broaden their sense of belonging. | Unequal costs and free riding can persist even with a common goal. |
+: Conditions for cooperation {#tbl-cooperation-mechanisms}
 :::
 
 []{#ethics-cooperation-for-whom}
@@ -309,9 +317,9 @@ The same arrangements can sustain harmful cooperation: firms can maintain a cart
 
 ## Practice Lab
 
-Use the opening payoff matrix for one anonymous round. Then play four announced rounds with the same partner. Record each action and the action you expected from the partner; afterward, note whether reciprocity, fairness, obligation, or the approaching final round influenced your choice.
+Use @tbl-one-shot-pd for one anonymous round. Then play four announced rounds with the same partner. Before you start, predict the last round twice. What would a player concerned only with points do if the relationship ends there? What do you expect your partner to do? Before each round, record the action you expect from your partner. After each round, record both choices.
 
-Compare the patterns without assuming that repetition caused any difference: familiarity, order, and changing beliefs also changed. Design one additional comparison that separates two explanations—for example, randomizing whether partners remain together or whether contributions are publicly observable. State what each explanation predicts and which result would count against it.
+Compare the fourth round with your predictions. If someone still shares, what might fairness, reciprocity, a sense of obligation, or the possibility of meeting again explain? Could the one-half continuation threshold by itself explain that choice? The exercises differ in order as well as repetition, and familiarity and beliefs can change. Design a further comparison, such as randomly assigning whether partners stay together, that would make two explanations predict different choices. What result would count against each?
 
 For an application to group boundaries, choose two teams that cooperate internally but struggle to help one another. Propose a superordinate goal and specify each team's contribution. Separate the incentive change from the identity change you expect: what would people gain, and whom might they begin to count as “us”? Identify observable help across teams and a follow-up check after the task, rather than treating agreement with a team slogan as evidence of restored cooperation.
 
@@ -334,29 +342,24 @@ Explaining why a colleague cooperates today differs from explaining why a cooper
 
 []{#compare-the-three-lenses}
 
-The comparison in @tbl-three-strategic-lenses makes the object of explanation explicit. A population can change because existing members revise what they do, because some members are replaced, or because the rules of the interaction change. None of these possibilities can be inferred from a final pattern alone.
+[]{#tbl-three-strategic-lenses}
 
-| Lens | What the account specifies | Primary question |
-| --- | --- | --- |
-| Equilibrium benchmark | Strategies that are best responses to one another. | Which profiles give no player an incentive to depart alone? |
-| Behavioral reasoning | How players form beliefs about others and respond to them. | What reasoning and beliefs explain the choices people make? |
-| Population dynamics | How strategies become more or less common through an update process. | Which strategies spread or coexist, and by what process? |
-: Three lenses on strategic behavior {#tbl-three-strategic-lenses}
+Equilibrium analysis asks whether anyone could gain by departing alone. Behavioral reasoning asks what each player believes and how those beliefs shape a choice. To explain why a practice spreads, we also need to know whether existing members changed what they did, different members took their places, or the rules changed. The final pattern alone cannot tell us which process occurred.
 
 ### Evolution depends on the transmission process
 
 Evolutionary game theory studies how success in an interaction affects the persistence or spread of strategies. A strategy here need not be a consciously chosen plan: it can be an inherited behavioral rule. **Evolutionary stability** asks whether a resident strategy can resist a sufficiently rare alternative under the model's conditions; it is distinct from an individual's calculation about an opponent (Maynard Smith & Price, 1973).
 
-One recurring condition supporting cooperation is **positive assortment**: cooperators encounter cooperators more often than random mixing would predict. The model must explain how this pattern arises. @tbl-five-rules separates how relatedness, repeated encounters, reputation, and population structure can support cooperation (Nowak, 2006).
+One recurring condition supporting cooperation is **positive assortment**. Cooperators encounter cooperators more often than random mixing would predict. A model must explain how this pattern arises. Use @tbl-five-rules to ask what links a cooperative act to the spread of a strategy in each of the five accounts described by Nowak (2006).
 
-| Rule | Link that supports cooperation | Diagnostic question |
-| --- | --- | --- |
-| Kin selection | Help benefits genetically related recipients. | Is relatedness part of the actual transmission process? |
-| Direct reciprocity | The same parties meet again. | Is continuation likely enough, and can actions be observed? |
-| Indirect reciprocity | Reputation affects treatment by others. | Who observes, records, corrects, and can escape the record? |
-| Network reciprocity | Cooperators interact disproportionately with cooperators. | How are links formed, broken, and inherited? |
-| Group or multilevel selection | Groups with more cooperation differentially persist or grow. | What competes at each level, and how much movement occurs across groups? |
-: Five-rule taxonomy for the evolution of cooperation {#tbl-five-rules}
+| Mechanism | What link would you look for? |
+| --- | --- |
+| Kin selection | Does help benefit genetic relatives who may carry the same trait? |
+| Direct reciprocity | Will the same partner observe the act and meet the helper again? |
+| Indirect reciprocity | Can a different partner learn the helper’s reputation and act on it? |
+| Network reciprocity | How do links form or persist so that cooperators disproportionately interact with one another? |
+| Group or multilevel selection | Do more cooperative groups grow or persist at different rates, and how much movement occurs between groups? |
+: Five mechanisms for the evolution of cooperation {#tbl-five-rules}
 
 Kin, repeated contact, reputation, and networks can matter in human settings, but laws, organizations, language, and deliberate design also determine who interacts and which outcomes reproduce.
 
@@ -408,7 +411,7 @@ $$
 
 with the standard restrictions $\alpha_i\geq\beta_i$ and $0\leq\beta_i<1$. The first penalty represents disadvantageous inequality; the second represents advantageous inequality. Because disadvantageous inequality can hurt more, a responder may reject a low ultimatum offer, while a proposer may share even when rejection is impossible.
 
-Bolton and Ockenfels's (2000) ERC model emphasizes one's relative share, while Charness and Rabin (2002) allow concerns for total surplus, the worst-off person, and reciprocity. Efficiency and equality can conflict: giving an extra euro to the better-off person may create several euros of total benefit, while equalization may reduce the sum.
+Bolton and Ockenfels’s (2000) model of equity, reciprocity, and competition emphasizes one's relative share, while Charness and Rabin (2002) allow concerns for total surplus, the worst-off person, and reciprocity. Efficiency and equality can conflict: giving an extra euro to the better-off person may create several euros of total benefit, while equalization may reduce the sum.
 
 ### Revealed preference over allocations
 
@@ -416,15 +419,11 @@ A generous choice at one price leaves open how much someone will sacrifice when 
 
 A familiar summary assigns 47.2% to a selfish type, 30.4% to an egalitarian or maximin type, and 22.4% to a utilitarian type. But only 43% fit one of the pure categories exactly; the remaining 57% were assigned to the nearest category. The percentages demonstrate structured heterogeneity.
 
-### Outcomes and intentions are different
+### Outcomes and intentions are different {#outcomes-and-intentions-are-different}
 
-Outcome-based models ask who gets what. **Reciprocity** also asks why the other person acted. The same unequal allocation can be judged differently if it was freely chosen, forced by the available menu, produced by chance, or intended to help.
+Return to the [€8 and €2 split](#worked-identification-contrast-same-allocation-different-control). **Reciprocity** allows the responder to care about why the other person acted. To test that explanation, present the same split to two groups of responders assigned at random. Tell one group that the proposer chose it over an equal split, and the other that the computer assigned it. Use a genuine choice and a genuine computer allocation so both descriptions are true. Keep the consequences of rejection fixed. Record the response, the alternatives the responder believes the proposer had, perceived intent, and the reaction the responder expects from others.
 
-[]{#worked-identification-contrast-same-allocation-different-control}
-
-To separate these accounts, suppose a responder faces the same proposed split—€8 for the proposer and €2 for the responder—in two conditions. In one, the proposer freely chose that split while an equal split was available. In the other, a computer assigned the split and the proposer had no control. Keep the responder's consequences and rejection option unchanged. Record the response, perceived intentionality, expected social approval, and belief about the proposer's alternatives.
-
-If rejection changes across conditions, a model based only on final payoffs is incomplete. Perceived intent, responsibility, norm violation, or demand may have changed. The additional records reveal which explanation is plausible and which further treatment is needed.
+A difference in rejection rates alone would leave several explanations open. Responders might hold the proposer responsible, perceive a norm violation, or infer what the experimenter wants them to do. Which further comparison would separate those accounts?
 
 ### Cross-cultural, comparative, and neural evidence generate hypotheses
 
@@ -480,11 +479,13 @@ Enforcement can also change what compliance means. The daycare example discussed
 
 A price increase can cover a seller’s higher costs while disrupting a customer’s sense of what is owed. The amount alone may therefore miss what makes a change objectionable. The following comparisons ask how the reason for an increase and the transaction it replaces shape judgments of fairness.
 
-Kahneman, Knetsch, and Thaler (1986) asked separate samples of respondents to judge market practices. @fig-fairness-entitlements-redraw shows four selected historical vignettes. The car questions hold the size of the price increase at $200 but vary its relation to list price: one adds a surcharge above list, while the other removes a discount below list.[^ch25-fairness-vignettes]
+Kahneman, Knetsch, and Thaler (1986) asked separate samples of respondents to judge market practices. Compare the two car offers in @fig-fairness-entitlements-redraw first. In both, a scarce car becomes $200 more expensive. A dealer either adds $200 above the list price or withdraws a $200 discount and charges the list price. Which change seems less fair?[^ch25-fairness-vignettes]
 
-![Four selected fairness judgments from Kahneman, Knetsch, and Thaler (1986), redrawn from the reported values. The scenarios use separate Toronto and Vancouver samples collected in 1984–85.](../figures/fairness-entitlements-redraw.svg){#fig-fairness-entitlements-redraw fig-alt="Four horizontal bars report the percentage rating a market action unfair or very unfair. Snow-shovel price rise after a storm is 82 percent, lettuce wholesale-cost pass-through is 21 percent, a scarce-car surcharge above list is 71 percent, and withdrawal of a $200 discount is 42 percent. Sample sizes are shown for each scenario." width=100%}
+![Shares rating each price change unfair or very unfair in separate Toronto and Vancouver samples, 1984–85 (Kahneman, Knetsch, & Thaler, 1986).](../figures/fairness-entitlements-redraw-reading.svg){#fig-fairness-entitlements-redraw fig-alt="A scarce-car surcharge above list was judged unfair or very unfair by 71% of 130 respondents. Withdrawing an equal discount was judged unfair or very unfair by 42% of 123. In separate scenarios, 82% of 107 judged a snow-shovel price rise after a storm unfair or very unfair, as did 21% of 101 for a lettuce price rise matching a wholesale cost increase." .phone-fit .reading-chart}
 
-Two further scenarios show how judgments depend on the transaction: 74% rated auctioning one scarce doll to the highest bidder unfair ($N=101$), and 91% rated a rent increase exploiting a tenant's location-specific dependence unfair ($N=157$). “Unfair” combines the two unfavorable response categories.
+The car offers involve different starting and final prices. The shovel and lettuce cases change even more. A seller raised the price of snow shovels from $15 to $20 after a storm. A retailer raised the price of lettuce by $0.30 to cover a wholesale cost increase of $0.30. The products, circumstances and amounts differ, so the gap between 82% and 21% cannot isolate the effect of the seller’s reason for raising the price.
+
+Two further scenarios show how judgments depend on the transaction. Of 101 respondents, 74% rated auctioning one scarce doll to the highest bidder unfair. Of 157 respondents, 91% rated a rent increase exploiting a tenant’s location-specific dependence unfair. “Unfair” combines the two unfavorable response categories.
 
 The contrast suggests that people protect reference transactions and accepted entitlements while allowing some cost-based adjustments. For managers, explain the changed cost or scarcity, preserve procedural consistency, avoid exploiting a trapped party, and consider rationing rules that remain defensible if customers understand them.
 
@@ -492,7 +493,7 @@ The contrast suggests that people protect reference transactions and accepted en
 
 [^ch25-golden-balls]: Contestants selected into the program and experienced the prize inside a larger show. Split–Steal differs from a standard Prisoner’s Dilemma: Steal weakly, rather than strictly, dominates Split.
 
-[^ch25-fairness-vignettes]: The car questions imply different final prices. The snow-shovel and lettuce questions also differ in products, circumstances, price changes, and samples (Kahneman et al., 1986).
+[^ch25-fairness-vignettes]: Each percentage describes a separate sample. The responses cannot show how many individuals would change their judgment if given the other scenario (Kahneman et al., 1986).
 
 ## Chapter practice {#practice-c25}
 

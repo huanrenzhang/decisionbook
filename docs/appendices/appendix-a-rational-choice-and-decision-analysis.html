@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-40922f3b5b0b78c61d0289916be30c13.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2f0b64520798c070da39532f3aaa21d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -901,7 +901,10 @@ EVSI(Y)=V_Y-V_0.
 <p><span class="math display">\[
 NVSI(Y)=EVSI(Y)-c(Y).
 \]</span></p>
-<p>False positives, false negatives, and other ordinary signal errors belong in the likelihood <span class="math inline">\(p(y\mid\theta)\)</span>. The cost term can include money, delay, attention, privacy loss, implementation effort, and strategic disclosure. Model misspecification—such as an incorrect likelihood or an omitted state—is a separate robustness problem rather than a cost that should be added after the fact.</p>
+<p>Return to the <a href="../chapters/02-structuring-a-decision.html#gather-information-only-when-it-can-change-action">student’s question about supervision</a>. Suppose she receives a report from a recent hire. If good supervision is available, the report is favorable 80% of the time. If it is unavailable, the report is unfavorable 80% of the time. Assume again that the two states are equally likely and that both jobs will remain open.</p>
+<p>Imagine 100 such cases. Of the 50 with good supervision, 40 produce a favorable report. Of the 50 without it, 10 do too. Among the 50 favorable reports, 40 therefore come from cases with good supervision. The corresponding fraction among unfavorable reports is 10 out of 50. <a href="../chapters/14-base-rates-and-bayesian-updating.html#worked-update-the-same-screen-in-two-applicant-pools">Chapter 14</a> shows how these fractions change when the starting probabilities differ.</p>
+<p>After a favorable report, the start-up’s expected utility is <span class="math inline">\(0.8 \times 8 + 0.2 \times 2 = 6.8\)</span>, so she chooses it over consulting. After an unfavorable report, the same calculation gives <span class="math inline">\(0.2 \times 8 + 0.8 \times 2 = 3.2\)</span>, so she takes consulting for 6. Before she asks, each report is equally likely. Her expected utility from following this plan is <span class="math inline">\((6.8 + 6)/2 = 6.4\)</span>. The report is worth <strong>0.4 utility units</strong> above the 6 she could get by taking consulting immediately. Perfect information was worth 1. Asking is worthwhile if its cost is below 0.4 on this scale.</p>
+<p>The possibility of a misleading report already reduced the gain from 1 to 0.4. False positives, false negatives, and other ordinary signal errors belong in the likelihood <span class="math inline">\(p(y\mid\theta)\)</span>. The cost term can include money, delay, attention, privacy loss, implementation effort, and strategic disclosure. Model misspecification—such as an incorrect likelihood or an omitted state—is a separate robustness problem rather than a cost that should be added after the fact.</p>
 <p>If every possible signal leads to the same action and the signal changes no other payoff or future decision, then the information has zero instrumental value for this decision. This is the formal counterpart of Chapter 2’s branch test: state what action follows each plausible answer before gathering more information (Raiffa, 1968).</p>
 </section>
 <section id="sensitivity-and-robustness" class="level2">

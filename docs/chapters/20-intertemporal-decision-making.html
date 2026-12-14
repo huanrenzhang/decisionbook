@@ -43,7 +43,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-40922f3b5b0b78c61d0289916be30c13.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2f0b64520798c070da39532f3aaa21d8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -668,7 +668,7 @@ window.Quarto = {
 </div>
 <p><span id="opening-puzzle-patient-tomorrow-impatient-today"></span>Choose between €100 today and €120 in one month. Now choose between €100 in twelve months and €120 in thirteen months.</p>
 <p>Many people are more willing to wait in the second choice than in the first. Yet both require waiting one additional month for the same additional €20. If the distant choice later reverses when the smaller reward becomes immediate, the person has changed a plan as the dates approached.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a></p>
-<p>Consider a manager who decides on Friday to discuss a recurring problem with a colleague on Monday. On Monday, the discomfort is immediate and the improvement in their working relationship remains uncertain. Postponing until Tuesday feels reasonable, just as it did the week before. What would help the manager carry out the conversation—and how would the answer differ if waiting really allowed better information or a calmer setting?</p>
+<p>A manager decides on Friday to talk with a colleague on Monday about a series of late handovers. Monday comes. The discomfort is immediate and the improvement in their working relationship remains uncertain. Last week the manager put it off until Tuesday. Now that seems tempting again. This time a log showing when each team received the work is due on Monday afternoon. Would you wait?</p>
 <div class="core-idea callout callout-style-default callout-note no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -707,17 +707,45 @@ window.Quarto = {
 <section id="present-bias-and-preference-reversal" class="level3">
 <h3 data-anchor-id="present-bias-and-preference-reversal">Present bias and preference reversal</h3>
 <p>Exponential discounting treats each added period proportionally. Human choices often display <strong>declining impatience</strong>: the difference between now and soon feels larger than an equal difference between two distant dates. Hyperbolic models capture this pattern by making the implied discount rate fall with delay (Ainslie, 1975). Quasi-hyperbolic models simplify it into a special penalty for anything not immediate, followed by more regular discounting across later periods (Laibson, 1997).</p>
-<div id="fig-discount-model-crossover" class="phone-fit quarto-float quarto-figure quarto-figure-center" alt="Option A pays 100 euros in month 12 and option B pays 120 euros in month 13. The exponential and hyperbolic examples prefer B at both evaluation dates. The quasi-hyperbolic example prefers B today and reverses to A in month 12.">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-discount-model-crossover-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="../figures/same-payoff-two-evaluation-dates.svg" class="phone-fit img-fluid figure-img" alt="Option A pays 100 euros in month 12 and option B pays 120 euros in month 13. The exponential and hyperbolic examples prefer B at both evaluation dates. The quasi-hyperbolic example prefers B today and reverses to A in month 12.">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-discount-model-crossover-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;20.1: The same fixed payments viewed today and at month 12. The choices use the illustrative discount functions and linear utility specified below.
+<p><span id="fig-discount-model-crossover"></span></p>
+<p>Fix the payment dates. Option A pays €100 in month 12. Option B pays €120 in month 13. Suppose you can reconsider the choice in month 12, just before the first payment would be due. Try the quasi-hyperbolic model first. What happens to the extra penalty for waiting once you can collect €100 immediately?</p>
+<p>Compare your prediction with <a href="#tbl-discount-preference" class="quarto-xref">Table&nbsp;<span>20.1</span></a>. All three examples assume linear utility and use the illustrative monthly discount factors in the mathematical analysis below.</p>
+<div id="tbl-discount-preference" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-discount-preference-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;20.1: Preferred payment at two decision dates
 </figcaption>
+<div aria-describedby="tbl-discount-preference-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Model</th>
+<th>Preferred today</th>
+<th>Preferred in month 12</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Quasi-hyperbolic</td>
+<td>B (€120)</td>
+<td>A (€100)</td>
+</tr>
+<tr class="even">
+<td>Exponential</td>
+<td>B (€120)</td>
+<td>B (€120)</td>
+</tr>
+<tr class="odd">
+<td>Hyperbolic</td>
+<td>B (€120)</td>
+<td>B (€120)</td>
+</tr>
+</tbody>
+</table>
+</div>
 </figure>
 </div>
-<p>The worked example in <a href="#fig-discount-model-crossover" class="quarto-xref">Figure&nbsp;<span>20.1</span></a> shows <strong>dynamic inconsistency</strong>: a plan that looks best from a distance can lose when temptation or effort becomes immediate. O’Donoghue and Rabin (1999) show how present bias can produce two familiar failures:</p>
+<p>Only the quasi-hyperbolic example reverses <strong>with these parameters</strong>. This illustrates <strong>dynamic inconsistency</strong>. A plan that looks best from a distance can lose its appeal when temptation or effort becomes immediate. O’Donoghue and Rabin (1999) show how present bias can produce two familiar failures.</p>
 <ul>
 <li><strong>procrastination:</strong> an action has an immediate cost and delayed benefit, so the person repeatedly postpones it;</li>
 <li><strong>premature indulgence:</strong> an action has an immediate reward and delayed cost, so the person repeatedly brings it forward.</li>
@@ -741,18 +769,33 @@ Figure&nbsp;20.1: The same fixed payments viewed today and at month 12. The choi
 U = \sum_{t=0}^{T} \delta^t u(c_t), \qquad 0 &lt; \delta \leq 1.
 \]</span></p>
 <p>Here, <span class="math inline">\(u(c_t)\)</span> is the utility of consumption or another outcome at time <span class="math inline">\(t\)</span>, and <span class="math inline">\(\delta\)</span> is the weight placed on each additional period of delay.</p>
-<p>Three discount functions illustrate different implications: exponential <span class="math inline">\(D(t)=0.95^t\)</span>, hyperbolic <span class="math inline">\(D(t)=1/(1+0.15t)\)</span>, and quasi-hyperbolic <span class="math inline">\(D(0)=1\)</span> and <span class="math inline">\(D(t&gt;0)=0.70(0.95^t)\)</span>. With linear utility, the quasi-hyperbolic example prefers €120 in thirteen months when viewed today but reverses to €100 when that reward becomes immediate; exponential discounting keeps the relative ranking stable.</p>
-<p>Compare the illustrative discount factors and the worked quasi-hyperbolic values in <a href="#fig-discount-factor-functions" class="quarto-xref">Figure&nbsp;<span>20.2</span></a>.</p>
-<div id="fig-discount-factor-functions" class="quarto-float quarto-figure quarto-figure-center" alt="A plot compares exponential, hyperbolic, and quasi-hyperbolic discount functions with declared parameters. Below it, a worked quasi-hyperbolic example prefers 120 euros in thirteen months when both rewards are delayed but reverses to 100 euros when the smaller reward becomes immediate.">
+<p>Measure delay <span class="math inline">\(t\)</span> in months. The exponential example uses <span class="math inline">\(D(t)=0.95^t\)</span> and the hyperbolic example uses <span class="math inline">\(D(t)=1/(1+0.15t)\)</span>. The quasi-hyperbolic example gives an immediate payment its full weight, <span class="math inline">\(D(0)=1\)</span>. For any positive delay it uses <span class="math inline">\(D(t)=0.70\, (0.95)^t\)</span>.</p>
+<p>Look at the left edge of <a href="#fig-discount-factor-functions" class="quarto-xref">Figure&nbsp;<span>20.1</span></a>. As a positive delay shrinks toward zero, the quasi-hyperbolic factor approaches 0.70. At zero it jumps to 1. The quasi-hyperbolic factor never takes an intermediate value in that gap.</p>
+<div id="fig-discount-factor-functions" class="phone-fit reading-chart quarto-float quarto-figure quarto-figure-center" alt="The exponential and hyperbolic curves begin at one and fall continuously. The quasi-hyperbolic factor equals one at zero. For positive delays it starts just below 0.70 and falls with the same proportional decline as the exponential curve.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-discount-factor-functions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="../figures/discount-model-crossover.svg" class="img-fluid figure-img" style="width:100.0%" alt="A plot compares exponential, hyperbolic, and quasi-hyperbolic discount functions with declared parameters. Below it, a worked quasi-hyperbolic example prefers 120 euros in thirteen months when both rewards are delayed but reverses to 100 euros when the smaller reward becomes immediate.">
+<img src="../figures/discount-model-crossover-reading.svg" class="phone-fit reading-chart img-fluid figure-img" alt="The exponential and hyperbolic curves begin at one and fall continuously. The quasi-hyperbolic factor equals one at zero. For positive delays it starts just below 0.70 and falls with the same proportional decline as the exponential curve.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-discount-factor-functions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;20.2: Illustrative discount factors as a function of delay. The worked values show how the quasi-hyperbolic model can reverse a preference.
+Figure&nbsp;20.1: Three illustrative discount functions through month 13.
 </figcaption>
 </figure>
 </div>
+<p><strong>Viewed today</strong>, both payments receive the extra factor of 0.70. With linear utility, their discounted values in euros are</p>
+<p><span class="math display">\[
+\begin{aligned}
+A &amp;= 100(0.70)(0.95)^{12} \approx 37.83,\\
+B &amp;= 120(0.70)(0.95)^{13} \approx 43.12.
+\end{aligned}
+\]</span></p>
+<p><strong>Viewed in month 12</strong>, only B still requires waiting. The values in euros are now</p>
+<p><span class="math display">\[
+\begin{aligned}
+A &amp;= 100,\\
+B &amp;= 120(0.70)(0.95) = 79.80.
+\end{aligned}
+\]</span></p>
+<p>The payment dates stayed fixed. The extra penalty now applies only to the larger payment, so A overtakes B.</p>
 </div>
 </div>
 </div>
@@ -763,160 +806,38 @@ Figure&nbsp;20.2: Illustrative discount factors as a function of delay. The work
 <section id="credibility-attention-and-imagination" class="level3">
 <h3 data-anchor-id="credibility-attention-and-imagination">Credibility, attention, and imagination</h3>
 <p><span id="fig-intertemporal-choice"></span></p>
-<p>A delay raises different questions. What evidence would make the later payment credible? What would an ordinary day for the future beneficiary look like? Which first step could the person take now? Use <a href="#tbl-22-delay-mechanisms" class="quarto-xref">Table&nbsp;<span>20.1</span></a> to find the question that changes the choice.</p>
-<div id="tbl-22-delay-mechanisms" class="quarto-float quarto-figure quarto-figure-center">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-22-delay-mechanisms-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;20.1: Delay enters the decision through several mechanisms
-</figcaption>
-<div aria-describedby="tbl-22-delay-mechanisms-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Mechanism</th>
-<th>Diagnostic question</th>
-<th>Example</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Immediate salience</td>
-<td>Which outcome can be felt or imagined now?</td>
-<td>The taste of dessert competes with an abstract health benefit.</td>
-</tr>
-<tr class="even">
-<td>Uncertainty</td>
-<td>Will the later outcome arrive, and can the promise be trusted?</td>
-<td>An unstable employer promises a future bonus.</td>
-</tr>
-<tr class="odd">
-<td>Liquidity and need</td>
-<td>What urgent constraint changes marginal value today?</td>
-<td>Cash now prevents a late fee or missed meal.</td>
-</tr>
-<tr class="even">
-<td>Subjective time</td>
-<td>How long does the interval feel?</td>
-<td>“In six months” feels different from a calendar date.</td>
-</tr>
-<tr class="odd">
-<td>Future-self continuity</td>
-<td>Does the later beneficiary feel like me?</td>
-<td>Retirement saving can feel like giving money to a stranger.</td>
-</tr>
-<tr class="even">
-<td>Anticipatory emotion</td>
-<td>Is waiting filled with savoring, dread, anxiety, or relief?</td>
-<td>Delaying a holiday can create pleasure; delaying a medical result can create dread.</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
-<p>The diagnosis changes the intervention. A future-self exercise cannot repair an institution’s broken promises, and advice about patience cannot pay an overdue bill.</p>
+<p><span id="tbl-22-delay-mechanisms"></span></p>
+<p>Two employees take cash today instead of a larger bonus next month. One faces a late fee tomorrow. The other can afford to wait but doubts the employer will pay. Would a payment guarantee help them equally? Who might change their mind if the bill could wait?</p>
+<p>The first employee faces a liquidity constraint. The second questions the credibility of a promise. Even when waiting is affordable and payment is certain, an immediate pleasure can be easier to imagine than a benefit months away.</p>
 </section>
 <section id="amount-sign-wording-search-and-domain" class="level3">
 <h3 data-anchor-id="amount-sign-wording-search-and-domain">Amount, sign, wording, search, and domain</h3>
 <p>There is no single discount rate that travels unchanged across every choice. Several recurring patterns show that time preferences are partly constructed.</p>
-<p>Before trying to make someone more patient, check whether the way the options are described changes the comparison. The classroom mnemonic <strong>MOST</strong> in <a href="#tbl-most-discounting" class="quarto-xref">Table&nbsp;<span>20.2</span></a> keeps four option attributes visible, so that a change in wording or scale is not mistaken for a change in patience:</p>
-<div id="tbl-most-discounting" class="quarto-float quarto-figure quarto-figure-center">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-most-discounting-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;20.2: MOST: four attributes that shift apparent discounting
-</figcaption>
-<div aria-describedby="tbl-most-discounting-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Letter</th>
-<th>Attribute</th>
-<th>Recurring pattern</th>
-<th>Diagnostic</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>M</strong></td>
-<td>Magnitude</td>
-<td>Larger outcomes are often discounted less steeply</td>
-<td>Does a fixed cost of waiting matter more for a small reward?</td>
-</tr>
-<tr class="even">
-<td><strong>O</strong></td>
-<td>Opportunity cost</td>
-<td>A choice hides what is received at the other date</td>
-<td>Are both outcome streams, including zeros, visible?</td>
-</tr>
-<tr class="odd">
-<td><strong>S</strong></td>
-<td>Sign</td>
-<td>Delayed gains and losses are not mirror images</td>
-<td>Do dread, savoring, or a reference point change the comparison?</td>
-</tr>
-<tr class="even">
-<td><strong>T</strong></td>
-<td>Time frame</td>
-<td>Dates and delays create different representations</td>
-<td>Does the wording make waiting or the future event salient?</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
-<p><strong>Larger outcomes often receive more patience.</strong></p>
+<p><span id="tbl-most-discounting"></span></p>
+<p>Before attributing a choice to impatience, try the classroom mnemonic <strong>MOST</strong>. Check magnitude, opportunity cost, sign and time frame.</p>
+<p><strong>Magnitude.</strong></p>
 <p>People commonly discount small rewards more steeply than large rewards—the <strong>magnitude effect</strong> (Thaler, 1981). Someone who refuses to wait for €10 may wait for €10,000 even when the proportional return is the same. Larger stakes can justify fixed waiting costs, attract more attention, or invite more deliberate comparison.</p>
-<p><strong>Gains and losses are not temporal mirror images.</strong></p>
-<p>Delayed gains are often discounted differently from delayed losses. People may be impatient to receive a gain yet willing to postpone a payment. But waiting for a negative outcome can also generate dread, making sooner resolution preferable. The <strong>sign effect</strong> therefore depends on framing, anticipation, and domain (Loewenstein &amp; Prelec, 1992; Weber et al., 2007).</p>
-<p><strong>Dates and delays create different representations.</strong></p>
-<p>“In six months” emphasizes waiting. “On February 12” locates an event in a calendar and may make it more concrete. Read and colleagues (2005) found lower discounting when outcomes were described with dates rather than delays. A calendar date can make the future event easier to imagine.</p>
-<p><strong>The invisible zero can be made visible.</strong></p>
+<p><strong>Opportunity cost.</strong></p>
 <p><span id="fig-hidden-zero-frame"></span></p>
-<p>Make a choice from <a href="#tbl-hidden-zero-abbreviated" class="quarto-xref">Table&nbsp;<span>20.3</span></a> before reading the second display.</p>
-<div id="tbl-hidden-zero-abbreviated" class="quarto-float quarto-figure quarto-figure-center">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-hidden-zero-abbreviated-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;20.3: Abbreviated payment choices
-</figcaption>
-<div aria-describedby="tbl-hidden-zero-abbreviated-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Option</th>
-<th>Amount and date shown</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>A</td>
-<td>€100 today</td>
-</tr>
-<tr class="even">
-<td>B</td>
-<td>€120 in one month</td>
-</tr>
-</tbody>
-</table>
+<p><span id="tbl-hidden-zero-abbreviated"></span></p>
+<p><strong>Would you take €100 today or €120 in one month?</strong> Write down your choice before opening the comparison.</p>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
 </div>
-</figure>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Compare the two payment streams
 </div>
-<p>Now compare the same options in <a href="#tbl-hidden-zero-complete" class="quarto-xref">Table&nbsp;<span>20.4</span></a>. Would you keep your first choice?</p>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Now compare the same options in <a href="#tbl-hidden-zero-complete" class="quarto-xref">Table&nbsp;<span>20.2</span></a>. Would you keep your first choice?</p>
 <div id="tbl-hidden-zero-complete" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-hidden-zero-complete-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;20.4: The same two payment streams with both dates shown
+Table&nbsp;20.2: The same two payment streams with both dates shown
 </figcaption>
 <div aria-describedby="tbl-hidden-zero-complete-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -944,6 +865,13 @@ Table&nbsp;20.4: The same two payment streams with both dates shown
 </figure>
 </div>
 <p>Making both zeros explicit increased selection of delayed rewards in the hidden-zero studies (Magen et al., 2008). The full display makes the forgone reward visible at each date.</p>
+</div>
+</div>
+</div>
+<p><strong>Sign.</strong></p>
+<p>Delayed gains are often discounted differently from delayed losses. People may be impatient to receive a gain yet willing to postpone a payment. But waiting for a negative outcome can also generate dread, making sooner resolution preferable. The <strong>sign effect</strong> therefore depends on framing, anticipation, and domain (Loewenstein &amp; Prelec, 1992; Weber et al., 2007).</p>
+<p><strong>Time frame.</strong></p>
+<p>“In six months” emphasizes waiting. “On February 12” locates an event in a calendar and may make it more concrete. Read and colleagues (2005) found lower discounting when outcomes were described with dates rather than delays. A calendar date can make the future event easier to imagine.</p>
 <p><span id="search-paths-and-patience"></span></p>
 <p><strong>The search path can construct patience.</strong></p>
 <p>An intertemporal option has at least two attributes: amount and time. A person can search <strong>within an option</strong>, integrating “€100 now” before considering “€120 later.” Or the person can search <strong>across an attribute</strong>, comparing €100 with €120 and then now with one month. These paths make different contrasts salient.</p>
@@ -954,7 +882,7 @@ Table&nbsp;20.4: The same two payment streams with both dates shown
 <p>A decision about a delayed health benefit may involve side effects now, uncertain benefit later, caregiving burden, trust in the institution, or values the experiment did not measure.</p>
 <p><span id="language-and-future-oriented-behavior"></span></p>
 <div class="research-lens callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -963,7 +891,7 @@ Table&nbsp;20.4: The same two payment streams with both dates shown
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>English speakers can say “It will rain tomorrow,” while Danish speakers commonly use a present-tense form with the equivalent of “tomorrow.” Both languages can describe future events. The question is whether their customary grammatical treatment makes those events feel differently connected to the present.</p>
 <p>Chen (2013) found that speakers of languages with weaker grammatical separation of present and future were more likely to save and showed several other future-oriented behaviors, including in comparisons of demographically similar households within countries. He proposed that representing the future as closer could change current choices. Language, however, also travels with shared history, institutions, and social practices. Roberts, Winters, and Chen (2015) reanalyzed the relationship while accounting for geographic and historical relatedness among languages. The association weakened and was not significant under their strictest tests, although it survived others.</p>
@@ -974,11 +902,11 @@ Table&nbsp;20.4: The same two payment streams with both dates shown
 </section>
 <section id="what-did-the-patience-task-identify" class="level3">
 <h3 data-anchor-id="what-did-the-patience-task-identify">What did the patience task identify?</h3>
-<p>A multiple price list seems to turn patience into a number: at which row does a person switch from a smaller-sooner to a larger-later amount? But choosing the earlier payment could also keep an urgent bill paid or avoid a promise the person distrusts. Treating either constraint as impatience would point to the wrong remedy. The design responses in <a href="#tbl-discount-identification" class="quarto-xref">Table&nbsp;<span>20.5</span></a> show what must be measured or held comparable before attributing the observed choice to time preference.</p>
+<p>A multiple price list seems to turn patience into a number: at which row does a person switch from a smaller-sooner to a larger-later amount? But choosing the earlier payment could also keep an urgent bill paid or avoid a promise the person distrusts. Treating either constraint as impatience would point to the wrong remedy. The design responses in <a href="#tbl-discount-identification" class="quarto-xref">Table&nbsp;<span>20.3</span></a> show what must be measured or held comparable before attributing the observed choice to time preference.</p>
 <div id="tbl-discount-identification" class="quarto-float quarto-figure quarto-figure-center">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-discount-identification-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;20.5: A discount-rate estimate combines preferences, beliefs, constraints, and task design
+Table&nbsp;20.3: A discount-rate estimate combines preferences, beliefs, constraints, and task design
 </figcaption>
 <div aria-describedby="tbl-discount-identification-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -1042,7 +970,7 @@ Table&nbsp;20.5: A discount-rate estimate combines preferences, beliefs, constra
 <p>Whether waiting predicts later achievement is a different question. In a longitudinal analysis concentrating on children whose mothers had not completed college, Watts, Duncan, and Quan (2018) found that each additional minute waited at age four predicted roughly one tenth of a standard deviation higher achievement at age fifteen before adjustment. That association shrank by about two thirds after accounting for family background, early cognitive ability, and the home environment.</p>
 <p><span id="childhood-conditions-and-development"></span></p>
 <div class="research-lens callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1051,7 +979,7 @@ Table&nbsp;20.5: A discount-rate estimate combines preferences, beliefs, constra
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The circumstances behind a waiting task reach further back than the latest promise. A child’s history may include reliable care, opportunities to learn, material insecurity, or repeated threat. Calling a measured difference biological does not tell us whether it was inherited, produced by experience, or open to change.</p>
 <p>Noble and colleagues (2015) examined brain structure in 1,099 children and adolescents aged three to twenty. Family income was associated with cortical surface area, with a steeper association at the lower end of the income distribution. This was a cross-sectional observational study. It did not establish that income itself caused the anatomical differences, isolate stress from nutrition or learning opportunities, or identify any child’s potential. Poverty is also not interchangeable with neglect: material resources and the quality of caregiving are different features of an environment.</p>
@@ -1072,7 +1000,7 @@ Table&nbsp;20.5: A discount-rate estimate combines preferences, beliefs, constra
 <p><strong>Future-self continuity</strong> is the felt connection between who one is now and who one will become. The hypothesis is that a stronger connection gives the later person’s welfare more weight in today’s decision (Hershfield, 2011). This adds a social dimension to temporal discounting: a reward can lose value because its recipient feels psychologically distant as well as because its delivery is delayed. The calendar interval stays the same, but the beneficiary becomes more or less personally important.</p>
 <p><span id="self-friends-and-strangers-in-the-brain"></span></p>
 <div class="research-lens callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1081,7 +1009,7 @@ Table&nbsp;20.5: A discount-rate estimate combines preferences, beliefs, constra
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Neuroimaging offers evidence relevant to this idea. The <strong>medial prefrontal cortex (mPFC)</strong> lies along the brain’s frontal midline. Its ventral portion (vmPFC) is lower; its dorsal portion (dmPFC) is higher. Across 107 imaging studies, Denny and colleagues (2012) found that judgments about oneself more often involved relatively ventral mPFC, whereas judgments about others more often involved relatively dorsal mPFC. Both kinds of judgment engaged overlapping regions. The result describes a graded difference in involvement, rather than activation physically moving from one location to another.</p>
 <p>Who the other person is also matters. Mitchell, Macrae, and Banaji (2006) found that thinking about a person described as similar to oneself recruited a ventral region also involved in self-related thought, while thinking about a dissimilar person recruited a more dorsal region. Similarity and friendship are different, however. Krienen, Tu, and Buckner (2010) found stronger responses in anterior mPFC and rostral anterior cingulate regions for oneself and actual friends than for strangers, even when a friend held dissimilar views. These findings connect personal relevance with neural representation, but do not establish a fixed three-step anatomical ladder from self to friend to stranger.</p>
@@ -1095,11 +1023,11 @@ Table&nbsp;20.5: A discount-rate estimate combines preferences, beliefs, constra
 <p>Would you set more aside for retirement if you could look at the older person who would spend it? An age-progressed photograph offers a way to ask whether making the beneficiary recognizable changes a saving decision.</p>
 <p>Hershfield and colleagues (2011) tested this approach using age-progressed images and avatars. In Study 1, 50 participants were randomly assigned to interact with a current or older version of their own avatar in virtual reality. Those in the older-avatar condition allocated an average $172 of a hypothetical $1,000 windfall to retirement, compared with $80 in the current-avatar condition. These were stated allocations, not observed pension deposits.</p>
 <p>Study 2 compared an older avatar of oneself with an older avatar of someone else, while asking participants to discuss their similarities to the depicted person. Its 21 participants showed a pattern of greater willingness to favor future rewards in the self condition, including on a task with real delayed payments. The combined test across three outcomes was suggestive rather than conclusive (<em>p</em> = .056).</p>
-<p>A later field experiment connected the idea to actual saving. Robalino and colleagues (2023) randomized 48,853 retirement-account holders in Mexico to receive ordinary saving messages or invitations to see an aged selfie, followed by a saving prompt and contribution link. Over one month, one-time contributions occurred among approximately 1.7% of the intervention group and 1.5% of controls. That modest difference concerned an outcome added after preregistration; the preregistered participation outcomes—recurring-deposit enrollment and any voluntary contribution—showed no statistically significant effects. The study tests the whole invitation-and-image intervention, and cannot isolate a photograph’s effect or establish that greater future-self continuity was the mechanism.</p>
-<p>The evidence supports making the future beneficiary concrete, while leaving the precise mechanism open. Seeing an older self may strengthen connection, increase attention, or make future needs easier to imagine. For a decision aid, the useful sequence is to picture an ordinary day in that person’s life, identify what today’s action could make possible, and choose an affordable step. Making the beneficiary feel closer can support patience when the delayed benefit is credible and the present sacrifice is feasible.</p>
+<p>Robalino and colleagues (2023) tested a related idea with actual saving. They randomized 48,853 retirement-account holders in Mexico to receive ordinary saving messages or invitations to see an aged selfie, followed by a saving prompt and contribution link. The preregistered tests showed no statistically significant effect on enrollment in recurring deposits or on making any voluntary contribution. Over one month, approximately 1.7% of the intervention group and 1.5% of controls made a one-time contribution. This outcome was added after preregistration. The percentages tell us the share of account holders who made a one-time contribution. How much they contributed is a different question.</p>
+<p>The field experiment tested the invitation, image, and prompt together. A photograph might strengthen a sense of connection, draw attention to saving, or make a future need easier to picture. A decision aid could ask someone to imagine an ordinary day in retirement, identify what today’s saving might make possible, and choose an affordable step. Whether that prompt helps people sustain the saving they want remains a question to test.</p>
 <div id="research-lens-a-future-reward-can-motivate-now">
 <div class="research-lens callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1108,7 +1036,7 @@ Table&nbsp;20.5: A discount-rate estimate combines preferences, beliefs, constra
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Reward-related brain activity is not reserved for immediate gratification. Kable and Glimcher (2007) found that activity in the ventral striatum, medial prefrontal cortex, and posterior cingulate tracked the subjective value of delayed monetary rewards. These findings challenge a strict division between an impulsive reward system and a patient frontal system.</p>
 <p><a href="../chapters/21-habits-wanting-and-self-control.html#dopamine-anticipation-and-effort">Chapter 21</a> distinguishes anticipating a reward, working to obtain it, and enjoying it. For a delayed goal, the practical task includes making the future benefit meaningful enough to pursue and the present effort feasible.</p>
@@ -1118,7 +1046,7 @@ Table&nbsp;20.5: A discount-rate estimate combines preferences, beliefs, constra
 </div>
 <p><span id="development-and-peer-context"></span></p>
 <div class="research-lens callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1127,11 +1055,11 @@ Table&nbsp;20.5: A discount-rate estimate combines preferences, beliefs, constra
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The person weighing now against later is also developing. An adolescent may explain a danger clearly in a quiet conversation and still approach it differently when friends are watching. Understanding the consequence and assigning it enough weight in that setting are separate accomplishments.</p>
 <p>O’Brien and colleagues (2011) randomly assigned one hundred participants aged eighteen to twenty to make choices about hypothetical money either alone or while two friends of the same age and sex watched. Those observed by friends showed a stronger preference for immediate rewards. The delay and amounts did not change; the social setting did. Because the study included no older comparison group, it does not establish that this effect is unique to adolescence. In a separate simulated-driving study with adolescent, young-adult, and adult groups, Chein and colleagues (2011) found that peer observation increased adolescent risk taking and reward-related neural responses. The scans did not measure dopamine release or demonstrate that teenagers cannot understand risk.</p>
-<p>Development therefore needs a more careful description than an emotional brain waiting for a rational part to turn on. Across four longitudinal samples, Mills and colleagues (2016) found different trajectories for cortical gray matter and cerebral white matter between childhood and early adulthood. These MRI measures neither count individual neurons nor identify a birthday when judgment becomes mature. As Somerville (2016) explains, a claim about brain maturity depends on which property is measured and which capacity it is supposed to establish. The familiar age of twenty-five is not a universal neurological deadline.</p>
+<p>Development therefore needs a more careful description than an emotional brain waiting for a rational part to turn on. Across four longitudinal samples, Mills and colleagues (2016) found different trajectories for cortical gray matter and cerebral white matter between childhood and early adulthood. These measures from magnetic resonance imaging neither count individual neurons nor identify a birthday when judgment becomes mature. As Somerville (2016) explains, a claim about brain maturity depends on which property is measured and which capacity it is supposed to establish. The familiar age of twenty-five is not a universal neurological deadline.</p>
 <p>The practical response is to give young people opportunities to choose with feedback while examining the audience, urgency, and consequences around the choice. A private decision before a public commitment may reveal whether peer approval is changing its appeal. Safe opportunities for exploration can make learning possible without treating every dangerous experience as necessary for development. The question becomes how to support judgment in this setting, rather than whether someone possesses an adult amount of self-control.</p>
 </div>
 </div>
@@ -1148,8 +1076,8 @@ Table&nbsp;20.5: A discount-rate estimate combines preferences, beliefs, constra
 <p><span id="worked-application-saving-from-the-next-pay-increase"></span></p>
 <p>“I should save more” leaves the amount and timing to be renegotiated at every payday. Begin by describing an ordinary day for the future self the saving will support: where that person lives, what they need, and which choices the money would preserve. One possible design then starts a contribution with the next pay increase, while protecting an accessible emergency fund. Before choosing it, check income stability, fees, investment risk, and whether the contribution remains adjustable. Showing progress toward that concrete future goal can keep the reason for saving visible.</p>
 <p><span id="worked-application-a-difficult-conversation"></span></p>
-<p>Return to the manager who postpones the conversation each Monday. A specific plan gives the intention a place in the working day: “At Monday’s one-to-one, after reviewing current work, I will describe the observable pattern and ask for their view.” Preparing that observation and an opening question reduces the work of finding words at an uncomfortable moment. Listening to the colleague’s account can then reveal whether the manager has understood the problem correctly.</p>
-<p>The delayed benefit is a more workable relationship. Agreeing on a change and a review date makes that benefit less vague: both people can check whether the conversation improved how they work together.</p>
+<p>Suppose the log will tell the manager whether the delay occurred before the colleague even received the work. That could change the opening question. On Monday the manager can book Tuesday morning and agree to look at the log together. “I noticed that the last three handovers came in late. Can we trace what happened to the work?”</p>
+<p>Now it’s Tuesday. The log has arrived, both people are free, and the manager still wants to put it off. What would Wednesday add? If the only gain is relief from having to ask the question today, delay has become avoidance. Once the two agree on a change, they can set a date to see whether it helped.</p>
 <section id="evidence-update-commitment-devices-require-current-evidence" class="level3">
 <h3 data-anchor-id="evidence-update-commitment-devices-require-current-evidence">Commitment devices: evidence and application</h3>
 <p>A writer may know that another deadline will approach before the draft feels ready and want a reason to begin sooner. A <strong>commitment device</strong> changes the later choice environment by restricting an option or making deviation costly—for example, a voluntary deposit lost if the draft is late. That restriction can help a plan survive temptation, but it also removes flexibility if illness or an unexpected obligation intervenes. The question is which commitments improve follow-through at an acceptable cost.</p>
@@ -1168,48 +1096,14 @@ Table&nbsp;20.5: A discount-rate estimate combines preferences, beliefs, constra
 </div>
 <div class="callout-body-container callout-body">
 <p>Intertemporal choice is not always a smaller-sooner versus larger-later pair. An option can create value or cost <strong>before</strong>, <strong>during</strong>, and <strong>after</strong> the focal event. Anticipating a holiday can be enjoyable, waiting for a medical procedure can create dread, representative moments can differ from the later memory, and peaks or endings can disproportionately influence whether an episode is repeated.</p>
-<p>Before choosing, use <a href="#tbl-intertemporal-time-stream" class="quarto-xref">Table&nbsp;<span>20.6</span></a> to sketch what each option creates before, during, and after the focal event:</p>
-<div id="tbl-intertemporal-time-stream" class="quarto-float quarto-figure quarto-figure-center">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-intertemporal-time-stream-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;20.6: A three-part time-stream prompt
-</figcaption>
-<div aria-describedby="tbl-intertemporal-time-stream-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Part of the stream</th>
-<th>Prompt</th>
-<th>Minimum record</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Before</td>
-<td>What savoring, dread, preparation, or foregone activity occurs while waiting?</td>
-<td>Likely intensity and duration</td>
-</tr>
-<tr class="even">
-<td>During</td>
-<td>What will an ordinary or representative period actually contain?</td>
-<td>Benefits, costs, and how long each lasts</td>
-</tr>
-<tr class="odd">
-<td>After</td>
-<td>What peak, ending, or story is likely to shape memory and the next choice?</td>
-<td>Expected memory and likely repeat decision</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
-<p>Circle the row on which the options differ most, then state whose perspective should govern the choice and why. Do not optimize a memorable ending while hiding duration or serious harm. Where possible, compare the forecast with records from similar past episodes rather than relying on the current state alone. <a href="../chapters/22-deciding-for-a-better-life.html#deciding-for-a-better-life-satisfaction-connection-and-meaning"><em>Deciding for a Better Life: Satisfaction, Connection, and Meaning</em></a> develops experienced, remembered, relational, and evaluated well-being in full.</p>
+<p><span id="tbl-intertemporal-time-stream"></span></p>
+<p>Compare a week away with a week at home. Sketch each holiday in three lines.</p>
+<ol type="1">
+<li><strong>Before.</strong> How much pleasure, worry or effort will planning bring, and for how long?</li>
+<li><strong>During.</strong> What will an ordinary day feel like? Record the intensity and duration of the best and worst parts.</li>
+<li><strong>After.</strong> What moment will you remember, and which holiday will you want to repeat?</li>
+</ol>
+<p>Circle the line on which the options differ most. Whose experience should guide the choice? A memorable ending can hide a long stretch of discomfort. Check the forecast against records of similar experiences where possible. <a href="../chapters/22-deciding-for-a-better-life.html#tbl-two-working-lives">Chapter 22</a> applies the same comparison to two jobs.</p>
 </div>
 </div>
 </section>
@@ -1224,10 +1118,10 @@ Table&nbsp;20.6: A three-part time-stream prompt
 </section>
 <section id="take-it-forward" class="level2">
 <h2 data-anchor-id="take-it-forward">Take it forward</h2>
-<p>For the manager, “have the conversation” becomes an appointment, an opening sentence, and a specific observation to discuss. Preparing them on Friday reduces what must be worked out at the uncomfortable moment on Monday. Afterward, the manager can review how the conversation went and what preparation would help next time.</p>
+<p>By Monday afternoon the manager has the log and an appointment to talk. Before putting off Tuesday’s conversation, the manager can ask, “What am I still waiting to learn?”</p>
 <p>A plan can also lose out without a fresh comparison of now and later. Checking a phone or opening an inbox may begin because a familiar setting brings that action to mind. <a href="../chapters/21-habits-wanting-and-self-control.html#habits-wanting-and-self-control">Habits, Wanting, and Self-Control</a> examines how a repeated response can become easier to start even when it no longer serves the goal.</p>
 <div class="mathematical-analysis research-lens callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1236,7 +1130,7 @@ Table&nbsp;20.6: A three-part time-stream prompt
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div id="callout-10" class="callout-10-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Financial interest transfers purchasing power across time. If a principal <span class="math inline">\(P\)</span> earns a per-period interest rate <span class="math inline">\(r\)</span> for <span class="math inline">\(n\)</span> periods, its future value is</p>
 <p><span class="math display">\[
@@ -1247,6 +1141,7 @@ FV = P(1+r)^n.
 <p><span class="math display">\[
 PV = \frac{FV}{(1+r)^n}.
 \]</span></p>
+<p>Over one year, the <strong>discount factor</strong> is the fraction of a future amount retained in present value. A factor of 0.9 takes €80 down to €72. It removes 10% of the future amount. To go back from €72 to €80 in one year takes an interest rate of <span class="math inline">\(1/0.9 - 1\)</span>, about 11.11%.</p>
 <p>A market interest rate contains inflation, default risk, liquidity, transaction costs, market power, and institutional conditions as well as compensation for waiting. A market rate therefore cannot be read directly as a measure of one person’s impatience.</p>
 </div>
 </div>

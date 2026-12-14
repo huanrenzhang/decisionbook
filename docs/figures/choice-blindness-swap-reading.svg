@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 360 210" data-layout="compact" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">A covert switch</title><desc id="desc">The participant chose portrait A. After a covert switch the experimenter returned portrait B for explanation. Both are illustrations.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<defs>
+
+
+    <clipPath id="portrait-clip"><rect width="130" height="156" rx="12"/></clipPath>
+    <g id="face-a">
+      <rect width="130" height="156" rx="12" fill="#eef2f5"/>
+      <g clip-path="url(#portrait-clip)">
+        <path d="M25 106 Q12 19 63 14 Q116 12 108 112 L92 135 L35 133Z" fill="#42332f"/>
+        <path d="M9 159 Q16 124 48 119 L82 119 Q115 124 123 159Z" fill="#597e91"/>
+        <path d="M51 103 L51 124 Q65 139 79 124 L79 103Z" fill="#dbac8d"/>
+        <ellipse cx="65" cy="69" rx="34" ry="45" fill="#e6bea0"/>
+        <path d="M29 62 Q24 19 66 19 Q101 19 103 56 Q77 45 61 31 Q51 53 29 62Z" fill="#42332f"/>
+        <path d="M42 63 Q49 59 56 63 M74 63 Q82 59 88 63" stroke="#59413a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <ellipse cx="49" cy="71" rx="3" ry="3.5" fill="#35414a"/><ellipse cx="81" cy="71" rx="3" ry="3.5" fill="#35414a"/>
+        <path d="M64 74 L61 86 Q65 89 69 86" stroke="#bd896e" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <path d="M53 97 Q65 104 77 97" stroke="#a25f59" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g id="face-b">
+      <rect width="130" height="156" rx="12" fill="#eef2f5"/>
+      <g clip-path="url(#portrait-clip)">
+        <path d="M25 113 Q14 85 22 51 Q26 10 66 13 Q112 14 110 64 L111 116 Q91 128 81 116 L45 116Z" fill="#a56b3e"/>
+        <path d="M9 159 Q16 124 48 119 L82 119 Q115 124 123 159Z" fill="#597e91"/>
+        <path d="M51 103 L51 124 Q65 139 79 124 L79 103Z" fill="#dbac8d"/>
+        <ellipse cx="65" cy="70" rx="33" ry="44" fill="#e6bea0"/>
+        <path d="M29 66 Q23 17 68 20 Q105 23 104 65 L90 51 L87 39 L77 51 L67 40 L57 51 L44 41 Q43 58 29 66Z" fill="#a56b3e"/>
+        <path d="M42 64 Q49 61 56 64 M74 64 Q82 61 88 64" stroke="#865433" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <ellipse cx="49" cy="72" rx="3" ry="3.5" fill="#35414a"/><ellipse cx="81" cy="72" rx="3" ry="3.5" fill="#35414a"/>
+        <path d="M65 75 L62 87 Q66 89 70 86" stroke="#bd896e" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <path d="M54 97 Q65 103 76 97" stroke="#a25f59" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      </g>
+    </g>
+  </defs>
+<use href="#face-a" x="25" y="12"/>
+<text x="90" y="193" font-size="16" fill="#17324d" text-anchor="middle" font-weight="700">A   Chosen</text>
+<use href="#face-b" x="205" y="12"/>
+<text x="270" y="193" font-size="16" fill="#17324d" text-anchor="middle" font-weight="700">B   Returned</text>
+</svg>
