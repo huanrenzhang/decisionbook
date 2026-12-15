@@ -174,6 +174,18 @@ Barber and Odean (2008) found a related pattern in brokerage records. In their s
 
 At lunch, try beginning the search again from the purpose of the money. If it is already set aside for something else, keeping it there is one option worth comparing with the shares. If what drew you to the stock was the sellout, look up how many bikes went on sale. A price chart can answer neither question, however closely you read it. [Chapter 11](11-anchors-halos-and-decoys.qmd#halo-and-horn-effects) examines how an overall impression can fill gaps like these.
 
+[]{#college-search}
+
+Your friend’s photograph put one company on your list. Friends can also influence how you draw up the list in the first place.
+
+Imagine you are deciding where to apply to college in the United States. Money is tight at home. Whenever you and your friends talk about what a college costs, someone looks up the published price. If it exceeds your family’s budget, you close the page. You check what grants you might receive at the colleges left on your list.
+
+After a few weeks you tell a friend, “I’ve looked at dozens of colleges. The only ones we can afford are the ones with low prices to begin with.” How much have you learned about what the others would have cost you?
+
+Recall the [distinction in Chapter 2](02-structuring-a-decision.qmd#construct-the-feasible-set). Your budget limits what is **feasible**. Checking for grants only after you have shortened the list can leave a feasible option outside your **consideration set**.
+
+Schwartzstein’s (2014) model of selective attention helps explain how a mistaken belief can survive experience. If you expect a piece of information to make little difference, you may never examine it closely enough to discover how much it matters. Another month of searching the same way could leave you even more convinced that you were right. In [Chapter 4](04-predictive-mind.qmd#friends-and-college-costs), a friend asks a question that changes your search.
+
 In @tbl-05-1, start with the evidence you needed. The question in the middle column helps identify which change is worth trying.
 
 | What went wrong | Question to check | Change to try |
@@ -409,6 +421,10 @@ Röer, J. P., & Cowan, N. (2021). A preregistered replication and extension of t
 
 ::: {.reference}
 Sana, F., Weston, T., & Cepeda, N. J. (2013). Laptop multitasking hinders classroom learning for both users and nearby peers. Computers & Education, 62, 24–31.
+:::
+
+::: {.reference}
+Schwartzstein, J. (2014). Selective attention and learning. *Journal of the European Economic Association, 12*(6), 1423–1452. <https://doi.org/10.1111/jeea.12104>
 :::
 
 ::: {.reference}

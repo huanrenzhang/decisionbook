@@ -1,8 +1,8 @@
 {
   "summary": {
     "chapters": 42,
-    "published_unique_cited_references": 1303,
-    "chapter_reference_blocks": 1313,
+    "published_unique_cited_references": 1306,
+    "chapter_reference_blocks": 1317,
     "unresolved_citations": 0
   },
   "chapters": [
@@ -55,7 +55,7 @@
     {
       "file": "chapters/03-limited-attention.qmd",
       "title": "Limited Attention {#attention-what-becomes-evidence}",
-      "reference_count": 55,
+      "reference_count": 56,
       "references": [
         "Attwell, D., & Laughlin, S. B. (2001). An energy budget for signaling in the grey matter of the brain. Journal of Cerebral Blood Flow & Metabolism, 21(10), 1133–1145.",
         "Baddeley, A. (1992). Working memory. Science, 255(5044), 556–559.",
@@ -98,6 +98,7 @@
         "Rensink, R. A., O’Regan, J. K., & Clark, J. J. (1997). To see or not to see: The need for attention to perceive changes in scenes. Psychological Science, 8(5), 368–373.",
         "Röer, J. P., & Cowan, N. (2021). A preregistered replication and extension of the cocktail party phenomenon: One’s name captures attention, unexpected words do not. *Journal of Experimental Psychology: Learning, Memory, and Cognition, 47*(2), 234–242. https://doi.org/10.1037/xlm0000874",
         "Sana, F., Weston, T., & Cepeda, N. J. (2013). Laptop multitasking hinders classroom learning for both users and nearby peers. Computers & Education, 62, 24–31.",
+        "Schwartzstein, J. (2014). Selective attention and learning. *Journal of the European Economic Association, 12*(6), 1423–1452. <https://doi.org/10.1111/jeea.12104>",
         "Shockley, K. M., Gabriel, A. S., Robertson, D., Rosen, C. C., Chawla, N., Ganster, M. L., & Ezerins, M. E. (2021). The fatiguing effects of camera use in virtual meetings: A within-person field experiment. *Journal of Applied Psychology, 106*(8), 1137–1155. https://doi.org/10.1037/apl0000948",
         "Simons, D. J., & Chabris, C. F. (1999). Gorillas in our midst: Sustained inattentional blindness for dynamic events. Perception, 28(9), 1059–1074.",
         "Simons, D. J., & Levin, D. T. (1998). Failure to detect changes to people during a real-world interaction. Psychonomic Bulletin & Review, 5(4), 644–649.",
@@ -118,7 +119,7 @@
     {
       "file": "chapters/04-predictive-mind.qmd",
       "title": "Predictive Mind {#the-predictive-mind-perception-is-inference}",
-      "reference_count": 53,
+      "reference_count": 56,
       "references": [
         "Adelson, E. H. (2000). Lightness perception and lightness illusions. In M. Gazzaniga (Ed.), The new cognitive neurosciences (2nd ed., pp. 339–351). MIT Press.",
         "Associated Press. (1999, February 1). Gift of sight brought fear, frustration. *Deseret News*. [Original reporting](https://www.deseret.com/1999/2/1/19421794/gift-of-sight-brought-fear-frustration/).",
@@ -129,6 +130,7 @@
         "Boyke, J., Driemeyer, J., Gaser, C., Büchel, C., & May, A. (2008). Training-induced brain structure changes in the elderly. *Journal of Neuroscience, 28*(28), 7031–7035. https://doi.org/10.1523/JNEUROSCI.0742-08.2008",
         "Brown, T. B., Mann, B., Ryder, N., Subbiah, M., Kaplan, J., Dhariwal, P., Neelakantan, A., Shyam, P., Sastry, G., Askell, A., Agarwal, S., Herbert-Voss, A., Krueger, G., Henighan, T., Child, R., Ramesh, A., Ziegler, D. M., Wu, J., Winter, C., Hesse, C., Chen, M., Sigler, E., Litwin, M., Gray, S., Chess, B., Clark, J., Berner, C., McCandlish, S., Radford, A., Sutskever, I., & Amodei, D. (2020). Language models are few-shot learners. *Advances in Neural Information Processing Systems, 33*. [Published paper](https://proceedings.neurips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html).",
         "Brugger, P., & Brugger, S. (1993). The Easter bunny in October: Is it disguised as a duck? *Perceptual and Motor Skills, 76*(2), 577–578. [Published paper](https://doi.org/10.2466/pms.1993.76.2.577).",
+        "Chetty, R., Jackson, M. O., Kuchler, T., Stroebel, J., Hendren, N., Fluegge, R. B., Gong, S., Gonzalez, F., Grondin, A., Jacob, M., Johnston, D., Koenen, M., Laguna-Muggenburg, E., Mudekereza, F., Rutter, T., Thor, N., Townsend, W., Zhang, R., Bailey, M., Barberá, P., Bhole, M., & Wernerfelt, N. (2022a). Social capital I: Measurement and associations with economic mobility. *Nature, 608*, 108–121. <https://doi.org/10.1038/s41586-022-04996-4>",
         "Clark, A. (2013). Whatever next? Predictive brains, situated agents, and the future of cognitive science. Behavioral and Brain Sciences, 36(3), 181–204.",
         "Clarkson, B. D., O'Connell, K., & Conklin, C. A. (2020). Reproducing situationally triggered urgency incontinence in a controlled environment. *Neurourology and Urodynamics, 39*(8), 2520–2526. [Published paper](https://doi.org/10.1002/nau.24524).",
         "Da Costa, L., Parr, T., Sajid, N., Veselic, S., Neacsu, V., & Friston, K. (2020). Active inference on discrete state-spaces: A synthesis. *Journal of Mathematical Psychology, 99*, 102447.",
@@ -151,6 +153,7 @@
         "Jumelet, J., Zuidema, W., & Sinclair, A. (2024). Do language models exhibit human-like structural priming effects? In *Findings of the Association for Computational Linguistics: ACL 2024* (pp. 14727–14742). Association for Computational Linguistics. https://doi.org/10.18653/v1/2024.findings-acl.877",
         "Kersten, D., Mamassian, P., & Yuille, A. (2004). Object perception as Bayesian inference. Annual Review of Psychology, 55, 271–304.",
         "Knill, D. C., & Richards, W. (Eds.). (1996). Perception as Bayesian inference. Cambridge University Press.",
+        "Leong, Y. C., Radulescu, A., Daniel, R., DeWoskin, V., & Niv, Y. (2017). Dynamic interaction between reinforcement learning and attention in multidimensional environments. *Neuron, 93*(2), 451–463. <https://doi.org/10.1016/j.neuron.2016.12.040>",
         "Lucas, C. G., Bridgers, S., Griffiths, T. L., & Gopnik, A. (2014). When children are better (or at least more open-minded) learners than adults: Developmental differences in learning the forms of causal relationships. *Cognition, 131*(2), 284–299. https://doi.org/10.1016/j.cognition.2013.12.010",
         "Nassar, M. R., Bruckner, R., Gold, J. I., Li, S.-C., Heekeren, H. R., & Eppinger, B. (2016). Age differences in learning emerge from an insufficient representation of uncertainty in older adults. *Nature Communications, 7*, 11609. https://doi.org/10.1038/ncomms11609",
         "Parr, T., Pezzulo, G., & Friston, K. J. (2022). *Active inference: The free energy principle in mind, brain, and behavior.* MIT Press.",
@@ -166,6 +169,7 @@
         "Thompson, P. (1980). Margaret Thatcher: A new illusion. *Perception, 9*(4), 483–484. https://doi.org/10.1068/p090483",
         "Valenti, J. J., & Firestone, C. (2019). Finding the “odd one out”: Memory color effects and the logic of appearance. *Cognition, 191*, 103934. [Published paper](https://doi.org/10.1016/j.cognition.2019.04.003).",
         "Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I. (2017). Attention is all you need. *Advances in Neural Information Processing Systems, 30*. [Published paper](https://proceedings.neurips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html).",
+        "Watson, P., Liu, Y., Lee, W. J., Lee, J. E., Newell, B. R., & Hayes, B. K. (2026). Trapped by selective attention: The role of attentional processes in the emergence and prevention of learning traps. *Journal of Experimental Psychology: Learning, Memory, and Cognition, 52*(9), 1523–1542. <https://doi.org/10.1037/xlm0001565>",
         "Werker, J. F., & Tees, R. C. (1984). Cross-language speech perception: Evidence for perceptual reorganization during the first year of life. *Infant Behavior and Development, 7*(1), 49–63. https://doi.org/10.1016/S0163-6383(84)80022-3",
         "Williams, T. D., Seckl, J. R., & Lightman, S. L. (1989). Dependent effect of drinking volume on vasopressin but not atrial peptide in humans. *American Journal of Physiology, 257*(4 Pt 2), R762–R764. [Published paper](https://doi.org/10.1152/ajpregu.1989.257.4.R762).",
         "Witzel, C., Valkova, H., Hansen, T., & Gegenfurtner, K. R. (2011). Object knowledge modulates colour appearance. *i-Perception, 2*(1), 13–49. [Published paper](https://doi.org/10.1068/i0396).",
@@ -1338,8 +1342,8 @@
         "Burt, R. S. (2004). Structural holes and good ideas. *American Journal of Sociology, 110*(2), 349–399. https://doi.org/10.1086/421787",
         "Bushman, B. J. (2002). Does venting anger feed or extinguish the flame? Catharsis, rumination, distraction, anger, and aggressive responding. *Personality and Social Psychology Bulletin, 28*(6), 724–731. https://doi.org/10.1177/0146167202289002",
         "Chetty, R., Hendren, N., & Katz, L. F. (2016). The effects of exposure to better neighborhoods on children: New evidence from the Moving to Opportunity experiment. *American Economic Review, 106*(4), 855–902. https://doi.org/10.1257/aer.20150572",
-        "Chetty, R., Jackson, M. O., Kuchler, T., Stroebel, J., Hendren, N., Fluegge, R. B., Gong, S., Gonzalez, F., Grondin, A., Jacob, M., Johnston, D., Koenen, M., Laguna-Muggenburg, E., Mudekereza, F., Rutter, T., Thor, N., Townsend, W., Zhang, R., Bailey, M., Barberá, P., Bhole, M., & Wernerfelt, N. (2022a). Social capital I: Measurement and associations with economic mobility. *Nature, 608*, 108–121. https://doi.org/10.1038/s41586-022-04996-4",
-        "Chetty, R., Jackson, M. O., Kuchler, T., Stroebel, J., Hendren, N., Fluegge, R. B., Gong, S., Gonzalez, F., Grondin, A., Jacob, M., Johnston, D., Koenen, M., Laguna-Muggenburg, E., Mudekereza, F., Rutter, T., Thor, N., Townsend, W., Zhang, R., Bailey, M., Barberá, P., Bhole, M., & Wernerfelt, N. (2022b). Social capital II: Determinants of economic connectedness. *Nature, 608*, 122–134. https://doi.org/10.1038/s41586-022-04997-3",
+        "Chetty, R., Jackson, M. O., Kuchler, T., Stroebel, J., Hendren, N., Fluegge, R. B., Gong, S., Gonzalez, F., Grondin, A., Jacob, M., Johnston, D., Koenen, M., Laguna-Muggenburg, E., Mudekereza, F., Rutter, T., Thor, N., Townsend, W., Zhang, R., Bailey, M., Barberá, P., Bhole, M., & Wernerfelt, N. (2022a). Social capital I: Measurement and associations with economic mobility. *Nature, 608*, 108–121. <https://doi.org/10.1038/s41586-022-04996-4>",
+        "Chetty, R., Jackson, M. O., Kuchler, T., Stroebel, J., Hendren, N., Fluegge, R. B., Gong, S., Gonzalez, F., Grondin, A., Jacob, M., Johnston, D., Koenen, M., Laguna-Muggenburg, E., Mudekereza, F., Rutter, T., Thor, N., Townsend, W., Zhang, R., Bailey, M., Barberá, P., Bhole, M., & Wernerfelt, N. (2022b). Social capital II: Determinants of economic connectedness. *Nature, 608*, 122–134. <https://doi.org/10.1038/s41586-022-04997-3>",
         "Duhigg, C. (2024). Supercommunicators: How to unlock the secret language of connection. Random House.",
         "Eisenberger, N. I., Lieberman, M. D., & Williams, K. D. (2003). Does rejection hurt? An fMRI study of social exclusion. Science, 302(5643), 290–292.",
         "Epley, N., Keysar, B., Van Boven, L., & Gilovich, T. (2004). Perspective taking as egocentric anchoring and adjustment. Journal of Personality and Social Psychology, 87(3), 327–339.",

@@ -855,11 +855,11 @@ Chetty, R., Hendren, N., & Katz, L. F. (2016). The effects of exposure to better
 :::
 
 ::: {.reference}
-Chetty, R., Jackson, M. O., Kuchler, T., Stroebel, J., Hendren, N., Fluegge, R. B., Gong, S., Gonzalez, F., Grondin, A., Jacob, M., Johnston, D., Koenen, M., Laguna-Muggenburg, E., Mudekereza, F., Rutter, T., Thor, N., Townsend, W., Zhang, R., Bailey, M., Barberá, P., Bhole, M., & Wernerfelt, N. (2022a). Social capital I: Measurement and associations with economic mobility. *Nature, 608*, 108–121. https://doi.org/10.1038/s41586-022-04996-4
+Chetty, R., Jackson, M. O., Kuchler, T., Stroebel, J., Hendren, N., Fluegge, R. B., Gong, S., Gonzalez, F., Grondin, A., Jacob, M., Johnston, D., Koenen, M., Laguna-Muggenburg, E., Mudekereza, F., Rutter, T., Thor, N., Townsend, W., Zhang, R., Bailey, M., Barberá, P., Bhole, M., & Wernerfelt, N. (2022a). Social capital I: Measurement and associations with economic mobility. *Nature, 608*, 108–121. <https://doi.org/10.1038/s41586-022-04996-4>
 :::
 
 ::: {.reference}
-Chetty, R., Jackson, M. O., Kuchler, T., Stroebel, J., Hendren, N., Fluegge, R. B., Gong, S., Gonzalez, F., Grondin, A., Jacob, M., Johnston, D., Koenen, M., Laguna-Muggenburg, E., Mudekereza, F., Rutter, T., Thor, N., Townsend, W., Zhang, R., Bailey, M., Barberá, P., Bhole, M., & Wernerfelt, N. (2022b). Social capital II: Determinants of economic connectedness. *Nature, 608*, 122–134. https://doi.org/10.1038/s41586-022-04997-3
+Chetty, R., Jackson, M. O., Kuchler, T., Stroebel, J., Hendren, N., Fluegge, R. B., Gong, S., Gonzalez, F., Grondin, A., Jacob, M., Johnston, D., Koenen, M., Laguna-Muggenburg, E., Mudekereza, F., Rutter, T., Thor, N., Townsend, W., Zhang, R., Bailey, M., Barberá, P., Bhole, M., & Wernerfelt, N. (2022b). Social capital II: Determinants of economic connectedness. *Nature, 608*, 122–134. <https://doi.org/10.1038/s41586-022-04997-3>
 :::
 
 ::: {.reference}
@@ -2815,6 +2815,10 @@ Leonardelli, G. J., Gu, J., McRuer, G., Medvec, V. H., & Galinsky, A. D. (2019).
 :::
 
 ::: {.reference}
+Leong, Y. C., Radulescu, A., Daniel, R., DeWoskin, V., & Niv, Y. (2017). Dynamic interaction between reinforcement learning and attention in multidimensional environments. *Neuron, 93*(2), 451–463. <https://doi.org/10.1016/j.neuron.2016.12.040>
+:::
+
+::: {.reference}
 Lerner, J. S., & Keltner, D. (2001). Fear, anger, and risk. Journal of Personality and Social Psychology, 81(1), 146–159.
 :::
 
@@ -4155,6 +4159,10 @@ Schwabe, L., & Wolf, O. T. (2009). Stress prompts habit behavior in humans. *Jou
 :::
 
 ::: {.reference}
+Schwartzstein, J. (2014). Selective attention and learning. *Journal of the European Economic Association, 12*(6), 1423–1452. <https://doi.org/10.1111/jeea.12104>
+:::
+
+::: {.reference}
 Schwarz, N., Bless, H., Strack, F., Klumpp, G., Rittenauer-Schatka, H., & Simons, A. (1991). Ease of retrieval as information: Another look at the availability heuristic. *Journal of Personality and Social Psychology, 61*(2), 195–202.
 :::
 
@@ -4972,6 +4980,10 @@ Ward, A. F., Duke, K., Gneezy, A., & Bos, M. W. (2017). Brain drain: The mere pr
 
 ::: {.reference}
 Wason, P. C. (1960). On the failure to eliminate hypotheses in a conceptual task. Quarterly Journal of Experimental Psychology, 12(3), 129–140.
+:::
+
+::: {.reference}
+Watson, P., Liu, Y., Lee, W. J., Lee, J. E., Newell, B. R., & Hayes, B. K. (2026). Trapped by selective attention: The role of attentional processes in the emergence and prevention of learning traps. *Journal of Experimental Psychology: Learning, Memory, and Cognition, 52*(9), 1523–1542. <https://doi.org/10.1037/xlm0001565>
 :::
 
 ::: {.reference}

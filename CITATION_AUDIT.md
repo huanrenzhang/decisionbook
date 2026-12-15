@@ -2,9 +2,9 @@
 
 Canonical chapters: **42**
 
-Unique references in the master union: **1303**
+Unique references in the master union: **1306**
 
-Chapter reference blocks: **1313**
+Chapter reference blocks: **1317**
 
 Unresolved author–year citations: **0**
 
@@ -14,8 +14,8 @@ Unresolved author–year citations: **0**
 | --- | ---: | ---: |
 | Understanding Decision Making {#normative-descriptive-and-prescriptive} | 19 | 0 |
 | Structuring a Decision {#building-a-better-decision} | 11 | 0 |
-| Limited Attention {#attention-what-becomes-evidence} | 55 | 0 |
-| Predictive Mind {#the-predictive-mind-perception-is-inference} | 53 | 0 |
+| Limited Attention {#attention-what-becomes-evidence} | 56 | 0 |
+| Predictive Mind {#the-predictive-mind-perception-is-inference} | 56 | 0 |
 | Expectations {#expectations-when-predictions-become-causes} | 39 | 0 |
 | Valuation {#valuation-how-options-become-worth-choosing} | 85 | 0 |
 | Rationalization {#narrator-after-choice} | 23 | 0 |

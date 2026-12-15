@@ -200,6 +200,12 @@ Return to the dim kitchen. You can turn on the light and look for the chair, or 
 
 Predictive-processing models differ in their scope and implementation. Some model aspects of attention through precision assignment (Feldman & Friston, 2010), but precision and attention are not interchangeable.
 
+Think back to the patches in @fig-recognition-two-tone. Once you have an idea of what the scene might be, you can often predict where another detail should appear. Which patch would you examine to check your interpretation? What would surprise you there?
+
+Your internal generative model helps you anticipate which features go together. Those expectations can guide your attention. **What you expect shapes where you look, and where you look shapes what you learn to expect.** Sometimes you find a discrepancy and revise your model. Sometimes you keep looking in places where it has always worked.
+
+Leong et al. (2017) studied this two-way relationship in a reward task. Each option combined a face, a landmark, and a tool. At any given time, only one of those categories helped predict rewards. As participants learned which category mattered, their attention shifted toward it. The model that best explained their choices gave more weight to the features they attended to, both when choosing and when learning from the outcome.
+
 []{#learning-a-sound-that-is-not-there}
 
 ::: {.callout-note .research-lens icon=false collapse=true}
@@ -281,15 +287,31 @@ Inner models make perception usable. Reading requires models of letters, words, 
 
 Learning also changes which differences are easy to hear. Werker and Tees (1984) tested English-learning infants on speech contrasts used in Hindi and Thompson Salish but not in English. Younger infants discriminated the tested contrasts more readily than infants near the end of their first year. Experience with a language tunes perception toward distinctions useful in that language; it does not simply add a dictionary to an otherwise unchanged listener. This is a concrete example of an internal model being trained through exposure. It is also a tradeoff: becoming efficient at familiar distinctions can make unfamiliar ones harder to detect. The finding concerns these contrasts and ages, not an irreversible loss of the ability to learn another language.
 
-The broader decision lesson concerns the explanations we have available. A manager may interpret silence as agreement until she considers whether employees feel able to disagree. A student may see only the benefit of accepting an offer until she identifies the best alternative forgone. Learning another explanation changes what each person looks for.
+What happens if you learn only part of the pattern? In a game studied by Watson et al. (2026), players decided which aliens to approach. In one version, only aliens with both three fingers and a feathered tail were dangerous. Suppose you lose points to one and start avoiding every alien with three fingers. You’ll escape every subsequent attack. How will you discover that some of the aliens you avoid would have given you points?
 
-When applying these ideas to everyday judgment, three possible obstacles are worth investigating:
+Players got feedback only when they approached. Eye tracking showed that those who relied on one feature spent progressively less time looking at the other feature that mattered. In a second experiment, fewer players fell into this trap when the researchers highlighted the two relevant features.
+
+[]{#friends-and-college-costs}
+
+Where do we learn which features matter? Think back to the [college search in Chapter 3](03-limited-attention.qmd#college-search). If everyone around you starts by comparing published prices, you may never think to start anywhere else.
+
+Suppose you spend Friday afternoons working on applications with a friend from a better-off family. Her older sister applied last year. You mention a college you crossed off your list. Your friend asks, “How much would it cost you after grants?”
+
+You reopen the page and enter your family’s figures into the college’s cost calculator. Its estimate comes in below that of the cheapest college on your list. Over the next few weeks, you compare estimates together. One Friday you ask whether a grant lasts all four years. Now your friend goes back to check her list.
+
+**What happens the next time you look up a college on your own?** If you go straight to the cost calculator, your friend has changed how you search even at a college neither of you has mentioned.
+
+In a study of US counties, Chetty et al. (2022a) found that the prevalence of friendships across socioeconomic lines was among the strongest predictors of upward income mobility for children from lower-income families. The two friends illustrate one way a relationship could widen someone’s search. [Chapter 34](34-connection.qmd#networks-and-opportunity) examines what else might explain the pattern.
+
+Try comparing notes with someone outside your usual circle who has faced a similar decision. Each of you can pick an option you ruled out early. Which question did the other person ask that had never occurred to you?
+
+When a familiar interpretation survives repeated experience, three possible obstacles to learning are worth investigating:
 
 1. **The prior becomes too rigid.** Ambiguous evidence is repeatedly interpreted in the expected direction.
 2. **Reliability is judged selectively.** Confirming signals are treated as diagnostic while disconfirming signals are dismissed as noise. Emotion, identity, and incentives can influence this weighting.
 3. **Action protects the model.** Avoidance, micromanagement, underinvestment in testing, or failure to ask diagnostic questions prevents informative feedback.
 
-More information is therefore not automatic correction. A signal changes the model only if it enters attention, is treated as sufficiently reliable, and can be integrated into the current account. If it is dismissed as irrelevant or noisy, the model may survive unchanged.
+A manager who takes silence for agreement faces a similar problem. After a dozen quiet meetings, she may feel she knows exactly what her team thinks. What opportunity has she given them to show her otherwise?
 
 ::: {.callout-tip .calibration-test icon=false}
 ## What else could explain what you saw?
@@ -431,6 +453,10 @@ Brugger, P., & Brugger, S. (1993). The Easter bunny in October: Is it disguised 
 :::
 
 ::: {.reference}
+Chetty, R., Jackson, M. O., Kuchler, T., Stroebel, J., Hendren, N., Fluegge, R. B., Gong, S., Gonzalez, F., Grondin, A., Jacob, M., Johnston, D., Koenen, M., Laguna-Muggenburg, E., Mudekereza, F., Rutter, T., Thor, N., Townsend, W., Zhang, R., Bailey, M., Barberá, P., Bhole, M., & Wernerfelt, N. (2022a). Social capital I: Measurement and associations with economic mobility. *Nature, 608*, 108–121. <https://doi.org/10.1038/s41586-022-04996-4>
+:::
+
+::: {.reference}
 Clark, A. (2013). Whatever next? Predictive brains, situated agents, and the future of cognitive science. Behavioral and Brain Sciences, 36(3), 181–204.
 :::
 
@@ -519,6 +545,10 @@ Knill, D. C., & Richards, W. (Eds.). (1996). Perception as Bayesian inference. C
 :::
 
 ::: {.reference}
+Leong, Y. C., Radulescu, A., Daniel, R., DeWoskin, V., & Niv, Y. (2017). Dynamic interaction between reinforcement learning and attention in multidimensional environments. *Neuron, 93*(2), 451–463. <https://doi.org/10.1016/j.neuron.2016.12.040>
+:::
+
+::: {.reference}
 Lucas, C. G., Bridgers, S., Griffiths, T. L., & Gopnik, A. (2014). When children are better (or at least more open-minded) learners than adults: Developmental differences in learning the forms of causal relationships. *Cognition, 131*(2), 284–299. https://doi.org/10.1016/j.cognition.2013.12.010
 :::
 
@@ -576,6 +606,10 @@ Valenti, J. J., & Firestone, C. (2019). Finding the “odd one out”: Memory co
 
 ::: {.reference}
 Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I. (2017). Attention is all you need. *Advances in Neural Information Processing Systems, 30*. [Published paper](https://proceedings.neurips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html).
+:::
+
+::: {.reference}
+Watson, P., Liu, Y., Lee, W. J., Lee, J. E., Newell, B. R., & Hayes, B. K. (2026). Trapped by selective attention: The role of attentional processes in the emergence and prevention of learning traps. *Journal of Experimental Psychology: Learning, Memory, and Cognition, 52*(9), 1523–1542. <https://doi.org/10.1037/xlm0001565>
 :::
 
 ::: {.reference}
